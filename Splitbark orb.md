@@ -1,1 +1,1 @@
-![Splitbark orb](https://cdn.discordapp.com/emojis/789949945641566258.png) [Splitbark orb](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark orb)
+![Splitbark orb](https://cdn.discordapp.com/emojis/789949945641566258.png) [Splitbark orb](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-orb)

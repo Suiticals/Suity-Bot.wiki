@@ -1,1 +1,1 @@
-![Oak tree](https://cdn.discordapp.com/emojis/665782065270095872.png) [Oak tree](https://github.com/Suiticals/Suity-Bot/wiki/Oak tree)
+![Oak tree](https://cdn.discordapp.com/emojis/665782065270095872.png) [Oak tree](https://github.com/Suiticals/Suity-Bot/wiki/Oak-tree)

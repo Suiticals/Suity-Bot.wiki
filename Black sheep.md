@@ -1,1 +1,1 @@
-![Black sheep](https://cdn.discordapp.com/emojis/786971837341892639.png) [Black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Black sheep)
+![Black sheep](https://cdn.discordapp.com/emojis/786971837341892639.png) [Black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Black-sheep)

@@ -1,1 +1,1 @@
-![Springsheared lamb](https://cdn.discordapp.com/emojis/786971837362995242.png) [Springsheared lamb](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared lamb)
+![Springsheared lamb](https://cdn.discordapp.com/emojis/786971837362995242.png) [Springsheared lamb](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-lamb)

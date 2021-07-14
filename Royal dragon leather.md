@@ -1,1 +1,1 @@
-![Royal dragon leather](https://cdn.discordapp.com/emojis/786975824884400179.png) [Royal dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Royal dragon leather)
+![Royal dragon leather](https://cdn.discordapp.com/emojis/786975824884400179.png) [Royal dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-leather)

@@ -1,1 +1,1 @@
-![Black wool](https://cdn.discordapp.com/emojis/786985712741384212.png) [Black wool](https://github.com/Suiticals/Suity-Bot/wiki/Black wool)
+![Black wool](https://cdn.discordapp.com/emojis/786985712741384212.png) [Black wool](https://github.com/Suiticals/Suity-Bot/wiki/Black-wool)

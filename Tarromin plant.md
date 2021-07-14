@@ -1,1 +1,1 @@
-![Tarromin plant](https://cdn.discordapp.com/emojis/663135714103263262.png) [Tarromin plant](https://github.com/Suiticals/Suity-Bot/wiki/Tarromin plant)
+![Tarromin plant](https://cdn.discordapp.com/emojis/663135714103263262.png) [Tarromin plant](https://github.com/Suiticals/Suity-Bot/wiki/Tarromin-plant)

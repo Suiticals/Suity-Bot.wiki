@@ -1,1 +1,1 @@
-![Explosive components](https://cdn.discordapp.com/emojis/802914620292726824.png) [Explosive components](https://github.com/Suiticals/Suity-Bot/wiki/Explosive components)
+![Explosive components](https://cdn.discordapp.com/emojis/802914620292726824.png) [Explosive components](https://github.com/Suiticals/Suity-Bot/wiki/Explosive-components)

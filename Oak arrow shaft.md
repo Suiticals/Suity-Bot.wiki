@@ -1,1 +1,1 @@
-![Oak arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Oak arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Oak arrow shaft)
+![Oak arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Oak arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Oak-arrow-shaft)

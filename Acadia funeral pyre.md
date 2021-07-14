@@ -1,1 +1,1 @@
-![Acadia funeral pyre](https://cdn.discordapp.com/emojis/855097266515476521.png) [Acadia funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Acadia funeral pyre)
+![Acadia funeral pyre](https://cdn.discordapp.com/emojis/855097266515476521.png) [Acadia funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-funeral-pyre)

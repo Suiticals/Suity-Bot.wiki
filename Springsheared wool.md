@@ -1,1 +1,1 @@
-![Springsheared wool](https://cdn.discordapp.com/emojis/786985712351838259.png) [Springsheared wool](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared wool)
+![Springsheared wool](https://cdn.discordapp.com/emojis/786985712351838259.png) [Springsheared wool](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-wool)

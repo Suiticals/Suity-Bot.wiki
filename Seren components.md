@@ -1,1 +1,1 @@
-![Seren components](https://cdn.discordapp.com/emojis/802914620301639710.png) [Seren components](https://github.com/Suiticals/Suity-Bot/wiki/Seren components)
+![Seren components](https://cdn.discordapp.com/emojis/802914620301639710.png) [Seren components](https://github.com/Suiticals/Suity-Bot/wiki/Seren-components)

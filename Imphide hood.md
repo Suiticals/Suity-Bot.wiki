@@ -1,1 +1,1 @@
-![Imphide hood](https://cdn.discordapp.com/emojis/666411948245778451.png) [Imphide hood](https://github.com/Suiticals/Suity-Bot/wiki/Imphide hood)
+![Imphide hood](https://cdn.discordapp.com/emojis/666411948245778451.png) [Imphide hood](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-hood)

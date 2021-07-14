@@ -1,1 +1,1 @@
-![Keldagrim library](https://cdn.discordapp.com/emojis/808817057537851433.png) [Keldagrim library](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim library)
+![Keldagrim library](https://cdn.discordapp.com/emojis/808817057537851433.png) [Keldagrim library](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-library)

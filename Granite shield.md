@@ -1,1 +1,1 @@
-![Granite shield](https://cdn.discordapp.com/emojis/786991804553494589.png) [Granite shield](https://github.com/Suiticals/Suity-Bot/wiki/Granite shield)
+![Granite shield](https://cdn.discordapp.com/emojis/786991804553494589.png) [Granite shield](https://github.com/Suiticals/Suity-Bot/wiki/Granite-shield)

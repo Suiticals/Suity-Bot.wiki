@@ -1,1 +1,1 @@
-![Palm tree](https://cdn.discordapp.com/emojis/786963136505839646.png) [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm tree)
+![Palm tree](https://cdn.discordapp.com/emojis/786963136505839646.png) [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm-tree)

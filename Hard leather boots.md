@@ -1,1 +1,1 @@
-![Hard leather boots](https://cdn.discordapp.com/emojis/666898429070540801.png) [Hard leather boots](https://github.com/Suiticals/Suity-Bot/wiki/Hard leather boots)
+![Hard leather boots](https://cdn.discordapp.com/emojis/666898429070540801.png) [Hard leather boots](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-boots)

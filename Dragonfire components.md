@@ -1,1 +1,1 @@
-![Dragonfire components](https://cdn.discordapp.com/emojis/802914620070297660.png) [Dragonfire components](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire components)
+![Dragonfire components](https://cdn.discordapp.com/emojis/802914620070297660.png) [Dragonfire components](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-components)

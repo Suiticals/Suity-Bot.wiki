@@ -1,1 +1,1 @@
-![Mystic will](https://cdn.discordapp.com/emojis/860931756031213568.png) [Mystic will](https://github.com/Suiticals/Suity-Bot/wiki/Mystic will)
+![Mystic will](https://cdn.discordapp.com/emojis/860931756031213568.png) [Mystic will](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-will)

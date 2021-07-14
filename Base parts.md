@@ -1,1 +1,1 @@
-![Base parts](https://cdn.discordapp.com/emojis/802910118756089916.png) [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base parts)
+![Base parts](https://cdn.discordapp.com/emojis/802910118756089916.png) [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts)

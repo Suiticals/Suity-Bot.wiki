@@ -1,1 +1,1 @@
-![Adamant arrow](https://cdn.discordapp.com/emojis/666892782581055490.png) [Adamant arrow](https://github.com/Suiticals/Suity-Bot/wiki/Adamant arrow)
+![Adamant arrow](https://cdn.discordapp.com/emojis/666892782581055490.png) [Adamant arrow](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrow)

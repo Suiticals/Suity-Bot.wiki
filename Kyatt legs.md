@@ -1,1 +1,1 @@
-![Kyatt legs](https://cdn.discordapp.com/emojis/824710828904153108.png) [Kyatt legs](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt legs)
+![Kyatt legs](https://cdn.discordapp.com/emojis/824710828904153108.png) [Kyatt legs](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-legs)

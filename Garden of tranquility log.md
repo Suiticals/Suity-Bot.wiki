@@ -1,1 +1,1 @@
-![Garden of tranquility log](https://cdn.discordapp.com/emojis/787682804447707156.png) [Garden of tranquility log](https://github.com/Suiticals/Suity-Bot/wiki/Garden of tranquility log)
+![Garden of tranquility log](https://cdn.discordapp.com/emojis/787682804447707156.png) [Garden of tranquility log](https://github.com/Suiticals/Suity-Bot/wiki/Garden-of-tranquility-log)

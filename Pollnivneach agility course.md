@@ -1,1 +1,1 @@
-![Pollnivneach agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Pollnivneach agility course](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach agility course)
+![Pollnivneach agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Pollnivneach agility course](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-agility-course)

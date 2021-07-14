@@ -1,1 +1,1 @@
-![Sigmund's chest](https://cdn.discordapp.com/emojis/712437701608996916.png) [Sigmund's chest](https://github.com/Suiticals/Suity-Bot/wiki/Sigmund's chest)
+![Sigmund's chest](https://cdn.discordapp.com/emojis/712437701608996916.png) [Sigmund's chest](https://github.com/Suiticals/Suity-Bot/wiki/Sigmund's-chest)

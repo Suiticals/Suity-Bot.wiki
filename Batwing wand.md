@@ -1,1 +1,1 @@
-![Batwing wand](https://cdn.discordapp.com/emojis/789940140848054292.png) [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing wand)
+![Batwing wand](https://cdn.discordapp.com/emojis/789940140848054292.png) [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-wand)

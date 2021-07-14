@@ -1,1 +1,1 @@
-![Lemon tree](https://cdn.discordapp.com/emojis/786963136635863070.png) [Lemon tree](https://github.com/Suiticals/Suity-Bot/wiki/Lemon tree)
+![Lemon tree](https://cdn.discordapp.com/emojis/786963136635863070.png) [Lemon tree](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-tree)

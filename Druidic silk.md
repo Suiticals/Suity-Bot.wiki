@@ -1,1 +1,1 @@
-![Druidic silk](https://cdn.discordapp.com/emojis/860937884651094057.png) [Druidic silk](https://github.com/Suiticals/Suity-Bot/wiki/Druidic silk)
+![Druidic silk](https://cdn.discordapp.com/emojis/860937884651094057.png) [Druidic silk](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk)

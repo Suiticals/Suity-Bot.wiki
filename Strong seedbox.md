@@ -1,1 +1,1 @@
-![Strong seedbox](https://cdn.discordapp.com/emojis/787679133223223356.png) [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong seedbox)
+![Strong seedbox](https://cdn.discordapp.com/emojis/787679133223223356.png) [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox)

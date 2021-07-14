@@ -1,1 +1,1 @@
-![Raw desert sole](https://cdn.discordapp.com/emojis/663803343000436769.png) [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw desert sole)
+![Raw desert sole](https://cdn.discordapp.com/emojis/663803343000436769.png) [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw-desert-sole)

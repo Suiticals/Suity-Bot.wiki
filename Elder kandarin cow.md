@@ -1,1 +1,1 @@
-![Elder kandarin cow](https://cdn.discordapp.com/emojis/786971837329965087.png) [Elder kandarin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder kandarin cow)
+![Elder kandarin cow](https://cdn.discordapp.com/emojis/786971837329965087.png) [Elder kandarin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-kandarin-cow)

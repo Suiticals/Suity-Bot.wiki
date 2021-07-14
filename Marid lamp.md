@@ -1,1 +1,1 @@
-![Marid lamp](https://cdn.discordapp.com/emojis/855097266535530516.png) [Marid lamp](https://github.com/Suiticals/Suity-Bot/wiki/Marid lamp)
+![Marid lamp](https://cdn.discordapp.com/emojis/855097266535530516.png) [Marid lamp](https://github.com/Suiticals/Suity-Bot/wiki/Marid-lamp)

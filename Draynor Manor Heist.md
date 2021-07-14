@@ -1,1 +1,1 @@
-![Draynor Manor Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Draynor Manor Heist](https://github.com/Suiticals/Suity-Bot/wiki/Draynor Manor Heist)
+![Draynor Manor Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Draynor Manor Heist](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-Heist)

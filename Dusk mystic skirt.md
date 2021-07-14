@@ -1,1 +1,1 @@
-![Dusk mystic skirt](https://cdn.discordapp.com/emojis/789948149602582538.png) [Dusk mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dusk mystic skirt)
+![Dusk mystic skirt](https://cdn.discordapp.com/emojis/789948149602582538.png) [Dusk mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-skirt)

@@ -1,1 +1,1 @@
-![First tower hat](https://cdn.discordapp.com/emojis/789943860104658994.png) [First tower hat](https://github.com/Suiticals/Suity-Bot/wiki/First tower hat)
+![First tower hat](https://cdn.discordapp.com/emojis/789943860104658994.png) [First tower hat](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-hat)

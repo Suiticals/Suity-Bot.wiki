@@ -1,1 +1,1 @@
-![Lava flow mine](https://cdn.discordapp.com/emojis/824750617741623347.png) [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava flow mine)
+![Lava flow mine](https://cdn.discordapp.com/emojis/824750617741623347.png) [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine)

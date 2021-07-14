@@ -1,1 +1,1 @@
-![Burning ember](https://cdn.discordapp.com/emojis/787002906183336006.png) [Burning ember](https://github.com/Suiticals/Suity-Bot/wiki/Burning ember)
+![Burning ember](https://cdn.discordapp.com/emojis/787002906183336006.png) [Burning ember](https://github.com/Suiticals/Suity-Bot/wiki/Burning-ember)

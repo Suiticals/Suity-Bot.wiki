@@ -1,1 +1,1 @@
-![Rune hatchet](https://cdn.discordapp.com/emojis/836345678673346592.png) [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune hatchet)
+![Rune hatchet](https://cdn.discordapp.com/emojis/836345678673346592.png) [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet)

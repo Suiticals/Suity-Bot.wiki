@@ -1,1 +1,1 @@
-![Angler waders](https://cdn.discordapp.com/emojis/824710822647300106.png) [Angler waders](https://github.com/Suiticals/Suity-Bot/wiki/Angler waders)
+![Angler waders](https://cdn.discordapp.com/emojis/824710822647300106.png) [Angler waders](https://github.com/Suiticals/Suity-Bot/wiki/Angler-waders)

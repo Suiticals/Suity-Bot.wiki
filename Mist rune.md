@@ -1,1 +1,1 @@
-![Mist rune](https://cdn.discordapp.com/emojis/666405102428618762.png) [Mist rune](https://github.com/Suiticals/Suity-Bot/wiki/Mist rune)
+![Mist rune](https://cdn.discordapp.com/emojis/666405102428618762.png) [Mist rune](https://github.com/Suiticals/Suity-Bot/wiki/Mist-rune)

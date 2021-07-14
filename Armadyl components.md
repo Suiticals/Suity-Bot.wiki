@@ -1,1 +1,1 @@
-![Armadyl components](https://cdn.discordapp.com/emojis/802914620205039636.png) [Armadyl components](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl components)
+![Armadyl components](https://cdn.discordapp.com/emojis/802914620205039636.png) [Armadyl components](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-components)

@@ -1,1 +1,1 @@
-![Steel hatchet](https://cdn.discordapp.com/emojis/836345678917271582.png) [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel hatchet)
+![Steel hatchet](https://cdn.discordapp.com/emojis/836345678917271582.png) [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet)

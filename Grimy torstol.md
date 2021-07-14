@@ -1,1 +1,1 @@
-![Grimy torstol](https://cdn.discordapp.com/emojis/663137524591624254.png) [Grimy torstol](https://github.com/Suiticals/Suity-Bot/wiki/Grimy torstol)
+![Grimy torstol](https://cdn.discordapp.com/emojis/663137524591624254.png) [Grimy torstol](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-torstol)

@@ -1,1 +1,1 @@
-![Super antifire potion](https://cdn.discordapp.com/emojis/787688491475533874.png) [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super antifire potion)
+![Super antifire potion](https://cdn.discordapp.com/emojis/787688491475533874.png) [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion)

@@ -1,1 +1,1 @@
-![Strawberry field](https://cdn.discordapp.com/emojis/663810573175357460.png) [Strawberry field](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry field)
+![Strawberry field](https://cdn.discordapp.com/emojis/663810573175357460.png) [Strawberry field](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-field)

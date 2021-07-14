@@ -1,1 +1,1 @@
-![Water strike](https://cdn.discordapp.com/emojis/789983462438076426.png) [Water strike](https://github.com/Suiticals/Suity-Bot/wiki/Water strike)
+![Water strike](https://cdn.discordapp.com/emojis/789983462438076426.png) [Water strike](https://github.com/Suiticals/Suity-Bot/wiki/Water-strike)

@@ -1,1 +1,1 @@
-![Camel head](https://cdn.discordapp.com/emojis/860931756114575390.png) [Camel head](https://github.com/Suiticals/Suity-Bot/wiki/Camel head)
+![Camel head](https://cdn.discordapp.com/emojis/860931756114575390.png) [Camel head](https://github.com/Suiticals/Suity-Bot/wiki/Camel-head)

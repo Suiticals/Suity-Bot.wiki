@@ -1,1 +1,1 @@
-![Falador agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Falador agility course](https://github.com/Suiticals/Suity-Bot/wiki/Falador agility course)
+![Falador agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Falador agility course](https://github.com/Suiticals/Suity-Bot/wiki/Falador-agility-course)

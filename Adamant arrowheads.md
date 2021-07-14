@@ -1,1 +1,1 @@
-![Adamant arrowheads](https://cdn.discordapp.com/emojis/674024771234693126.png) [Adamant arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Adamant arrowheads)
+![Adamant arrowheads](https://cdn.discordapp.com/emojis/674024771234693126.png) [Adamant arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrowheads)

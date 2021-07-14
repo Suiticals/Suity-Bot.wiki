@@ -1,1 +1,1 @@
-![Sharp eye](https://cdn.discordapp.com/emojis/860931756144066601.png) [Sharp eye](https://github.com/Suiticals/Suity-Bot/wiki/Sharp eye)
+![Sharp eye](https://cdn.discordapp.com/emojis/860931756144066601.png) [Sharp eye](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-eye)

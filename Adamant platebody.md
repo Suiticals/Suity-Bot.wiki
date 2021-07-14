@@ -1,1 +1,1 @@
-![Adamant platebody](https://cdn.discordapp.com/emojis/676236717253984286.png) [Adamant platebody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant platebody)
+![Adamant platebody](https://cdn.discordapp.com/emojis/676236717253984286.png) [Adamant platebody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platebody)

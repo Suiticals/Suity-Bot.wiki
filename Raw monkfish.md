@@ -1,1 +1,1 @@
-![Raw monkfish](https://cdn.discordapp.com/emojis/663803237899436054.png) [Raw monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw monkfish)
+![Raw monkfish](https://cdn.discordapp.com/emojis/663803237899436054.png) [Raw monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-monkfish)

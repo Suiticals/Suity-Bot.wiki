@@ -1,1 +1,1 @@
-![Kyatt hat](https://cdn.discordapp.com/emojis/824710830079344691.png) [Kyatt hat](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt hat)
+![Kyatt hat](https://cdn.discordapp.com/emojis/824710830079344691.png) [Kyatt hat](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-hat)

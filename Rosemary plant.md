@@ -1,1 +1,1 @@
-![Rosemary plant](https://cdn.discordapp.com/emojis/665791192189108244.png) [Rosemary plant](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary plant)
+![Rosemary plant](https://cdn.discordapp.com/emojis/665791192189108244.png) [Rosemary plant](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-plant)

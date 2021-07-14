@@ -1,1 +1,1 @@
-![Orikalkum armour set](https://cdn.discordapp.com/emojis/825799879065468979.png) [Orikalkum armour set](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum armour set)
+![Orikalkum armour set](https://cdn.discordapp.com/emojis/825799879065468979.png) [Orikalkum armour set](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-armour-set)

@@ -1,1 +1,1 @@
-![Imperial soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) [Imperial soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Imperial soul obelisk)
+![Imperial soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) [Imperial soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-soul-obelisk)

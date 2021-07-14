@@ -1,1 +1,1 @@
-![Grifolic wand](https://cdn.discordapp.com/emojis/789946836039237662.png) [Grifolic wand](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic wand)
+![Grifolic wand](https://cdn.discordapp.com/emojis/789946836039237662.png) [Grifolic wand](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-wand)

@@ -1,1 +1,1 @@
-![Spiked green dragonhide coif](https://cdn.discordapp.com/emojis/679134183221886979.png) [Spiked green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Spiked green dragonhide coif)
+![Spiked green dragonhide coif](https://cdn.discordapp.com/emojis/679134183221886979.png) [Spiked green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-green-dragonhide-coif)

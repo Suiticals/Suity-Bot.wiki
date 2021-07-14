@@ -1,1 +1,1 @@
-![Cactus spine](https://cdn.discordapp.com/emojis/855130952635383828.png) [Cactus spine](https://github.com/Suiticals/Suity-Bot/wiki/Cactus spine)
+![Cactus spine](https://cdn.discordapp.com/emojis/855130952635383828.png) [Cactus spine](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-spine)

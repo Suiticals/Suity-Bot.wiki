@@ -1,1 +1,1 @@
-![Veggie mush](https://cdn.discordapp.com/emojis/786971910478495754.png) [Veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Veggie mush)
+![Veggie mush](https://cdn.discordapp.com/emojis/786971910478495754.png) [Veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Veggie-mush)

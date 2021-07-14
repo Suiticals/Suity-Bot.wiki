@@ -1,1 +1,1 @@
-![Redberry bush](https://cdn.discordapp.com/emojis/676236765417308208.png) [Redberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Redberry bush)
+![Redberry bush](https://cdn.discordapp.com/emojis/676236765417308208.png) [Redberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Redberry-bush)

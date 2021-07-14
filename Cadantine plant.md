@@ -1,1 +1,1 @@
-![Cadantine plant](https://cdn.discordapp.com/emojis/663136988521693233.png) [Cadantine plant](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine plant)
+![Cadantine plant](https://cdn.discordapp.com/emojis/663136988521693233.png) [Cadantine plant](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-plant)

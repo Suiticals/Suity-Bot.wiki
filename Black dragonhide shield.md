@@ -1,1 +1,1 @@
-![Black dragonhide shield](https://cdn.discordapp.com/emojis/787457795053191168.png) [Black dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Black dragonhide shield)
+![Black dragonhide shield](https://cdn.discordapp.com/emojis/787457795053191168.png) [Black dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-shield)

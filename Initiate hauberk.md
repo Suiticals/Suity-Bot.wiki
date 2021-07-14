@@ -1,1 +1,1 @@
-![Initiate hauberk](https://cdn.discordapp.com/emojis/857741246700453902.png) [Initiate hauberk](https://github.com/Suiticals/Suity-Bot/wiki/Initiate hauberk)
+![Initiate hauberk](https://cdn.discordapp.com/emojis/857741246700453902.png) [Initiate hauberk](https://github.com/Suiticals/Suity-Bot/wiki/Initiate-hauberk)

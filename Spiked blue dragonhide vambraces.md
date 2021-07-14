@@ -1,1 +1,1 @@
-![Spiked blue dragonhide vambraces](https://cdn.discordapp.com/emojis/679135714301968425.png) [Spiked blue dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Spiked blue dragonhide vambraces)
+![Spiked blue dragonhide vambraces](https://cdn.discordapp.com/emojis/679135714301968425.png) [Spiked blue dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-blue-dragonhide-vambraces)

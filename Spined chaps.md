@@ -1,1 +1,1 @@
-![Spined chaps](https://cdn.discordapp.com/emojis/805449563636760606.png) [Spined chaps](https://github.com/Suiticals/Suity-Bot/wiki/Spined chaps)
+![Spined chaps](https://cdn.discordapp.com/emojis/805449563636760606.png) [Spined chaps](https://github.com/Suiticals/Suity-Bot/wiki/Spined-chaps)

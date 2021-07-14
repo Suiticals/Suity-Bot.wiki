@@ -1,1 +1,1 @@
-![Yak tufts](https://cdn.discordapp.com/emojis/786985712775200788.png) [Yak tufts](https://github.com/Suiticals/Suity-Bot/wiki/Yak tufts)
+![Yak tufts](https://cdn.discordapp.com/emojis/786985712775200788.png) [Yak tufts](https://github.com/Suiticals/Suity-Bot/wiki/Yak-tufts)

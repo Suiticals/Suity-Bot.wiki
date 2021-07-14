@@ -1,1 +1,1 @@
-![Smithing potion](https://cdn.discordapp.com/emojis/787695773454303242.png) [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing potion)
+![Smithing potion](https://cdn.discordapp.com/emojis/787695773454303242.png) [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion)

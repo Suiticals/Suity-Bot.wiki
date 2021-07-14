@@ -1,1 +1,1 @@
-![Fragmentation Shot](https://cdn.discordapp.com/emojis/800146368542539866.png) [Fragmentation Shot](https://github.com/Suiticals/Suity-Bot/wiki/Fragmentation Shot)
+![Fragmentation Shot](https://cdn.discordapp.com/emojis/800146368542539866.png) [Fragmentation Shot](https://github.com/Suiticals/Suity-Bot/wiki/Fragmentation-Shot)

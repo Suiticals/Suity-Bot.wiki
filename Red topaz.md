@@ -1,1 +1,1 @@
-![Red topaz](https://cdn.discordapp.com/emojis/661749216422395909.png) [Red topaz](https://github.com/Suiticals/Suity-Bot/wiki/Red topaz)
+![Red topaz](https://cdn.discordapp.com/emojis/661749216422395909.png) [Red topaz](https://github.com/Suiticals/Suity-Bot/wiki/Red-topaz)

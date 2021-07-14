@@ -1,1 +1,1 @@
-![Graahk legs](https://cdn.discordapp.com/emojis/824710828296634428.png) [Graahk legs](https://github.com/Suiticals/Suity-Bot/wiki/Graahk legs)
+![Graahk legs](https://cdn.discordapp.com/emojis/824710828296634428.png) [Graahk legs](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-legs)

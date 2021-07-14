@@ -1,1 +1,1 @@
-![Grimy dwarf weed](https://cdn.discordapp.com/emojis/663137369813286962.png) [Grimy dwarf weed](https://github.com/Suiticals/Suity-Bot/wiki/Grimy dwarf weed)
+![Grimy dwarf weed](https://cdn.discordapp.com/emojis/663137369813286962.png) [Grimy dwarf weed](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-dwarf-weed)

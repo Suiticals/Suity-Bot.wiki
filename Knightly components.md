@@ -1,1 +1,1 @@
-![Knightly components](https://cdn.discordapp.com/emojis/802914620527476826.png) [Knightly components](https://github.com/Suiticals/Suity-Bot/wiki/Knightly components)
+![Knightly components](https://cdn.discordapp.com/emojis/802914620527476826.png) [Knightly components](https://github.com/Suiticals/Suity-Bot/wiki/Knightly-components)

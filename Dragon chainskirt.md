@@ -1,1 +1,1 @@
-![Dragon chainskirt](https://cdn.discordapp.com/emojis/787447942553272372.png) [Dragon chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Dragon chainskirt)
+![Dragon chainskirt](https://cdn.discordapp.com/emojis/787447942553272372.png) [Dragon chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-chainskirt)

@@ -1,1 +1,1 @@
-![Vampyre dust](https://cdn.discordapp.com/emojis/787710080056688641.png) [Vampyre dust](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre dust)
+![Vampyre dust](https://cdn.discordapp.com/emojis/787710080056688641.png) [Vampyre dust](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-dust)

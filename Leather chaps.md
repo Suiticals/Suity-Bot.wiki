@@ -1,1 +1,1 @@
-![Leather chaps](https://cdn.discordapp.com/emojis/666898100711063573.png) [Leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Leather chaps)
+![Leather chaps](https://cdn.discordapp.com/emojis/666898100711063573.png) [Leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Leather-chaps)

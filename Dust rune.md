@@ -1,1 +1,1 @@
-![Dust rune](https://cdn.discordapp.com/emojis/666404999357792274.png) [Dust rune](https://github.com/Suiticals/Suity-Bot/wiki/Dust rune)
+![Dust rune](https://cdn.discordapp.com/emojis/666404999357792274.png) [Dust rune](https://github.com/Suiticals/Suity-Bot/wiki/Dust-rune)

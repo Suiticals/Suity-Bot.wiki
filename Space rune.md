@@ -1,1 +1,1 @@
-![Space rune](https://cdn.discordapp.com/emojis/789929462741205053.png) [Space rune](https://github.com/Suiticals/Suity-Bot/wiki/Space rune)
+![Space rune](https://cdn.discordapp.com/emojis/789929462741205053.png) [Space rune](https://github.com/Suiticals/Suity-Bot/wiki/Space-rune)

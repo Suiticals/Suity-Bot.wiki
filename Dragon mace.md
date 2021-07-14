@@ -1,1 +1,1 @@
-![Dragon mace](https://cdn.discordapp.com/emojis/857741246737809446.png) [Dragon mace](https://github.com/Suiticals/Suity-Bot/wiki/Dragon mace)
+![Dragon mace](https://cdn.discordapp.com/emojis/857741246737809446.png) [Dragon mace](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-mace)

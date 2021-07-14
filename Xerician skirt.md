@@ -1,1 +1,1 @@
-![Xerician skirt](https://cdn.discordapp.com/emojis/679135947748802563.png) [Xerician skirt](https://github.com/Suiticals/Suity-Bot/wiki/Xerician skirt)
+![Xerician skirt](https://cdn.discordapp.com/emojis/679135947748802563.png) [Xerician skirt](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-skirt)

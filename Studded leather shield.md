@@ -1,1 +1,1 @@
-![Studded leather shield](https://cdn.discordapp.com/emojis/678347713309310978.png) [Studded leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Studded leather shield)
+![Studded leather shield](https://cdn.discordapp.com/emojis/678347713309310978.png) [Studded leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-shield)

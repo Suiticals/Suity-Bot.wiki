@@ -1,1 +1,1 @@
-![Pollnivneach Mayor's House Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Pollnivneach Mayor's House Heist](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach Mayor's House Heist)
+![Pollnivneach Mayor's House Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Pollnivneach Mayor's House Heist](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-Mayor's-House-Heist)

@@ -1,1 +1,1 @@
-![Fremennik yak](https://cdn.discordapp.com/emojis/786975772799664159.png) [Fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik yak)
+![Fremennik yak](https://cdn.discordapp.com/emojis/786975772799664159.png) [Fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-yak)

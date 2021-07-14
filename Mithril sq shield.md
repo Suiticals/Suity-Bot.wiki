@@ -1,1 +1,1 @@
-![Mithril sq shield](https://cdn.discordapp.com/emojis/665311772135391283.png) [Mithril sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Mithril sq shield)
+![Mithril sq shield](https://cdn.discordapp.com/emojis/665311772135391283.png) [Mithril sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-sq-shield)

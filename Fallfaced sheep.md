@@ -1,1 +1,1 @@
-![Fallfaced sheep](https://cdn.discordapp.com/emojis/786971837388161065.png) [Fallfaced sheep](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced sheep)
+![Fallfaced sheep](https://cdn.discordapp.com/emojis/786971837388161065.png) [Fallfaced sheep](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sheep)

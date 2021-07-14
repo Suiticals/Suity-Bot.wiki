@@ -1,1 +1,1 @@
-![Proselyte sallet](https://cdn.discordapp.com/emojis/857741246725226566.png) [Proselyte sallet](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte sallet)
+![Proselyte sallet](https://cdn.discordapp.com/emojis/857741246725226566.png) [Proselyte sallet](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte-sallet)

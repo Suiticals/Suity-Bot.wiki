@@ -1,1 +1,1 @@
-![Super overkill potion](https://cdn.discordapp.com/emojis/787708013426376754.png) [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super overkill potion)
+![Super overkill potion](https://cdn.discordapp.com/emojis/787708013426376754.png) [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion)

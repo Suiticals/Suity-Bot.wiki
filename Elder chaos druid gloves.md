@@ -1,1 +1,1 @@
-![Elder chaos druid gloves](https://cdn.discordapp.com/emojis/679745784484200503.png) [Elder chaos druid gloves](https://github.com/Suiticals/Suity-Bot/wiki/Elder chaos druid gloves)
+![Elder chaos druid gloves](https://cdn.discordapp.com/emojis/679745784484200503.png) [Elder chaos druid gloves](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-gloves)

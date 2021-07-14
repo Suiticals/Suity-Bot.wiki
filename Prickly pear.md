@@ -1,1 +1,1 @@
-![Prickly pear](https://cdn.discordapp.com/emojis/855130952569454653.png) [Prickly pear](https://github.com/Suiticals/Suity-Bot/wiki/Prickly pear)
+![Prickly pear](https://cdn.discordapp.com/emojis/855130952569454653.png) [Prickly pear](https://github.com/Suiticals/Suity-Bot/wiki/Prickly-pear)

@@ -1,1 +1,1 @@
-![Fake beard](https://cdn.discordapp.com/emojis/712444691131662336.png) [Fake beard](https://github.com/Suiticals/Suity-Bot/wiki/Fake beard)
+![Fake beard](https://cdn.discordapp.com/emojis/712444691131662336.png) [Fake beard](https://github.com/Suiticals/Suity-Bot/wiki/Fake-beard)

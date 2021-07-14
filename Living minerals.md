@@ -1,1 +1,1 @@
-![Living minerals](https://cdn.discordapp.com/emojis/838517995700617238.png) [Living minerals](https://github.com/Suiticals/Suity-Bot/wiki/Living minerals)
+![Living minerals](https://cdn.discordapp.com/emojis/838517995700617238.png) [Living minerals](https://github.com/Suiticals/Suity-Bot/wiki/Living-minerals)

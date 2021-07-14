@@ -1,1 +1,1 @@
-![Orange flame stock](https://cdn.discordapp.com/emojis/852661378799763497.png) [Orange flame stock](https://github.com/Suiticals/Suity-Bot/wiki/Orange flame stock)
+![Orange flame stock](https://cdn.discordapp.com/emojis/852661378799763497.png) [Orange flame stock](https://github.com/Suiticals/Suity-Bot/wiki/Orange-flame-stock)

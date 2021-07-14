@@ -1,1 +1,1 @@
-![Light rune](https://cdn.discordapp.com/emojis/789929462467657739.png) [Light rune](https://github.com/Suiticals/Suity-Bot/wiki/Light rune)
+![Light rune](https://cdn.discordapp.com/emojis/789929462467657739.png) [Light rune](https://github.com/Suiticals/Suity-Bot/wiki/Light-rune)

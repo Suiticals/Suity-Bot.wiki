@@ -1,1 +1,1 @@
-![Carapace boots](https://cdn.discordapp.com/emojis/666901145536692224.png) [Carapace boots](https://github.com/Suiticals/Suity-Bot/wiki/Carapace boots)
+![Carapace boots](https://cdn.discordapp.com/emojis/666901145536692224.png) [Carapace boots](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-boots)

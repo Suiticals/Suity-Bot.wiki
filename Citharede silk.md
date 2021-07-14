@@ -1,1 +1,1 @@
-![Citharede silk](https://cdn.discordapp.com/emojis/860937884591980564.png) [Citharede silk](https://github.com/Suiticals/Suity-Bot/wiki/Citharede silk)
+![Citharede silk](https://cdn.discordapp.com/emojis/860937884591980564.png) [Citharede silk](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-silk)

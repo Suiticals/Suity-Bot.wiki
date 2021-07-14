@@ -1,1 +1,1 @@
-![Hunter mark](https://cdn.discordapp.com/emojis/860931755817435197.png) [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter mark)
+![Hunter mark](https://cdn.discordapp.com/emojis/860931755817435197.png) [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark)

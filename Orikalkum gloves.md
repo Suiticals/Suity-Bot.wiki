@@ -1,1 +1,1 @@
-![Orikalkum gloves](https://cdn.discordapp.com/emojis/824750617876234261.png) [Orikalkum gloves](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum gloves)
+![Orikalkum gloves](https://cdn.discordapp.com/emojis/824750617876234261.png) [Orikalkum gloves](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-gloves)

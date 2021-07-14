@@ -1,1 +1,1 @@
-![Black dragonhide boots](https://cdn.discordapp.com/emojis/787464905640640512.png) [Black dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Black dragonhide boots)
+![Black dragonhide boots](https://cdn.discordapp.com/emojis/787464905640640512.png) [Black dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-boots)

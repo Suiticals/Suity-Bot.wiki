@@ -1,1 +1,1 @@
-![Dragon platelegs](https://cdn.discordapp.com/emojis/787447942407520317.png) [Dragon platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Dragon platelegs)
+![Dragon platelegs](https://cdn.discordapp.com/emojis/787447942407520317.png) [Dragon platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-platelegs)

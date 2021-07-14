@@ -1,1 +1,1 @@
-![Extreme prayer potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme prayer potion)
+![Extreme prayer potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion)

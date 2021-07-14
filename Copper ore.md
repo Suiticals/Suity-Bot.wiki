@@ -1,1 +1,1 @@
-![Copper ore](https://cdn.discordapp.com/emojis/582634804567212032.png) [Copper ore](https://github.com/Suiticals/Suity-Bot/wiki/Copper ore)
+![Copper ore](https://cdn.discordapp.com/emojis/582634804567212032.png) [Copper ore](https://github.com/Suiticals/Suity-Bot/wiki/Copper-ore)

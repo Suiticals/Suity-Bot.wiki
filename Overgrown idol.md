@@ -1,1 +1,1 @@
-![Overgrown idol](https://cdn.discordapp.com/emojis/836345678719483935.png) [Overgrown idol](https://github.com/Suiticals/Suity-Bot/wiki/Overgrown idol)
+![Overgrown idol](https://cdn.discordapp.com/emojis/836345678719483935.png) [Overgrown idol](https://github.com/Suiticals/Suity-Bot/wiki/Overgrown-idol)

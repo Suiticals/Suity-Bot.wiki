@@ -1,1 +1,1 @@
-![Shifting tomb rubble](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb rubble](https://github.com/Suiticals/Suity-Bot/wiki/Shifting tomb rubble)
+![Shifting tomb rubble](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb rubble](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rubble)

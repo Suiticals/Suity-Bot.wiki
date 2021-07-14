@@ -1,1 +1,1 @@
-![Grimy cadantine](https://cdn.discordapp.com/emojis/663136988521693233.png) [Grimy cadantine](https://github.com/Suiticals/Suity-Bot/wiki/Grimy cadantine)
+![Grimy cadantine](https://cdn.discordapp.com/emojis/663136988521693233.png) [Grimy cadantine](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-cadantine)

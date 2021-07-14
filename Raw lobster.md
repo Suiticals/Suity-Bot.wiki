@@ -1,1 +1,1 @@
-![Raw lobster](https://cdn.discordapp.com/emojis/663805189970722847.png) [Raw lobster](https://github.com/Suiticals/Suity-Bot/wiki/Raw lobster)
+![Raw lobster](https://cdn.discordapp.com/emojis/663805189970722847.png) [Raw lobster](https://github.com/Suiticals/Suity-Bot/wiki/Raw-lobster)

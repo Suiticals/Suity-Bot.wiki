@@ -1,1 +1,1 @@
-![Blade parts](https://cdn.discordapp.com/emojis/802910118441648199.png) [Blade parts](https://github.com/Suiticals/Suity-Bot/wiki/Blade parts)
+![Blade parts](https://cdn.discordapp.com/emojis/802910118441648199.png) [Blade parts](https://github.com/Suiticals/Suity-Bot/wiki/Blade-parts)

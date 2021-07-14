@@ -1,1 +1,1 @@
-![Clear parts](https://cdn.discordapp.com/emojis/802910118781779989.png) [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear parts)
+![Clear parts](https://cdn.discordapp.com/emojis/802910118781779989.png) [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts)

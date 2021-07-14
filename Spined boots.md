@@ -1,1 +1,1 @@
-![Spined boots](https://cdn.discordapp.com/emojis/805449563674378280.png) [Spined boots](https://github.com/Suiticals/Suity-Bot/wiki/Spined boots)
+![Spined boots](https://cdn.discordapp.com/emojis/805449563674378280.png) [Spined boots](https://github.com/Suiticals/Suity-Bot/wiki/Spined-boots)

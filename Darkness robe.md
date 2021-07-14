@@ -1,1 +1,1 @@
-![Darkness robe](https://cdn.discordapp.com/emojis/679134018083487766.png) [Darkness robe](https://github.com/Suiticals/Suity-Bot/wiki/Darkness robe)
+![Darkness robe](https://cdn.discordapp.com/emojis/679134018083487766.png) [Darkness robe](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-robe)

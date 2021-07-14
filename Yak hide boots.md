@@ -1,1 +1,1 @@
-None [Yak hide boots](https://github.com/Suiticals/Suity-Bot/wiki/Yak hide boots)
+None [Yak hide boots](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-boots)

@@ -1,1 +1,1 @@
-None [Super archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Super archaeology potion)
+None [Super archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-archaeology-potion)

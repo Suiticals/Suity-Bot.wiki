@@ -1,1 +1,1 @@
-None [Super sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super sailing potion)
+None [Super sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-sailing-potion)

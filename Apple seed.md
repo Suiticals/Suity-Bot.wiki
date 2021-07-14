@@ -1,1 +1,1 @@
-![Apple seed](https://cdn.discordapp.com/emojis/786959340589547550.png) [Apple seed](https://github.com/Suiticals/Suity-Bot/wiki/Apple seed)
+![Apple seed](https://cdn.discordapp.com/emojis/786959340589547550.png) [Apple seed](https://github.com/Suiticals/Suity-Bot/wiki/Apple-seed)

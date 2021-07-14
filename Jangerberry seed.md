@@ -1,1 +1,1 @@
-![Jangerberry seed](https://cdn.discordapp.com/emojis/665791355154464768.png) [Jangerberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberry seed)
+![Jangerberry seed](https://cdn.discordapp.com/emojis/665791355154464768.png) [Jangerberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberry-seed)

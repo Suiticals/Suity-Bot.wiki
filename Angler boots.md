@@ -1,1 +1,1 @@
-![Angler boots](https://cdn.discordapp.com/emojis/824710821757190236.png) [Angler boots](https://github.com/Suiticals/Suity-Bot/wiki/Angler boots)
+![Angler boots](https://cdn.discordapp.com/emojis/824710821757190236.png) [Angler boots](https://github.com/Suiticals/Suity-Bot/wiki/Angler-boots)

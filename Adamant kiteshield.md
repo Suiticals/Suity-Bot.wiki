@@ -1,1 +1,1 @@
-![Adamant kiteshield](https://cdn.discordapp.com/emojis/665787271747731458.png) [Adamant kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant kiteshield)
+![Adamant kiteshield](https://cdn.discordapp.com/emojis/665787271747731458.png) [Adamant kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-kiteshield)

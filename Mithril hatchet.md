@@ -1,1 +1,1 @@
-![Mithril hatchet](https://cdn.discordapp.com/emojis/836345678866284564.png) [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril hatchet)
+![Mithril hatchet](https://cdn.discordapp.com/emojis/836345678866284564.png) [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet)

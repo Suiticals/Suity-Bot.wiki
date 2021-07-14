@@ -1,1 +1,1 @@
-![Elder Varrockian red chicken](https://cdn.discordapp.com/emojis/786971838054924310.png) [Elder Varrockian red chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder Varrockian red chicken)
+![Elder Varrockian red chicken](https://cdn.discordapp.com/emojis/786971838054924310.png) [Elder Varrockian red chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Varrockian-red-chicken)

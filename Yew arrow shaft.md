@@ -1,1 +1,1 @@
-![Yew arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Yew arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Yew arrow shaft)
+![Yew arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Yew arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Yew-arrow-shaft)

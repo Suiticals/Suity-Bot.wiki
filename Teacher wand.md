@@ -1,1 +1,1 @@
-![Teacher wand](https://cdn.discordapp.com/emojis/789940140759973918.png) [Teacher wand](https://github.com/Suiticals/Suity-Bot/wiki/Teacher wand)
+![Teacher wand](https://cdn.discordapp.com/emojis/789940140759973918.png) [Teacher wand](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-wand)

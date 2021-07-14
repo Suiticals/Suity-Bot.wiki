@@ -1,1 +1,1 @@
-![Ritual mummy](https://cdn.discordapp.com/emojis/857741247007162458.png) [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual mummy)
+![Ritual mummy](https://cdn.discordapp.com/emojis/857741247007162458.png) [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-mummy)

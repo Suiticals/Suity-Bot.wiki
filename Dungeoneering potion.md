@@ -1,1 +1,1 @@
-None [Dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Dungeoneering potion)
+None [Dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Dungeoneering-potion)

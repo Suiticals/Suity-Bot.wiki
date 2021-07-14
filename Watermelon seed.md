@@ -1,1 +1,1 @@
-![Watermelon seed](https://cdn.discordapp.com/emojis/663139236916101125.png) [Watermelon seed](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon seed)
+![Watermelon seed](https://cdn.discordapp.com/emojis/663139236916101125.png) [Watermelon seed](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-seed)

@@ -1,1 +1,1 @@
-![Magic shortbow](https://cdn.discordapp.com/emojis/666892677887033364.png) [Magic shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Magic shortbow)
+![Magic shortbow](https://cdn.discordapp.com/emojis/666892677887033364.png) [Magic shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Magic-shortbow)

@@ -1,1 +1,1 @@
-![Grifolic visor](https://cdn.discordapp.com/emojis/679137115904409601.png) [Grifolic visor](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic visor)
+![Grifolic visor](https://cdn.discordapp.com/emojis/679137115904409601.png) [Grifolic visor](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-visor)

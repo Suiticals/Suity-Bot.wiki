@@ -1,1 +1,1 @@
-![Garlic clove](https://cdn.discordapp.com/emojis/663808898008088585.png) [Garlic clove](https://github.com/Suiticals/Suity-Bot/wiki/Garlic clove)
+![Garlic clove](https://cdn.discordapp.com/emojis/663808898008088585.png) [Garlic clove](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-clove)

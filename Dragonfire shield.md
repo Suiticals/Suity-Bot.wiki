@@ -1,1 +1,1 @@
-![Dragonfire shield](https://cdn.discordapp.com/emojis/824710827780603966.png) [Dragonfire shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire shield)
+![Dragonfire shield](https://cdn.discordapp.com/emojis/824710827780603966.png) [Dragonfire shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield)

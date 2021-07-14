@@ -1,1 +1,1 @@
-![Berserker helm](https://cdn.discordapp.com/emojis/805449563737554994.png) [Berserker helm](https://github.com/Suiticals/Suity-Bot/wiki/Berserker helm)
+![Berserker helm](https://cdn.discordapp.com/emojis/805449563737554994.png) [Berserker helm](https://github.com/Suiticals/Suity-Bot/wiki/Berserker-helm)

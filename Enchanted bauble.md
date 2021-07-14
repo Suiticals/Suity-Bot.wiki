@@ -1,1 +1,1 @@
-![Enchanted bauble](https://cdn.discordapp.com/emojis/789924171408343060.png) [Enchanted bauble](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted bauble)
+![Enchanted bauble](https://cdn.discordapp.com/emojis/789924171408343060.png) [Enchanted bauble](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-bauble)

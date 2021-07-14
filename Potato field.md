@@ -1,1 +1,1 @@
-![Potato field](https://cdn.discordapp.com/emojis/663138988059787306.png) [Potato field](https://github.com/Suiticals/Suity-Bot/wiki/Potato field)
+![Potato field](https://cdn.discordapp.com/emojis/663138988059787306.png) [Potato field](https://github.com/Suiticals/Suity-Bot/wiki/Potato-field)

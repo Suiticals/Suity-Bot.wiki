@@ -1,1 +1,1 @@
-![Elder blue dragon](https://cdn.discordapp.com/emojis/786971910536691712.png) [Elder blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder blue dragon)
+![Elder blue dragon](https://cdn.discordapp.com/emojis/786971910536691712.png) [Elder blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-blue-dragon)

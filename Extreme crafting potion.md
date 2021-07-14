@@ -1,1 +1,1 @@
-![Extreme crafting potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme crafting potion)
+![Extreme crafting potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-crafting-potion)

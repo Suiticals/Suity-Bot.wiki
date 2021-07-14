@@ -1,1 +1,1 @@
-![Strawberry seed](https://cdn.discordapp.com/emojis/663810600597717008.png) [Strawberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry seed)
+![Strawberry seed](https://cdn.discordapp.com/emojis/663810600597717008.png) [Strawberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-seed)

@@ -1,1 +1,1 @@
-![Shifting tomb anti-curse potion](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb anti-curse potion](https://github.com/Suiticals/Suity-Bot/wiki/Shifting tomb anti-curse potion)
+![Shifting tomb anti-curse potion](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb anti-curse potion](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-anti-curse-potion)

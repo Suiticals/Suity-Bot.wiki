@@ -1,1 +1,1 @@
-![HAM hood](https://cdn.discordapp.com/emojis/673880734288838666.png) [HAM hood](https://github.com/Suiticals/Suity-Bot/wiki/HAM hood)
+![HAM hood](https://cdn.discordapp.com/emojis/673880734288838666.png) [HAM hood](https://github.com/Suiticals/Suity-Bot/wiki/HAM-hood)

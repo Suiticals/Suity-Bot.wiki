@@ -1,1 +1,1 @@
-![Raw cod](https://cdn.discordapp.com/emojis/663813941570306079.png) [Raw cod](https://github.com/Suiticals/Suity-Bot/wiki/Raw cod)
+![Raw cod](https://cdn.discordapp.com/emojis/663813941570306079.png) [Raw cod](https://github.com/Suiticals/Suity-Bot/wiki/Raw-cod)

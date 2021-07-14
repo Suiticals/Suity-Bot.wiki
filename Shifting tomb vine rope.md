@@ -1,1 +1,1 @@
-![Shifting tomb vine rope](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb vine rope](https://github.com/Suiticals/Suity-Bot/wiki/Shifting tomb vine rope)
+![Shifting tomb vine rope](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb vine rope](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-vine-rope)

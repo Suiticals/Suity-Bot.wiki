@@ -1,1 +1,1 @@
-![White platelegs](https://cdn.discordapp.com/emojis/787450307092414473.png) [White platelegs](https://github.com/Suiticals/Suity-Bot/wiki/White platelegs)
+![White platelegs](https://cdn.discordapp.com/emojis/787450307092414473.png) [White platelegs](https://github.com/Suiticals/Suity-Bot/wiki/White-platelegs)

@@ -1,1 +1,1 @@
-![Rellekka agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Rellekka agility course](https://github.com/Suiticals/Suity-Bot/wiki/Rellekka agility course)
+![Rellekka agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Rellekka agility course](https://github.com/Suiticals/Suity-Bot/wiki/Rellekka-agility-course)

@@ -1,1 +1,1 @@
-![Vial of water](https://cdn.discordapp.com/emojis/663135456296173598.png) [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial of water)
+![Vial of water](https://cdn.discordapp.com/emojis/663135456296173598.png) [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water)

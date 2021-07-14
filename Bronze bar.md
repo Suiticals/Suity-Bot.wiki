@@ -1,1 +1,1 @@
-![Bronze bar](https://cdn.discordapp.com/emojis/582634804575600640.png) [Bronze bar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze bar)
+![Bronze bar](https://cdn.discordapp.com/emojis/582634804575600640.png) [Bronze bar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-bar)

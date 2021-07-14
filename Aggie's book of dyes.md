@@ -1,1 +1,1 @@
-![Aggie's book of dyes](https://cdn.discordapp.com/emojis/787682804447707156.png) [Aggie's book of dyes](https://github.com/Suiticals/Suity-Bot/wiki/Aggie's book of dyes)
+![Aggie's book of dyes](https://cdn.discordapp.com/emojis/787682804447707156.png) [Aggie's book of dyes](https://github.com/Suiticals/Suity-Bot/wiki/Aggie's-book-of-dyes)

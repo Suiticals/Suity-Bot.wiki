@@ -1,1 +1,1 @@
-![White chicken egg](https://cdn.discordapp.com/emojis/786971837723836455.png) [White chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/White chicken egg)
+![White chicken egg](https://cdn.discordapp.com/emojis/786971837723836455.png) [White chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/White-chicken-egg)

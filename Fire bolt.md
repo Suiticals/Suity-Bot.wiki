@@ -1,1 +1,1 @@
-![Fire bolt](https://cdn.discordapp.com/emojis/789984727578705920.png) [Fire bolt](https://github.com/Suiticals/Suity-Bot/wiki/Fire bolt)
+![Fire bolt](https://cdn.discordapp.com/emojis/789984727578705920.png) [Fire bolt](https://github.com/Suiticals/Suity-Bot/wiki/Fire-bolt)

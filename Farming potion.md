@@ -1,1 +1,1 @@
-![Farming potion](https://cdn.discordapp.com/emojis/787694886979502080.png) [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming potion)
+![Farming potion](https://cdn.discordapp.com/emojis/787694886979502080.png) [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming-potion)

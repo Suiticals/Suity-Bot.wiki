@@ -1,1 +1,1 @@
-![Adamant chain helm](https://cdn.discordapp.com/emojis/787453825576992771.png) [Adamant chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Adamant chain helm)
+![Adamant chain helm](https://cdn.discordapp.com/emojis/787453825576992771.png) [Adamant chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-helm)

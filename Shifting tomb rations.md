@@ -1,1 +1,1 @@
-![Shifting tomb rations](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb rations](https://github.com/Suiticals/Suity-Bot/wiki/Shifting tomb rations)
+![Shifting tomb rations](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb rations](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rations)

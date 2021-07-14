@@ -1,1 +1,1 @@
-![Rune chainbody](https://cdn.discordapp.com/emojis/678344581091164176.png) [Rune chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Rune chainbody)
+![Rune chainbody](https://cdn.discordapp.com/emojis/678344581091164176.png) [Rune chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainbody)

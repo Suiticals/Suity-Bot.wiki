@@ -1,1 +1,1 @@
-![Acadia logs](https://cdn.discordapp.com/emojis/855097266515476521.png) [Acadia logs](https://github.com/Suiticals/Suity-Bot/wiki/Acadia logs)
+![Acadia logs](https://cdn.discordapp.com/emojis/855097266515476521.png) [Acadia logs](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-logs)

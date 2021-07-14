@@ -1,1 +1,1 @@
-![Elder brown rabbit](https://cdn.discordapp.com/emojis/786971837757653013.png) [Elder brown rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder brown rabbit)
+![Elder brown rabbit](https://cdn.discordapp.com/emojis/786971837757653013.png) [Elder brown rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-brown-rabbit)

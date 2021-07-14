@@ -1,1 +1,1 @@
-![Ethereal components](https://cdn.discordapp.com/emojis/802914620057976832.png) [Ethereal components](https://github.com/Suiticals/Suity-Bot/wiki/Ethereal components)
+![Ethereal components](https://cdn.discordapp.com/emojis/802914620057976832.png) [Ethereal components](https://github.com/Suiticals/Suity-Bot/wiki/Ethereal-components)

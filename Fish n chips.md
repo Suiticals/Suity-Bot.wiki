@@ -1,1 +1,1 @@
-![Fish n chips](https://cdn.discordapp.com/emojis/712612239462367233.png) [Fish n chips](https://github.com/Suiticals/Suity-Bot/wiki/Fish n chips)
+![Fish n chips](https://cdn.discordapp.com/emojis/712612239462367233.png) [Fish n chips](https://github.com/Suiticals/Suity-Bot/wiki/Fish-n-chips)

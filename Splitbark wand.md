@@ -1,1 +1,1 @@
-![Splitbark wand](https://cdn.discordapp.com/emojis/789949945562136586.png) [Splitbark wand](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark wand)
+![Splitbark wand](https://cdn.discordapp.com/emojis/789949945562136586.png) [Splitbark wand](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-wand)

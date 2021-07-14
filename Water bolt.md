@@ -1,1 +1,1 @@
-![Water bolt](https://cdn.discordapp.com/emojis/789984727393763390.png) [Water bolt](https://github.com/Suiticals/Suity-Bot/wiki/Water bolt)
+![Water bolt](https://cdn.discordapp.com/emojis/789984727393763390.png) [Water bolt](https://github.com/Suiticals/Suity-Bot/wiki/Water-bolt)

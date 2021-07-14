@@ -1,1 +1,1 @@
-![Adamantite ore](https://cdn.discordapp.com/emojis/661025113721929728.png) [Adamantite ore](https://github.com/Suiticals/Suity-Bot/wiki/Adamantite ore)
+![Adamantite ore](https://cdn.discordapp.com/emojis/661025113721929728.png) [Adamantite ore](https://github.com/Suiticals/Suity-Bot/wiki/Adamantite-ore)

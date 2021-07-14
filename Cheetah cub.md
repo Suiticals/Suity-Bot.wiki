@@ -1,1 +1,1 @@
-![Cheetah cub](https://cdn.discordapp.com/emojis/857741246943592448.png) [Cheetah cub](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah cub)
+![Cheetah cub](https://cdn.discordapp.com/emojis/857741246943592448.png) [Cheetah cub](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-cub)

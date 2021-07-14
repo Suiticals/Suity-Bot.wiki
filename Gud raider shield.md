@@ -1,1 +1,1 @@
-![Gud raider shield](https://cdn.discordapp.com/emojis/805449563690762290.png) [Gud raider shield](https://github.com/Suiticals/Suity-Bot/wiki/Gud raider shield)
+![Gud raider shield](https://cdn.discordapp.com/emojis/805449563690762290.png) [Gud raider shield](https://github.com/Suiticals/Suity-Bot/wiki/Gud-raider-shield)

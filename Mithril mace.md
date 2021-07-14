@@ -1,1 +1,1 @@
-![Mithril mace](https://cdn.discordapp.com/emojis/857741246943461406.png) [Mithril mace](https://github.com/Suiticals/Suity-Bot/wiki/Mithril mace)
+![Mithril mace](https://cdn.discordapp.com/emojis/857741246943461406.png) [Mithril mace](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-mace)

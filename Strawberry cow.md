@@ -1,1 +1,1 @@
-![Strawberry cow](https://cdn.discordapp.com/emojis/786971837782687764.png) [Strawberry cow](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry cow)
+![Strawberry cow](https://cdn.discordapp.com/emojis/786971837782687764.png) [Strawberry cow](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-cow)

@@ -1,1 +1,1 @@
-![Rune chain gloves](https://cdn.discordapp.com/emojis/678344636976070667.png) [Rune chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Rune chain gloves)
+![Rune chain gloves](https://cdn.discordapp.com/emojis/678344636976070667.png) [Rune chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-gloves)

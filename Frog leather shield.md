@@ -1,1 +1,1 @@
-None [Frog leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Frog leather shield)
+None [Frog leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-shield)

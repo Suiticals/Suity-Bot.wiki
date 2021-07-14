@@ -1,1 +1,1 @@
-![Golden nymph spirit](https://cdn.discordapp.com/emojis/824773030509150289.png) [Golden nymph spirit](https://github.com/Suiticals/Suity-Bot/wiki/Golden nymph spirit)
+![Golden nymph spirit](https://cdn.discordapp.com/emojis/824773030509150289.png) [Golden nymph spirit](https://github.com/Suiticals/Suity-Bot/wiki/Golden-nymph-spirit)

@@ -1,1 +1,1 @@
-![Veiled chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Veiled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Veiled chronicle)
+![Veiled chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Veiled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Veiled-chronicle)

@@ -1,1 +1,1 @@
-![First tower robe](https://cdn.discordapp.com/emojis/789943860141752360.png) [First tower robe](https://github.com/Suiticals/Suity-Bot/wiki/First tower robe)
+![First tower robe](https://cdn.discordapp.com/emojis/789943860141752360.png) [First tower robe](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-robe)

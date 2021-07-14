@@ -1,1 +1,1 @@
-![Teak plank](https://cdn.discordapp.com/emojis/708862886851772436.png) [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak plank)
+![Teak plank](https://cdn.discordapp.com/emojis/708862886851772436.png) [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank)

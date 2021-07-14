@@ -1,1 +1,1 @@
-![Assassin contracts](https://cdn.discordapp.com/emojis/860931755909185566.png) [Assassin contracts](https://github.com/Suiticals/Suity-Bot/wiki/Assassin contracts)
+![Assassin contracts](https://cdn.discordapp.com/emojis/860931755909185566.png) [Assassin contracts](https://github.com/Suiticals/Suity-Bot/wiki/Assassin-contracts)

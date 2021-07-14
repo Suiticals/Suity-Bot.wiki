@@ -1,1 +1,1 @@
-![Mithril grapple](https://cdn.discordapp.com/emojis/712614613379842070.png) [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril grapple)
+![Mithril grapple](https://cdn.discordapp.com/emojis/712614613379842070.png) [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-grapple)

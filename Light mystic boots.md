@@ -1,1 +1,1 @@
-![Light mystic boots](https://cdn.discordapp.com/emojis/789948149564178432.png) [Light mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Light mystic boots)
+![Light mystic boots](https://cdn.discordapp.com/emojis/789948149564178432.png) [Light mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-boots)

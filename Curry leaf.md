@@ -1,1 +1,1 @@
-![Curry leaf](https://cdn.discordapp.com/emojis/786963136515276820.png) [Curry leaf](https://github.com/Suiticals/Suity-Bot/wiki/Curry leaf)
+![Curry leaf](https://cdn.discordapp.com/emojis/786963136515276820.png) [Curry leaf](https://github.com/Suiticals/Suity-Bot/wiki/Curry-leaf)

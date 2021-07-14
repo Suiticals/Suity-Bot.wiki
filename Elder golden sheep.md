@@ -1,1 +1,1 @@
-![Elder golden sheep](https://cdn.discordapp.com/emojis/786971837410050061.png) [Elder golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder golden sheep)
+![Elder golden sheep](https://cdn.discordapp.com/emojis/786971837410050061.png) [Elder golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-golden-sheep)

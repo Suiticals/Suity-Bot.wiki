@@ -1,1 +1,1 @@
-![Black dragon egg](https://cdn.discordapp.com/emojis/786975825140383754.png) [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black dragon egg)
+![Black dragon egg](https://cdn.discordapp.com/emojis/786975825140383754.png) [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg)

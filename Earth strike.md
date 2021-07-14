@@ -1,1 +1,1 @@
-![Earth strike](https://cdn.discordapp.com/emojis/789983462652248094.png) [Earth strike](https://github.com/Suiticals/Suity-Bot/wiki/Earth strike)
+![Earth strike](https://cdn.discordapp.com/emojis/789983462652248094.png) [Earth strike](https://github.com/Suiticals/Suity-Bot/wiki/Earth-strike)

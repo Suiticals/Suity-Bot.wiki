@@ -1,1 +1,1 @@
-None [Frog leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Frog leather gloves)
+None [Frog leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-gloves)

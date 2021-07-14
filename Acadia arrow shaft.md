@@ -1,1 +1,1 @@
-![Acadia arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Acadia arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Acadia arrow shaft)
+![Acadia arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Acadia arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-arrow-shaft)

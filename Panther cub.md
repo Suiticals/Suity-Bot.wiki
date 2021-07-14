@@ -1,1 +1,1 @@
-![Panther cub](https://cdn.discordapp.com/emojis/857741246176165929.png) [Panther cub](https://github.com/Suiticals/Suity-Bot/wiki/Panther cub)
+![Panther cub](https://cdn.discordapp.com/emojis/857741246176165929.png) [Panther cub](https://github.com/Suiticals/Suity-Bot/wiki/Panther-cub)

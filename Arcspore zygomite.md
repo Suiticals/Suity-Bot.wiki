@@ -1,1 +1,1 @@
-![Arcspore zygomite](https://cdn.discordapp.com/emojis/786975773059711047.png) [Arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Arcspore zygomite)
+![Arcspore zygomite](https://cdn.discordapp.com/emojis/786975773059711047.png) [Arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Arcspore-zygomite)

@@ -1,1 +1,1 @@
-![Tin ore](https://cdn.discordapp.com/emojis/582634804525400092.png) [Tin ore](https://github.com/Suiticals/Suity-Bot/wiki/Tin ore)
+![Tin ore](https://cdn.discordapp.com/emojis/582634804525400092.png) [Tin ore](https://github.com/Suiticals/Suity-Bot/wiki/Tin-ore)

@@ -1,1 +1,1 @@
-![Darkness gloves](https://cdn.discordapp.com/emojis/679134063679766549.png) [Darkness gloves](https://github.com/Suiticals/Suity-Bot/wiki/Darkness gloves)
+![Darkness gloves](https://cdn.discordapp.com/emojis/679134063679766549.png) [Darkness gloves](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-gloves)

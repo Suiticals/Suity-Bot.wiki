@@ -1,1 +1,1 @@
-![Polar kebbit](https://cdn.discordapp.com/emojis/678358548761280545.png) [Polar kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Polar kebbit)
+![Polar kebbit](https://cdn.discordapp.com/emojis/678358548761280545.png) [Polar kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit)

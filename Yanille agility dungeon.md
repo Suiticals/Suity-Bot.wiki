@@ -1,1 +1,1 @@
-![Yanille agility dungeon](https://cdn.discordapp.com/emojis/808814341813698570.png) [Yanille agility dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Yanille agility dungeon)
+![Yanille agility dungeon](https://cdn.discordapp.com/emojis/808814341813698570.png) [Yanille agility dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Yanille-agility-dungeon)

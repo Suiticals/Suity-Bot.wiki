@@ -1,1 +1,1 @@
-![Jungle camo top](https://cdn.discordapp.com/emojis/679122021287723029.png) [Jungle camo top](https://github.com/Suiticals/Suity-Bot/wiki/Jungle camo top)
+![Jungle camo top](https://cdn.discordapp.com/emojis/679122021287723029.png) [Jungle camo top](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-top)

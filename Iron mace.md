@@ -1,1 +1,1 @@
-![Iron mace](https://cdn.discordapp.com/emojis/857741246974132264.png) [Iron mace](https://github.com/Suiticals/Suity-Bot/wiki/Iron mace)
+![Iron mace](https://cdn.discordapp.com/emojis/857741246974132264.png) [Iron mace](https://github.com/Suiticals/Suity-Bot/wiki/Iron-mace)

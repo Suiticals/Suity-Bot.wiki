@@ -1,1 +1,1 @@
-![Grifolic leggings](https://cdn.discordapp.com/emojis/679137144337334284.png) [Grifolic leggings](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic leggings)
+![Grifolic leggings](https://cdn.discordapp.com/emojis/679137144337334284.png) [Grifolic leggings](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-leggings)

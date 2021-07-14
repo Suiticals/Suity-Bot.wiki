@@ -1,1 +1,1 @@
-![Granite boots](https://cdn.discordapp.com/emojis/787002106404929589.png) [Granite boots](https://github.com/Suiticals/Suity-Bot/wiki/Granite boots)
+![Granite boots](https://cdn.discordapp.com/emojis/787002106404929589.png) [Granite boots](https://github.com/Suiticals/Suity-Bot/wiki/Granite-boots)

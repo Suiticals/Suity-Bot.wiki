@@ -1,1 +1,1 @@
-![Elder oomlie chicken](https://cdn.discordapp.com/emojis/786971837883613184.png) [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder oomlie chicken)
+![Elder oomlie chicken](https://cdn.discordapp.com/emojis/786971837883613184.png) [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-oomlie-chicken)

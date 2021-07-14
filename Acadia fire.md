@@ -1,1 +1,1 @@
-![Acadia fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Acadia fire](https://github.com/Suiticals/Suity-Bot/wiki/Acadia fire)
+![Acadia fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Acadia fire](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fire)

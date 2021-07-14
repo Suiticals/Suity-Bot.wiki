@@ -1,1 +1,1 @@
-![Raw rocktail](https://cdn.discordapp.com/emojis/838517995491164232.png) [Raw rocktail](https://github.com/Suiticals/Suity-Bot/wiki/Raw rocktail)
+![Raw rocktail](https://cdn.discordapp.com/emojis/838517995491164232.png) [Raw rocktail](https://github.com/Suiticals/Suity-Bot/wiki/Raw-rocktail)

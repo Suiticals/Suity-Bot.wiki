@@ -1,1 +1,1 @@
-![Rock-shell boots](https://cdn.discordapp.com/emojis/805449563703476224.png) [Rock-shell boots](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell boots)
+![Rock-shell boots](https://cdn.discordapp.com/emojis/805449563703476224.png) [Rock-shell boots](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-boots)

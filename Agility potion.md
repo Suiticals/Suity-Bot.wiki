@@ -1,1 +1,1 @@
-![Agility potion](https://cdn.discordapp.com/emojis/787693076234764318.png) [Agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Agility potion)
+![Agility potion](https://cdn.discordapp.com/emojis/787693076234764318.png) [Agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Agility-potion)

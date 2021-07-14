@@ -1,1 +1,1 @@
-![Carapace shield](https://cdn.discordapp.com/emojis/678347743642648616.png) [Carapace shield](https://github.com/Suiticals/Suity-Bot/wiki/Carapace shield)
+![Carapace shield](https://cdn.discordapp.com/emojis/678347743642648616.png) [Carapace shield](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-shield)

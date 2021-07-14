@@ -1,1 +1,1 @@
-None [Yak hide shield](https://github.com/Suiticals/Suity-Bot/wiki/Yak hide shield)
+None [Yak hide shield](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-shield)

@@ -1,1 +1,1 @@
-![Royal dragonhide body](https://cdn.discordapp.com/emojis/787000993338359849.png) [Royal dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Royal dragonhide body)
+![Royal dragonhide body](https://cdn.discordapp.com/emojis/787000993338359849.png) [Royal dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-body)

@@ -1,1 +1,1 @@
-![Improved reflexes](https://cdn.discordapp.com/emojis/860931755926093864.png) [Improved reflexes](https://github.com/Suiticals/Suity-Bot/wiki/Improved reflexes)
+![Improved reflexes](https://cdn.discordapp.com/emojis/860931755926093864.png) [Improved reflexes](https://github.com/Suiticals/Suity-Bot/wiki/Improved-reflexes)

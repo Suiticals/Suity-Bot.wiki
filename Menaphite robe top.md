@@ -1,1 +1,1 @@
-![Menaphite robe top](https://cdn.discordapp.com/emojis/857741246566236201.png) [Menaphite robe top](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite robe top)
+![Menaphite robe top](https://cdn.discordapp.com/emojis/857741246566236201.png) [Menaphite robe top](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-robe-top)

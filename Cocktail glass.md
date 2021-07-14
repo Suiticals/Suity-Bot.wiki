@@ -1,1 +1,1 @@
-![Cocktail glass](https://cdn.discordapp.com/emojis/786959340992331817.png) [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail glass)
+![Cocktail glass](https://cdn.discordapp.com/emojis/786959340992331817.png) [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass)

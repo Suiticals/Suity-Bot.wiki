@@ -1,1 +1,1 @@
-![Drunk dragon](https://cdn.discordapp.com/emojis/786959340274843680.png) [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk dragon)
+![Drunk dragon](https://cdn.discordapp.com/emojis/786959340274843680.png) [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon)

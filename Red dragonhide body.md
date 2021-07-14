@@ -1,1 +1,1 @@
-![Red dragonhide body](https://cdn.discordapp.com/emojis/787470062856568863.png) [Red dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Red dragonhide body)
+![Red dragonhide body](https://cdn.discordapp.com/emojis/787470062856568863.png) [Red dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-body)

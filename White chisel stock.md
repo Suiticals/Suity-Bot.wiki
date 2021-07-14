@@ -1,1 +1,1 @@
-![White chisel stock](https://cdn.discordapp.com/emojis/852661378572746803.png) [White chisel stock](https://github.com/Suiticals/Suity-Bot/wiki/White chisel stock)
+![White chisel stock](https://cdn.discordapp.com/emojis/852661378572746803.png) [White chisel stock](https://github.com/Suiticals/Suity-Bot/wiki/White-chisel-stock)

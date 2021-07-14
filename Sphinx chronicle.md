@@ -1,1 +1,1 @@
-![Sphinx chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Sphinx chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Sphinx chronicle)
+![Sphinx chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Sphinx chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Sphinx-chronicle)

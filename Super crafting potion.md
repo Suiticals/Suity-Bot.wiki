@@ -1,1 +1,1 @@
-![Super crafting potion](https://cdn.discordapp.com/emojis/787695773289807904.png) [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super crafting potion)
+![Super crafting potion](https://cdn.discordapp.com/emojis/787695773289807904.png) [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-crafting-potion)

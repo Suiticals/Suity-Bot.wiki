@@ -1,1 +1,1 @@
-![Elder daemoncap zygomite](https://cdn.discordapp.com/emojis/786971910679429150.png) [Elder daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder daemoncap zygomite)
+![Elder daemoncap zygomite](https://cdn.discordapp.com/emojis/786971910679429150.png) [Elder daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-daemoncap-zygomite)

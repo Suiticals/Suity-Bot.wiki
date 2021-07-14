@@ -1,1 +1,1 @@
-![Zamorak godsword](https://cdn.discordapp.com/emojis/805468014036123668.png) [Zamorak godsword](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak godsword)
+![Zamorak godsword](https://cdn.discordapp.com/emojis/805468014036123668.png) [Zamorak godsword](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak-godsword)

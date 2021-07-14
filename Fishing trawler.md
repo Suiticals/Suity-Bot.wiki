@@ -1,1 +1,1 @@
-![Fishing trawler](https://cdn.discordapp.com/emojis/824710823628243044.png) [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing trawler)
+![Fishing trawler](https://cdn.discordapp.com/emojis/824710823628243044.png) [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler)

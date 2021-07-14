@@ -1,1 +1,1 @@
-![Avernic components](https://cdn.discordapp.com/emojis/802914619974352927.png) [Avernic components](https://github.com/Suiticals/Suity-Bot/wiki/Avernic components)
+![Avernic components](https://cdn.discordapp.com/emojis/802914619974352927.png) [Avernic components](https://github.com/Suiticals/Suity-Bot/wiki/Avernic-components)

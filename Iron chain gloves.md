@@ -1,1 +1,1 @@
-![Iron chain gloves](https://cdn.discordapp.com/emojis/678339726750646282.png) [Iron chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Iron chain gloves)
+![Iron chain gloves](https://cdn.discordapp.com/emojis/678339726750646282.png) [Iron chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-gloves)

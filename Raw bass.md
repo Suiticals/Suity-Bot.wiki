@@ -1,1 +1,1 @@
-![Raw bass](https://cdn.discordapp.com/emojis/663803083570282526.png) [Raw bass](https://github.com/Suiticals/Suity-Bot/wiki/Raw bass)
+![Raw bass](https://cdn.discordapp.com/emojis/663803083570282526.png) [Raw bass](https://github.com/Suiticals/Suity-Bot/wiki/Raw-bass)

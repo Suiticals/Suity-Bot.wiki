@@ -1,1 +1,1 @@
-![Rebirth relic of Amascut](https://cdn.discordapp.com/emojis/860931755834081291.png) [Rebirth relic of Amascut](https://github.com/Suiticals/Suity-Bot/wiki/Rebirth relic of Amascut)
+![Rebirth relic of Amascut](https://cdn.discordapp.com/emojis/860931755834081291.png) [Rebirth relic of Amascut](https://github.com/Suiticals/Suity-Bot/wiki/Rebirth-relic-of-Amascut)

@@ -1,1 +1,1 @@
-![Spiked blue dragonhide body](https://cdn.discordapp.com/emojis/679135658920509460.png) [Spiked blue dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Spiked blue dragonhide body)
+![Spiked blue dragonhide body](https://cdn.discordapp.com/emojis/679135658920509460.png) [Spiked blue dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-blue-dragonhide-body)

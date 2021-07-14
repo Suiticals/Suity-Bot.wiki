@@ -1,1 +1,1 @@
-![Hideout key](https://cdn.discordapp.com/emojis/712618141913710713.png) [Hideout key](https://github.com/Suiticals/Suity-Bot/wiki/Hideout key)
+![Hideout key](https://cdn.discordapp.com/emojis/712618141913710713.png) [Hideout key](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-key)

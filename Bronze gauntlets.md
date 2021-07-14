@@ -1,1 +1,1 @@
-![Bronze gauntlets](https://cdn.discordapp.com/emojis/787101533656711169.png) [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze gauntlets)
+![Bronze gauntlets](https://cdn.discordapp.com/emojis/787101533656711169.png) [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets)

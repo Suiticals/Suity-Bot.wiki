@@ -1,1 +1,1 @@
-![Orikalkum pickaxe](https://cdn.discordapp.com/emojis/824750617914245210.png) [Orikalkum pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum pickaxe)
+![Orikalkum pickaxe](https://cdn.discordapp.com/emojis/824750617914245210.png) [Orikalkum pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-pickaxe)

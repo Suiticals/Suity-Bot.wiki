@@ -1,1 +1,1 @@
-![Super firemaking potion](https://cdn.discordapp.com/emojis/787689029617451029.png) [Super firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super firemaking potion)
+![Super firemaking potion](https://cdn.discordapp.com/emojis/787689029617451029.png) [Super firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-firemaking-potion)

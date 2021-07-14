@@ -1,1 +1,1 @@
-![Orikalkum greathammer](https://cdn.discordapp.com/emojis/824750617758793778.png) [Orikalkum greathammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum greathammer)
+![Orikalkum greathammer](https://cdn.discordapp.com/emojis/824750617758793778.png) [Orikalkum greathammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-greathammer)

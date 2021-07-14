@@ -1,1 +1,1 @@
-![Chocolate saturday](https://cdn.discordapp.com/emojis/786959340716163093.png) [Chocolate saturday](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate saturday)
+![Chocolate saturday](https://cdn.discordapp.com/emojis/786959340716163093.png) [Chocolate saturday](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-saturday)

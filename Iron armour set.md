@@ -1,1 +1,1 @@
-![Iron armour set](https://cdn.discordapp.com/emojis/678356371179044895.png) [Iron armour set](https://github.com/Suiticals/Suity-Bot/wiki/Iron armour set)
+![Iron armour set](https://cdn.discordapp.com/emojis/678356371179044895.png) [Iron armour set](https://github.com/Suiticals/Suity-Bot/wiki/Iron-armour-set)

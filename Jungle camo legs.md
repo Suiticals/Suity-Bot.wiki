@@ -1,1 +1,1 @@
-![Jungle camo legs](https://cdn.discordapp.com/emojis/679122096172826674.png) [Jungle camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Jungle camo legs)
+![Jungle camo legs](https://cdn.discordapp.com/emojis/679122096172826674.png) [Jungle camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-legs)

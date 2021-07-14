@@ -1,1 +1,1 @@
-None [Summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Summoning potion)
+None [Summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Summoning-potion)

@@ -1,1 +1,1 @@
-![Red dragonhide chaps](https://cdn.discordapp.com/emojis/787470062478426113.png) [Red dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Red dragonhide chaps)
+![Red dragonhide chaps](https://cdn.discordapp.com/emojis/787470062478426113.png) [Red dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-chaps)

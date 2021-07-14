@@ -1,1 +1,1 @@
-![Zamorak hilt](https://cdn.discordapp.com/emojis/805468014300233758.png) [Zamorak hilt](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak hilt)
+![Zamorak hilt](https://cdn.discordapp.com/emojis/805468014300233758.png) [Zamorak hilt](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak-hilt)

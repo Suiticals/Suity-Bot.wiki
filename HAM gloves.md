@@ -1,1 +1,1 @@
-![HAM gloves](https://cdn.discordapp.com/emojis/673880790253305887.png) [HAM gloves](https://github.com/Suiticals/Suity-Bot/wiki/HAM gloves)
+![HAM gloves](https://cdn.discordapp.com/emojis/673880790253305887.png) [HAM gloves](https://github.com/Suiticals/Suity-Bot/wiki/HAM-gloves)

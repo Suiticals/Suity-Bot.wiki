@@ -1,1 +1,1 @@
-![Mithril kiteshield](https://cdn.discordapp.com/emojis/665311790321893407.png) [Mithril kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Mithril kiteshield)
+![Mithril kiteshield](https://cdn.discordapp.com/emojis/665311790321893407.png) [Mithril kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-kiteshield)

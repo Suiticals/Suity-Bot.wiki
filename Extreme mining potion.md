@@ -1,1 +1,1 @@
-![Extreme mining potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme mining potion)
+![Extreme mining potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion)

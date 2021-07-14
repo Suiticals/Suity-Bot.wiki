@@ -1,1 +1,1 @@
-![Menaphite hood](https://cdn.discordapp.com/emojis/857741246541725697.png) [Menaphite hood](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite hood)
+![Menaphite hood](https://cdn.discordapp.com/emojis/857741246541725697.png) [Menaphite hood](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-hood)

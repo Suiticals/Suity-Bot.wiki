@@ -1,1 +1,1 @@
-![Raw mackerel](https://cdn.discordapp.com/emojis/663805530954792975.png) [Raw mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Raw mackerel)
+![Raw mackerel](https://cdn.discordapp.com/emojis/663805530954792975.png) [Raw mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Raw-mackerel)

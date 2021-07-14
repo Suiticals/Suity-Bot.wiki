@@ -1,1 +1,1 @@
-![Spider silk robe](https://cdn.discordapp.com/emojis/666408724922892331.png) [Spider silk robe](https://github.com/Suiticals/Suity-Bot/wiki/Spider silk robe)
+![Spider silk robe](https://cdn.discordapp.com/emojis/666408724922892331.png) [Spider silk robe](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-robe)

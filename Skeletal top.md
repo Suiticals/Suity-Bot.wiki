@@ -1,1 +1,1 @@
-![Skeletal top](https://cdn.discordapp.com/emojis/805449563510276127.png) [Skeletal top](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal top)
+![Skeletal top](https://cdn.discordapp.com/emojis/805449563510276127.png) [Skeletal top](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-top)

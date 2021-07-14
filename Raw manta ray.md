@@ -1,1 +1,1 @@
-![Raw manta ray](https://cdn.discordapp.com/emojis/824710823356268644.png) [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw manta ray)
+![Raw manta ray](https://cdn.discordapp.com/emojis/824710823356268644.png) [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray)

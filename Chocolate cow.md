@@ -1,1 +1,1 @@
-![Chocolate cow](https://cdn.discordapp.com/emojis/786971837640343572.png) [Chocolate cow](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate cow)
+![Chocolate cow](https://cdn.discordapp.com/emojis/786971837640343572.png) [Chocolate cow](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-cow)

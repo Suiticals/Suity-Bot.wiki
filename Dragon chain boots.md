@@ -1,1 +1,1 @@
-![Dragon chain boots](https://cdn.discordapp.com/emojis/787447300443865138.png) [Dragon chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Dragon chain boots)
+![Dragon chain boots](https://cdn.discordapp.com/emojis/787447300443865138.png) [Dragon chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-chain-boots)

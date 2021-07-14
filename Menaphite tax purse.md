@@ -1,1 +1,1 @@
-![Menaphite tax purse](https://cdn.discordapp.com/emojis/712618163967098931.png) [Menaphite tax purse](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite tax purse)
+![Menaphite tax purse](https://cdn.discordapp.com/emojis/712618163967098931.png) [Menaphite tax purse](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-tax-purse)

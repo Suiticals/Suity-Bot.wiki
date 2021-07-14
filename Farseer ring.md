@@ -1,1 +1,1 @@
-![Farseer ring](https://cdn.discordapp.com/emojis/805449563267399691.png) [Farseer ring](https://github.com/Suiticals/Suity-Bot/wiki/Farseer ring)
+![Farseer ring](https://cdn.discordapp.com/emojis/805449563267399691.png) [Farseer ring](https://github.com/Suiticals/Suity-Bot/wiki/Farseer-ring)

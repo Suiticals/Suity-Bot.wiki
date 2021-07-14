@@ -1,1 +1,1 @@
-![Adamant pickaxe](https://cdn.discordapp.com/emojis/824750617812533318.png) [Adamant pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant pickaxe)
+![Adamant pickaxe](https://cdn.discordapp.com/emojis/824750617812533318.png) [Adamant pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-pickaxe)

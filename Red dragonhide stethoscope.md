@@ -1,1 +1,1 @@
-![Red dragonhide stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) [Red dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Red dragonhide stethoscope)
+![Red dragonhide stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) [Red dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-stethoscope)

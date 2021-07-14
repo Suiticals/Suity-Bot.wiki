@@ -1,1 +1,1 @@
-![Acadia fishing rod](https://cdn.discordapp.com/emojis/824750617809256468.png) [Acadia fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Acadia fishing rod)
+![Acadia fishing rod](https://cdn.discordapp.com/emojis/824750617809256468.png) [Acadia fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fishing-rod)

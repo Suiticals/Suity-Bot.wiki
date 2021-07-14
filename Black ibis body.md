@@ -1,1 +1,1 @@
-![Black ibis body](https://cdn.discordapp.com/emojis/857741247028527124.png) [Black ibis body](https://github.com/Suiticals/Suity-Bot/wiki/Black ibis body)
+![Black ibis body](https://cdn.discordapp.com/emojis/857741247028527124.png) [Black ibis body](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-body)

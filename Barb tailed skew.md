@@ -1,1 +1,1 @@
-![Barb tailed skew](https://cdn.discordapp.com/emojis/679067344290447360.png) [Barb tailed skew](https://github.com/Suiticals/Suity-Bot/wiki/Barb tailed skew)
+![Barb tailed skew](https://cdn.discordapp.com/emojis/679067344290447360.png) [Barb tailed skew](https://github.com/Suiticals/Suity-Bot/wiki/Barb-tailed-skew)

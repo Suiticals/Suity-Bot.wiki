@@ -1,1 +1,1 @@
-![Cape of legends](https://cdn.discordapp.com/emojis/786711165513367552.png) [Cape of legends](https://github.com/Suiticals/Suity-Bot/wiki/Cape of legends)
+![Cape of legends](https://cdn.discordapp.com/emojis/786711165513367552.png) [Cape of legends](https://github.com/Suiticals/Suity-Bot/wiki/Cape-of-legends)

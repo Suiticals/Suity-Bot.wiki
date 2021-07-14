@@ -1,1 +1,1 @@
-![Iron ore](https://cdn.discordapp.com/emojis/583006412666306560.png) [Iron ore](https://github.com/Suiticals/Suity-Bot/wiki/Iron ore)
+![Iron ore](https://cdn.discordapp.com/emojis/583006412666306560.png) [Iron ore](https://github.com/Suiticals/Suity-Bot/wiki/Iron-ore)

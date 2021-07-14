@@ -1,1 +1,1 @@
-![Vanilla milk](https://cdn.discordapp.com/emojis/786985712473997313.png) [Vanilla milk](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla milk)
+![Vanilla milk](https://cdn.discordapp.com/emojis/786985712473997313.png) [Vanilla milk](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-milk)

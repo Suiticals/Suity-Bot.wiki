@@ -1,1 +1,1 @@
-![Golden mining trousers](https://cdn.discordapp.com/emojis/824710821791268874.png) [Golden mining trousers](https://github.com/Suiticals/Suity-Bot/wiki/Golden mining trousers)
+![Golden mining trousers](https://cdn.discordapp.com/emojis/824710821791268874.png) [Golden mining trousers](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-trousers)

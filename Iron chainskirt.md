@@ -1,1 +1,1 @@
-![Iron chainskirt](https://cdn.discordapp.com/emojis/678339511037591592.png) [Iron chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Iron chainskirt)
+![Iron chainskirt](https://cdn.discordapp.com/emojis/678339511037591592.png) [Iron chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainskirt)

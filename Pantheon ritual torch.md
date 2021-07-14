@@ -1,1 +1,1 @@
-![Pantheon ritual torch](https://cdn.discordapp.com/emojis/857741246901256193.png) [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon ritual torch)
+![Pantheon ritual torch](https://cdn.discordapp.com/emojis/857741246901256193.png) [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch)

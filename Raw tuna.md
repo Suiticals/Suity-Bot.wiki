@@ -1,1 +1,1 @@
-![Raw tuna](https://cdn.discordapp.com/emojis/663805217338556428.png) [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw tuna)
+![Raw tuna](https://cdn.discordapp.com/emojis/663805217338556428.png) [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna)

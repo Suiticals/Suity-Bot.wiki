@@ -1,1 +1,1 @@
-![Dark wizard gloves](https://cdn.discordapp.com/emojis/789981238618357760.png) [Dark wizard gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dark wizard gloves)
+![Dark wizard gloves](https://cdn.discordapp.com/emojis/789981238618357760.png) [Dark wizard gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-gloves)

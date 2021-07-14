@@ -1,1 +1,1 @@
-![Belladonna seed](https://cdn.discordapp.com/emojis/808814341793120336.png) [Belladonna seed](https://github.com/Suiticals/Suity-Bot/wiki/Belladonna seed)
+![Belladonna seed](https://cdn.discordapp.com/emojis/808814341793120336.png) [Belladonna seed](https://github.com/Suiticals/Suity-Bot/wiki/Belladonna-seed)

@@ -1,1 +1,1 @@
-![Maple seed](https://cdn.discordapp.com/emojis/665782303099715600.png) [Maple seed](https://github.com/Suiticals/Suity-Bot/wiki/Maple seed)
+![Maple seed](https://cdn.discordapp.com/emojis/665782303099715600.png) [Maple seed](https://github.com/Suiticals/Suity-Bot/wiki/Maple-seed)

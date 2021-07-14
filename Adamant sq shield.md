@@ -1,1 +1,1 @@
-![Adamant sq shield](https://cdn.discordapp.com/emojis/665787102872731648.png) [Adamant sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant sq shield)
+![Adamant sq shield](https://cdn.discordapp.com/emojis/665787102872731648.png) [Adamant sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-sq-shield)

@@ -1,1 +1,1 @@
-![Ragged silk](https://cdn.discordapp.com/emojis/860937885242097664.png) [Ragged silk](https://github.com/Suiticals/Suity-Bot/wiki/Ragged silk)
+![Ragged silk](https://cdn.discordapp.com/emojis/860937885242097664.png) [Ragged silk](https://github.com/Suiticals/Suity-Bot/wiki/Ragged-silk)

@@ -1,1 +1,1 @@
-![Mithril armour set](https://cdn.discordapp.com/emojis/678356405681520670.png) [Mithril armour set](https://github.com/Suiticals/Suity-Bot/wiki/Mithril armour set)
+![Mithril armour set](https://cdn.discordapp.com/emojis/678356405681520670.png) [Mithril armour set](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-armour-set)

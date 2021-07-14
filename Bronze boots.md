@@ -1,1 +1,1 @@
-![Bronze boots](https://cdn.discordapp.com/emojis/660630415987703814.png) [Bronze boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze boots)
+![Bronze boots](https://cdn.discordapp.com/emojis/660630415987703814.png) [Bronze boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-boots)

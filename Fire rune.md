@@ -1,1 +1,1 @@
-![Fire rune](https://cdn.discordapp.com/emojis/666404389329698818.png) [Fire rune](https://github.com/Suiticals/Suity-Bot/wiki/Fire rune)
+![Fire rune](https://cdn.discordapp.com/emojis/666404389329698818.png) [Fire rune](https://github.com/Suiticals/Suity-Bot/wiki/Fire-rune)

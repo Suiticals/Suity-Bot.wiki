@@ -1,1 +1,1 @@
-![Super magic potion](https://cdn.discordapp.com/emojis/787694450653790239.png) [Super magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Super magic potion)
+![Super magic potion](https://cdn.discordapp.com/emojis/787694450653790239.png) [Super magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-magic-potion)

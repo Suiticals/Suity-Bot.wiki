@@ -1,1 +1,1 @@
-![Initiate sallet](https://cdn.discordapp.com/emojis/857741246994841610.png) [Initiate sallet](https://github.com/Suiticals/Suity-Bot/wiki/Initiate sallet)
+![Initiate sallet](https://cdn.discordapp.com/emojis/857741246994841610.png) [Initiate sallet](https://github.com/Suiticals/Suity-Bot/wiki/Initiate-sallet)

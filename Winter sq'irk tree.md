@@ -1,1 +1,1 @@
-![Winter sq'irk tree](https://cdn.discordapp.com/emojis/786703772503506944.png) [Winter sq'irk tree](https://github.com/Suiticals/Suity-Bot/wiki/Winter sq'irk tree)
+![Winter sq'irk tree](https://cdn.discordapp.com/emojis/786703772503506944.png) [Winter sq'irk tree](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-tree)

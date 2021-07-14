@@ -1,1 +1,1 @@
-![Willow logs](https://cdn.discordapp.com/emojis/660629008228286496.png) [Willow logs](https://github.com/Suiticals/Suity-Bot/wiki/Willow logs)
+![Willow logs](https://cdn.discordapp.com/emojis/660629008228286496.png) [Willow logs](https://github.com/Suiticals/Suity-Bot/wiki/Willow-logs)

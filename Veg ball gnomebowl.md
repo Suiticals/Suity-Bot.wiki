@@ -1,1 +1,1 @@
-![Veg ball gnomebowl](https://cdn.discordapp.com/emojis/787071991777067008.png) [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg ball gnomebowl)
+![Veg ball gnomebowl](https://cdn.discordapp.com/emojis/787071991777067008.png) [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl)

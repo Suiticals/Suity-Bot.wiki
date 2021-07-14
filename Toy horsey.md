@@ -1,1 +1,1 @@
-![Toy horsey](https://cdn.discordapp.com/emojis/712437733347426305.png) [Toy horsey](https://github.com/Suiticals/Suity-Bot/wiki/Toy horsey)
+![Toy horsey](https://cdn.discordapp.com/emojis/712437733347426305.png) [Toy horsey](https://github.com/Suiticals/Suity-Bot/wiki/Toy-horsey)

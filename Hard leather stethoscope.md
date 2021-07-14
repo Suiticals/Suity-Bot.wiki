@@ -1,1 +1,1 @@
-![Hard leather stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard leather stethoscope)
+![Hard leather stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope)

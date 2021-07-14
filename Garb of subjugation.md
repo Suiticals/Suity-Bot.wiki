@@ -1,1 +1,1 @@
-![Garb of subjugation](https://cdn.discordapp.com/emojis/805468014047658014.png) [Garb of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Garb of subjugation)
+![Garb of subjugation](https://cdn.discordapp.com/emojis/805468014047658014.png) [Garb of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Garb-of-subjugation)

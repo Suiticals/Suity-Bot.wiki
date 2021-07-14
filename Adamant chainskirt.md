@@ -1,1 +1,1 @@
-![Adamant chainskirt](https://cdn.discordapp.com/emojis/678343786102784022.png) [Adamant chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Adamant chainskirt)
+![Adamant chainskirt](https://cdn.discordapp.com/emojis/678343786102784022.png) [Adamant chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainskirt)

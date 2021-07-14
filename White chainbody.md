@@ -1,1 +1,1 @@
-![White chainbody](https://cdn.discordapp.com/emojis/787451151548153876.png) [White chainbody](https://github.com/Suiticals/Suity-Bot/wiki/White chainbody)
+![White chainbody](https://cdn.discordapp.com/emojis/787451151548153876.png) [White chainbody](https://github.com/Suiticals/Suity-Bot/wiki/White-chainbody)

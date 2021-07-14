@@ -1,1 +1,1 @@
-![Sabre-toothed kyatt](https://cdn.discordapp.com/emojis/824710830079344691.png) [Sabre-toothed kyatt](https://github.com/Suiticals/Suity-Bot/wiki/Sabre-toothed kyatt)
+![Sabre-toothed kyatt](https://cdn.discordapp.com/emojis/824710830079344691.png) [Sabre-toothed kyatt](https://github.com/Suiticals/Suity-Bot/wiki/Sabre-toothed-kyatt)

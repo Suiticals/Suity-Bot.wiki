@@ -1,1 +1,1 @@
-![Soda ash](https://cdn.discordapp.com/emojis/663135573531426816.png) [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda ash)
+![Soda ash](https://cdn.discordapp.com/emojis/663135573531426816.png) [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda-ash)

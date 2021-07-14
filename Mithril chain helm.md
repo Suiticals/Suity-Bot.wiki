@@ -1,1 +1,1 @@
-![Mithril chain helm](https://cdn.discordapp.com/emojis/787453825921056788.png) [Mithril chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Mithril chain helm)
+![Mithril chain helm](https://cdn.discordapp.com/emojis/787453825921056788.png) [Mithril chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chain-helm)

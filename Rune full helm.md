@@ -1,1 +1,1 @@
-![Rune full helm](https://cdn.discordapp.com/emojis/665787381667987456.png) [Rune full helm](https://github.com/Suiticals/Suity-Bot/wiki/Rune full helm)
+![Rune full helm](https://cdn.discordapp.com/emojis/665787381667987456.png) [Rune full helm](https://github.com/Suiticals/Suity-Bot/wiki/Rune-full-helm)

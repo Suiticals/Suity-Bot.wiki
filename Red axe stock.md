@@ -1,1 +1,1 @@
-![Red axe stock](https://cdn.discordapp.com/emojis/852661378723479582.png) [Red axe stock](https://github.com/Suiticals/Suity-Bot/wiki/Red axe stock)
+![Red axe stock](https://cdn.discordapp.com/emojis/852661378723479582.png) [Red axe stock](https://github.com/Suiticals/Suity-Bot/wiki/Red-axe-stock)

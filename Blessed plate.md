@@ -1,1 +1,1 @@
-![Blessed plate](https://cdn.discordapp.com/emojis/857741246624563240.png) [Blessed plate](https://github.com/Suiticals/Suity-Bot/wiki/Blessed plate)
+![Blessed plate](https://cdn.discordapp.com/emojis/857741246624563240.png) [Blessed plate](https://github.com/Suiticals/Suity-Bot/wiki/Blessed-plate)

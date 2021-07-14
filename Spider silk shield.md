@@ -1,1 +1,1 @@
-![Spider silk shield](https://cdn.discordapp.com/emojis/789940140645679186.png) [Spider silk shield](https://github.com/Suiticals/Suity-Bot/wiki/Spider silk shield)
+![Spider silk shield](https://cdn.discordapp.com/emojis/789940140645679186.png) [Spider silk shield](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-shield)

@@ -1,1 +1,1 @@
-![Silver cog stock](https://cdn.discordapp.com/emojis/852661378542993429.png) [Silver cog stock](https://github.com/Suiticals/Suity-Bot/wiki/Silver cog stock)
+![Silver cog stock](https://cdn.discordapp.com/emojis/852661378542993429.png) [Silver cog stock](https://github.com/Suiticals/Suity-Bot/wiki/Silver-cog-stock)

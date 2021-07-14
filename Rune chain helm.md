@@ -1,1 +1,1 @@
-![Rune chain helm](https://cdn.discordapp.com/emojis/787453825963393045.png) [Rune chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Rune chain helm)
+![Rune chain helm](https://cdn.discordapp.com/emojis/787453825963393045.png) [Rune chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-helm)

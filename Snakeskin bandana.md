@@ -1,1 +1,1 @@
-![Snakeskin bandana](https://cdn.discordapp.com/emojis/666901279024480256.png) [Snakeskin bandana](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin bandana)
+![Snakeskin bandana](https://cdn.discordapp.com/emojis/666901279024480256.png) [Snakeskin bandana](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-bandana)

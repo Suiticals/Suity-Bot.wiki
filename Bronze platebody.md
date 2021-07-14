@@ -1,1 +1,1 @@
-![Bronze platebody](https://cdn.discordapp.com/emojis/707365220640751636.png) [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze platebody)
+![Bronze platebody](https://cdn.discordapp.com/emojis/707365220640751636.png) [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platebody)

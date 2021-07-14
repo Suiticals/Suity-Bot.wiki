@@ -1,1 +1,1 @@
-![Wizard book](https://cdn.discordapp.com/emojis/789940140755779614.png) [Wizard book](https://github.com/Suiticals/Suity-Bot/wiki/Wizard book)
+![Wizard book](https://cdn.discordapp.com/emojis/789940140755779614.png) [Wizard book](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-book)

@@ -1,1 +1,1 @@
-None [Desert goat](https://github.com/Suiticals/Suity-Bot/wiki/Desert goat)
+None [Desert goat](https://github.com/Suiticals/Suity-Bot/wiki/Desert-goat)

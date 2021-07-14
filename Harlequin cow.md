@@ -1,1 +1,1 @@
-![Harlequin cow](https://cdn.discordapp.com/emojis/786971837741006858.png) [Harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Harlequin cow)
+![Harlequin cow](https://cdn.discordapp.com/emojis/786971837741006858.png) [Harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Harlequin-cow)

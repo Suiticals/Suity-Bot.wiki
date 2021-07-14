@@ -1,1 +1,1 @@
-![Slayer potion](https://cdn.discordapp.com/emojis/787695773454303242.png) [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer potion)
+![Slayer potion](https://cdn.discordapp.com/emojis/787695773454303242.png) [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion)

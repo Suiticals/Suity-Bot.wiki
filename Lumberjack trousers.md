@@ -1,1 +1,1 @@
-![Lumberjack trousers](https://cdn.discordapp.com/emojis/836357580128780349.png) [Lumberjack trousers](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack trousers)
+![Lumberjack trousers](https://cdn.discordapp.com/emojis/836357580128780349.png) [Lumberjack trousers](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-trousers)

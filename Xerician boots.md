@@ -1,1 +1,1 @@
-![Xerician boots](https://cdn.discordapp.com/emojis/679745346611839060.png) [Xerician boots](https://github.com/Suiticals/Suity-Bot/wiki/Xerician boots)
+![Xerician boots](https://cdn.discordapp.com/emojis/679745346611839060.png) [Xerician boots](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-boots)

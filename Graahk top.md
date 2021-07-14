@@ -1,1 +1,1 @@
-![Graahk top](https://cdn.discordapp.com/emojis/824710829937131581.png) [Graahk top](https://github.com/Suiticals/Suity-Bot/wiki/Graahk top)
+![Graahk top](https://cdn.discordapp.com/emojis/824710829937131581.png) [Graahk top](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-top)

@@ -1,1 +1,1 @@
-![Golden mining top](https://cdn.discordapp.com/emojis/824710823598751784.png) [Golden mining top](https://github.com/Suiticals/Suity-Bot/wiki/Golden mining top)
+![Golden mining top](https://cdn.discordapp.com/emojis/824710823598751784.png) [Golden mining top](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-top)

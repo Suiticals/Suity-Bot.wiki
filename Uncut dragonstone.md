@@ -1,1 +1,1 @@
-![Uncut dragonstone](https://cdn.discordapp.com/emojis/661749425260986406.png) [Uncut dragonstone](https://github.com/Suiticals/Suity-Bot/wiki/Uncut dragonstone)
+![Uncut dragonstone](https://cdn.discordapp.com/emojis/661749425260986406.png) [Uncut dragonstone](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-dragonstone)

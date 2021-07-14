@@ -1,1 +1,1 @@
-![Ghul spout](https://cdn.discordapp.com/emojis/855097266405507132.png) [Ghul spout](https://github.com/Suiticals/Suity-Bot/wiki/Ghul spout)
+![Ghul spout](https://cdn.discordapp.com/emojis/855097266405507132.png) [Ghul spout](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-spout)

@@ -1,1 +1,1 @@
-![Steel skin](https://cdn.discordapp.com/emojis/860931755863048232.png) [Steel skin](https://github.com/Suiticals/Suity-Bot/wiki/Steel skin)
+![Steel skin](https://cdn.discordapp.com/emojis/860931755863048232.png) [Steel skin](https://github.com/Suiticals/Suity-Bot/wiki/Steel-skin)

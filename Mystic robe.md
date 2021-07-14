@@ -1,1 +1,1 @@
-![Mystic robe](https://cdn.discordapp.com/emojis/666413863478100021.png) [Mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Mystic robe)
+![Mystic robe](https://cdn.discordapp.com/emojis/666413863478100021.png) [Mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-robe)

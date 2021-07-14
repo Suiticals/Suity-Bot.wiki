@@ -1,1 +1,1 @@
-![Spined gloves](https://cdn.discordapp.com/emojis/805449563603337266.png) [Spined gloves](https://github.com/Suiticals/Suity-Bot/wiki/Spined gloves)
+![Spined gloves](https://cdn.discordapp.com/emojis/805449563603337266.png) [Spined gloves](https://github.com/Suiticals/Suity-Bot/wiki/Spined-gloves)

@@ -1,1 +1,1 @@
-![Natural Instinct](https://cdn.discordapp.com/emojis/800230074979844136.png) [Natural Instinct](https://github.com/Suiticals/Suity-Bot/wiki/Natural Instinct)
+![Natural Instinct](https://cdn.discordapp.com/emojis/800230074979844136.png) [Natural Instinct](https://github.com/Suiticals/Suity-Bot/wiki/Natural-Instinct)

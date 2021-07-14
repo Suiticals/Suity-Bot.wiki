@@ -1,1 +1,1 @@
-![Iron scimitar](https://cdn.discordapp.com/emojis/665309896098709544.png) [Iron scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Iron scimitar)
+![Iron scimitar](https://cdn.discordapp.com/emojis/665309896098709544.png) [Iron scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-scimitar)

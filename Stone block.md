@@ -1,1 +1,1 @@
-![Stone block](https://cdn.discordapp.com/emojis/674023905068843008.png) [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone block)
+![Stone block](https://cdn.discordapp.com/emojis/674023905068843008.png) [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block)

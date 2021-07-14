@@ -1,1 +1,1 @@
-![Rock-shell plate](https://cdn.discordapp.com/emojis/805449563673460756.png) [Rock-shell plate](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell plate)
+![Rock-shell plate](https://cdn.discordapp.com/emojis/805449563673460756.png) [Rock-shell plate](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-plate)

@@ -1,1 +1,1 @@
-![Apprentice book](https://cdn.discordapp.com/emojis/789940140813844520.png) [Apprentice book](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice book)
+![Apprentice book](https://cdn.discordapp.com/emojis/789940140813844520.png) [Apprentice book](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-book)

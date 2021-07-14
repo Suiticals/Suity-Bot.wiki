@@ -1,1 +1,1 @@
-![Diseased kebbit](https://cdn.discordapp.com/emojis/678358707746242560.png) [Diseased kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Diseased kebbit)
+![Diseased kebbit](https://cdn.discordapp.com/emojis/678358707746242560.png) [Diseased kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Diseased-kebbit)

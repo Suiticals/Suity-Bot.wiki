@@ -1,1 +1,1 @@
-![Pink fizz](https://cdn.discordapp.com/emojis/857741246571216896.png) [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink fizz)
+![Pink fizz](https://cdn.discordapp.com/emojis/857741246571216896.png) [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz)

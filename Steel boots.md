@@ -1,1 +1,1 @@
-![Steel boots](https://cdn.discordapp.com/emojis/665311072252854289.png) [Steel boots](https://github.com/Suiticals/Suity-Bot/wiki/Steel boots)
+![Steel boots](https://cdn.discordapp.com/emojis/665311072252854289.png) [Steel boots](https://github.com/Suiticals/Suity-Bot/wiki/Steel-boots)

@@ -1,1 +1,1 @@
-![Watermelon field](https://cdn.discordapp.com/emojis/663139260580364315.png) [Watermelon field](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon field)
+![Watermelon field](https://cdn.discordapp.com/emojis/663139260580364315.png) [Watermelon field](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-field)

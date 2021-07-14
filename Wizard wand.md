@@ -1,1 +1,1 @@
-![Wizard wand](https://cdn.discordapp.com/emojis/789940140893929512.png) [Wizard wand](https://github.com/Suiticals/Suity-Bot/wiki/Wizard wand)
+![Wizard wand](https://cdn.discordapp.com/emojis/789940140893929512.png) [Wizard wand](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-wand)

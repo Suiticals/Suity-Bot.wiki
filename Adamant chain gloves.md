@@ -1,1 +1,1 @@
-![Adamant chain gloves](https://cdn.discordapp.com/emojis/679746044094971946.png) [Adamant chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Adamant chain gloves)
+![Adamant chain gloves](https://cdn.discordapp.com/emojis/679746044094971946.png) [Adamant chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-gloves)

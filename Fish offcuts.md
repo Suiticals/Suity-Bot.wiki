@@ -1,1 +1,1 @@
-![Fish offcuts](https://cdn.discordapp.com/emojis/786959340778684466.png) [Fish offcuts](https://github.com/Suiticals/Suity-Bot/wiki/Fish offcuts)
+![Fish offcuts](https://cdn.discordapp.com/emojis/786959340778684466.png) [Fish offcuts](https://github.com/Suiticals/Suity-Bot/wiki/Fish-offcuts)

@@ -1,1 +1,1 @@
-![Cedarwood tree](https://cdn.discordapp.com/emojis/660629008228286496.png) [Cedarwood tree](https://github.com/Suiticals/Suity-Bot/wiki/Cedarwood tree)
+![Cedarwood tree](https://cdn.discordapp.com/emojis/660629008228286496.png) [Cedarwood tree](https://github.com/Suiticals/Suity-Bot/wiki/Cedarwood-tree)

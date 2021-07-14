@@ -1,1 +1,1 @@
-![Initiate tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) [Initiate tasset](https://github.com/Suiticals/Suity-Bot/wiki/Initiate tasset)
+![Initiate tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) [Initiate tasset](https://github.com/Suiticals/Suity-Bot/wiki/Initiate-tasset)

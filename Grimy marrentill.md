@@ -1,1 +1,1 @@
-![Grimy marrentill](https://cdn.discordapp.com/emojis/663135648076529668.png) [Grimy marrentill](https://github.com/Suiticals/Suity-Bot/wiki/Grimy marrentill)
+![Grimy marrentill](https://cdn.discordapp.com/emojis/663135648076529668.png) [Grimy marrentill](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-marrentill)

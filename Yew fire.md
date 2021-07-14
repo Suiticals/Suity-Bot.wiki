@@ -1,1 +1,1 @@
-![Yew fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Yew fire](https://github.com/Suiticals/Suity-Bot/wiki/Yew fire)
+![Yew fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Yew fire](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fire)

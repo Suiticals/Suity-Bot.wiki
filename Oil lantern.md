@@ -1,1 +1,1 @@
-![Oil lantern](https://cdn.discordapp.com/emojis/855097266619547678.png) [Oil lantern](https://github.com/Suiticals/Suity-Bot/wiki/Oil lantern)
+![Oil lantern](https://cdn.discordapp.com/emojis/855097266619547678.png) [Oil lantern](https://github.com/Suiticals/Suity-Bot/wiki/Oil-lantern)

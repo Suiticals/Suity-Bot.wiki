@@ -1,1 +1,1 @@
-![Life rune](https://cdn.discordapp.com/emojis/789929462518644777.png) [Life rune](https://github.com/Suiticals/Suity-Bot/wiki/Life rune)
+![Life rune](https://cdn.discordapp.com/emojis/789929462518644777.png) [Life rune](https://github.com/Suiticals/Suity-Bot/wiki/Life-rune)

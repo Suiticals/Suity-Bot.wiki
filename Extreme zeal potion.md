@@ -1,1 +1,1 @@
-![Extreme zeal potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme zeal potion)
+![Extreme zeal potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion)

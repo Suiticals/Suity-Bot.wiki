@@ -1,1 +1,1 @@
-![Goblin platebody](https://cdn.discordapp.com/emojis/661749002068557827.png) [Goblin platebody](https://github.com/Suiticals/Suity-Bot/wiki/Goblin platebody)
+![Goblin platebody](https://cdn.discordapp.com/emojis/661749002068557827.png) [Goblin platebody](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-platebody)

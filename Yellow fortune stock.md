@@ -1,1 +1,1 @@
-![Yellow fortune stock](https://cdn.discordapp.com/emojis/852661378531852299.png) [Yellow fortune stock](https://github.com/Suiticals/Suity-Bot/wiki/Yellow fortune stock)
+![Yellow fortune stock](https://cdn.discordapp.com/emojis/852661378531852299.png) [Yellow fortune stock](https://github.com/Suiticals/Suity-Bot/wiki/Yellow-fortune-stock)

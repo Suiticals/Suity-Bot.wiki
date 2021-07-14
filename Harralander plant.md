@@ -1,1 +1,1 @@
-![Harralander plant](https://cdn.discordapp.com/emojis/663135789424574507.png) [Harralander plant](https://github.com/Suiticals/Suity-Bot/wiki/Harralander plant)
+![Harralander plant](https://cdn.discordapp.com/emojis/663135789424574507.png) [Harralander plant](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-plant)

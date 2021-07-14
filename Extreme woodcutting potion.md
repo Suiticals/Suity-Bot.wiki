@@ -1,1 +1,1 @@
-![Extreme woodcutting potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme woodcutting potion)
+![Extreme woodcutting potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-woodcutting-potion)

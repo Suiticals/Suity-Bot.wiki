@@ -1,1 +1,1 @@
-![Royal dragon egg](https://cdn.discordapp.com/emojis/786975825105911808.png) [Royal dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Royal dragon egg)
+![Royal dragon egg](https://cdn.discordapp.com/emojis/786975825105911808.png) [Royal dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-egg)

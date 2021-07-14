@@ -1,1 +1,1 @@
-![Studded leather gloves](https://cdn.discordapp.com/emojis/666898825767551016.png) [Studded leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Studded leather gloves)
+![Studded leather gloves](https://cdn.discordapp.com/emojis/666898825767551016.png) [Studded leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-gloves)

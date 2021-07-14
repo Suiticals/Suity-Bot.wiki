@@ -1,1 +1,1 @@
-![Mithril chainbody](https://cdn.discordapp.com/emojis/678343610017644564.png) [Mithril chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Mithril chainbody)
+![Mithril chainbody](https://cdn.discordapp.com/emojis/678343610017644564.png) [Mithril chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chainbody)

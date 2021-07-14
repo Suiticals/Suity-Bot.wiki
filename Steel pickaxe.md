@@ -1,1 +1,1 @@
-![Steel pickaxe](https://cdn.discordapp.com/emojis/824750617637421157.png) [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel pickaxe)
+![Steel pickaxe](https://cdn.discordapp.com/emojis/824750617637421157.png) [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe)

@@ -1,1 +1,1 @@
-None [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer potion)
+None [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion)

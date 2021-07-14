@@ -1,1 +1,1 @@
-![Runecrafting potion](https://cdn.discordapp.com/emojis/787699156511752273.png) [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting potion)
+![Runecrafting potion](https://cdn.discordapp.com/emojis/787699156511752273.png) [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion)

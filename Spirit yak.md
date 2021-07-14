@@ -1,1 +1,1 @@
-![Spirit yak](https://cdn.discordapp.com/emojis/786971910122242070.png) [Spirit yak](https://github.com/Suiticals/Suity-Bot/wiki/Spirit yak)
+![Spirit yak](https://cdn.discordapp.com/emojis/786971910122242070.png) [Spirit yak](https://github.com/Suiticals/Suity-Bot/wiki/Spirit-yak)

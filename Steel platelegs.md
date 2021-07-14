@@ -1,1 +1,1 @@
-![Steel platelegs](https://cdn.discordapp.com/emojis/665310969618104356.png) [Steel platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Steel platelegs)
+![Steel platelegs](https://cdn.discordapp.com/emojis/665310969618104356.png) [Steel platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platelegs)

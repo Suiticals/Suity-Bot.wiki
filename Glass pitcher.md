@@ -1,1 +1,1 @@
-![Glass pitcher](https://cdn.discordapp.com/emojis/787000993467990046.png) [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass pitcher)
+![Glass pitcher](https://cdn.discordapp.com/emojis/787000993467990046.png) [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher)

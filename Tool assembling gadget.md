@@ -1,1 +1,1 @@
-![Tool assembling gadget](https://cdn.discordapp.com/emojis/824756664108318760.png) [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool assembling gadget)
+![Tool assembling gadget](https://cdn.discordapp.com/emojis/824756664108318760.png) [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget)

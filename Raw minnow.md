@@ -1,1 +1,1 @@
-![Raw minnow](https://cdn.discordapp.com/emojis/663808837643665441.png) [Raw minnow](https://github.com/Suiticals/Suity-Bot/wiki/Raw minnow)
+![Raw minnow](https://cdn.discordapp.com/emojis/663808837643665441.png) [Raw minnow](https://github.com/Suiticals/Suity-Bot/wiki/Raw-minnow)

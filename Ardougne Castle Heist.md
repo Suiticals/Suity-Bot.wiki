@@ -1,1 +1,1 @@
-![Ardougne Castle Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Ardougne Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne Castle Heist)
+![Ardougne Castle Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Ardougne Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-Heist)

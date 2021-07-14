@@ -1,1 +1,1 @@
-![Mithril ore](https://cdn.discordapp.com/emojis/661025097082994709.png) [Mithril ore](https://github.com/Suiticals/Suity-Bot/wiki/Mithril ore)
+![Mithril ore](https://cdn.discordapp.com/emojis/661025097082994709.png) [Mithril ore](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-ore)

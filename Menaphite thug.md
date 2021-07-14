@@ -1,1 +1,1 @@
-![Menaphite thug](https://cdn.discordapp.com/emojis/712439092175962113.png) [Menaphite thug](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite thug)
+![Menaphite thug](https://cdn.discordapp.com/emojis/712439092175962113.png) [Menaphite thug](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-thug)

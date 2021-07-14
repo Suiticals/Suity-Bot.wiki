@@ -1,1 +1,1 @@
-![Rune arrowheads](https://cdn.discordapp.com/emojis/674024793535807504.png) [Rune arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Rune arrowheads)
+![Rune arrowheads](https://cdn.discordapp.com/emojis/674024793535807504.png) [Rune arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Rune-arrowheads)

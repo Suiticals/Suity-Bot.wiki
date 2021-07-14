@@ -1,1 +1,1 @@
-![Extreme herblore potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme herblore potion)
+![Extreme herblore potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-herblore-potion)

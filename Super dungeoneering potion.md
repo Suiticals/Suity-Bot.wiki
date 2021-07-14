@@ -1,1 +1,1 @@
-None [Super dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Super dungeoneering potion)
+None [Super dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-dungeoneering-potion)

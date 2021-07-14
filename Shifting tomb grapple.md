@@ -1,1 +1,1 @@
-![Shifting tomb grapple](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb grapple](https://github.com/Suiticals/Suity-Bot/wiki/Shifting tomb grapple)
+![Shifting tomb grapple](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb grapple](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-grapple)

@@ -1,1 +1,1 @@
-![Iron platebody](https://cdn.discordapp.com/emojis/665309763768156180.png) [Iron platebody](https://github.com/Suiticals/Suity-Bot/wiki/Iron platebody)
+![Iron platebody](https://cdn.discordapp.com/emojis/665309763768156180.png) [Iron platebody](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platebody)

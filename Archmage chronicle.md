@@ -1,1 +1,1 @@
-![Archmage chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Archmage chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Archmage chronicle)
+![Archmage chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Archmage chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Archmage-chronicle)

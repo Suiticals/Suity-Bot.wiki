@@ -1,1 +1,1 @@
-![Willow shortbow](https://cdn.discordapp.com/emojis/666892580864262155.png) [Willow shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Willow shortbow)
+![Willow shortbow](https://cdn.discordapp.com/emojis/666892580864262155.png) [Willow shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Willow-shortbow)

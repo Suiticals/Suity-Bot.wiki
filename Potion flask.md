@@ -1,1 +1,1 @@
-![Potion flask](https://cdn.discordapp.com/emojis/857741247002050590.png) [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion flask)
+![Potion flask](https://cdn.discordapp.com/emojis/857741247002050590.png) [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask)

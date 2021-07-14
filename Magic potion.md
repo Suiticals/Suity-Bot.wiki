@@ -1,1 +1,1 @@
-![Magic potion](https://cdn.discordapp.com/emojis/787694450796789760.png) [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic potion)
+![Magic potion](https://cdn.discordapp.com/emojis/787694450796789760.png) [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion)

@@ -1,1 +1,1 @@
-![Raw pike](https://cdn.discordapp.com/emojis/663813978857668609.png) [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw pike)
+![Raw pike](https://cdn.discordapp.com/emojis/663813978857668609.png) [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw-pike)

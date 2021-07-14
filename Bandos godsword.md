@@ -1,1 +1,1 @@
-![Bandos godsword](https://cdn.discordapp.com/emojis/805468014576402443.png) [Bandos godsword](https://github.com/Suiticals/Suity-Bot/wiki/Bandos godsword)
+![Bandos godsword](https://cdn.discordapp.com/emojis/805468014576402443.png) [Bandos godsword](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-godsword)

@@ -1,1 +1,1 @@
-![Canopic jar](https://cdn.discordapp.com/emojis/857741246885920809.png) [Canopic jar](https://github.com/Suiticals/Suity-Bot/wiki/Canopic jar)
+![Canopic jar](https://cdn.discordapp.com/emojis/857741246885920809.png) [Canopic jar](https://github.com/Suiticals/Suity-Bot/wiki/Canopic-jar)

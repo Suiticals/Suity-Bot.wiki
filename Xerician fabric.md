@@ -1,1 +1,1 @@
-![Xerician fabric](https://cdn.discordapp.com/emojis/789924171408474112.png) [Xerician fabric](https://github.com/Suiticals/Suity-Bot/wiki/Xerician fabric)
+![Xerician fabric](https://cdn.discordapp.com/emojis/789924171408474112.png) [Xerician fabric](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-fabric)

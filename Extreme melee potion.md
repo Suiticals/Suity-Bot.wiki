@@ -1,1 +1,1 @@
-![Extreme melee potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme melee potion)
+![Extreme melee potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-melee-potion)

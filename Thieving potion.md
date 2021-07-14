@@ -1,1 +1,1 @@
-![Thieving potion](https://cdn.discordapp.com/emojis/787691332193878036.png) [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving potion)
+![Thieving potion](https://cdn.discordapp.com/emojis/787691332193878036.png) [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion)

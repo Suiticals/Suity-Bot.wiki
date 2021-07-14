@@ -1,1 +1,1 @@
-![Rock hammer](https://cdn.discordapp.com/emojis/786991804612476958.png) [Rock hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rock hammer)
+![Rock hammer](https://cdn.discordapp.com/emojis/786991804612476958.png) [Rock hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rock-hammer)

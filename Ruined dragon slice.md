@@ -1,1 +1,1 @@
-![Ruined dragon slice](https://cdn.discordapp.com/emojis/855130952702623744.png) [Ruined dragon slice](https://github.com/Suiticals/Suity-Bot/wiki/Ruined dragon slice)
+![Ruined dragon slice](https://cdn.discordapp.com/emojis/855130952702623744.png) [Ruined dragon slice](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-slice)

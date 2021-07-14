@@ -1,1 +1,1 @@
-![Angler gloves](https://cdn.discordapp.com/emojis/824710822982582373.png) [Angler gloves](https://github.com/Suiticals/Suity-Bot/wiki/Angler gloves)
+![Angler gloves](https://cdn.discordapp.com/emojis/824710822982582373.png) [Angler gloves](https://github.com/Suiticals/Suity-Bot/wiki/Angler-gloves)

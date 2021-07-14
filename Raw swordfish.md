@@ -1,1 +1,1 @@
-![Raw swordfish](https://cdn.discordapp.com/emojis/663803111030128670.png) [Raw swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw swordfish)
+![Raw swordfish](https://cdn.discordapp.com/emojis/663803111030128670.png) [Raw swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-swordfish)

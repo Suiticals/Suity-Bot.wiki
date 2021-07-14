@@ -1,1 +1,1 @@
-![Desert camo top](https://cdn.discordapp.com/emojis/680942350628814869.png) [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert camo top)
+![Desert camo top](https://cdn.discordapp.com/emojis/680942350628814869.png) [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top)

@@ -1,1 +1,1 @@
-![Barrows gauntlets](https://cdn.discordapp.com/emojis/787101533892116490.png) [Barrows gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Barrows gauntlets)
+![Barrows gauntlets](https://cdn.discordapp.com/emojis/787101533892116490.png) [Barrows gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Barrows-gauntlets)

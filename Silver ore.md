@@ -1,1 +1,1 @@
-![Silver ore](https://cdn.discordapp.com/emojis/708473333141995620.png) [Silver ore](https://github.com/Suiticals/Suity-Bot/wiki/Silver ore)
+![Silver ore](https://cdn.discordapp.com/emojis/708473333141995620.png) [Silver ore](https://github.com/Suiticals/Suity-Bot/wiki/Silver-ore)

@@ -1,1 +1,1 @@
-![Keldagrim consortium](https://cdn.discordapp.com/emojis/808817058035793960.png) [Keldagrim consortium](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim consortium)
+![Keldagrim consortium](https://cdn.discordapp.com/emojis/808817058035793960.png) [Keldagrim consortium](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-consortium)

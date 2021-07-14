@@ -1,1 +1,1 @@
-![Black dragonhide vambraces](https://cdn.discordapp.com/emojis/787470062843330590.png) [Black dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Black dragonhide vambraces)
+![Black dragonhide vambraces](https://cdn.discordapp.com/emojis/787470062843330590.png) [Black dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-vambraces)

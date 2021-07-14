@@ -1,1 +1,1 @@
-![Adamant chainbody](https://cdn.discordapp.com/emojis/678343769887735869.png) [Adamant chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant chainbody)
+![Adamant chainbody](https://cdn.discordapp.com/emojis/678343769887735869.png) [Adamant chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainbody)

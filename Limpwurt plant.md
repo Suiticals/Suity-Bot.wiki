@@ -1,1 +1,1 @@
-![Limpwurt plant](https://cdn.discordapp.com/emojis/665791260120055809.png) [Limpwurt plant](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt plant)
+![Limpwurt plant](https://cdn.discordapp.com/emojis/665791260120055809.png) [Limpwurt plant](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-plant)

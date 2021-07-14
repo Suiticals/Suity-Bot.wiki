@@ -1,1 +1,1 @@
-![Pollnivneach market stall](https://cdn.discordapp.com/emojis/712439071284396045.png) [Pollnivneach market stall](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach market stall)
+![Pollnivneach market stall](https://cdn.discordapp.com/emojis/712439071284396045.png) [Pollnivneach market stall](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-market-stall)

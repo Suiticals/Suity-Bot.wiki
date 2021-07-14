@@ -1,1 +1,1 @@
-![Yew seed](https://cdn.discordapp.com/emojis/665782331100889093.png) [Yew seed](https://github.com/Suiticals/Suity-Bot/wiki/Yew seed)
+![Yew seed](https://cdn.discordapp.com/emojis/665782331100889093.png) [Yew seed](https://github.com/Suiticals/Suity-Bot/wiki/Yew-seed)

@@ -1,1 +1,1 @@
-![Ilujankan components](https://cdn.discordapp.com/emojis/802914620083011645.png) [Ilujankan components](https://github.com/Suiticals/Suity-Bot/wiki/Ilujankan components)
+![Ilujankan components](https://cdn.discordapp.com/emojis/802914620083011645.png) [Ilujankan components](https://github.com/Suiticals/Suity-Bot/wiki/Ilujankan-components)

@@ -1,1 +1,1 @@
-![Green dragonhide vambraces](https://cdn.discordapp.com/emojis/666906552376229906.png) [Green dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Green dragonhide vambraces)
+![Green dragonhide vambraces](https://cdn.discordapp.com/emojis/666906552376229906.png) [Green dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-vambraces)

@@ -1,1 +1,1 @@
-![Viridescent marble statuette](https://cdn.discordapp.com/emojis/857741246654578729.png) [Viridescent marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Viridescent marble statuette)
+![Viridescent marble statuette](https://cdn.discordapp.com/emojis/857741246654578729.png) [Viridescent marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Viridescent-marble-statuette)

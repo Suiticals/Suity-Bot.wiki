@@ -1,1 +1,1 @@
-![Mithril platelegs](https://cdn.discordapp.com/emojis/665311738232569876.png) [Mithril platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Mithril platelegs)
+![Mithril platelegs](https://cdn.discordapp.com/emojis/665311738232569876.png) [Mithril platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-platelegs)

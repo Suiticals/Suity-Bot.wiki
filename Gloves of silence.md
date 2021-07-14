@@ -1,1 +1,1 @@
-![Gloves of silence](https://cdn.discordapp.com/emojis/679122233494470676.png) [Gloves of silence](https://github.com/Suiticals/Suity-Bot/wiki/Gloves of silence)
+![Gloves of silence](https://cdn.discordapp.com/emojis/679122233494470676.png) [Gloves of silence](https://github.com/Suiticals/Suity-Bot/wiki/Gloves-of-silence)

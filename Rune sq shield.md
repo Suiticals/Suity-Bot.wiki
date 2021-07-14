@@ -1,1 +1,1 @@
-![Rune sq shield](https://cdn.discordapp.com/emojis/665787493073027072.png) [Rune sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Rune sq shield)
+![Rune sq shield](https://cdn.discordapp.com/emojis/665787493073027072.png) [Rune sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Rune-sq-shield)

@@ -1,1 +1,1 @@
-![White scimitar](https://cdn.discordapp.com/emojis/787449977231507476.png) [White scimitar](https://github.com/Suiticals/Suity-Bot/wiki/White scimitar)
+![White scimitar](https://cdn.discordapp.com/emojis/787449977231507476.png) [White scimitar](https://github.com/Suiticals/Suity-Bot/wiki/White-scimitar)

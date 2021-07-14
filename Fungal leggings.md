@@ -1,1 +1,1 @@
-![Fungal leggings](https://cdn.discordapp.com/emojis/666408967093747712.png) [Fungal leggings](https://github.com/Suiticals/Suity-Bot/wiki/Fungal leggings)
+![Fungal leggings](https://cdn.discordapp.com/emojis/666408967093747712.png) [Fungal leggings](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-leggings)

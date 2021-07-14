@@ -1,1 +1,1 @@
-![Bull horns](https://cdn.discordapp.com/emojis/786985712767467530.png) [Bull horns](https://github.com/Suiticals/Suity-Bot/wiki/Bull horns)
+![Bull horns](https://cdn.discordapp.com/emojis/786985712767467530.png) [Bull horns](https://github.com/Suiticals/Suity-Bot/wiki/Bull-horns)

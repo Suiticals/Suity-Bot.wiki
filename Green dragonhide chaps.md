@@ -1,1 +1,1 @@
-![Green dragonhide chaps](https://cdn.discordapp.com/emojis/666906581182709760.png) [Green dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Green dragonhide chaps)
+![Green dragonhide chaps](https://cdn.discordapp.com/emojis/666906581182709760.png) [Green dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-chaps)

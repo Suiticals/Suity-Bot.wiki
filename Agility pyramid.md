@@ -1,1 +1,1 @@
-![Agility pyramid](https://cdn.discordapp.com/emojis/855097266352291851.png) [Agility pyramid](https://github.com/Suiticals/Suity-Bot/wiki/Agility pyramid)
+![Agility pyramid](https://cdn.discordapp.com/emojis/855097266352291851.png) [Agility pyramid](https://github.com/Suiticals/Suity-Bot/wiki/Agility-pyramid)

@@ -1,1 +1,1 @@
-![Elder lizard chicken](https://cdn.discordapp.com/emojis/786971837585817640.png) [Elder lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder lizard chicken)
+![Elder lizard chicken](https://cdn.discordapp.com/emojis/786971837585817640.png) [Elder lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-lizard-chicken)

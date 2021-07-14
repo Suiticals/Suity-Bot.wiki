@@ -1,1 +1,1 @@
-![Lime seed](https://cdn.discordapp.com/emojis/787681337645465630.png) [Lime seed](https://github.com/Suiticals/Suity-Bot/wiki/Lime seed)
+![Lime seed](https://cdn.discordapp.com/emojis/787681337645465630.png) [Lime seed](https://github.com/Suiticals/Suity-Bot/wiki/Lime-seed)

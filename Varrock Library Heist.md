@@ -1,1 +1,1 @@
-![Varrock Library Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Varrock Library Heist](https://github.com/Suiticals/Suity-Bot/wiki/Varrock Library Heist)
+![Varrock Library Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Varrock Library Heist](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-Heist)

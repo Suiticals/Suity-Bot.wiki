@@ -1,1 +1,1 @@
-![Extreme divination potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme divination potion)
+![Extreme divination potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-divination-potion)

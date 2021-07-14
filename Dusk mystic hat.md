@@ -1,1 +1,1 @@
-![Dusk mystic hat](https://cdn.discordapp.com/emojis/789948149476491304.png) [Dusk mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dusk mystic hat)
+![Dusk mystic hat](https://cdn.discordapp.com/emojis/789948149476491304.png) [Dusk mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-hat)

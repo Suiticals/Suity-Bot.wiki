@@ -1,1 +1,1 @@
-![Dwarven heater](https://cdn.discordapp.com/emojis/824750620439216139.png) [Dwarven heater](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven heater)
+![Dwarven heater](https://cdn.discordapp.com/emojis/824750620439216139.png) [Dwarven heater](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-heater)

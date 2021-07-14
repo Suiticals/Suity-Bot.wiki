@@ -1,1 +1,1 @@
-![Ultimate strength](https://cdn.discordapp.com/emojis/860931755791482941.png) [Ultimate strength](https://github.com/Suiticals/Suity-Bot/wiki/Ultimate strength)
+![Ultimate strength](https://cdn.discordapp.com/emojis/860931755791482941.png) [Ultimate strength](https://github.com/Suiticals/Suity-Bot/wiki/Ultimate-strength)

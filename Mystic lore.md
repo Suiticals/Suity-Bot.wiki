@@ -1,1 +1,1 @@
-![Mystic lore](https://cdn.discordapp.com/emojis/860931755539824642.png) [Mystic lore](https://github.com/Suiticals/Suity-Bot/wiki/Mystic lore)
+![Mystic lore](https://cdn.discordapp.com/emojis/860931755539824642.png) [Mystic lore](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-lore)

@@ -1,1 +1,1 @@
-![Mahogany chest](https://cdn.discordapp.com/emojis/712441597937057802.png) [Mahogany chest](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany chest)
+![Mahogany chest](https://cdn.discordapp.com/emojis/712441597937057802.png) [Mahogany chest](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest)

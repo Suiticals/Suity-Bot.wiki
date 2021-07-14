@@ -1,1 +1,1 @@
-![Mycelial webbing](https://cdn.discordapp.com/emojis/786985712477143082.png) [Mycelial webbing](https://github.com/Suiticals/Suity-Bot/wiki/Mycelial webbing)
+![Mycelial webbing](https://cdn.discordapp.com/emojis/786985712477143082.png) [Mycelial webbing](https://github.com/Suiticals/Suity-Bot/wiki/Mycelial-webbing)

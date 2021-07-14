@@ -1,1 +1,1 @@
-![Agility dungeon key](https://cdn.discordapp.com/emojis/712616783303147590.png) [Agility dungeon key](https://github.com/Suiticals/Suity-Bot/wiki/Agility dungeon key)
+![Agility dungeon key](https://cdn.discordapp.com/emojis/712616783303147590.png) [Agility dungeon key](https://github.com/Suiticals/Suity-Bot/wiki/Agility-dungeon-key)

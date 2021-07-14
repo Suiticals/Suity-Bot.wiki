@@ -1,1 +1,1 @@
-![Rune boots](https://cdn.discordapp.com/emojis/665790356717174825.png) [Rune boots](https://github.com/Suiticals/Suity-Bot/wiki/Rune boots)
+![Rune boots](https://cdn.discordapp.com/emojis/665790356717174825.png) [Rune boots](https://github.com/Suiticals/Suity-Bot/wiki/Rune-boots)

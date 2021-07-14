@@ -1,1 +1,1 @@
-![Strawberry milk](https://cdn.discordapp.com/emojis/786985712691838976.png) [Strawberry milk](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry milk)
+![Strawberry milk](https://cdn.discordapp.com/emojis/786985712691838976.png) [Strawberry milk](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-milk)

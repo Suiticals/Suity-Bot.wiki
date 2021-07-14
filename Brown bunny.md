@@ -1,1 +1,1 @@
-![Brown bunny](https://cdn.discordapp.com/emojis/786971837757653013.png) [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown bunny)
+![Brown bunny](https://cdn.discordapp.com/emojis/786971837757653013.png) [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny)

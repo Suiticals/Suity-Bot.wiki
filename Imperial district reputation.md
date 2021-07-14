@@ -1,1 +1,1 @@
-![Imperial district reputation](https://cdn.discordapp.com/emojis/855135585596604467.png) [Imperial district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Imperial district reputation)
+![Imperial district reputation](https://cdn.discordapp.com/emojis/855135585596604467.png) [Imperial district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-reputation)

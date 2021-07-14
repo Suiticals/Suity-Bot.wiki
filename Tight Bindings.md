@@ -1,1 +1,1 @@
-![Tight Bindings](https://cdn.discordapp.com/emojis/800146368223248485.png) [Tight Bindings](https://github.com/Suiticals/Suity-Bot/wiki/Tight Bindings)
+![Tight Bindings](https://cdn.discordapp.com/emojis/800146368223248485.png) [Tight Bindings](https://github.com/Suiticals/Suity-Bot/wiki/Tight-Bindings)

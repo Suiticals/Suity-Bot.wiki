@@ -1,1 +1,1 @@
-![Rapid Fire](https://cdn.discordapp.com/emojis/800146368365985802.png) [Rapid Fire](https://github.com/Suiticals/Suity-Bot/wiki/Rapid Fire)
+![Rapid Fire](https://cdn.discordapp.com/emojis/800146368365985802.png) [Rapid Fire](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-Fire)

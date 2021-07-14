@@ -1,1 +1,1 @@
-![Cooking potion](https://cdn.discordapp.com/emojis/787706739709050930.png) [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking potion)
+![Cooking potion](https://cdn.discordapp.com/emojis/787706739709050930.png) [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion)

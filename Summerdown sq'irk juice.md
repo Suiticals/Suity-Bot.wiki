@@ -1,1 +1,1 @@
-![Summerdown sq'irk juice](https://cdn.discordapp.com/emojis/786703772277538867.png) [Summerdown sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown sq'irk juice)
+![Summerdown sq'irk juice](https://cdn.discordapp.com/emojis/786703772277538867.png) [Summerdown sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sq'irk-juice)

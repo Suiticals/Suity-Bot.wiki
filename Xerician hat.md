@@ -1,1 +1,1 @@
-![Xerician hat](https://cdn.discordapp.com/emojis/679135919521005581.png) [Xerician hat](https://github.com/Suiticals/Suity-Bot/wiki/Xerician hat)
+![Xerician hat](https://cdn.discordapp.com/emojis/679135919521005581.png) [Xerician hat](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-hat)

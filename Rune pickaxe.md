@@ -1,1 +1,1 @@
-![Rune pickaxe](https://cdn.discordapp.com/emojis/824750617406734387.png) [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune pickaxe)
+![Rune pickaxe](https://cdn.discordapp.com/emojis/824750617406734387.png) [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-pickaxe)

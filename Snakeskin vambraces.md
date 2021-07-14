@@ -1,1 +1,1 @@
-![Snakeskin vambraces](https://cdn.discordapp.com/emojis/666901354077487104.png) [Snakeskin vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin vambraces)
+![Snakeskin vambraces](https://cdn.discordapp.com/emojis/666901354077487104.png) [Snakeskin vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-vambraces)

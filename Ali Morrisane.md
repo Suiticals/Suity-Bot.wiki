@@ -1,1 +1,1 @@
-![Ali Morrisane](https://cdn.discordapp.com/emojis/712437805451706428.png) [Ali Morrisane](https://github.com/Suiticals/Suity-Bot/wiki/Ali Morrisane)
+![Ali Morrisane](https://cdn.discordapp.com/emojis/712437805451706428.png) [Ali Morrisane](https://github.com/Suiticals/Suity-Bot/wiki/Ali-Morrisane)

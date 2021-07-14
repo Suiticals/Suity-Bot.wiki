@@ -1,1 +1,1 @@
-![Silver bar](https://cdn.discordapp.com/emojis/708473302301016106.png) [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver bar)
+![Silver bar](https://cdn.discordapp.com/emojis/708473302301016106.png) [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar)

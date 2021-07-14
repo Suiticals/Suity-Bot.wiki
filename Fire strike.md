@@ -1,1 +1,1 @@
-![Fire strike](https://cdn.discordapp.com/emojis/789983462634815528.png) [Fire strike](https://github.com/Suiticals/Suity-Bot/wiki/Fire strike)
+![Fire strike](https://cdn.discordapp.com/emojis/789983462634815528.png) [Fire strike](https://github.com/Suiticals/Suity-Bot/wiki/Fire-strike)

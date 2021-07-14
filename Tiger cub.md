@@ -1,1 +1,1 @@
-![Tiger cub](https://cdn.discordapp.com/emojis/857741246977277962.png) [Tiger cub](https://github.com/Suiticals/Suity-Bot/wiki/Tiger cub)
+![Tiger cub](https://cdn.discordapp.com/emojis/857741246977277962.png) [Tiger cub](https://github.com/Suiticals/Suity-Bot/wiki/Tiger-cub)

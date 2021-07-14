@@ -1,1 +1,1 @@
-![Negative energy](https://cdn.discordapp.com/emojis/789924171358404629.png) [Negative energy](https://github.com/Suiticals/Suity-Bot/wiki/Negative energy)
+![Negative energy](https://cdn.discordapp.com/emojis/789924171358404629.png) [Negative energy](https://github.com/Suiticals/Suity-Bot/wiki/Negative-energy)

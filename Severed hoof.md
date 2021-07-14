@@ -1,1 +1,1 @@
-![Severed hoof](https://cdn.discordapp.com/emojis/805449563829043201.png) [Severed hoof](https://github.com/Suiticals/Suity-Bot/wiki/Severed hoof)
+![Severed hoof](https://cdn.discordapp.com/emojis/805449563829043201.png) [Severed hoof](https://github.com/Suiticals/Suity-Bot/wiki/Severed-hoof)

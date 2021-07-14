@@ -1,1 +1,1 @@
-![Xerician wand](https://cdn.discordapp.com/emojis/789940140743065640.png) [Xerician wand](https://github.com/Suiticals/Suity-Bot/wiki/Xerician wand)
+![Xerician wand](https://cdn.discordapp.com/emojis/789940140743065640.png) [Xerician wand](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-wand)

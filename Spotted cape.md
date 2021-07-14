@@ -1,1 +1,1 @@
-![Spotted cape](https://cdn.discordapp.com/emojis/679122206319706152.png) [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted cape)
+![Spotted cape](https://cdn.discordapp.com/emojis/679122206319706152.png) [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape)

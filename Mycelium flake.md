@@ -1,1 +1,1 @@
-![Mycelium flake](https://cdn.discordapp.com/emojis/789924171358535720.png) [Mycelium flake](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium flake)
+![Mycelium flake](https://cdn.discordapp.com/emojis/789924171358535720.png) [Mycelium flake](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-flake)

@@ -1,1 +1,1 @@
-![Orikalkum boots](https://cdn.discordapp.com/emojis/824750617821708320.png) [Orikalkum boots](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum boots)
+![Orikalkum boots](https://cdn.discordapp.com/emojis/824750617821708320.png) [Orikalkum boots](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-boots)

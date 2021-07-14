@@ -1,1 +1,1 @@
-![Unstoppable force](https://cdn.discordapp.com/emojis/860931755979702323.png) [Unstoppable force](https://github.com/Suiticals/Suity-Bot/wiki/Unstoppable force)
+![Unstoppable force](https://cdn.discordapp.com/emojis/860931755979702323.png) [Unstoppable force](https://github.com/Suiticals/Suity-Bot/wiki/Unstoppable-force)

@@ -1,1 +1,1 @@
-![Barb-tailed kebbit](https://cdn.discordapp.com/emojis/678358671243214890.png) [Barb-tailed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Barb-tailed kebbit)
+![Barb-tailed kebbit](https://cdn.discordapp.com/emojis/678358671243214890.png) [Barb-tailed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Barb-tailed-kebbit)

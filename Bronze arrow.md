@@ -1,1 +1,1 @@
-![Bronze arrow](https://cdn.discordapp.com/emojis/666892695708499979.png) [Bronze arrow](https://github.com/Suiticals/Suity-Bot/wiki/Bronze arrow)
+![Bronze arrow](https://cdn.discordapp.com/emojis/666892695708499979.png) [Bronze arrow](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrow)

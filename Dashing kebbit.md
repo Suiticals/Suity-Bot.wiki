@@ -1,1 +1,1 @@
-![Dashing kebbit](https://cdn.discordapp.com/emojis/678358512392470539.png) [Dashing kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Dashing kebbit)
+![Dashing kebbit](https://cdn.discordapp.com/emojis/678358512392470539.png) [Dashing kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Dashing-kebbit)

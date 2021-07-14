@@ -1,1 +1,1 @@
-![Poison ivy berry bush](https://cdn.discordapp.com/emojis/665782688682344461.png) [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison ivy berry bush)
+![Poison ivy berry bush](https://cdn.discordapp.com/emojis/665782688682344461.png) [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berry-bush)

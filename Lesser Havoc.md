@@ -1,1 +1,1 @@
-![Lesser Havoc](https://cdn.discordapp.com/emojis/800136914480791573.png) [Lesser Havoc](https://github.com/Suiticals/Suity-Bot/wiki/Lesser Havoc)
+![Lesser Havoc](https://cdn.discordapp.com/emojis/800136914480791573.png) [Lesser Havoc](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Havoc)

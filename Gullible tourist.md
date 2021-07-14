@@ -1,1 +1,1 @@
-None [Gullible tourist](https://github.com/Suiticals/Suity-Bot/wiki/Gullible tourist)
+None [Gullible tourist](https://github.com/Suiticals/Suity-Bot/wiki/Gullible-tourist)

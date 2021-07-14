@@ -1,1 +1,1 @@
-![Dwellberry seed](https://cdn.discordapp.com/emojis/665791335080394758.png) [Dwellberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry seed)
+![Dwellberry seed](https://cdn.discordapp.com/emojis/665791335080394758.png) [Dwellberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-seed)

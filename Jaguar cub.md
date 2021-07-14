@@ -1,1 +1,1 @@
-![Jaguar cub](https://cdn.discordapp.com/emojis/857741246943592448.png) [Jaguar cub](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar cub)
+![Jaguar cub](https://cdn.discordapp.com/emojis/857741246943592448.png) [Jaguar cub](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar-cub)

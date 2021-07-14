@@ -1,1 +1,1 @@
-![Intense heat](https://cdn.discordapp.com/emojis/824750617842942042.png) [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense heat)
+![Intense heat](https://cdn.discordapp.com/emojis/824750617842942042.png) [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat)

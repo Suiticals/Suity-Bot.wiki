@@ -1,1 +1,1 @@
-![Xerician shield](https://cdn.discordapp.com/emojis/789981929889071134.png) [Xerician shield](https://github.com/Suiticals/Suity-Bot/wiki/Xerician shield)
+![Xerician shield](https://cdn.discordapp.com/emojis/789981929889071134.png) [Xerician shield](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-shield)

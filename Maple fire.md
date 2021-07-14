@@ -1,1 +1,1 @@
-![Maple fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Maple fire](https://github.com/Suiticals/Suity-Bot/wiki/Maple fire)
+![Maple fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Maple fire](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fire)

@@ -1,1 +1,1 @@
-![Sacred yak](https://cdn.discordapp.com/emojis/786975773047128115.png) [Sacred yak](https://github.com/Suiticals/Suity-Bot/wiki/Sacred yak)
+![Sacred yak](https://cdn.discordapp.com/emojis/786975773047128115.png) [Sacred yak](https://github.com/Suiticals/Suity-Bot/wiki/Sacred-yak)

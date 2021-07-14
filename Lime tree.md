@@ -1,1 +1,1 @@
-![Lime tree](https://cdn.discordapp.com/emojis/786963136552239104.png) [Lime tree](https://github.com/Suiticals/Suity-Bot/wiki/Lime tree)
+![Lime tree](https://cdn.discordapp.com/emojis/786963136552239104.png) [Lime tree](https://github.com/Suiticals/Suity-Bot/wiki/Lime-tree)

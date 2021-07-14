@@ -1,1 +1,1 @@
-![Proselyte tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) [Proselyte tasset](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte tasset)
+![Proselyte tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) [Proselyte tasset](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte-tasset)

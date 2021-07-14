@@ -1,1 +1,1 @@
-![Super slayer potion](https://cdn.discordapp.com/emojis/787695773289807904.png) [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super slayer potion)
+![Super slayer potion](https://cdn.discordapp.com/emojis/787695773289807904.png) [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-slayer-potion)

@@ -1,1 +1,1 @@
-![Overpowering force](https://cdn.discordapp.com/emojis/860931755526717481.png) [Overpowering force](https://github.com/Suiticals/Suity-Bot/wiki/Overpowering force)
+![Overpowering force](https://cdn.discordapp.com/emojis/860931755526717481.png) [Overpowering force](https://github.com/Suiticals/Suity-Bot/wiki/Overpowering-force)

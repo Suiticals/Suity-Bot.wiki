@@ -1,1 +1,1 @@
-![Woodland camo legs](https://cdn.discordapp.com/emojis/679122038375317523.png) [Woodland camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Woodland camo legs)
+![Woodland camo legs](https://cdn.discordapp.com/emojis/679122038375317523.png) [Woodland camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-legs)

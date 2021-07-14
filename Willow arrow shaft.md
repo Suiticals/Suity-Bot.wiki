@@ -1,1 +1,1 @@
-![Willow arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Willow arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Willow arrow shaft)
+![Willow arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Willow arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Willow-arrow-shaft)

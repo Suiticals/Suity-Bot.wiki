@@ -1,1 +1,1 @@
-![Magic tree](https://cdn.discordapp.com/emojis/660628966192971778.png) [Magic tree](https://github.com/Suiticals/Suity-Bot/wiki/Magic tree)
+![Magic tree](https://cdn.discordapp.com/emojis/660628966192971778.png) [Magic tree](https://github.com/Suiticals/Suity-Bot/wiki/Magic-tree)

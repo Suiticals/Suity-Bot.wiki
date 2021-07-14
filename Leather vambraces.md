@@ -1,1 +1,1 @@
-![Leather vambraces](https://cdn.discordapp.com/emojis/666898069878734878.png) [Leather vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Leather vambraces)
+![Leather vambraces](https://cdn.discordapp.com/emojis/666898069878734878.png) [Leather vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Leather-vambraces)

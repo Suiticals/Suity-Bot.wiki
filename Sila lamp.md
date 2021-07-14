@@ -1,1 +1,1 @@
-![Sila lamp](https://cdn.discordapp.com/emojis/855097266306416661.png) [Sila lamp](https://github.com/Suiticals/Suity-Bot/wiki/Sila lamp)
+![Sila lamp](https://cdn.discordapp.com/emojis/855097266306416661.png) [Sila lamp](https://github.com/Suiticals/Suity-Bot/wiki/Sila-lamp)

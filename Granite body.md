@@ -1,1 +1,1 @@
-![Granite body](https://cdn.discordapp.com/emojis/786991804590850058.png) [Granite body](https://github.com/Suiticals/Suity-Bot/wiki/Granite body)
+![Granite body](https://cdn.discordapp.com/emojis/786991804590850058.png) [Granite body](https://github.com/Suiticals/Suity-Bot/wiki/Granite-body)

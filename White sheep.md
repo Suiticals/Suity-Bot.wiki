@@ -1,1 +1,1 @@
-![White sheep](https://cdn.discordapp.com/emojis/786971837623566386.png) [White sheep](https://github.com/Suiticals/Suity-Bot/wiki/White sheep)
+![White sheep](https://cdn.discordapp.com/emojis/786971837623566386.png) [White sheep](https://github.com/Suiticals/Suity-Bot/wiki/White-sheep)

@@ -1,1 +1,1 @@
-![Resourceful relic of Crondis](https://cdn.discordapp.com/emojis/860931755834081291.png) [Resourceful relic of Crondis](https://github.com/Suiticals/Suity-Bot/wiki/Resourceful relic of Crondis)
+![Resourceful relic of Crondis](https://cdn.discordapp.com/emojis/860931755834081291.png) [Resourceful relic of Crondis](https://github.com/Suiticals/Suity-Bot/wiki/Resourceful-relic-of-Crondis)

@@ -1,1 +1,1 @@
-![Grifolic poncho](https://cdn.discordapp.com/emojis/679137131481923584.png) [Grifolic poncho](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic poncho)
+![Grifolic poncho](https://cdn.discordapp.com/emojis/679137131481923584.png) [Grifolic poncho](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-poncho)

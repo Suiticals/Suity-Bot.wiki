@@ -1,1 +1,1 @@
-![Mahogany chest key](https://cdn.discordapp.com/emojis/712616783303147590.png) [Mahogany chest key](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany chest key)
+![Mahogany chest key](https://cdn.discordapp.com/emojis/712616783303147590.png) [Mahogany chest key](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest-key)

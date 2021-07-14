@@ -1,1 +1,1 @@
-![Bribe palace guard](https://cdn.discordapp.com/emojis/712439050925113344.png) [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe palace guard)
+![Bribe palace guard](https://cdn.discordapp.com/emojis/712439050925113344.png) [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard)

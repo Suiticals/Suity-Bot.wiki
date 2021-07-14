@@ -1,1 +1,1 @@
-![Book on fur dressing](https://cdn.discordapp.com/emojis/787682804447707156.png) [Book on fur dressing](https://github.com/Suiticals/Suity-Bot/wiki/Book on fur dressing)
+![Book on fur dressing](https://cdn.discordapp.com/emojis/787682804447707156.png) [Book on fur dressing](https://github.com/Suiticals/Suity-Bot/wiki/Book-on-fur-dressing)

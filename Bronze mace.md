@@ -1,1 +1,1 @@
-![Bronze mace](https://cdn.discordapp.com/emojis/857741247002574878.png) [Bronze mace](https://github.com/Suiticals/Suity-Bot/wiki/Bronze mace)
+![Bronze mace](https://cdn.discordapp.com/emojis/857741247002574878.png) [Bronze mace](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-mace)

@@ -1,1 +1,1 @@
-![Bucket of sand](https://cdn.discordapp.com/emojis/663135480803754009.png) [Bucket of sand](https://github.com/Suiticals/Suity-Bot/wiki/Bucket of sand)
+![Bucket of sand](https://cdn.discordapp.com/emojis/663135480803754009.png) [Bucket of sand](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-sand)

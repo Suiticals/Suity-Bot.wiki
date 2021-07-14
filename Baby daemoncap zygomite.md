@@ -1,1 +1,1 @@
-![Baby daemoncap zygomite](https://cdn.discordapp.com/emojis/786971910679429150.png) [Baby daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby daemoncap zygomite)
+![Baby daemoncap zygomite](https://cdn.discordapp.com/emojis/786971910679429150.png) [Baby daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-daemoncap-zygomite)

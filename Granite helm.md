@@ -1,1 +1,1 @@
-![Granite helm](https://cdn.discordapp.com/emojis/786991804582854677.png) [Granite helm](https://github.com/Suiticals/Suity-Bot/wiki/Granite helm)
+![Granite helm](https://cdn.discordapp.com/emojis/786991804582854677.png) [Granite helm](https://github.com/Suiticals/Suity-Bot/wiki/Granite-helm)

@@ -1,1 +1,1 @@
-![Reverence robe top](https://cdn.discordapp.com/emojis/860937883631878215.png) [Reverence robe top](https://github.com/Suiticals/Suity-Bot/wiki/Reverence robe top)
+![Reverence robe top](https://cdn.discordapp.com/emojis/860937883631878215.png) [Reverence robe top](https://github.com/Suiticals/Suity-Bot/wiki/Reverence-robe-top)

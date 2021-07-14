@@ -1,1 +1,1 @@
-![Kebab seller](https://cdn.discordapp.com/emojis/712437805451706428.png) [Kebab seller](https://github.com/Suiticals/Suity-Bot/wiki/Kebab seller)
+![Kebab seller](https://cdn.discordapp.com/emojis/712437805451706428.png) [Kebab seller](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-seller)

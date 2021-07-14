@@ -1,1 +1,1 @@
-![Iron girder](https://cdn.discordapp.com/emojis/582640888446976002.png) [Iron girder](https://github.com/Suiticals/Suity-Bot/wiki/Iron girder)
+![Iron girder](https://cdn.discordapp.com/emojis/582640888446976002.png) [Iron girder](https://github.com/Suiticals/Suity-Bot/wiki/Iron-girder)

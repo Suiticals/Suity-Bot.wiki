@@ -1,1 +1,1 @@
-![Granite gloves](https://cdn.discordapp.com/emojis/787002106577682452.png) [Granite gloves](https://github.com/Suiticals/Suity-Bot/wiki/Granite gloves)
+![Granite gloves](https://cdn.discordapp.com/emojis/787002106577682452.png) [Granite gloves](https://github.com/Suiticals/Suity-Bot/wiki/Granite-gloves)

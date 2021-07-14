@@ -1,1 +1,1 @@
-![Toadflax plant](https://cdn.discordapp.com/emojis/663136161992146963.png) [Toadflax plant](https://github.com/Suiticals/Suity-Bot/wiki/Toadflax plant)
+![Toadflax plant](https://cdn.discordapp.com/emojis/663136161992146963.png) [Toadflax plant](https://github.com/Suiticals/Suity-Bot/wiki/Toadflax-plant)

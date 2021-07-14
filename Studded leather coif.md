@@ -1,1 +1,1 @@
-![Studded leather coif](https://cdn.discordapp.com/emojis/666898764543295525.png) [Studded leather coif](https://github.com/Suiticals/Suity-Bot/wiki/Studded leather coif)
+![Studded leather coif](https://cdn.discordapp.com/emojis/666898764543295525.png) [Studded leather coif](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-coif)

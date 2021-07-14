@@ -1,1 +1,1 @@
-![Diamond marble statuette](https://cdn.discordapp.com/emojis/857741246541856768.png) [Diamond marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Diamond marble statuette)
+![Diamond marble statuette](https://cdn.discordapp.com/emojis/857741246541856768.png) [Diamond marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Diamond-marble-statuette)

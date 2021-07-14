@@ -1,1 +1,1 @@
-![Unicorn hide](https://cdn.discordapp.com/emojis/824710828468076564.png) [Unicorn hide](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn hide)
+![Unicorn hide](https://cdn.discordapp.com/emojis/824710828468076564.png) [Unicorn hide](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-hide)

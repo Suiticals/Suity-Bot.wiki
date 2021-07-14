@@ -1,1 +1,1 @@
-![Avantoe plant](https://cdn.discordapp.com/emojis/663136420822515755.png) [Avantoe plant](https://github.com/Suiticals/Suity-Bot/wiki/Avantoe plant)
+![Avantoe plant](https://cdn.discordapp.com/emojis/663136420822515755.png) [Avantoe plant](https://github.com/Suiticals/Suity-Bot/wiki/Avantoe-plant)

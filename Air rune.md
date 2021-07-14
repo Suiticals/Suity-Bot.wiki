@@ -1,1 +1,1 @@
-![Air rune](https://cdn.discordapp.com/emojis/666404301207502868.png) [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air rune)
+![Air rune](https://cdn.discordapp.com/emojis/666404301207502868.png) [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune)

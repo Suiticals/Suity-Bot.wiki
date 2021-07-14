@@ -1,1 +1,1 @@
-![Snapdragon plant](https://cdn.discordapp.com/emojis/663136755305938954.png) [Snapdragon plant](https://github.com/Suiticals/Suity-Bot/wiki/Snapdragon plant)
+![Snapdragon plant](https://cdn.discordapp.com/emojis/663136755305938954.png) [Snapdragon plant](https://github.com/Suiticals/Suity-Bot/wiki/Snapdragon-plant)

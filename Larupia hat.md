@@ -1,1 +1,1 @@
-![Larupia hat](https://cdn.discordapp.com/emojis/824710821950128138.png) [Larupia hat](https://github.com/Suiticals/Suity-Bot/wiki/Larupia hat)
+![Larupia hat](https://cdn.discordapp.com/emojis/824710821950128138.png) [Larupia hat](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-hat)

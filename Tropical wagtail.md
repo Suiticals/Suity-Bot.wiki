@@ -1,1 +1,1 @@
-![Tropical wagtail](https://cdn.discordapp.com/emojis/678356664935514124.png) [Tropical wagtail](https://github.com/Suiticals/Suity-Bot/wiki/Tropical wagtail)
+![Tropical wagtail](https://cdn.discordapp.com/emojis/678356664935514124.png) [Tropical wagtail](https://github.com/Suiticals/Suity-Bot/wiki/Tropical-wagtail)

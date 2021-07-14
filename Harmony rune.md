@@ -1,1 +1,1 @@
-![Harmony rune](https://cdn.discordapp.com/emojis/789932842771415080.png) [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony rune)
+![Harmony rune](https://cdn.discordapp.com/emojis/789932842771415080.png) [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune)

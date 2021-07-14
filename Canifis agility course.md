@@ -1,1 +1,1 @@
-![Canifis agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Canifis agility course](https://github.com/Suiticals/Suity-Bot/wiki/Canifis agility course)
+![Canifis agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Canifis agility course](https://github.com/Suiticals/Suity-Bot/wiki/Canifis-agility-course)

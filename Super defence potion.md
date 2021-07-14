@@ -1,1 +1,1 @@
-![Super defence potion](https://cdn.discordapp.com/emojis/787695173861638204.png) [Super defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Super defence potion)
+![Super defence potion](https://cdn.discordapp.com/emojis/787695173861638204.png) [Super defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-defence-potion)

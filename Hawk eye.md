@@ -1,1 +1,1 @@
-![Hawk eye](https://cdn.discordapp.com/emojis/860931755510333462.png) [Hawk eye](https://github.com/Suiticals/Suity-Bot/wiki/Hawk eye)
+![Hawk eye](https://cdn.discordapp.com/emojis/860931755510333462.png) [Hawk eye](https://github.com/Suiticals/Suity-Bot/wiki/Hawk-eye)

@@ -1,1 +1,1 @@
-![Extreme sailing potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme sailing potion)
+![Extreme sailing potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-sailing-potion)

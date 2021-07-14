@@ -1,1 +1,1 @@
-![HAM robe bottoms](https://cdn.discordapp.com/emojis/673880770850455552.png) [HAM robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/HAM robe bottoms)
+![HAM robe bottoms](https://cdn.discordapp.com/emojis/673880770850455552.png) [HAM robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/HAM-robe-bottoms)

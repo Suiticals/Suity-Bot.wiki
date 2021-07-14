@@ -1,1 +1,1 @@
-![Fletching potion](https://cdn.discordapp.com/emojis/787700511431720980.png) [Fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Fletching potion)
+![Fletching potion](https://cdn.discordapp.com/emojis/787700511431720980.png) [Fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-potion)

@@ -1,1 +1,1 @@
-![Teak logs](https://cdn.discordapp.com/emojis/582634804558692393.png) [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak logs)
+![Teak logs](https://cdn.discordapp.com/emojis/582634804558692393.png) [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs)

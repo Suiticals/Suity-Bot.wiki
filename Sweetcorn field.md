@@ -1,1 +1,1 @@
-![Sweetcorn field](https://cdn.discordapp.com/emojis/663139170889498630.png) [Sweetcorn field](https://github.com/Suiticals/Suity-Bot/wiki/Sweetcorn field)
+![Sweetcorn field](https://cdn.discordapp.com/emojis/663139170889498630.png) [Sweetcorn field](https://github.com/Suiticals/Suity-Bot/wiki/Sweetcorn-field)

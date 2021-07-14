@@ -1,1 +1,1 @@
-![Granite legs](https://cdn.discordapp.com/emojis/786991804531736647.png) [Granite legs](https://github.com/Suiticals/Suity-Bot/wiki/Granite legs)
+![Granite legs](https://cdn.discordapp.com/emojis/786991804531736647.png) [Granite legs](https://github.com/Suiticals/Suity-Bot/wiki/Granite-legs)
