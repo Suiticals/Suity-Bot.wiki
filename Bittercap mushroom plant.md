@@ -1,1 +1,1 @@
-![Bittercap mushroom plant](https://cdn.discordapp.com/emojis/796492632397709364.png) [Bittercap mushroom plant](https://github.com/Suiticals/Suity-Bot/wiki/Bittercap-mushroom-plant)
+![Bittercap mushroom plant](https://cdn.discordapp.com/emojis/796492632397709364.png) [Bittercap mushroom plant](https://github.com/Suiticals/Suity-Bot/wiki/Bittercap-mushroom-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 43<br>

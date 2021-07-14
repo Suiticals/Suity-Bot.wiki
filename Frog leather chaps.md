@@ -1,1 +1,1 @@
-![Frog leather chaps](https://cdn.discordapp.com/emojis/666900518345637908.png) [Frog leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-chaps)
+![Frog leather chaps](https://cdn.discordapp.com/emojis/666900518345637908.png) [Frog leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-chaps)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 20<br>

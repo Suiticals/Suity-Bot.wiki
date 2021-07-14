@@ -1,1 +1,1 @@
-![Green dragonhide coif](https://cdn.discordapp.com/emojis/666906506431561728.png) [Green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-coif)
+![Green dragonhide coif](https://cdn.discordapp.com/emojis/666906506431561728.png) [Green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-coif)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 40<br>

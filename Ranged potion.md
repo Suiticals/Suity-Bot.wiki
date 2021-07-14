@@ -1,1 +1,1 @@
-![Ranged potion](https://cdn.discordapp.com/emojis/787691862974660638.png) [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion)
+![Ranged potion](https://cdn.discordapp.com/emojis/787691862974660638.png) [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 18<br>

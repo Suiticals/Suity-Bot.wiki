@@ -1,1 +1,1 @@
-![Equa bush](https://cdn.discordapp.com/emojis/786963137365934110.png) [Equa bush](https://github.com/Suiticals/Suity-Bot/wiki/Equa-bush)
+![Equa bush](https://cdn.discordapp.com/emojis/786963137365934110.png) [Equa bush](https://github.com/Suiticals/Suity-Bot/wiki/Equa-bush)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 60<br>

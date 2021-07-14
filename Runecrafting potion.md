@@ -1,1 +1,1 @@
-![Runecrafting potion](https://cdn.discordapp.com/emojis/787699156511752273.png) [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion)
+![Runecrafting potion](https://cdn.discordapp.com/emojis/787699156511752273.png) [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 9<br>

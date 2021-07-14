@@ -1,1 +1,1 @@
-![Rosemary plant](https://cdn.discordapp.com/emojis/665791192189108244.png) [Rosemary plant](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-plant)
+![Rosemary plant](https://cdn.discordapp.com/emojis/665791192189108244.png) [Rosemary plant](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 12<br>

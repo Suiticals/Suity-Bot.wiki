@@ -1,1 +1,1 @@
-![Enchanting potion](https://cdn.discordapp.com/emojis/787701296965746719.png) [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion)
+![Enchanting potion](https://cdn.discordapp.com/emojis/787701296965746719.png) [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 12<br>

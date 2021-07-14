@@ -1,1 +1,1 @@
-![Bowstring](https://cdn.discordapp.com/emojis/666895700659011614.png) [Bowstring](https://github.com/Suiticals/Suity-Bot/wiki/Bowstring)
+![Bowstring](https://cdn.discordapp.com/emojis/666895700659011614.png) [Bowstring](https://github.com/Suiticals/Suity-Bot/wiki/Bowstring)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 1<br>

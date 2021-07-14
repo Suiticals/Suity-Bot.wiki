@@ -1,1 +1,1 @@
-![Yak hide gloves](https://cdn.discordapp.com/emojis/679137158694699018.png) [Yak hide gloves](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-gloves)
+![Yak hide gloves](https://cdn.discordapp.com/emojis/679137158694699018.png) [Yak hide gloves](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-gloves)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 15<br>

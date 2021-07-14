@@ -1,1 +1,1 @@
-![Raw shrimp](https://cdn.discordapp.com/emojis/660625978665599006.png) [Raw shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shrimp)
+![Raw shrimp](https://cdn.discordapp.com/emojis/660625978665599006.png) [Raw shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shrimp)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 1<br>

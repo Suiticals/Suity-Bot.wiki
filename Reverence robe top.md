@@ -1,1 +1,1 @@
-![Reverence robe top](https://cdn.discordapp.com/emojis/860937883631878215.png) [Reverence robe top](https://github.com/Suiticals/Suity-Bot/wiki/Reverence-robe-top)
+![Reverence robe top](https://cdn.discordapp.com/emojis/860937883631878215.png) [Reverence robe top](https://github.com/Suiticals/Suity-Bot/wiki/Reverence-robe-top)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 20<br>

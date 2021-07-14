@@ -1,1 +1,1 @@
-![Raw crayfish](https://cdn.discordapp.com/emojis/663808814105231372.png) [Raw crayfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-crayfish)
+![Raw crayfish](https://cdn.discordapp.com/emojis/663808814105231372.png) [Raw crayfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-crayfish)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 1<br>

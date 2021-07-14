@@ -1,1 +1,1 @@
-![Monk robe bottoms](https://cdn.discordapp.com/emojis/860937885133701151.png) [Monk robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Monk-robe-bottoms)
+![Monk robe bottoms](https://cdn.discordapp.com/emojis/860937885133701151.png) [Monk robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Monk-robe-bottoms)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 1<br>

@@ -1,1 +1,1 @@
-![Imphide book](https://cdn.discordapp.com/emojis/789940140788678706.png) [Imphide book](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-book)
+![Imphide book](https://cdn.discordapp.com/emojis/789940140788678706.png) [Imphide book](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-book)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 1<br>

@@ -1,1 +1,1 @@
-![Fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire)
+![Fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire)===Requirements===<br>![Firemaking](https://cdn.discordapp.com/emojis/557347253568667648.png) [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking): 1<br>

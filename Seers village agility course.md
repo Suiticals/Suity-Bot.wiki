@@ -1,1 +1,1 @@
-![Seers village agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Seers village agility course](https://github.com/Suiticals/Suity-Bot/wiki/Seers-village-agility-course)
+![Seers village agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Seers village agility course](https://github.com/Suiticals/Suity-Bot/wiki/Seers-village-agility-course)===Requirements===<br>![Agility](https://cdn.discordapp.com/emojis/557347157867495445.png) [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility): 55<br>

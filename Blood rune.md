@@ -1,1 +1,1 @@
-![Blood rune](https://cdn.discordapp.com/emojis/666404927656165386.png) [Blood rune](https://github.com/Suiticals/Suity-Bot/wiki/Blood-rune)
+![Blood rune](https://cdn.discordapp.com/emojis/666404927656165386.png) [Blood rune](https://github.com/Suiticals/Suity-Bot/wiki/Blood-rune)===Requirements===<br>![Coming Soon](https://cdn.discordapp.com/emojis/557347296225001473.png) [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) completed<br>

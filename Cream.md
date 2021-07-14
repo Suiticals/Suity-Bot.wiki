@@ -1,1 +1,1 @@
-![Cream](https://cdn.discordapp.com/emojis/786991804503293962.png) [Cream](https://github.com/Suiticals/Suity-Bot/wiki/Cream)
+![Cream](https://cdn.discordapp.com/emojis/786991804503293962.png) [Cream](https://github.com/Suiticals/Suity-Bot/wiki/Cream)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 20<br>

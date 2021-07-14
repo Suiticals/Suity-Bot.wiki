@@ -1,1 +1,1 @@
-![Lemon tree](https://cdn.discordapp.com/emojis/786963136635863070.png) [Lemon tree](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-tree)
+![Lemon tree](https://cdn.discordapp.com/emojis/786963136635863070.png) [Lemon tree](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-tree)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 58<br>

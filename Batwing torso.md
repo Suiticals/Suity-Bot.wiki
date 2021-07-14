@@ -1,1 +1,1 @@
-![Batwing torso](https://cdn.discordapp.com/emojis/666409097746186280.png) [Batwing torso](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-torso)
+![Batwing torso](https://cdn.discordapp.com/emojis/666409097746186280.png) [Batwing torso](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-torso)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 20<br>

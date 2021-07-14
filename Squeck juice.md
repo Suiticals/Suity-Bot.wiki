@@ -1,1 +1,1 @@
-![Squeck juice](https://cdn.discordapp.com/emojis/855097266599755807.png) [Squeck juice](https://github.com/Suiticals/Suity-Bot/wiki/Squeck-juice)
+![Squeck juice](https://cdn.discordapp.com/emojis/855097266599755807.png) [Squeck juice](https://github.com/Suiticals/Suity-Bot/wiki/Squeck-juice)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 71<br>None [Squeck juice](https://github.com/Suiticals/Suity-Bot/wiki/Squeck-juice) completed<br>

@@ -1,1 +1,1 @@
-![Calefaction chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Calefaction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Calefaction-chronicle)
+![Calefaction chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Calefaction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Calefaction-chronicle)===Requirements===<br>![Imperial district II](https://cdn.discordapp.com/emojis/855135585663451156.png) [Imperial district II](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-II) completed<br>

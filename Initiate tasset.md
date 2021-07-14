@@ -1,1 +1,1 @@
-![Initiate tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) [Initiate tasset](https://github.com/Suiticals/Suity-Bot/wiki/Initiate-tasset)
+![Initiate tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) [Initiate tasset](https://github.com/Suiticals/Suity-Bot/wiki/Initiate-tasset)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 30<br>

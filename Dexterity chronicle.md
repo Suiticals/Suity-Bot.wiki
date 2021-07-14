@@ -1,1 +1,1 @@
-![Dexterity chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Dexterity chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Dexterity-chronicle)
+![Dexterity chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Dexterity chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Dexterity-chronicle)===Requirements===<br>![Imperial district II](https://cdn.discordapp.com/emojis/855135585663451156.png) [Imperial district II](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-II) completed<br>

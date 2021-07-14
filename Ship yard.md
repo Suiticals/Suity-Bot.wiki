@@ -1,1 +1,1 @@
-![Ship yard](https://cdn.discordapp.com/emojis/712440290538946631.png) [Ship yard](https://github.com/Suiticals/Suity-Bot/wiki/Ship-yard)
+![Ship yard](https://cdn.discordapp.com/emojis/712440290538946631.png) [Ship yard](https://github.com/Suiticals/Suity-Bot/wiki/Ship-yard)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 48<br>

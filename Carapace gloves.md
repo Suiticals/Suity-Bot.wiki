@@ -1,1 +1,1 @@
-![Carapace gloves](https://cdn.discordapp.com/emojis/666901103207776283.png) [Carapace gloves](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-gloves)
+![Carapace gloves](https://cdn.discordapp.com/emojis/666901103207776283.png) [Carapace gloves](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-gloves)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 25<br>

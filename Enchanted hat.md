@@ -1,1 +1,1 @@
-![Enchanted hat](https://cdn.discordapp.com/emojis/789944333934788638.png) [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-hat)
+![Enchanted hat](https://cdn.discordapp.com/emojis/789944333934788638.png) [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-hat)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

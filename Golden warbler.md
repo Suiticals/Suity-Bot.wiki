@@ -1,1 +1,1 @@
-![Golden warbler](https://cdn.discordapp.com/emojis/678356623810625551.png) [Golden warbler](https://github.com/Suiticals/Suity-Bot/wiki/Golden-warbler)
+![Golden warbler](https://cdn.discordapp.com/emojis/678356623810625551.png) [Golden warbler](https://github.com/Suiticals/Suity-Bot/wiki/Golden-warbler)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 5<br>

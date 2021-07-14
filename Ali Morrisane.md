@@ -1,1 +1,1 @@
-![Ali Morrisane](https://cdn.discordapp.com/emojis/712437805451706428.png) [Ali Morrisane](https://github.com/Suiticals/Suity-Bot/wiki/Ali-Morrisane)
+![Ali Morrisane](https://cdn.discordapp.com/emojis/712437805451706428.png) [Ali Morrisane](https://github.com/Suiticals/Suity-Bot/wiki/Ali-Morrisane)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 11<br>

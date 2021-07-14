@@ -1,1 +1,1 @@
-![Rope](https://cdn.discordapp.com/emojis/712611929096454196.png) [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope)
+![Rope](https://cdn.discordapp.com/emojis/712611929096454196.png) [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 13<br>

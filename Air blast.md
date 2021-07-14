@@ -1,1 +1,1 @@
-![Air blast](https://cdn.discordapp.com/emojis/789985704980512778.png) [Air blast](https://github.com/Suiticals/Suity-Bot/wiki/Air-blast)
+![Air blast](https://cdn.discordapp.com/emojis/789985704980512778.png) [Air blast](https://github.com/Suiticals/Suity-Bot/wiki/Air-blast)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 40<br>

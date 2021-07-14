@@ -1,1 +1,1 @@
-![Dusk mystic robe](https://cdn.discordapp.com/emojis/789948149170569237.png) [Dusk mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-robe)
+![Dusk mystic robe](https://cdn.discordapp.com/emojis/789948149170569237.png) [Dusk mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-robe)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 55<br>

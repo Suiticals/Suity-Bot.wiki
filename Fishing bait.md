@@ -1,1 +1,1 @@
-![Fishing bait](https://cdn.discordapp.com/emojis/663812701159555115.png) [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait)
+![Fishing bait](https://cdn.discordapp.com/emojis/663812701159555115.png) [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 1<br>

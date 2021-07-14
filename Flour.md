@@ -1,1 +1,1 @@
-![Flour](https://cdn.discordapp.com/emojis/663809048650579972.png) [Flour](https://github.com/Suiticals/Suity-Bot/wiki/Flour)
+![Flour](https://cdn.discordapp.com/emojis/663809048650579972.png) [Flour](https://github.com/Suiticals/Suity-Bot/wiki/Flour)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 1<br>![Grist mill](https://cdn.discordapp.com/emojis/663809048650579972.png) [Grist mill](https://github.com/Suiticals/Suity-Bot/wiki/Grist-mill) completed<br>

@@ -1,1 +1,1 @@
-![Thick skin](https://cdn.discordapp.com/emojis/860931755673124876.png) [Thick skin](https://github.com/Suiticals/Suity-Bot/wiki/Thick-skin)
+![Thick skin](https://cdn.discordapp.com/emojis/860931755673124876.png) [Thick skin](https://github.com/Suiticals/Suity-Bot/wiki/Thick-skin)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 1<br>

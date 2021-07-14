@@ -1,1 +1,1 @@
-![Orange tree](https://cdn.discordapp.com/emojis/712614763980652564.png) [Orange tree](https://github.com/Suiticals/Suity-Bot/wiki/Orange-tree)
+![Orange tree](https://cdn.discordapp.com/emojis/712614763980652564.png) [Orange tree](https://github.com/Suiticals/Suity-Bot/wiki/Orange-tree)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 27<br>

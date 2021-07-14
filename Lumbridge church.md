@@ -1,1 +1,1 @@
-![Lumbridge church](https://cdn.discordapp.com/emojis/712437648417095822.png) [Lumbridge church](https://github.com/Suiticals/Suity-Bot/wiki/Lumbridge-church)
+![Lumbridge church](https://cdn.discordapp.com/emojis/712437648417095822.png) [Lumbridge church](https://github.com/Suiticals/Suity-Bot/wiki/Lumbridge-church)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 1<br>

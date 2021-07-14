@@ -1,1 +1,1 @@
-![Overkill potion](https://cdn.discordapp.com/emojis/787708013506723840.png) [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion)
+![Overkill potion](https://cdn.discordapp.com/emojis/787708013506723840.png) [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 29<br>

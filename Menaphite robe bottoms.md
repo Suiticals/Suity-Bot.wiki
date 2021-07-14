@@ -1,1 +1,1 @@
-![Menaphite robe bottoms](https://cdn.discordapp.com/emojis/857741246540808202.png) [Menaphite robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-robe-bottoms)
+![Menaphite robe bottoms](https://cdn.discordapp.com/emojis/857741246540808202.png) [Menaphite robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-robe-bottoms)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 50<br>

@@ -1,1 +1,1 @@
-![Magic potion](https://cdn.discordapp.com/emojis/787694450796789760.png) [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion)
+![Magic potion](https://cdn.discordapp.com/emojis/787694450796789760.png) [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 19<br>

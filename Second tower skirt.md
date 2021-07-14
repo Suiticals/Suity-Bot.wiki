@@ -1,1 +1,1 @@
-![Second tower skirt](https://cdn.discordapp.com/emojis/789943860096139345.png) [Second tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-skirt)
+![Second tower skirt](https://cdn.discordapp.com/emojis/789943860096139345.png) [Second tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-skirt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 55<br>

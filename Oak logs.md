@@ -1,1 +1,1 @@
-![Oak logs](https://cdn.discordapp.com/emojis/582634804382793749.png) [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs)
+![Oak logs](https://cdn.discordapp.com/emojis/582634804382793749.png) [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs)===Requirements===<br>![Woodcutting](https://cdn.discordapp.com/emojis/557347378370314261.png) [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting): 10<br>

@@ -1,1 +1,1 @@
-![Ultimate strength](https://cdn.discordapp.com/emojis/860931755791482941.png) [Ultimate strength](https://github.com/Suiticals/Suity-Bot/wiki/Ultimate-strength)
+![Ultimate strength](https://cdn.discordapp.com/emojis/860931755791482941.png) [Ultimate strength](https://github.com/Suiticals/Suity-Bot/wiki/Ultimate-strength)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 43<br>

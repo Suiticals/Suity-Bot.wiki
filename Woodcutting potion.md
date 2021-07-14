@@ -1,1 +1,1 @@
-![Woodcutting potion](https://cdn.discordapp.com/emojis/787690194165563423.png) [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion)
+![Woodcutting potion](https://cdn.discordapp.com/emojis/787690194165563423.png) [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 27<br>

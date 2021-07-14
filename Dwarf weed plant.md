@@ -1,1 +1,1 @@
-![Dwarf weed plant](https://cdn.discordapp.com/emojis/663137369813286962.png) [Dwarf weed plant](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-weed-plant)
+![Dwarf weed plant](https://cdn.discordapp.com/emojis/663137369813286962.png) [Dwarf weed plant](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-weed-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 74<br>

@@ -1,1 +1,1 @@
-![Snakeskin chaps](https://cdn.discordapp.com/emojis/666901381054988288.png) [Snakeskin chaps](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-chaps)
+![Snakeskin chaps](https://cdn.discordapp.com/emojis/666901381054988288.png) [Snakeskin chaps](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-chaps)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 30<br>

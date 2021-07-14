@@ -1,1 +1,1 @@
-![Xerician shield](https://cdn.discordapp.com/emojis/789981929889071134.png) [Xerician shield](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-shield)
+![Xerician shield](https://cdn.discordapp.com/emojis/789981929889071134.png) [Xerician shield](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-shield)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 25<br>

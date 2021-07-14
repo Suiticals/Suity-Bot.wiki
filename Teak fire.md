@@ -1,1 +1,1 @@
-![Teak fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Teak fire](https://github.com/Suiticals/Suity-Bot/wiki/Teak-fire)
+![Teak fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Teak fire](https://github.com/Suiticals/Suity-Bot/wiki/Teak-fire)===Requirements===<br>![Firemaking](https://cdn.discordapp.com/emojis/557347253568667648.png) [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking): 25<br>

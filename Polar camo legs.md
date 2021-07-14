@@ -1,1 +1,1 @@
-![Polar camo legs](https://cdn.discordapp.com/emojis/680942326306046062.png) [Polar camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-legs)
+![Polar camo legs](https://cdn.discordapp.com/emojis/680942326306046062.png) [Polar camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-legs)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 17<br>

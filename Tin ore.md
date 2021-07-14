@@ -1,1 +1,1 @@
-![Tin ore](https://cdn.discordapp.com/emojis/582634804525400092.png) [Tin ore](https://github.com/Suiticals/Suity-Bot/wiki/Tin-ore)
+![Tin ore](https://cdn.discordapp.com/emojis/582634804525400092.png) [Tin ore](https://github.com/Suiticals/Suity-Bot/wiki/Tin-ore)===Requirements===<br>![Mining](https://cdn.discordapp.com/emojis/557347309369950208.png) [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining): 1<br>![Prospecting](https://cdn.discordapp.com/emojis/709166113619181591.png) [Prospecting](https://github.com/Suiticals/Suity-Bot/wiki/Prospecting) completed<br>

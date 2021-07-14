@@ -1,1 +1,1 @@
-![Spider silk shield](https://cdn.discordapp.com/emojis/789940140645679186.png) [Spider silk shield](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-shield)
+![Spider silk shield](https://cdn.discordapp.com/emojis/789940140645679186.png) [Spider silk shield](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-shield)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 10<br>

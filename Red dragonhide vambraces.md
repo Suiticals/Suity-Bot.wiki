@@ -1,1 +1,1 @@
-![Red dragonhide vambraces](https://cdn.discordapp.com/emojis/787470062851719219.png) [Red dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-vambraces)
+![Red dragonhide vambraces](https://cdn.discordapp.com/emojis/787470062851719219.png) [Red dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-vambraces)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 55<br>

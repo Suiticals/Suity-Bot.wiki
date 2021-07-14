@@ -1,1 +1,1 @@
-![Swordfish](https://cdn.discordapp.com/emojis/663803151081668638.png) [Swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Swordfish)
+![Swordfish](https://cdn.discordapp.com/emojis/663803151081668638.png) [Swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Swordfish)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 50<br>

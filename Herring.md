@@ -1,1 +1,1 @@
-![Herring](https://cdn.discordapp.com/emojis/663805555210453002.png) [Herring](https://github.com/Suiticals/Suity-Bot/wiki/Herring)
+![Herring](https://cdn.discordapp.com/emojis/663805555210453002.png) [Herring](https://github.com/Suiticals/Suity-Bot/wiki/Herring)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 10<br>

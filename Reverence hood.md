@@ -1,1 +1,1 @@
-![Reverence hood](https://cdn.discordapp.com/emojis/860937883858370580.png) [Reverence hood](https://github.com/Suiticals/Suity-Bot/wiki/Reverence-hood)
+![Reverence hood](https://cdn.discordapp.com/emojis/860937883858370580.png) [Reverence hood](https://github.com/Suiticals/Suity-Bot/wiki/Reverence-hood)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 20<br>

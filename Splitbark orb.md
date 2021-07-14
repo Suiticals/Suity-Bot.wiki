@@ -1,1 +1,1 @@
-![Splitbark orb](https://cdn.discordapp.com/emojis/789949945641566258.png) [Splitbark orb](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-orb)
+![Splitbark orb](https://cdn.discordapp.com/emojis/789949945641566258.png) [Splitbark orb](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-orb)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 35<br>

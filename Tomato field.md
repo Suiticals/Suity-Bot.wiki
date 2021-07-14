@@ -1,1 +1,1 @@
-![Tomato field](https://cdn.discordapp.com/emojis/663139215768289290.png) [Tomato field](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-field)
+![Tomato field](https://cdn.discordapp.com/emojis/663139215768289290.png) [Tomato field](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-field)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 4<br>

@@ -1,1 +1,1 @@
-![Proselyte tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) [Proselyte tasset](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte-tasset)
+![Proselyte tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) [Proselyte tasset](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte-tasset)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 40<br>

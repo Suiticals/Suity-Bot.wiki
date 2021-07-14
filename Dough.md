@@ -1,1 +1,1 @@
-![Dough](https://cdn.discordapp.com/emojis/663808762120896526.png) [Dough](https://github.com/Suiticals/Suity-Bot/wiki/Dough)
+![Dough](https://cdn.discordapp.com/emojis/663808762120896526.png) [Dough](https://github.com/Suiticals/Suity-Bot/wiki/Dough)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 1<br>

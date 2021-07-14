@@ -1,1 +1,1 @@
-![Granite mace](https://cdn.discordapp.com/emojis/860931756148785153.png) [Granite mace](https://github.com/Suiticals/Suity-Bot/wiki/Granite-mace)
+![Granite mace](https://cdn.discordapp.com/emojis/860931756148785153.png) [Granite mace](https://github.com/Suiticals/Suity-Bot/wiki/Granite-mace)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 50<br>

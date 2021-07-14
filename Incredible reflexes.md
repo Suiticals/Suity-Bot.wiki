@@ -1,1 +1,1 @@
-![Incredible reflexes](https://cdn.discordapp.com/emojis/860931755942477905.png) [Incredible reflexes](https://github.com/Suiticals/Suity-Bot/wiki/Incredible-reflexes)
+![Incredible reflexes](https://cdn.discordapp.com/emojis/860931755942477905.png) [Incredible reflexes](https://github.com/Suiticals/Suity-Bot/wiki/Incredible-reflexes)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 44<br>

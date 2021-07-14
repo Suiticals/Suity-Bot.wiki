@@ -1,1 +1,1 @@
-![Raw shark](https://cdn.discordapp.com/emojis/663803282572967946.png) [Raw shark](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shark)
+![Raw shark](https://cdn.discordapp.com/emojis/663803282572967946.png) [Raw shark](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shark)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 76<br>

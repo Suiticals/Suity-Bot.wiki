@@ -1,1 +1,1 @@
-![Al kharid agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Al kharid agility course](https://github.com/Suiticals/Suity-Bot/wiki/Al-kharid-agility-course)
+![Al kharid agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Al kharid agility course](https://github.com/Suiticals/Suity-Bot/wiki/Al-kharid-agility-course)===Requirements===<br>![Agility](https://cdn.discordapp.com/emojis/557347157867495445.png) [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility): 20<br>

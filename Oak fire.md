@@ -1,1 +1,1 @@
-![Oak fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Oak fire](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fire)
+![Oak fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Oak fire](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fire)===Requirements===<br>![Firemaking](https://cdn.discordapp.com/emojis/557347253568667648.png) [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking): 10<br>

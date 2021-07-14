@@ -1,1 +1,1 @@
-![Knight of Ardougne](https://cdn.discordapp.com/emojis/712443095190601788.png) [Knight of Ardougne](https://github.com/Suiticals/Suity-Bot/wiki/Knight-of-Ardougne)
+![Knight of Ardougne](https://cdn.discordapp.com/emojis/712443095190601788.png) [Knight of Ardougne](https://github.com/Suiticals/Suity-Bot/wiki/Knight-of-Ardougne)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 41<br>

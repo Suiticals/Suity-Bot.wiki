@@ -1,1 +1,1 @@
-![Grifolic orb](https://cdn.discordapp.com/emojis/789946836760526878.png) [Grifolic orb](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-orb)
+![Grifolic orb](https://cdn.discordapp.com/emojis/789946836760526878.png) [Grifolic orb](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-orb)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 50<br>

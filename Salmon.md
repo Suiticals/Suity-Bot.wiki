@@ -1,1 +1,1 @@
-![Salmon](https://cdn.discordapp.com/emojis/663805268165001236.png) [Salmon](https://github.com/Suiticals/Suity-Bot/wiki/Salmon)
+![Salmon](https://cdn.discordapp.com/emojis/663805268165001236.png) [Salmon](https://github.com/Suiticals/Suity-Bot/wiki/Salmon)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 30<br>

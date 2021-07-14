@@ -1,1 +1,1 @@
-![Garlic bulb](https://cdn.discordapp.com/emojis/786703772138471475.png) [Garlic bulb](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-bulb)
+![Garlic bulb](https://cdn.discordapp.com/emojis/786703772138471475.png) [Garlic bulb](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-bulb)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 17<br>

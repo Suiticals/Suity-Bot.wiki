@@ -1,1 +1,1 @@
-![Polar kebbit](https://cdn.discordapp.com/emojis/678358548761280545.png) [Polar kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit)
+![Polar kebbit](https://cdn.discordapp.com/emojis/678358548761280545.png) [Polar kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 17<br>

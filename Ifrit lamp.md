@@ -1,1 +1,1 @@
-![Ifrit lamp](https://cdn.discordapp.com/emojis/855097266503286844.png) [Ifrit lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-lamp)
+![Ifrit lamp](https://cdn.discordapp.com/emojis/855097266503286844.png) [Ifrit lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-lamp)===Requirements===<br>![Lamps from the Golden City](https://cdn.discordapp.com/emojis/855097266426347560.png) [Lamps from the Golden City](https://github.com/Suiticals/Suity-Bot/wiki/Lamps-from-the-Golden-City) completed<br>

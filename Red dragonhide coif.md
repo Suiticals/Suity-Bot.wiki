@@ -1,1 +1,1 @@
-![Red dragonhide coif](https://cdn.discordapp.com/emojis/787470062541209601.png) [Red dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-coif)
+![Red dragonhide coif](https://cdn.discordapp.com/emojis/787470062541209601.png) [Red dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-coif)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 55<br>

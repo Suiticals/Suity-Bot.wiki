@@ -1,1 +1,1 @@
-![Leather cowl](https://cdn.discordapp.com/emojis/666895762373869568.png) [Leather cowl](https://github.com/Suiticals/Suity-Bot/wiki/Leather-cowl)
+![Leather cowl](https://cdn.discordapp.com/emojis/666895762373869568.png) [Leather cowl](https://github.com/Suiticals/Suity-Bot/wiki/Leather-cowl)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 1<br>

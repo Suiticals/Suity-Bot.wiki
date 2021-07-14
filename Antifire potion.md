@@ -1,1 +1,1 @@
-![Antifire potion](https://cdn.discordapp.com/emojis/787688491593105428.png) [Antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Antifire-potion)
+![Antifire potion](https://cdn.discordapp.com/emojis/787688491593105428.png) [Antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Antifire-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 30<br>

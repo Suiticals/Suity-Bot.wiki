@@ -1,1 +1,1 @@
-![Burst of strength](https://cdn.discordapp.com/emojis/860931756047466524.png) [Burst of strength](https://github.com/Suiticals/Suity-Bot/wiki/Burst-of-strength)
+![Burst of strength](https://cdn.discordapp.com/emojis/860931756047466524.png) [Burst of strength](https://github.com/Suiticals/Suity-Bot/wiki/Burst-of-strength)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 3<br>

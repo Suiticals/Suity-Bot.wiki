@@ -1,1 +1,1 @@
-![Willow logs](https://cdn.discordapp.com/emojis/660629008228286496.png) [Willow logs](https://github.com/Suiticals/Suity-Bot/wiki/Willow-logs)
+![Willow logs](https://cdn.discordapp.com/emojis/660629008228286496.png) [Willow logs](https://github.com/Suiticals/Suity-Bot/wiki/Willow-logs)===Requirements===<br>![Woodcutting](https://cdn.discordapp.com/emojis/557347378370314261.png) [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting): 20<br>

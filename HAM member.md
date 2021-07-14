@@ -1,1 +1,1 @@
-![HAM member](https://cdn.discordapp.com/emojis/712437773587447858.png) [HAM member](https://github.com/Suiticals/Suity-Bot/wiki/HAM-member)
+![HAM member](https://cdn.discordapp.com/emojis/712437773587447858.png) [HAM member](https://github.com/Suiticals/Suity-Bot/wiki/HAM-member)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 9<br>

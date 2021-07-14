@@ -1,1 +1,1 @@
-![Spotted kebbit](https://cdn.discordapp.com/emojis/678358423171235860.png) [Spotted kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-kebbit)
+![Spotted kebbit](https://cdn.discordapp.com/emojis/678358423171235860.png) [Spotted kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-kebbit)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 68<br>

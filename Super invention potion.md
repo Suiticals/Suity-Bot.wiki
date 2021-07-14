@@ -1,1 +1,1 @@
-None [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion)
+None [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 55<br>![Menaphos lower upper division](https://cdn.discordapp.com/emojis/855136391251755031.png) [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division) completed<br>

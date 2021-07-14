@@ -1,1 +1,1 @@
-![Firemaking potion](https://cdn.discordapp.com/emojis/787689029395152907.png) [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion)
+![Firemaking potion](https://cdn.discordapp.com/emojis/787689029395152907.png) [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 1<br>

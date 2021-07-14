@@ -1,1 +1,1 @@
-![Splitbark gauntlets](https://cdn.discordapp.com/emojis/666409226935205898.png) [Splitbark gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-gauntlets)
+![Splitbark gauntlets](https://cdn.discordapp.com/emojis/666409226935205898.png) [Splitbark gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-gauntlets)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 35<br>

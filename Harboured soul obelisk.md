@@ -1,1 +1,1 @@
-![Harboured soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) [Harboured soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Harboured-soul-obelisk)
+![Harboured soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) [Harboured soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Harboured-soul-obelisk)===Requirements===<br>![Menaphos lower division](https://cdn.discordapp.com/emojis/855136391251755031.png) [Menaphos lower division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-division) completed<br>

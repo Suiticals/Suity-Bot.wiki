@@ -1,1 +1,1 @@
-![Steel arrow](https://cdn.discordapp.com/emojis/666892746279354389.png) [Steel arrow](https://github.com/Suiticals/Suity-Bot/wiki/Steel-arrow)
+![Steel arrow](https://cdn.discordapp.com/emojis/666892746279354389.png) [Steel arrow](https://github.com/Suiticals/Suity-Bot/wiki/Steel-arrow)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 10<br>

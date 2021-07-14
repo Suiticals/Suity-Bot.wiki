@@ -1,1 +1,1 @@
-![Imperial soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) [Imperial soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-soul-obelisk)
+![Imperial soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) [Imperial soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-soul-obelisk)===Requirements===<br>![Menaphos lower division](https://cdn.discordapp.com/emojis/855136391251755031.png) [Menaphos lower division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-division) completed<br>

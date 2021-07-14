@@ -1,1 +1,1 @@
-![Mahogany chest](https://cdn.discordapp.com/emojis/712441597937057802.png) [Mahogany chest](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest)
+![Mahogany chest](https://cdn.discordapp.com/emojis/712441597937057802.png) [Mahogany chest](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 37<br>

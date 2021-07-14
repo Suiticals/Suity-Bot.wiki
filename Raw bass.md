@@ -1,1 +1,1 @@
-![Raw bass](https://cdn.discordapp.com/emojis/663803083570282526.png) [Raw bass](https://github.com/Suiticals/Suity-Bot/wiki/Raw-bass)
+![Raw bass](https://cdn.discordapp.com/emojis/663803083570282526.png) [Raw bass](https://github.com/Suiticals/Suity-Bot/wiki/Raw-bass)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 46<br>

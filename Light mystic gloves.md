@@ -1,1 +1,1 @@
-![Light mystic gloves](https://cdn.discordapp.com/emojis/789948149698920448.png) [Light mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-gloves)
+![Light mystic gloves](https://cdn.discordapp.com/emojis/789948149698920448.png) [Light mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-gloves)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

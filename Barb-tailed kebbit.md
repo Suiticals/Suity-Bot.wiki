@@ -1,1 +1,1 @@
-![Barb-tailed kebbit](https://cdn.discordapp.com/emojis/678358671243214890.png) [Barb-tailed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Barb-tailed-kebbit)
+![Barb-tailed kebbit](https://cdn.discordapp.com/emojis/678358671243214890.png) [Barb-tailed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Barb-tailed-kebbit)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 31<br>

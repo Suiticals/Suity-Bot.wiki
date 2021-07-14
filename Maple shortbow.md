@@ -1,1 +1,1 @@
-![Maple shortbow](https://cdn.discordapp.com/emojis/666892594885820437.png) [Maple shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Maple-shortbow)
+![Maple shortbow](https://cdn.discordapp.com/emojis/666892594885820437.png) [Maple shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Maple-shortbow)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 30<br>

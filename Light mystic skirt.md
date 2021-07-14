@@ -1,1 +1,1 @@
-![Light mystic skirt](https://cdn.discordapp.com/emojis/789948149497724978.png) [Light mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-skirt)
+![Light mystic skirt](https://cdn.discordapp.com/emojis/789948149497724978.png) [Light mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-skirt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

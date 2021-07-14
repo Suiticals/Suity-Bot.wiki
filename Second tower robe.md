@@ -1,1 +1,1 @@
-![Second tower robe](https://cdn.discordapp.com/emojis/789943860193263636.png) [Second tower robe](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-robe)
+![Second tower robe](https://cdn.discordapp.com/emojis/789943860193263636.png) [Second tower robe](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-robe)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 55<br>

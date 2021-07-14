@@ -1,1 +1,1 @@
-![Grifolic wand](https://cdn.discordapp.com/emojis/789946836039237662.png) [Grifolic wand](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-wand)
+![Grifolic wand](https://cdn.discordapp.com/emojis/789946836039237662.png) [Grifolic wand](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-wand)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 50<br>

@@ -1,1 +1,1 @@
-![Herald stall](https://cdn.discordapp.com/emojis/712440414136959006.png) [Herald stall](https://github.com/Suiticals/Suity-Bot/wiki/Herald-stall)
+![Herald stall](https://cdn.discordapp.com/emojis/712440414136959006.png) [Herald stall](https://github.com/Suiticals/Suity-Bot/wiki/Herald-stall)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 33<br>

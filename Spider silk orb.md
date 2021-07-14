@@ -1,1 +1,1 @@
-![Spider silk orb](https://cdn.discordapp.com/emojis/789940140763512894.png) [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-orb)
+![Spider silk orb](https://cdn.discordapp.com/emojis/789940140763512894.png) [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-orb)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 10<br>

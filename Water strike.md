@@ -1,1 +1,1 @@
-![Water strike](https://cdn.discordapp.com/emojis/789983462438076426.png) [Water strike](https://github.com/Suiticals/Suity-Bot/wiki/Water-strike)
+![Water strike](https://cdn.discordapp.com/emojis/789983462438076426.png) [Water strike](https://github.com/Suiticals/Suity-Bot/wiki/Water-strike)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 5<br>

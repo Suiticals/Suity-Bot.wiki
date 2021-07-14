@@ -1,1 +1,1 @@
-![Water wave](https://cdn.discordapp.com/emojis/789986450095472640.png) [Water wave](https://github.com/Suiticals/Suity-Bot/wiki/Water-wave)
+![Water wave](https://cdn.discordapp.com/emojis/789986450095472640.png) [Water wave](https://github.com/Suiticals/Suity-Bot/wiki/Water-wave)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 65<br>

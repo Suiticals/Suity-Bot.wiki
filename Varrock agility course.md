@@ -1,1 +1,1 @@
-![Varrock agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Varrock agility course](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-agility-course)
+![Varrock agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Varrock agility course](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-agility-course)===Requirements===<br>![Agility](https://cdn.discordapp.com/emojis/557347157867495445.png) [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility): 30<br>

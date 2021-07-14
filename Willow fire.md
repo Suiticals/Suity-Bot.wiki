@@ -1,1 +1,1 @@
-![Willow fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Willow fire](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fire)
+![Willow fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Willow fire](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fire)===Requirements===<br>![Firemaking](https://cdn.discordapp.com/emojis/557347253568667648.png) [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking): 20<br>

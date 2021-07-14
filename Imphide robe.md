@@ -1,1 +1,1 @@
-![Imphide robe](https://cdn.discordapp.com/emojis/666407155477381163.png) [Imphide robe](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-robe)
+![Imphide robe](https://cdn.discordapp.com/emojis/666407155477381163.png) [Imphide robe](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-robe)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 1<br>

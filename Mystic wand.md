@@ -1,1 +1,1 @@
-![Mystic wand](https://cdn.discordapp.com/emojis/789947598978154556.png) [Mystic wand](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-wand)
+![Mystic wand](https://cdn.discordapp.com/emojis/789947598978154556.png) [Mystic wand](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-wand)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 40<br>

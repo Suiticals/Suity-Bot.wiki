@@ -1,1 +1,1 @@
-![Dagonhai skirt](https://cdn.discordapp.com/emojis/679136043865341993.png) [Dagonhai skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-skirt)
+![Dagonhai skirt](https://cdn.discordapp.com/emojis/679136043865341993.png) [Dagonhai skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-skirt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 30<br>

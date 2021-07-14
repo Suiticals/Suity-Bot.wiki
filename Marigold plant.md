@@ -1,1 +1,1 @@
-![Marigold plant](https://cdn.discordapp.com/emojis/665791170231664690.png) [Marigold plant](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-plant)
+![Marigold plant](https://cdn.discordapp.com/emojis/665791170231664690.png) [Marigold plant](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 11<br>

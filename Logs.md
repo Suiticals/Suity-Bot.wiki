@@ -1,1 +1,1 @@
-![Logs](https://cdn.discordapp.com/emojis/582613493077901364.png) [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs)
+![Logs](https://cdn.discordapp.com/emojis/582613493077901364.png) [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs)===Requirements===<br>![Woodcutting](https://cdn.discordapp.com/emojis/557347378370314261.png) [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting): 1<br>

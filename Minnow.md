@@ -1,1 +1,1 @@
-![Minnow](https://cdn.discordapp.com/emojis/663808867452321813.png) [Minnow](https://github.com/Suiticals/Suity-Bot/wiki/Minnow)
+![Minnow](https://cdn.discordapp.com/emojis/663808867452321813.png) [Minnow](https://github.com/Suiticals/Suity-Bot/wiki/Minnow)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 1<br>

@@ -1,1 +1,1 @@
-![Earth blast](https://cdn.discordapp.com/emojis/789985704855863298.png) [Earth blast](https://github.com/Suiticals/Suity-Bot/wiki/Earth-blast)
+![Earth blast](https://cdn.discordapp.com/emojis/789985704855863298.png) [Earth blast](https://github.com/Suiticals/Suity-Bot/wiki/Earth-blast)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 50<br>

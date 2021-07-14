@@ -1,1 +1,1 @@
-![Ghul lamp](https://cdn.discordapp.com/emojis/855097266390302720.png) [Ghul lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-lamp)
+![Ghul lamp](https://cdn.discordapp.com/emojis/855097266390302720.png) [Ghul lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-lamp)===Requirements===<br>![Lamps from the Golden City](https://cdn.discordapp.com/emojis/855097266426347560.png) [Lamps from the Golden City](https://github.com/Suiticals/Suity-Bot/wiki/Lamps-from-the-Golden-City) completed<br>

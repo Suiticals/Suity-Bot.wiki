@@ -1,1 +1,1 @@
-![Proselyte sallet](https://cdn.discordapp.com/emojis/857741246725226566.png) [Proselyte sallet](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte-sallet)
+![Proselyte sallet](https://cdn.discordapp.com/emojis/857741246725226566.png) [Proselyte sallet](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte-sallet)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 40<br>

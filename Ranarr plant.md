@@ -1,1 +1,1 @@
-![Ranarr plant](https://cdn.discordapp.com/emojis/663135962636877844.png) [Ranarr plant](https://github.com/Suiticals/Suity-Bot/wiki/Ranarr-plant)
+![Ranarr plant](https://cdn.discordapp.com/emojis/663135962636877844.png) [Ranarr plant](https://github.com/Suiticals/Suity-Bot/wiki/Ranarr-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 34<br>

@@ -1,1 +1,1 @@
-![Rune mace](https://cdn.discordapp.com/emojis/857741247006113802.png) [Rune mace](https://github.com/Suiticals/Suity-Bot/wiki/Rune-mace)
+![Rune mace](https://cdn.discordapp.com/emojis/857741247006113802.png) [Rune mace](https://github.com/Suiticals/Suity-Bot/wiki/Rune-mace)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 40<br>

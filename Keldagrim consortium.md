@@ -1,1 +1,1 @@
-![Keldagrim consortium](https://cdn.discordapp.com/emojis/808817058035793960.png) [Keldagrim consortium](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-consortium)
+![Keldagrim consortium](https://cdn.discordapp.com/emojis/808817058035793960.png) [Keldagrim consortium](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-consortium)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 58<br>

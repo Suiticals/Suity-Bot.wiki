@@ -1,1 +1,1 @@
-![Air wave](https://cdn.discordapp.com/emojis/789986450019450921.png) [Air wave](https://github.com/Suiticals/Suity-Bot/wiki/Air-wave)
+![Air wave](https://cdn.discordapp.com/emojis/789986450019450921.png) [Air wave](https://github.com/Suiticals/Suity-Bot/wiki/Air-wave)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

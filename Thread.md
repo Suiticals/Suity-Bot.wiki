@@ -1,1 +1,1 @@
-![Thread](https://cdn.discordapp.com/emojis/666902539366694912.png) [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread)
+![Thread](https://cdn.discordapp.com/emojis/666902539366694912.png) [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 1<br>

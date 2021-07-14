@@ -1,1 +1,1 @@
-![Light mystic robe](https://cdn.discordapp.com/emojis/789948149178302475.png) [Light mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-robe)
+![Light mystic robe](https://cdn.discordapp.com/emojis/789948149178302475.png) [Light mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-robe)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

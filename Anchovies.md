@@ -1,1 +1,1 @@
-![Anchovies](https://cdn.discordapp.com/emojis/660626044457320468.png) [Anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Anchovies)
+![Anchovies](https://cdn.discordapp.com/emojis/660626044457320468.png) [Anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Anchovies)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 15<br>

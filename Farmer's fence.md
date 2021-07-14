@@ -1,1 +1,1 @@
-![Farmer's fence](https://cdn.discordapp.com/emojis/712437879615389747.png) [Farmer's fence](https://github.com/Suiticals/Suity-Bot/wiki/Farmer's-fence)
+![Farmer's fence](https://cdn.discordapp.com/emojis/712437879615389747.png) [Farmer's fence](https://github.com/Suiticals/Suity-Bot/wiki/Farmer's-fence)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 12<br>

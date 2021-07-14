@@ -1,1 +1,1 @@
-![Limestone](https://cdn.discordapp.com/emojis/674023948912033820.png) [Limestone](https://github.com/Suiticals/Suity-Bot/wiki/Limestone)
+![Limestone](https://cdn.discordapp.com/emojis/674023948912033820.png) [Limestone](https://github.com/Suiticals/Suity-Bot/wiki/Limestone)===Requirements===<br>![Mining](https://cdn.discordapp.com/emojis/557347309369950208.png) [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining): 25<br>![Quarry](https://cdn.discordapp.com/emojis/674023948912033820.png) [Quarry](https://github.com/Suiticals/Suity-Bot/wiki/Quarry) completed<br>

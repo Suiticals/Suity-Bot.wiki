@@ -1,1 +1,1 @@
-![Hard leather chaps](https://cdn.discordapp.com/emojis/666898348640567304.png) [Hard leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-chaps)
+![Hard leather chaps](https://cdn.discordapp.com/emojis/666898348640567304.png) [Hard leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-chaps)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 5<br>

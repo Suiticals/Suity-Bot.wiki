@@ -1,1 +1,1 @@
-![Wizard shield](https://cdn.discordapp.com/emojis/789940140831277077.png) [Wizard shield](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-shield)
+![Wizard shield](https://cdn.discordapp.com/emojis/789940140831277077.png) [Wizard shield](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-shield)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 5<br>

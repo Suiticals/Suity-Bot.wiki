@@ -1,1 +1,1 @@
-![Superhuman strength](https://cdn.discordapp.com/emojis/860931755989139476.png) [Superhuman strength](https://github.com/Suiticals/Suity-Bot/wiki/Superhuman-strength)
+![Superhuman strength](https://cdn.discordapp.com/emojis/860931755989139476.png) [Superhuman strength](https://github.com/Suiticals/Suity-Bot/wiki/Superhuman-strength)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 27<br>

@@ -1,1 +1,1 @@
-![Leather shield](https://cdn.discordapp.com/emojis/678347666882560020.png) [Leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Leather-shield)
+![Leather shield](https://cdn.discordapp.com/emojis/678347666882560020.png) [Leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Leather-shield)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 1<br>

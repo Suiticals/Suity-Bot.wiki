@@ -1,1 +1,1 @@
-![Magic logs](https://cdn.discordapp.com/emojis/660628966192971778.png) [Magic logs](https://github.com/Suiticals/Suity-Bot/wiki/Magic-logs)
+![Magic logs](https://cdn.discordapp.com/emojis/660628966192971778.png) [Magic logs](https://github.com/Suiticals/Suity-Bot/wiki/Magic-logs)===Requirements===<br>![Woodcutting](https://cdn.discordapp.com/emojis/557347378370314261.png) [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting): 50<br>

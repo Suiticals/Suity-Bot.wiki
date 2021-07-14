@@ -1,1 +1,1 @@
-![Raw trout](https://cdn.discordapp.com/emojis/663805354768990219.png) [Raw trout](https://github.com/Suiticals/Suity-Bot/wiki/Raw-trout)
+![Raw trout](https://cdn.discordapp.com/emojis/663805354768990219.png) [Raw trout](https://github.com/Suiticals/Suity-Bot/wiki/Raw-trout)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 20<br>

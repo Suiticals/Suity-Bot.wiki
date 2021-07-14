@@ -1,1 +1,1 @@
-![Sir Tiffy](https://cdn.discordapp.com/emojis/712440341256470560.png) [Sir Tiffy](https://github.com/Suiticals/Suity-Bot/wiki/Sir-Tiffy)
+![Sir Tiffy](https://cdn.discordapp.com/emojis/712440341256470560.png) [Sir Tiffy](https://github.com/Suiticals/Suity-Bot/wiki/Sir-Tiffy)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 29<br>

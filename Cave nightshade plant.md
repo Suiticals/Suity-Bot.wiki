@@ -1,1 +1,1 @@
-![Cave nightshade plant](https://cdn.discordapp.com/emojis/808814341654183938.png) [Cave nightshade plant](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade-plant)
+![Cave nightshade plant](https://cdn.discordapp.com/emojis/808814341654183938.png) [Cave nightshade plant](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 50<br>

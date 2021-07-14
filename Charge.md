@@ -1,1 +1,1 @@
-![Charge](https://cdn.discordapp.com/emojis/860931756168577085.png) [Charge](https://github.com/Suiticals/Suity-Bot/wiki/Charge)
+![Charge](https://cdn.discordapp.com/emojis/860931756168577085.png) [Charge](https://github.com/Suiticals/Suity-Bot/wiki/Charge)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 19<br>

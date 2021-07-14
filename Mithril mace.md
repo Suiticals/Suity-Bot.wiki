@@ -1,1 +1,1 @@
-![Mithril mace](https://cdn.discordapp.com/emojis/857741246943461406.png) [Mithril mace](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-mace)
+![Mithril mace](https://cdn.discordapp.com/emojis/857741246943461406.png) [Mithril mace](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-mace)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 20<br>

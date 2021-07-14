@@ -1,1 +1,1 @@
-![Bronze mace](https://cdn.discordapp.com/emojis/857741247002574878.png) [Bronze mace](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-mace)
+![Bronze mace](https://cdn.discordapp.com/emojis/857741247002574878.png) [Bronze mace](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-mace)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 1<br>

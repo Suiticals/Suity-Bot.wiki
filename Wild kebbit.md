@@ -1,1 +1,1 @@
-![Wild kebbit](https://cdn.discordapp.com/emojis/678358305889845266.png) [Wild kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Wild-kebbit)
+![Wild kebbit](https://cdn.discordapp.com/emojis/678358305889845266.png) [Wild kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Wild-kebbit)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 46<br>

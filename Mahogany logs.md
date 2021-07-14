@@ -1,1 +1,1 @@
-![Mahogany logs](https://cdn.discordapp.com/emojis/582634804277805076.png) [Mahogany logs](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-logs)
+![Mahogany logs](https://cdn.discordapp.com/emojis/582634804277805076.png) [Mahogany logs](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-logs)===Requirements===<br>![Woodcutting](https://cdn.discordapp.com/emojis/557347378370314261.png) [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting): 55<br>

@@ -1,1 +1,1 @@
-![Iron mace](https://cdn.discordapp.com/emojis/857741246974132264.png) [Iron mace](https://github.com/Suiticals/Suity-Bot/wiki/Iron-mace)
+![Iron mace](https://cdn.discordapp.com/emojis/857741246974132264.png) [Iron mace](https://github.com/Suiticals/Suity-Bot/wiki/Iron-mace)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 5<br>

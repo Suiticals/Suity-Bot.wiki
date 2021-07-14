@@ -1,1 +1,1 @@
-![Prosperity](https://cdn.discordapp.com/emojis/860931755850203136.png) [Prosperity](https://github.com/Suiticals/Suity-Bot/wiki/Prosperity)
+![Prosperity](https://cdn.discordapp.com/emojis/860931755850203136.png) [Prosperity](https://github.com/Suiticals/Suity-Bot/wiki/Prosperity)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 34<br>

@@ -1,1 +1,1 @@
-None [Snakeskin shield](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-shield)
+None [Snakeskin shield](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-shield)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 30<br>

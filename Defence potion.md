@@ -1,1 +1,1 @@
-![Defence potion](https://cdn.discordapp.com/emojis/787695173730828318.png) [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence-potion)
+![Defence potion](https://cdn.discordapp.com/emojis/787695173730828318.png) [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 17<br>

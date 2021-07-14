@@ -1,1 +1,1 @@
-![Apprentice book](https://cdn.discordapp.com/emojis/789940140813844520.png) [Apprentice book](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-book)
+![Apprentice book](https://cdn.discordapp.com/emojis/789940140813844520.png) [Apprentice book](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-book)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 30<br>

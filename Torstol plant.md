@@ -1,1 +1,1 @@
-![Torstol plant](https://cdn.discordapp.com/emojis/663137524591624254.png) [Torstol plant](https://github.com/Suiticals/Suity-Bot/wiki/Torstol-plant)
+![Torstol plant](https://cdn.discordapp.com/emojis/663137524591624254.png) [Torstol plant](https://github.com/Suiticals/Suity-Bot/wiki/Torstol-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 79<br>

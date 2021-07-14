@@ -1,1 +1,1 @@
-![Lantadyme plant](https://cdn.discordapp.com/emojis/663137275160297492.png) [Lantadyme plant](https://github.com/Suiticals/Suity-Bot/wiki/Lantadyme-plant)
+![Lantadyme plant](https://cdn.discordapp.com/emojis/663137275160297492.png) [Lantadyme plant](https://github.com/Suiticals/Suity-Bot/wiki/Lantadyme-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 69<br>

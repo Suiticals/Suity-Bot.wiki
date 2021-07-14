@@ -1,1 +1,1 @@
-![Ardougne Paladin](https://cdn.discordapp.com/emojis/712443159665180792.png) [Ardougne Paladin](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Paladin)
+![Ardougne Paladin](https://cdn.discordapp.com/emojis/712443159665180792.png) [Ardougne Paladin](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Paladin)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 44<br>

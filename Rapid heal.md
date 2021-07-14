@@ -1,1 +1,1 @@
-![Rapid heal](https://cdn.discordapp.com/emojis/860931755656740905.png) [Rapid heal](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-heal)
+![Rapid heal](https://cdn.discordapp.com/emojis/860931755656740905.png) [Rapid heal](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-heal)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 32<br>

@@ -1,1 +1,1 @@
-![Elder chaos druid skirt](https://cdn.discordapp.com/emojis/679134147243147275.png) [Elder chaos druid skirt](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-skirt)
+![Elder chaos druid skirt](https://cdn.discordapp.com/emojis/679134147243147275.png) [Elder chaos druid skirt](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-skirt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 35<br>

@@ -1,1 +1,1 @@
-![Crayfish](https://cdn.discordapp.com/emojis/663808788813447225.png) [Crayfish](https://github.com/Suiticals/Suity-Bot/wiki/Crayfish)
+![Crayfish](https://cdn.discordapp.com/emojis/663808788813447225.png) [Crayfish](https://github.com/Suiticals/Suity-Bot/wiki/Crayfish)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 1<br>

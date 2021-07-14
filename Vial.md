@@ -1,1 +1,1 @@
-![Vial](https://cdn.discordapp.com/emojis/663135442769805318.png) [Vial](https://github.com/Suiticals/Suity-Bot/wiki/Vial)
+![Vial](https://cdn.discordapp.com/emojis/663135442769805318.png) [Vial](https://github.com/Suiticals/Suity-Bot/wiki/Vial)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 35<br>![Glassblowing](https://cdn.discordapp.com/emojis/709165375719342151.png) [Glassblowing](https://github.com/Suiticals/Suity-Bot/wiki/Glassblowing) completed<br>

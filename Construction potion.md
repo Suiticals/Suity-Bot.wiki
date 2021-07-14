@@ -1,1 +1,1 @@
-![Construction potion](https://cdn.discordapp.com/emojis/787704206932049951.png) [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion)
+![Construction potion](https://cdn.discordapp.com/emojis/787704206932049951.png) [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 5<br>

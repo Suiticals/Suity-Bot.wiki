@@ -1,1 +1,1 @@
-![Kwuarm plant](https://cdn.discordapp.com/emojis/663136642227503154.png) [Kwuarm plant](https://github.com/Suiticals/Suity-Bot/wiki/Kwuarm-plant)
+![Kwuarm plant](https://cdn.discordapp.com/emojis/663136642227503154.png) [Kwuarm plant](https://github.com/Suiticals/Suity-Bot/wiki/Kwuarm-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 54<br>

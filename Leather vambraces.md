@@ -1,1 +1,1 @@
-![Leather vambraces](https://cdn.discordapp.com/emojis/666898069878734878.png) [Leather vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Leather-vambraces)
+![Leather vambraces](https://cdn.discordapp.com/emojis/666898069878734878.png) [Leather vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Leather-vambraces)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 1<br>

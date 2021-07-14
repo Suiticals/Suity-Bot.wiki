@@ -1,1 +1,1 @@
-![Orikalkum mace](https://cdn.discordapp.com/emojis/857741246999167006.png) [Orikalkum mace](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-mace)
+![Orikalkum mace](https://cdn.discordapp.com/emojis/857741246999167006.png) [Orikalkum mace](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-mace)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 60<br>

@@ -1,1 +1,1 @@
-![Flax plant](https://cdn.discordapp.com/emojis/666902513387175956.png) [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant)
+![Flax plant](https://cdn.discordapp.com/emojis/666902513387175956.png) [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 1<br>

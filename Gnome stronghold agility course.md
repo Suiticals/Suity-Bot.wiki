@@ -1,1 +1,1 @@
-![Gnome stronghold agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Gnome stronghold agility course](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-stronghold-agility-course)
+![Gnome stronghold agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Gnome stronghold agility course](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-stronghold-agility-course)===Requirements===<br>![Agility](https://cdn.discordapp.com/emojis/557347157867495445.png) [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility): 5<br>

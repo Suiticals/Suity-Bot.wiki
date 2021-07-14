@@ -1,1 +1,1 @@
-![Onion field](https://cdn.discordapp.com/emojis/663139060012810241.png) [Onion field](https://github.com/Suiticals/Suity-Bot/wiki/Onion-field)
+![Onion field](https://cdn.discordapp.com/emojis/663139060012810241.png) [Onion field](https://github.com/Suiticals/Suity-Bot/wiki/Onion-field)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 5<br>

@@ -1,1 +1,1 @@
-![Ned's house](https://cdn.discordapp.com/emojis/712437681220747374.png) [Ned's house](https://github.com/Suiticals/Suity-Bot/wiki/Ned's-house)
+![Ned's house](https://cdn.discordapp.com/emojis/712437681220747374.png) [Ned's house](https://github.com/Suiticals/Suity-Bot/wiki/Ned's-house)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 3<br>

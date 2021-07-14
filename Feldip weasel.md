@@ -1,1 +1,1 @@
-![Feldip weasel](https://cdn.discordapp.com/emojis/678358621389717516.png) [Feldip weasel](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel)
+![Feldip weasel](https://cdn.discordapp.com/emojis/678358621389717516.png) [Feldip weasel](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 21<br>

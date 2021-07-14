@@ -1,1 +1,1 @@
-![Apple tree](https://cdn.discordapp.com/emojis/786963136556171274.png) [Apple tree](https://github.com/Suiticals/Suity-Bot/wiki/Apple-tree)
+![Apple tree](https://cdn.discordapp.com/emojis/786963136556171274.png) [Apple tree](https://github.com/Suiticals/Suity-Bot/wiki/Apple-tree)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 20<br>

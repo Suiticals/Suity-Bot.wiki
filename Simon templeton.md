@@ -1,1 +1,1 @@
-None [Simon templeton](https://github.com/Suiticals/Suity-Bot/wiki/Simon-templeton)
+None [Simon templeton](https://github.com/Suiticals/Suity-Bot/wiki/Simon-templeton)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 62<br>![Merchant district I](https://cdn.discordapp.com/emojis/855135585600667708.png) [Merchant district I](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-I) completed<br>

@@ -1,1 +1,1 @@
-![Earth wave](https://cdn.discordapp.com/emojis/789986449759797249.png) [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave)
+![Earth wave](https://cdn.discordapp.com/emojis/789986449759797249.png) [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 70<br>

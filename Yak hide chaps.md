@@ -1,1 +1,1 @@
-![Yak hide chaps](https://cdn.discordapp.com/emojis/678347530488119317.png) [Yak hide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-chaps)
+![Yak hide chaps](https://cdn.discordapp.com/emojis/678347530488119317.png) [Yak hide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-chaps)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 15<br>

@@ -1,1 +1,1 @@
-![Shrimp](https://cdn.discordapp.com/emojis/660626011402272778.png) [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp)
+![Shrimp](https://cdn.discordapp.com/emojis/660626011402272778.png) [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 1<br>

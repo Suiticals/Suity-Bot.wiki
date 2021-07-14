@@ -1,1 +1,1 @@
-![Retribution](https://cdn.discordapp.com/emojis/860931756159795210.png) [Retribution](https://github.com/Suiticals/Suity-Bot/wiki/Retribution)
+![Retribution](https://cdn.discordapp.com/emojis/860931756159795210.png) [Retribution](https://github.com/Suiticals/Suity-Bot/wiki/Retribution)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 56<br>

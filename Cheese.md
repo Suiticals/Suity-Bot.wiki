@@ -1,1 +1,1 @@
-![Cheese](https://cdn.discordapp.com/emojis/786991804339585035.png) [Cheese](https://github.com/Suiticals/Suity-Bot/wiki/Cheese)
+![Cheese](https://cdn.discordapp.com/emojis/786991804339585035.png) [Cheese](https://github.com/Suiticals/Suity-Bot/wiki/Cheese)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 20<br>

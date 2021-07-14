@@ -1,1 +1,1 @@
-![Sphinx chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Sphinx chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Sphinx-chronicle)
+![Sphinx chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Sphinx chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Sphinx-chronicle)===Requirements===<br>![The Golden Palace of Menaphos](https://cdn.discordapp.com/emojis/855136391251755031.png) [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos) completed<br>

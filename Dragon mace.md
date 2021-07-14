@@ -1,1 +1,1 @@
-![Dragon mace](https://cdn.discordapp.com/emojis/857741246737809446.png) [Dragon mace](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-mace)
+![Dragon mace](https://cdn.discordapp.com/emojis/857741246737809446.png) [Dragon mace](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-mace)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 60<br>None [Dragonkin's wish](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin's-wish) completed<br>

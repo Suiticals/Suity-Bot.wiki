@@ -1,1 +1,1 @@
-![Carapace torso](https://cdn.discordapp.com/emojis/666901040750395394.png) [Carapace torso](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-torso)
+![Carapace torso](https://cdn.discordapp.com/emojis/666901040750395394.png) [Carapace torso](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-torso)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 25<br>

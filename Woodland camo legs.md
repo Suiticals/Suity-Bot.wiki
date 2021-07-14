@@ -1,1 +1,1 @@
-![Woodland camo legs](https://cdn.discordapp.com/emojis/679122038375317523.png) [Woodland camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-legs)
+![Woodland camo legs](https://cdn.discordapp.com/emojis/679122038375317523.png) [Woodland camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-legs)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 15<br>

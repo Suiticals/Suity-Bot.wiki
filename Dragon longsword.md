@@ -1,1 +1,1 @@
-![Dragon longsword](https://cdn.discordapp.com/emojis/860937885469376512.png) [Dragon longsword](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-longsword)
+![Dragon longsword](https://cdn.discordapp.com/emojis/860937885469376512.png) [Dragon longsword](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-longsword)===Requirements===<br>![Smithing](https://cdn.discordapp.com/emojis/557347351405264916.png) [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing): 60<br>None [Dragonkin's wish](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin's-wish) completed<br>

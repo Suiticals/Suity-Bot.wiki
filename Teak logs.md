@@ -1,1 +1,1 @@
-![Teak logs](https://cdn.discordapp.com/emojis/582634804558692393.png) [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs)
+![Teak logs](https://cdn.discordapp.com/emojis/582634804558692393.png) [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs)===Requirements===<br>![Woodcutting](https://cdn.discordapp.com/emojis/557347378370314261.png) [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting): 45<br>

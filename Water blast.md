@@ -1,1 +1,1 @@
-![Water blast](https://cdn.discordapp.com/emojis/789985705043820564.png) [Water blast](https://github.com/Suiticals/Suity-Bot/wiki/Water-blast)
+![Water blast](https://cdn.discordapp.com/emojis/789985705043820564.png) [Water blast](https://github.com/Suiticals/Suity-Bot/wiki/Water-blast)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 45<br>

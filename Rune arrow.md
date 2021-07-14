@@ -1,1 +1,1 @@
-![Rune arrow](https://cdn.discordapp.com/emojis/666892803992977418.png) [Rune arrow](https://github.com/Suiticals/Suity-Bot/wiki/Rune-arrow)
+![Rune arrow](https://cdn.discordapp.com/emojis/666892803992977418.png) [Rune arrow](https://github.com/Suiticals/Suity-Bot/wiki/Rune-arrow)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 40<br>

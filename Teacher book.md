@@ -1,1 +1,1 @@
-![Teacher book](https://cdn.discordapp.com/emojis/789940140751454209.png) [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book)
+![Teacher book](https://cdn.discordapp.com/emojis/789940140751454209.png) [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 55<br>

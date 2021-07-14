@@ -1,1 +1,1 @@
-![Mystic might](https://cdn.discordapp.com/emojis/860931755593433119.png) [Mystic might](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-might)
+![Mystic might](https://cdn.discordapp.com/emojis/860931755593433119.png) [Mystic might](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-might)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 52<br>

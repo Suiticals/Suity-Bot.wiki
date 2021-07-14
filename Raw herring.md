@@ -1,1 +1,1 @@
-![Raw herring](https://cdn.discordapp.com/emojis/663805614404665377.png) [Raw herring](https://github.com/Suiticals/Suity-Bot/wiki/Raw-herring)
+![Raw herring](https://cdn.discordapp.com/emojis/663805614404665377.png) [Raw herring](https://github.com/Suiticals/Suity-Bot/wiki/Raw-herring)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 10<br>

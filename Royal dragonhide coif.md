@@ -1,1 +1,1 @@
-![Royal dragonhide coif](https://cdn.discordapp.com/emojis/787000993506000916.png) [Royal dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-coif)
+![Royal dragonhide coif](https://cdn.discordapp.com/emojis/787000993506000916.png) [Royal dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-coif)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 65<br>

@@ -1,1 +1,1 @@
-![Clock tower](https://cdn.discordapp.com/emojis/712443126274588734.png) [Clock tower](https://github.com/Suiticals/Suity-Bot/wiki/Clock-tower)
+![Clock tower](https://cdn.discordapp.com/emojis/712443126274588734.png) [Clock tower](https://github.com/Suiticals/Suity-Bot/wiki/Clock-tower)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 42<br>

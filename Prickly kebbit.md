@@ -1,1 +1,1 @@
-![Prickly kebbit](https://cdn.discordapp.com/emojis/678358346666999823.png) [Prickly kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Prickly-kebbit)
+![Prickly kebbit](https://cdn.discordapp.com/emojis/678358346666999823.png) [Prickly kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Prickly-kebbit)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 42<br>

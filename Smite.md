@@ -1,1 +1,1 @@
-![Smite](https://cdn.discordapp.com/emojis/860931755606933545.png) [Smite](https://github.com/Suiticals/Suity-Bot/wiki/Smite)
+![Smite](https://cdn.discordapp.com/emojis/860931755606933545.png) [Smite](https://github.com/Suiticals/Suity-Bot/wiki/Smite)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 58<br>

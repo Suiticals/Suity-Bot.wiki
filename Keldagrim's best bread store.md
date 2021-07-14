@@ -1,1 +1,1 @@
-![Keldagrim's best bread store](https://cdn.discordapp.com/emojis/786959340749586472.png) [Keldagrim's best bread store](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim's-best-bread-store)
+![Keldagrim's best bread store](https://cdn.discordapp.com/emojis/786959340749586472.png) [Keldagrim's best bread store](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim's-best-bread-store)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 56<br>

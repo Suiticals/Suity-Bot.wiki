@@ -1,1 +1,1 @@
-![Thessalia's fine clothes](https://cdn.discordapp.com/emojis/712440359535509525.png) [Thessalia's fine clothes](https://github.com/Suiticals/Suity-Bot/wiki/Thessalia's-fine-clothes)
+![Thessalia's fine clothes](https://cdn.discordapp.com/emojis/712440359535509525.png) [Thessalia's fine clothes](https://github.com/Suiticals/Suity-Bot/wiki/Thessalia's-fine-clothes)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 31<br>

@@ -1,1 +1,1 @@
-![Snakeskin body](https://cdn.discordapp.com/emojis/666901323584897024.png) [Snakeskin body](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-body)
+![Snakeskin body](https://cdn.discordapp.com/emojis/666901323584897024.png) [Snakeskin body](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-body)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 30<br>

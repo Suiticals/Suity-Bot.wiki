@@ -1,1 +1,1 @@
-![Clay](https://cdn.discordapp.com/emojis/663808774204817462.png) [Clay](https://github.com/Suiticals/Suity-Bot/wiki/Clay)
+![Clay](https://cdn.discordapp.com/emojis/663808774204817462.png) [Clay](https://github.com/Suiticals/Suity-Bot/wiki/Clay)===Requirements===<br>![Mining](https://cdn.discordapp.com/emojis/557347309369950208.png) [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining): 5<br>

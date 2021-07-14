@@ -1,1 +1,1 @@
-![Mystic boots](https://cdn.discordapp.com/emojis/666413928431091735.png) [Mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-boots)
+![Mystic boots](https://cdn.discordapp.com/emojis/666413928431091735.png) [Mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-boots)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 40<br>

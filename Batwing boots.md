@@ -1,1 +1,1 @@
-![Batwing boots](https://cdn.discordapp.com/emojis/666408997741527070.png) [Batwing boots](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-boots)
+![Batwing boots](https://cdn.discordapp.com/emojis/666408997741527070.png) [Batwing boots](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-boots)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 20<br>

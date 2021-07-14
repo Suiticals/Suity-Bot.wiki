@@ -1,1 +1,1 @@
-![Bucket of water](https://cdn.discordapp.com/emojis/675901869884702733.png) [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water)
+![Bucket of water](https://cdn.discordapp.com/emojis/675901869884702733.png) [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water)===Requirements===<br>![Cistern](https://cdn.discordapp.com/emojis/709165966818541598.png) [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern) completed<br>

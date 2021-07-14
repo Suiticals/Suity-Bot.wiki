@@ -1,1 +1,1 @@
-![Adamant arrow](https://cdn.discordapp.com/emojis/666892782581055490.png) [Adamant arrow](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrow)
+![Adamant arrow](https://cdn.discordapp.com/emojis/666892782581055490.png) [Adamant arrow](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrow)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 30<br>

@@ -1,1 +1,1 @@
-![Crimson swift](https://cdn.discordapp.com/emojis/678356590402994186.png) [Crimson swift](https://github.com/Suiticals/Suity-Bot/wiki/Crimson-swift)
+![Crimson swift](https://cdn.discordapp.com/emojis/678356590402994186.png) [Crimson swift](https://github.com/Suiticals/Suity-Bot/wiki/Crimson-swift)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 1<br>

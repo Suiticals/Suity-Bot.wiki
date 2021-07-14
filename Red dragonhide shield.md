@@ -1,1 +1,1 @@
-![Red dragonhide shield](https://cdn.discordapp.com/emojis/787457794973499403.png) [Red dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-shield)
+![Red dragonhide shield](https://cdn.discordapp.com/emojis/787457794973499403.png) [Red dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-shield)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 55<br>

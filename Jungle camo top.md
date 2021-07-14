@@ -1,1 +1,1 @@
-![Jungle camo top](https://cdn.discordapp.com/emojis/679122021287723029.png) [Jungle camo top](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-top)
+![Jungle camo top](https://cdn.discordapp.com/emojis/679122021287723029.png) [Jungle camo top](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-top)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 21<br>

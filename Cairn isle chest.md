@@ -1,1 +1,1 @@
-![Cairn isle chest](https://cdn.discordapp.com/emojis/712443271338786818.png) [Cairn isle chest](https://github.com/Suiticals/Suity-Bot/wiki/Cairn-isle-chest)
+![Cairn isle chest](https://cdn.discordapp.com/emojis/712443271338786818.png) [Cairn isle chest](https://github.com/Suiticals/Suity-Bot/wiki/Cairn-isle-chest)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 49<br>

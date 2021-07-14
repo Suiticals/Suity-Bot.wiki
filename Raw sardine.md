@@ -1,1 +1,1 @@
-![Raw sardine](https://cdn.discordapp.com/emojis/663805719035904010.png) [Raw sardine](https://github.com/Suiticals/Suity-Bot/wiki/Raw-sardine)
+![Raw sardine](https://cdn.discordapp.com/emojis/663805719035904010.png) [Raw sardine](https://github.com/Suiticals/Suity-Bot/wiki/Raw-sardine)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 5<br>

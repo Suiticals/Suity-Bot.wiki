@@ -1,1 +1,1 @@
-![Shaman robe](https://cdn.discordapp.com/emojis/789940140789203034.png) [Shaman robe](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-robe)
+![Shaman robe](https://cdn.discordapp.com/emojis/789940140789203034.png) [Shaman robe](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-robe)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 10<br>

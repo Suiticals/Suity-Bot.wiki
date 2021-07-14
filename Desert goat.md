@@ -1,1 +1,1 @@
-None [Desert goat](https://github.com/Suiticals/Suity-Bot/wiki/Desert-goat)
+None [Desert goat](https://github.com/Suiticals/Suity-Bot/wiki/Desert-goat)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 72<br>![Worker district III](https://cdn.discordapp.com/emojis/855135585592016916.png) [Worker district III](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-III) completed<br>

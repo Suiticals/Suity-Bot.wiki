@@ -1,1 +1,1 @@
-![Red dragonhide body](https://cdn.discordapp.com/emojis/787470062856568863.png) [Red dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-body)
+![Red dragonhide body](https://cdn.discordapp.com/emojis/787470062856568863.png) [Red dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-body)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 55<br>

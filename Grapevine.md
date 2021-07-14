@@ -1,1 +1,1 @@
-![Grapevine](https://cdn.discordapp.com/emojis/712614514671091713.png) [Grapevine](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine)
+![Grapevine](https://cdn.discordapp.com/emojis/712614514671091713.png) [Grapevine](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 23<br>

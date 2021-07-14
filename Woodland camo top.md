@@ -1,1 +1,1 @@
-![Woodland camo top](https://cdn.discordapp.com/emojis/679122082994454568.png) [Woodland camo top](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-top)
+![Woodland camo top](https://cdn.discordapp.com/emojis/679122082994454568.png) [Woodland camo top](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-top)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 15<br>

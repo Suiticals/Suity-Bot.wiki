@@ -1,1 +1,1 @@
-![Spotted cape](https://cdn.discordapp.com/emojis/679122206319706152.png) [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape)
+![Spotted cape](https://cdn.discordapp.com/emojis/679122206319706152.png) [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 68<br>

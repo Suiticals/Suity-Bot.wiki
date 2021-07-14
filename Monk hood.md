@@ -1,1 +1,1 @@
-![Monk hood](https://cdn.discordapp.com/emojis/860937884387377182.png) [Monk hood](https://github.com/Suiticals/Suity-Bot/wiki/Monk-hood)
+![Monk hood](https://cdn.discordapp.com/emojis/860937884387377182.png) [Monk hood](https://github.com/Suiticals/Suity-Bot/wiki/Monk-hood)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 1<br>

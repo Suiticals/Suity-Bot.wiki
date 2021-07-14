@@ -1,1 +1,1 @@
-None [Yak hide boots](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-boots)
+None [Yak hide boots](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-boots)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 15<br>

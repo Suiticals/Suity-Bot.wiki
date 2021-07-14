@@ -1,1 +1,1 @@
-![Poison ivy berry bush](https://cdn.discordapp.com/emojis/665782688682344461.png) [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berry-bush)
+![Poison ivy berry bush](https://cdn.discordapp.com/emojis/665782688682344461.png) [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berry-bush)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 10<br>

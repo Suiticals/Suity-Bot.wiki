@@ -1,1 +1,1 @@
-![Soft clay](https://cdn.discordapp.com/emojis/663809086453841953.png) [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay)
+![Soft clay](https://cdn.discordapp.com/emojis/663809086453841953.png) [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 1<br>![Kiln](https://cdn.discordapp.com/emojis/709130440853815316.png) [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln) completed<br>

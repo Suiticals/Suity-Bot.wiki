@@ -1,1 +1,1 @@
-![Potato field](https://cdn.discordapp.com/emojis/663138988059787306.png) [Potato field](https://github.com/Suiticals/Suity-Bot/wiki/Potato-field)
+![Potato field](https://cdn.discordapp.com/emojis/663138988059787306.png) [Potato field](https://github.com/Suiticals/Suity-Bot/wiki/Potato-field)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 3<br>

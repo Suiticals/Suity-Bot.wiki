@@ -1,1 +1,1 @@
-![Stone](https://cdn.discordapp.com/emojis/674023880125448212.png) [Stone](https://github.com/Suiticals/Suity-Bot/wiki/Stone)
+![Stone](https://cdn.discordapp.com/emojis/674023880125448212.png) [Stone](https://github.com/Suiticals/Suity-Bot/wiki/Stone)===Requirements===<br>![Mining](https://cdn.discordapp.com/emojis/557347309369950208.png) [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining): 1<br>

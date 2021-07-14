@@ -1,1 +1,1 @@
-![Dagonhai robe](https://cdn.discordapp.com/emojis/679136030401626113.png) [Dagonhai robe](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-robe)
+![Dagonhai robe](https://cdn.discordapp.com/emojis/679136030401626113.png) [Dagonhai robe](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-robe)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 30<br>

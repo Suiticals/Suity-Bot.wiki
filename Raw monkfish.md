@@ -1,1 +1,1 @@
-![Raw monkfish](https://cdn.discordapp.com/emojis/663803237899436054.png) [Raw monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-monkfish)
+![Raw monkfish](https://cdn.discordapp.com/emojis/663803237899436054.png) [Raw monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-monkfish)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 62<br>

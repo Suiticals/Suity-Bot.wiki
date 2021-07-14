@@ -1,1 +1,1 @@
-![Improved reflexes](https://cdn.discordapp.com/emojis/860931755926093864.png) [Improved reflexes](https://github.com/Suiticals/Suity-Bot/wiki/Improved-reflexes)
+![Improved reflexes](https://cdn.discordapp.com/emojis/860931755926093864.png) [Improved reflexes](https://github.com/Suiticals/Suity-Bot/wiki/Improved-reflexes)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 28<br>

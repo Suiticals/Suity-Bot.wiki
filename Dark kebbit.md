@@ -1,1 +1,1 @@
-![Dark kebbit](https://cdn.discordapp.com/emojis/678358476338102292.png) [Dark kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit)
+![Dark kebbit](https://cdn.discordapp.com/emojis/678358476338102292.png) [Dark kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 32<br>

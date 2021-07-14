@@ -1,1 +1,1 @@
-![Shark](https://cdn.discordapp.com/emojis/663803302743375932.png) [Shark](https://github.com/Suiticals/Suity-Bot/wiki/Shark)
+![Shark](https://cdn.discordapp.com/emojis/663803302743375932.png) [Shark](https://github.com/Suiticals/Suity-Bot/wiki/Shark)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 76<br>

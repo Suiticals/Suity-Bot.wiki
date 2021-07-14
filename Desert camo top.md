@@ -1,1 +1,1 @@
-![Desert camo top](https://cdn.discordapp.com/emojis/680942350628814869.png) [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top)
+![Desert camo top](https://cdn.discordapp.com/emojis/680942350628814869.png) [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 24<br>

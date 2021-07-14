@@ -1,1 +1,1 @@
-None [Super divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-divination-potion)
+None [Super divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-divination-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 57<br>![Coming Soon](https://cdn.discordapp.com/emojis/557347296225001473.png) [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) completed<br>

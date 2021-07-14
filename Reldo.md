@@ -1,1 +1,1 @@
-![Reldo](https://cdn.discordapp.com/emojis/712441537660977169.png) [Reldo](https://github.com/Suiticals/Suity-Bot/wiki/Reldo)
+![Reldo](https://cdn.discordapp.com/emojis/712441537660977169.png) [Reldo](https://github.com/Suiticals/Suity-Bot/wiki/Reldo)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 34<br>

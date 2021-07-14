@@ -1,1 +1,1 @@
-![Royal dragonhide chaps](https://cdn.discordapp.com/emojis/787000993379516458.png) [Royal dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-chaps)
+![Royal dragonhide chaps](https://cdn.discordapp.com/emojis/787000993379516458.png) [Royal dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-chaps)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 65<br>

@@ -1,1 +1,1 @@
-![Wizard skirt](https://cdn.discordapp.com/emojis/679130792617705472.png) [Wizard skirt](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-skirt)
+![Wizard skirt](https://cdn.discordapp.com/emojis/679130792617705472.png) [Wizard skirt](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-skirt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 5<br>

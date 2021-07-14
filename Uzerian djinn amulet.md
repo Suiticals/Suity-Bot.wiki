@@ -1,1 +1,1 @@
-![Uzerian djinn amulet](https://cdn.discordapp.com/emojis/857741246889721867.png) [Uzerian djinn amulet](https://github.com/Suiticals/Suity-Bot/wiki/Uzerian-djinn-amulet)
+![Uzerian djinn amulet](https://cdn.discordapp.com/emojis/857741246889721867.png) [Uzerian djinn amulet](https://github.com/Suiticals/Suity-Bot/wiki/Uzerian-djinn-amulet)===Requirements===<br>![A whole new world](https://cdn.discordapp.com/emojis/855130952674443285.png) [A whole new world](https://github.com/Suiticals/Suity-Bot/wiki/A-whole-new-world) completed<br>

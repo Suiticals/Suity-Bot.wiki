@@ -1,1 +1,1 @@
-None [Dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Dungeoneering-potion)
+None [Dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Dungeoneering-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 25<br>![Coming Soon](https://cdn.discordapp.com/emojis/557347296225001473.png) [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) completed<br>

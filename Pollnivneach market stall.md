@@ -1,1 +1,1 @@
-![Pollnivneach market stall](https://cdn.discordapp.com/emojis/712439071284396045.png) [Pollnivneach market stall](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-market-stall)
+![Pollnivneach market stall](https://cdn.discordapp.com/emojis/712439071284396045.png) [Pollnivneach market stall](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-market-stall)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 17<br>

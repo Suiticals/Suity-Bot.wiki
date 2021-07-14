@@ -1,1 +1,1 @@
-![Carapace helm](https://cdn.discordapp.com/emojis/666901021783490572.png) [Carapace helm](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-helm)
+![Carapace helm](https://cdn.discordapp.com/emojis/666901021783490572.png) [Carapace helm](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-helm)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 25<br>

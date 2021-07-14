@@ -1,1 +1,1 @@
-![Darkness skirt](https://cdn.discordapp.com/emojis/679134033333977098.png) [Darkness skirt](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-skirt)
+![Darkness skirt](https://cdn.discordapp.com/emojis/679134033333977098.png) [Darkness skirt](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-skirt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 30<br>

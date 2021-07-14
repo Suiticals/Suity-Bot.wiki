@@ -1,1 +1,1 @@
-![Coal](https://cdn.discordapp.com/emojis/582634804609024008.png) [Coal](https://github.com/Suiticals/Suity-Bot/wiki/Coal)
+![Coal](https://cdn.discordapp.com/emojis/582634804609024008.png) [Coal](https://github.com/Suiticals/Suity-Bot/wiki/Coal)===Requirements===<br>![Mining](https://cdn.discordapp.com/emojis/557347309369950208.png) [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining): 10<br>![Prospecting](https://cdn.discordapp.com/emojis/709166113619181591.png) [Prospecting](https://github.com/Suiticals/Suity-Bot/wiki/Prospecting) completed<br>

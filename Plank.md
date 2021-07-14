@@ -1,1 +1,1 @@
-![Plank](https://cdn.discordapp.com/emojis/708862830660681728.png) [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank)
+![Plank](https://cdn.discordapp.com/emojis/708862830660681728.png) [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank)===Requirements===<br>![Construction](https://cdn.discordapp.com/emojis/557347185595777081.png) [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction): 3<br>![Sawmill](https://cdn.discordapp.com/emojis/709170713679888384.png) [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill) completed<br>

@@ -1,1 +1,1 @@
-![Overcharge](https://cdn.discordapp.com/emojis/860931755983634472.png) [Overcharge](https://github.com/Suiticals/Suity-Bot/wiki/Overcharge)
+![Overcharge](https://cdn.discordapp.com/emojis/860931755983634472.png) [Overcharge](https://github.com/Suiticals/Suity-Bot/wiki/Overcharge)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 54<br>

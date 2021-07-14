@@ -1,1 +1,1 @@
-![Master wand](https://cdn.discordapp.com/emojis/789940140746997800.png) [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand)
+![Master wand](https://cdn.discordapp.com/emojis/789940140746997800.png) [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

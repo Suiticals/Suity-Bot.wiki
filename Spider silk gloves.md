@@ -1,1 +1,1 @@
-![Spider silk gloves](https://cdn.discordapp.com/emojis/666408603149664256.png) [Spider silk gloves](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-gloves)
+![Spider silk gloves](https://cdn.discordapp.com/emojis/666408603149664256.png) [Spider silk gloves](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-gloves)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 10<br>

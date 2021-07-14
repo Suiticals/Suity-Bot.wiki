@@ -1,1 +1,1 @@
-![Citharede robe bottoms](https://cdn.discordapp.com/emojis/860937885859315782.png) [Citharede robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-robe-bottoms)
+![Citharede robe bottoms](https://cdn.discordapp.com/emojis/860937885859315782.png) [Citharede robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-robe-bottoms)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 60<br>

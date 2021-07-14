@@ -1,1 +1,1 @@
-![Shaman hat](https://cdn.discordapp.com/emojis/789940140759711804.png) [Shaman hat](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-hat)
+![Shaman hat](https://cdn.discordapp.com/emojis/789940140759711804.png) [Shaman hat](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-hat)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 10<br>

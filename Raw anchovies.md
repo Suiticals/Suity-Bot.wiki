@@ -1,1 +1,1 @@
-![Raw anchovies](https://cdn.discordapp.com/emojis/660625993727475722.png) [Raw anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Raw-anchovies)
+![Raw anchovies](https://cdn.discordapp.com/emojis/660625993727475722.png) [Raw anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Raw-anchovies)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 15<br>

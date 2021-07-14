@@ -1,1 +1,1 @@
-![Aloe](https://cdn.discordapp.com/emojis/857741247027085323.png) [Aloe](https://github.com/Suiticals/Suity-Bot/wiki/Aloe)
+![Aloe](https://cdn.discordapp.com/emojis/857741247027085323.png) [Aloe](https://github.com/Suiticals/Suity-Bot/wiki/Aloe)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 72<br>![Ports district II](https://cdn.discordapp.com/emojis/855135585555578900.png) [Ports district II](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-II) completed<br>

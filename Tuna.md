@@ -1,1 +1,1 @@
-![Tuna](https://cdn.discordapp.com/emojis/663805249500348416.png) [Tuna](https://github.com/Suiticals/Suity-Bot/wiki/Tuna)
+![Tuna](https://cdn.discordapp.com/emojis/663805249500348416.png) [Tuna](https://github.com/Suiticals/Suity-Bot/wiki/Tuna)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 37<br>

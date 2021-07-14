@@ -1,1 +1,1 @@
-![Fire blast](https://cdn.discordapp.com/emojis/789985704741830667.png) [Fire blast](https://github.com/Suiticals/Suity-Bot/wiki/Fire-blast)
+![Fire blast](https://cdn.discordapp.com/emojis/789985704741830667.png) [Fire blast](https://github.com/Suiticals/Suity-Bot/wiki/Fire-blast)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 55<br>

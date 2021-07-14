@@ -1,1 +1,1 @@
-![Raw salmon](https://cdn.discordapp.com/emojis/663805321420210206.png) [Raw salmon](https://github.com/Suiticals/Suity-Bot/wiki/Raw-salmon)
+![Raw salmon](https://cdn.discordapp.com/emojis/663805321420210206.png) [Raw salmon](https://github.com/Suiticals/Suity-Bot/wiki/Raw-salmon)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 30<br>

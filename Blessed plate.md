@@ -1,1 +1,1 @@
-![Blessed plate](https://cdn.discordapp.com/emojis/857741246624563240.png) [Blessed plate](https://github.com/Suiticals/Suity-Bot/wiki/Blessed-plate)
+![Blessed plate](https://cdn.discordapp.com/emojis/857741246624563240.png) [Blessed plate](https://github.com/Suiticals/Suity-Bot/wiki/Blessed-plate)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 30<br>

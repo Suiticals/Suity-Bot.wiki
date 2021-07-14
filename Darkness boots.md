@@ -1,1 +1,1 @@
-![Darkness boots](https://cdn.discordapp.com/emojis/679134087516127232.png) [Darkness boots](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-boots)
+![Darkness boots](https://cdn.discordapp.com/emojis/679134087516127232.png) [Darkness boots](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-boots)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 30<br>

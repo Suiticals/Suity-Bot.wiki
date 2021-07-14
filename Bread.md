@@ -1,1 +1,1 @@
-![Bread](https://cdn.discordapp.com/emojis/786959340749586472.png) [Bread](https://github.com/Suiticals/Suity-Bot/wiki/Bread)
+![Bread](https://cdn.discordapp.com/emojis/786959340749586472.png) [Bread](https://github.com/Suiticals/Suity-Bot/wiki/Bread)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 10<br>

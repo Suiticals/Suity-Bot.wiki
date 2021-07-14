@@ -1,1 +1,1 @@
-![Birds](https://cdn.discordapp.com/emojis/678356487483162655.png) [Birds](https://github.com/Suiticals/Suity-Bot/wiki/Birds)
+![Birds](https://cdn.discordapp.com/emojis/678356487483162655.png) [Birds](https://github.com/Suiticals/Suity-Bot/wiki/Birds)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 1<br>

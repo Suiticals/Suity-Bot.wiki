@@ -1,1 +1,1 @@
-![Burthorpe agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Burthorpe agility course](https://github.com/Suiticals/Suity-Bot/wiki/Burthorpe-agility-course)
+![Burthorpe agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Burthorpe agility course](https://github.com/Suiticals/Suity-Bot/wiki/Burthorpe-agility-course)===Requirements===<br>![Agility](https://cdn.discordapp.com/emojis/557347157867495445.png) [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility): 1<br>

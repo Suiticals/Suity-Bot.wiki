@@ -1,1 +1,1 @@
-![Splitbark shield](https://cdn.discordapp.com/emojis/789949945624526849.png) [Splitbark shield](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-shield)
+![Splitbark shield](https://cdn.discordapp.com/emojis/789949945624526849.png) [Splitbark shield](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-shield)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 35<br>

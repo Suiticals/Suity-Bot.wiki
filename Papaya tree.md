@@ -1,1 +1,1 @@
-![Papaya tree](https://cdn.discordapp.com/emojis/786963136291930203.png) [Papaya tree](https://github.com/Suiticals/Suity-Bot/wiki/Papaya-tree)
+![Papaya tree](https://cdn.discordapp.com/emojis/786963136291930203.png) [Papaya tree](https://github.com/Suiticals/Suity-Bot/wiki/Papaya-tree)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 68<br>

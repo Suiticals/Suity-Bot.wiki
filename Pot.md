@@ -1,1 +1,1 @@
-![Pot](https://cdn.discordapp.com/emojis/663809030950617109.png) [Pot](https://github.com/Suiticals/Suity-Bot/wiki/Pot)
+![Pot](https://cdn.discordapp.com/emojis/663809030950617109.png) [Pot](https://github.com/Suiticals/Suity-Bot/wiki/Pot)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 1<br>![Pottery](https://cdn.discordapp.com/emojis/663809030950617109.png) [Pottery](https://github.com/Suiticals/Suity-Bot/wiki/Pottery) completed<br>

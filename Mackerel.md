@@ -1,1 +1,1 @@
-![Mackerel](https://cdn.discordapp.com/emojis/663805590711304243.png) [Mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Mackerel)
+![Mackerel](https://cdn.discordapp.com/emojis/663805590711304243.png) [Mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Mackerel)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 16<br>

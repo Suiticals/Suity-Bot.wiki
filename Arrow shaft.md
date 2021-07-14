@@ -1,1 +1,1 @@
-![Arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Arrow-shaft)
+![Arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Arrow-shaft)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 1<br>

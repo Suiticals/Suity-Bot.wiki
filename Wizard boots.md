@@ -1,1 +1,1 @@
-![Wizard boots](https://cdn.discordapp.com/emojis/679130836737589259.png) [Wizard boots](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-boots)
+![Wizard boots](https://cdn.discordapp.com/emojis/679130836737589259.png) [Wizard boots](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-boots)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 5<br>

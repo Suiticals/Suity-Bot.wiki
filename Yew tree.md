@@ -1,1 +1,1 @@
-![Yew tree](https://cdn.discordapp.com/emojis/665782136359354378.png) [Yew tree](https://github.com/Suiticals/Suity-Bot/wiki/Yew-tree)
+![Yew tree](https://cdn.discordapp.com/emojis/665782136359354378.png) [Yew tree](https://github.com/Suiticals/Suity-Bot/wiki/Yew-tree)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 45<br>![Woodcutting](https://cdn.discordapp.com/emojis/557347378370314261.png) [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting): 40<br>

@@ -1,1 +1,1 @@
-![Fishing potion](https://cdn.discordapp.com/emojis/787689698126069810.png) [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion)
+![Fishing potion](https://cdn.discordapp.com/emojis/787689698126069810.png) [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 26<br>

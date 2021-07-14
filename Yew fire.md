@@ -1,1 +1,1 @@
-![Yew fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Yew fire](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fire)
+![Yew fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Yew fire](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fire)===Requirements===<br>![Firemaking](https://cdn.discordapp.com/emojis/557347253568667648.png) [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking): 40<br>

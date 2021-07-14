@@ -1,1 +1,1 @@
-![Sharp eye](https://cdn.discordapp.com/emojis/860931756144066601.png) [Sharp eye](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-eye)
+![Sharp eye](https://cdn.discordapp.com/emojis/860931756144066601.png) [Sharp eye](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-eye)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 11<br>

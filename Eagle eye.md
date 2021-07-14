@@ -1,1 +1,1 @@
-![Eagle eye](https://cdn.discordapp.com/emojis/860931755955060807.png) [Eagle eye](https://github.com/Suiticals/Suity-Bot/wiki/Eagle-eye)
+![Eagle eye](https://cdn.discordapp.com/emojis/860931755955060807.png) [Eagle eye](https://github.com/Suiticals/Suity-Bot/wiki/Eagle-eye)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 50<br>

@@ -1,1 +1,1 @@
-![Castle scout](https://cdn.discordapp.com/emojis/712440199661224027.png) [Castle scout](https://github.com/Suiticals/Suity-Bot/wiki/Castle-scout)
+![Castle scout](https://cdn.discordapp.com/emojis/712440199661224027.png) [Castle scout](https://github.com/Suiticals/Suity-Bot/wiki/Castle-scout)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 24<br>

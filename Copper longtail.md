@@ -1,1 +1,1 @@
-![Copper longtail](https://cdn.discordapp.com/emojis/678356487483162655.png) [Copper longtail](https://github.com/Suiticals/Suity-Bot/wiki/Copper-longtail)
+![Copper longtail](https://cdn.discordapp.com/emojis/678356487483162655.png) [Copper longtail](https://github.com/Suiticals/Suity-Bot/wiki/Copper-longtail)===Requirements===<br>![Hunter](https://cdn.discordapp.com/emojis/557347287836131328.png) [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 9<br>

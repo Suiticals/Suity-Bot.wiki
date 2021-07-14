@@ -1,1 +1,1 @@
-![Gardener Wyson](https://cdn.discordapp.com/emojis/712439151374368780.png) [Gardener Wyson](https://github.com/Suiticals/Suity-Bot/wiki/Gardener-Wyson)
+![Gardener Wyson](https://cdn.discordapp.com/emojis/712439151374368780.png) [Gardener Wyson](https://github.com/Suiticals/Suity-Bot/wiki/Gardener-Wyson)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 22<br>

@@ -1,1 +1,1 @@
-![Imphide boots](https://cdn.discordapp.com/emojis/666407312239362048.png) [Imphide boots](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-boots)
+![Imphide boots](https://cdn.discordapp.com/emojis/666407312239362048.png) [Imphide boots](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-boots)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 1<br>

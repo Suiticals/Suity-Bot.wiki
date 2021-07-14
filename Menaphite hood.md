@@ -1,1 +1,1 @@
-![Menaphite hood](https://cdn.discordapp.com/emojis/857741246541725697.png) [Menaphite hood](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-hood)
+![Menaphite hood](https://cdn.discordapp.com/emojis/857741246541725697.png) [Menaphite hood](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-hood)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 50<br>

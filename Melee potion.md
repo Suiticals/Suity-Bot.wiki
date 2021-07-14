@@ -1,1 +1,1 @@
-![Melee potion](https://cdn.discordapp.com/emojis/787708298928586802.png) [Melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Melee-potion)
+![Melee potion](https://cdn.discordapp.com/emojis/787708298928586802.png) [Melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Melee-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 16<br>

@@ -1,1 +1,1 @@
-![Dwellberry bush](https://cdn.discordapp.com/emojis/665782582809460746.png) [Dwellberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-bush)
+![Dwellberry bush](https://cdn.discordapp.com/emojis/665782582809460746.png) [Dwellberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-bush)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 52<br>

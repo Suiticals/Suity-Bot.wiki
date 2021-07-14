@@ -1,1 +1,1 @@
-![Raw swordfish](https://cdn.discordapp.com/emojis/663803111030128670.png) [Raw swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-swordfish)
+![Raw swordfish](https://cdn.discordapp.com/emojis/663803111030128670.png) [Raw swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-swordfish)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 50<br>

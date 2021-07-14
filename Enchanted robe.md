@@ -1,1 +1,1 @@
-![Enchanted robe](https://cdn.discordapp.com/emojis/789944334043971604.png) [Enchanted robe](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-robe)
+![Enchanted robe](https://cdn.discordapp.com/emojis/789944334043971604.png) [Enchanted robe](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-robe)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

@@ -1,1 +1,1 @@
-![Aleck's hunter emporium](https://cdn.discordapp.com/emojis/557347287836131328.png) [Aleck's hunter emporium](https://github.com/Suiticals/Suity-Bot/wiki/Aleck's-hunter-emporium)
+![Aleck's hunter emporium](https://cdn.discordapp.com/emojis/557347287836131328.png) [Aleck's hunter emporium](https://github.com/Suiticals/Suity-Bot/wiki/Aleck's-hunter-emporium)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 51<br>

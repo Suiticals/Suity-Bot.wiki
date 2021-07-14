@@ -1,1 +1,1 @@
-![Green dragonhide shield](https://cdn.discordapp.com/emojis/787457794731278399.png) [Green dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-shield)
+![Green dragonhide shield](https://cdn.discordapp.com/emojis/787457794731278399.png) [Green dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-shield)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 40<br>

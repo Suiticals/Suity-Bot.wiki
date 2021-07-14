@@ -1,1 +1,1 @@
-![Adamant mace](https://cdn.discordapp.com/emojis/857741247014764554.png) [Adamant mace](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-mace)
+![Adamant mace](https://cdn.discordapp.com/emojis/857741247014764554.png) [Adamant mace](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-mace)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 30<br>

@@ -1,1 +1,1 @@
-![Trout](https://cdn.discordapp.com/emojis/663805471211388930.png) [Trout](https://github.com/Suiticals/Suity-Bot/wiki/Trout)
+![Trout](https://cdn.discordapp.com/emojis/663805471211388930.png) [Trout](https://github.com/Suiticals/Suity-Bot/wiki/Trout)===Requirements===<br>![Cooking](https://cdn.discordapp.com/emojis/557347192541675556.png) [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 20<br>

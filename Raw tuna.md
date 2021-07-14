@@ -1,1 +1,1 @@
-![Raw tuna](https://cdn.discordapp.com/emojis/663805217338556428.png) [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna)
+![Raw tuna](https://cdn.discordapp.com/emojis/663805217338556428.png) [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 37<br>

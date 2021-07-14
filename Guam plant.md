@@ -1,1 +1,1 @@
-![Guam plant](https://cdn.discordapp.com/emojis/663134982197215262.png) [Guam plant](https://github.com/Suiticals/Suity-Bot/wiki/Guam-plant)
+![Guam plant](https://cdn.discordapp.com/emojis/663134982197215262.png) [Guam plant](https://github.com/Suiticals/Suity-Bot/wiki/Guam-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 14<br>

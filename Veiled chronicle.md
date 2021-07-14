@@ -1,1 +1,1 @@
-![Veiled chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Veiled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Veiled-chronicle)
+![Veiled chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Veiled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Veiled-chronicle)===Requirements===<br>![Imperial district II](https://cdn.discordapp.com/emojis/855135585663451156.png) [Imperial district II](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-II) completed<br>

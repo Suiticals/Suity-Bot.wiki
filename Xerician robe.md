@@ -1,1 +1,1 @@
-![Xerician robe](https://cdn.discordapp.com/emojis/679135934322573326.png) [Xerician robe](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-robe)
+![Xerician robe](https://cdn.discordapp.com/emojis/679135934322573326.png) [Xerician robe](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-robe)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 25<br>

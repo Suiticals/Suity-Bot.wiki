@@ -1,1 +1,1 @@
-![Desert camo legs](https://cdn.discordapp.com/emojis/680942370119745565.png) [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs)
+![Desert camo legs](https://cdn.discordapp.com/emojis/680942370119745565.png) [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 24<br>

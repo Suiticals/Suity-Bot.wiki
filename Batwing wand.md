@@ -1,1 +1,1 @@
-![Batwing wand](https://cdn.discordapp.com/emojis/789940140848054292.png) [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-wand)
+![Batwing wand](https://cdn.discordapp.com/emojis/789940140848054292.png) [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-wand)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 20<br>

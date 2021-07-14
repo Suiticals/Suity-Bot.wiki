@@ -1,1 +1,1 @@
-![Carapace boots](https://cdn.discordapp.com/emojis/666901145536692224.png) [Carapace boots](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-boots)
+![Carapace boots](https://cdn.discordapp.com/emojis/666901145536692224.png) [Carapace boots](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-boots)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 25<br>

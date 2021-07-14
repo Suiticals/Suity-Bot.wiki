@@ -1,1 +1,1 @@
-![Air rune](https://cdn.discordapp.com/emojis/666404301207502868.png) [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune)
+![Air rune](https://cdn.discordapp.com/emojis/666404301207502868.png) [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune)===Requirements===<br>![Runecrafting](https://cdn.discordapp.com/emojis/557347335428898838.png) [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting): 1<br>

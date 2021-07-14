@@ -1,1 +1,1 @@
-![Master book](https://cdn.discordapp.com/emojis/789940140742541382.png) [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book)
+![Master book](https://cdn.discordapp.com/emojis/789940140742541382.png) [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

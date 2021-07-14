@@ -1,1 +1,1 @@
-![Davy kebbit hat](https://cdn.discordapp.com/emojis/679122306043346974.png) [Davy kebbit hat](https://github.com/Suiticals/Suity-Bot/wiki/Davy-kebbit-hat)
+![Davy kebbit hat](https://cdn.discordapp.com/emojis/679122306043346974.png) [Davy kebbit hat](https://github.com/Suiticals/Suity-Bot/wiki/Davy-kebbit-hat)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 52<br>

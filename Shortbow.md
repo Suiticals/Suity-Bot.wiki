@@ -1,1 +1,1 @@
-![Shortbow](https://cdn.discordapp.com/emojis/666892530578882560.png) [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow)
+![Shortbow](https://cdn.discordapp.com/emojis/666892530578882560.png) [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 1<br>

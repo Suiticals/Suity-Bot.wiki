@@ -1,1 +1,1 @@
-![Hard leather cowl](https://cdn.discordapp.com/emojis/666898194738970626.png) [Hard leather cowl](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-cowl)
+![Hard leather cowl](https://cdn.discordapp.com/emojis/666898194738970626.png) [Hard leather cowl](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-cowl)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 5<br>

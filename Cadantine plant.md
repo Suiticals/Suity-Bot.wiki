@@ -1,1 +1,1 @@
-![Cadantine plant](https://cdn.discordapp.com/emojis/663136988521693233.png) [Cadantine plant](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-plant)
+![Cadantine plant](https://cdn.discordapp.com/emojis/663136988521693233.png) [Cadantine plant](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 64<br>

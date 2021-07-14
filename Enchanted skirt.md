@@ -1,1 +1,1 @@
-![Enchanted skirt](https://cdn.discordapp.com/emojis/789944334056816660.png) [Enchanted skirt](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-skirt)
+![Enchanted skirt](https://cdn.discordapp.com/emojis/789944334056816660.png) [Enchanted skirt](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-skirt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 60<br>

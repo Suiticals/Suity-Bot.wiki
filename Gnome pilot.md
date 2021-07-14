@@ -1,1 +1,1 @@
-![Gnome pilot](https://cdn.discordapp.com/emojis/712441666874638487.png) [Gnome pilot](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-pilot)
+![Gnome pilot](https://cdn.discordapp.com/emojis/712441666874638487.png) [Gnome pilot](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-pilot)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 39<br>

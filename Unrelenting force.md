@@ -1,1 +1,1 @@
-![Unrelenting force](https://cdn.discordapp.com/emojis/860931755866325002.png) [Unrelenting force](https://github.com/Suiticals/Suity-Bot/wiki/Unrelenting-force)
+![Unrelenting force](https://cdn.discordapp.com/emojis/860931755866325002.png) [Unrelenting force](https://github.com/Suiticals/Suity-Bot/wiki/Unrelenting-force)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 38<br>

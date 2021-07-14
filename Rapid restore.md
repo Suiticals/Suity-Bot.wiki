@@ -1,1 +1,1 @@
-![Rapid restore](https://cdn.discordapp.com/emojis/860931755614535681.png) [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore)
+![Rapid restore](https://cdn.discordapp.com/emojis/860931755614535681.png) [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 30<br>

@@ -1,1 +1,1 @@
-![Mystic shield](https://cdn.discordapp.com/emojis/789947598873952276.png) [Mystic shield](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-shield)
+![Mystic shield](https://cdn.discordapp.com/emojis/789947598873952276.png) [Mystic shield](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-shield)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 40<br>

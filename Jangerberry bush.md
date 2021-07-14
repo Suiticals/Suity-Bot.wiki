@@ -1,1 +1,1 @@
-![Jangerberry bush](https://cdn.discordapp.com/emojis/665782644352745483.png) [Jangerberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberry-bush)
+![Jangerberry bush](https://cdn.discordapp.com/emojis/665782644352745483.png) [Jangerberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberry-bush)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 13<br>

@@ -1,1 +1,1 @@
-![Yew shortbow](https://cdn.discordapp.com/emojis/666892658723127316.png) [Yew shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Yew-shortbow)
+![Yew shortbow](https://cdn.discordapp.com/emojis/666892658723127316.png) [Yew shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Yew-shortbow)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 40<br>

@@ -1,1 +1,1 @@
-![Woad plant](https://cdn.discordapp.com/emojis/665791247763374080.png) [Woad plant](https://github.com/Suiticals/Suity-Bot/wiki/Woad-plant)
+![Woad plant](https://cdn.discordapp.com/emojis/665791247763374080.png) [Woad plant](https://github.com/Suiticals/Suity-Bot/wiki/Woad-plant)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 19<br>

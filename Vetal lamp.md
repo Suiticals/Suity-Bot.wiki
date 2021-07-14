@@ -1,1 +1,1 @@
-![Vetal lamp](https://cdn.discordapp.com/emojis/855097266616533022.png) [Vetal lamp](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-lamp)
+![Vetal lamp](https://cdn.discordapp.com/emojis/855097266616533022.png) [Vetal lamp](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-lamp)===Requirements===<br>![Lamps from the Golden City](https://cdn.discordapp.com/emojis/855097266426347560.png) [Lamps from the Golden City](https://github.com/Suiticals/Suity-Bot/wiki/Lamps-from-the-Golden-City) completed<br>

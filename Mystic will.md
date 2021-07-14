@@ -1,1 +1,1 @@
-![Mystic will](https://cdn.discordapp.com/emojis/860931756031213568.png) [Mystic will](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-will)
+![Mystic will](https://cdn.discordapp.com/emojis/860931756031213568.png) [Mystic will](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-will)===Requirements===<br>![Prayer](https://cdn.discordapp.com/emojis/860943040986349609.png) [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 15<br>

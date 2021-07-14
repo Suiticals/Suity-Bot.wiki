@@ -1,1 +1,1 @@
-![Mithril arrow](https://cdn.discordapp.com/emojis/666892765061185546.png) [Mithril arrow](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-arrow)
+![Mithril arrow](https://cdn.discordapp.com/emojis/666892765061185546.png) [Mithril arrow](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-arrow)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 20<br>

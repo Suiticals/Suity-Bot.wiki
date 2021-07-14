@@ -1,1 +1,1 @@
-![Pineapple bush](https://cdn.discordapp.com/emojis/786963136438730773.png) [Pineapple bush](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-bush)
+![Pineapple bush](https://cdn.discordapp.com/emojis/786963136438730773.png) [Pineapple bush](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-bush)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 57<br>

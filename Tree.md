@@ -1,1 +1,1 @@
-![Tree](https://cdn.discordapp.com/emojis/665782046458773544.png) [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree)
+![Tree](https://cdn.discordapp.com/emojis/665782046458773544.png) [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree)===Requirements===<br>![Farming](https://cdn.discordapp.com/emojis/557347246497333249.png) [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 8<br>![Woodcutting](https://cdn.discordapp.com/emojis/557347378370314261.png) [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting): 1<br>

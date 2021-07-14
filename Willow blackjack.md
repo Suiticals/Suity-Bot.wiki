@@ -1,1 +1,1 @@
-![Willow blackjack](https://cdn.discordapp.com/emojis/712612156880977970.png) [Willow blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Willow-blackjack)
+![Willow blackjack](https://cdn.discordapp.com/emojis/712612156880977970.png) [Willow blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Willow-blackjack)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 5<br>

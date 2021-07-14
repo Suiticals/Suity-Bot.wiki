@@ -1,1 +1,1 @@
-![Leather body](https://cdn.discordapp.com/emojis/666895827788234768.png) [Leather body](https://github.com/Suiticals/Suity-Bot/wiki/Leather-body)
+![Leather body](https://cdn.discordapp.com/emojis/666895827788234768.png) [Leather body](https://github.com/Suiticals/Suity-Bot/wiki/Leather-body)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 1<br>

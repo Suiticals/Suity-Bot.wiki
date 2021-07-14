@@ -1,1 +1,1 @@
-![Magic arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Magic arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Magic-arrow-shaft)
+![Magic arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) [Magic arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Magic-arrow-shaft)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 50<br>

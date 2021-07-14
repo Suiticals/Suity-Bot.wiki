@@ -1,1 +1,1 @@
-![Apprentice wand](https://cdn.discordapp.com/emojis/789940140809912351.png) [Apprentice wand](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-wand)
+![Apprentice wand](https://cdn.discordapp.com/emojis/789940140809912351.png) [Apprentice wand](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-wand)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 30<br>

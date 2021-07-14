@@ -1,1 +1,1 @@
-![Yak hide body](https://cdn.discordapp.com/emojis/678347502587478097.png) [Yak hide body](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-body)
+![Yak hide body](https://cdn.discordapp.com/emojis/678347502587478097.png) [Yak hide body](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-body)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 15<br>

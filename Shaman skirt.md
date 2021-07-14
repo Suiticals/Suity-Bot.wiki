@@ -1,1 +1,1 @@
-![Shaman skirt](https://cdn.discordapp.com/emojis/789940140662325269.png) [Shaman skirt](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-skirt)
+![Shaman skirt](https://cdn.discordapp.com/emojis/789940140662325269.png) [Shaman skirt](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-skirt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 10<br>

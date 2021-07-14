@@ -1,1 +1,1 @@
-![Yew blackjack](https://cdn.discordapp.com/emojis/712612190649319495.png) [Yew blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Yew-blackjack)
+![Yew blackjack](https://cdn.discordapp.com/emojis/712612190649319495.png) [Yew blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Yew-blackjack)===Requirements===<br>![Fletching](https://cdn.discordapp.com/emojis/557347272673722408.png) [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching): 15<br>

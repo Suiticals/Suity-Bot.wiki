@@ -1,1 +1,1 @@
-![Concoction chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Concoction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Concoction-chronicle)
+![Concoction chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Concoction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Concoction-chronicle)===Requirements===<br>![Imperial district II](https://cdn.discordapp.com/emojis/855135585663451156.png) [Imperial district II](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-II) completed<br>

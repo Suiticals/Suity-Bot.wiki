@@ -1,1 +1,1 @@
-![Blue dragonhide chaps](https://cdn.discordapp.com/emojis/666906473154215936.png) [Blue dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-chaps)
+![Blue dragonhide chaps](https://cdn.discordapp.com/emojis/666906473154215936.png) [Blue dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-chaps)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 50<br>

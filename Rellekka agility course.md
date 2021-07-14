@@ -1,1 +1,1 @@
-![Rellekka agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Rellekka agility course](https://github.com/Suiticals/Suity-Bot/wiki/Rellekka-agility-course)
+![Rellekka agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Rellekka agility course](https://github.com/Suiticals/Suity-Bot/wiki/Rellekka-agility-course)===Requirements===<br>![Agility](https://cdn.discordapp.com/emojis/557347157867495445.png) [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility): 65<br>

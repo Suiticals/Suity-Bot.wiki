@@ -1,1 +1,1 @@
-![Diango's toy store](https://cdn.discordapp.com/emojis/712437733347426305.png) [Diango's toy store](https://github.com/Suiticals/Suity-Bot/wiki/Diango's-toy-store)
+![Diango's toy store](https://cdn.discordapp.com/emojis/712437733347426305.png) [Diango's toy store](https://github.com/Suiticals/Suity-Bot/wiki/Diango's-toy-store)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 8<br>

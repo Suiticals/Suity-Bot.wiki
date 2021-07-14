@@ -1,1 +1,1 @@
-![Extreme summoning potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-summoning-potion)
+![Extreme summoning potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-summoning-potion)===Requirements===<br>![Herblore](https://cdn.discordapp.com/emojis/557347279304917089.png) [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 77<br>

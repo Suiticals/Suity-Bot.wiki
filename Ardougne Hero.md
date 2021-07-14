@@ -1,1 +1,1 @@
-![Ardougne Hero](https://cdn.discordapp.com/emojis/712440255609045002.png) [Ardougne Hero](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Hero)
+![Ardougne Hero](https://cdn.discordapp.com/emojis/712440255609045002.png) [Ardougne Hero](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Hero)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 43<br>

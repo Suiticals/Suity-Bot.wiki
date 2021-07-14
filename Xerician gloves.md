@@ -1,1 +1,1 @@
-![Xerician gloves](https://cdn.discordapp.com/emojis/679745346435284996.png) [Xerician gloves](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-gloves)
+![Xerician gloves](https://cdn.discordapp.com/emojis/679745346435284996.png) [Xerician gloves](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-gloves)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 25<br>

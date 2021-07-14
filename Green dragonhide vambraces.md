@@ -1,1 +1,1 @@
-![Green dragonhide vambraces](https://cdn.discordapp.com/emojis/666906552376229906.png) [Green dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-vambraces)
+![Green dragonhide vambraces](https://cdn.discordapp.com/emojis/666906552376229906.png) [Green dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-vambraces)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 40<br>

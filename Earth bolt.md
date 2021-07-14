@@ -1,1 +1,1 @@
-![Earth bolt](https://cdn.discordapp.com/emojis/789984727243030529.png) [Earth bolt](https://github.com/Suiticals/Suity-Bot/wiki/Earth-bolt)
+![Earth bolt](https://cdn.discordapp.com/emojis/789984727243030529.png) [Earth bolt](https://github.com/Suiticals/Suity-Bot/wiki/Earth-bolt)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 30<br>

@@ -1,1 +1,1 @@
-![Bribe palace guard](https://cdn.discordapp.com/emojis/712439050925113344.png) [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard)
+![Bribe palace guard](https://cdn.discordapp.com/emojis/712439050925113344.png) [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard)===Requirements===<br>![Thieving](https://cdn.discordapp.com/emojis/557347371768610837.png) [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 16<br>

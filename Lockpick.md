@@ -1,1 +1,1 @@
-![Lockpick](https://cdn.discordapp.com/emojis/712618116223336468.png) [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick)
+![Lockpick](https://cdn.discordapp.com/emojis/712618116223336468.png) [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick)===Requirements===<br>![Smithing](https://cdn.discordapp.com/emojis/557347351405264916.png) [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing): 5<br>

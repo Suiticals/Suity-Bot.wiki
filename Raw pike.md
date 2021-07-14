@@ -1,1 +1,1 @@
-![Raw pike](https://cdn.discordapp.com/emojis/663813978857668609.png) [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw-pike)
+![Raw pike](https://cdn.discordapp.com/emojis/663813978857668609.png) [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw-pike)===Requirements===<br>![Fishing](https://cdn.discordapp.com/emojis/557347265715503146.png) [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 25<br>

@@ -1,1 +1,1 @@
-![Imphide gloves](https://cdn.discordapp.com/emojis/666407221248393256.png) [Imphide gloves](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-gloves)
+![Imphide gloves](https://cdn.discordapp.com/emojis/666407221248393256.png) [Imphide gloves](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-gloves)===Requirements===<br>![Enchanting](https://cdn.discordapp.com/emojis/676557555551567873.png) [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 1<br>
