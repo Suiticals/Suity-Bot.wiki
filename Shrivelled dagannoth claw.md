@@ -1,1 +1,1 @@
-![Shrivelled dagannoth claw](https://cdn.discordapp.com/emojis/32805449563732836402.png) Shrivelled dagannoth claw
+![Shrivelled dagannoth claw](https://cdn.discordapp.com/emojis/805449563732836402.png) Shrivelled dagannoth claw

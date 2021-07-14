@@ -1,1 +1,1 @@
-![Dashing kebbit fur](https://cdn.discordapp.com/emojis/1679067102950457365.png) Dashing kebbit fur
+![Dashing kebbit fur](https://cdn.discordapp.com/emojis/679067102950457365.png) Dashing kebbit fur

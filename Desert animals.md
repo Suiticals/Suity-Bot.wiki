@@ -1,1 +1,1 @@
-![Desert animals](https://cdn.discordapp.com/emojis/.png) Desert animals
+None Desert animals

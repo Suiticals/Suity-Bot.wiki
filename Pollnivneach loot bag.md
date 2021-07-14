@@ -1,1 +1,1 @@
-![Pollnivneach loot bag](https://cdn.discordapp.com/emojis/50786703772806021120.png) Pollnivneach loot bag
+![Pollnivneach loot bag](https://cdn.discordapp.com/emojis/786703772806021120.png) Pollnivneach loot bag

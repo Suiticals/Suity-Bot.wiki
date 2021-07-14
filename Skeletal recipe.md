@@ -1,1 +1,1 @@
-![Skeletal recipe](https://cdn.discordapp.com/emojis/37805449563606483025.png) Skeletal recipe
+![Skeletal recipe](https://cdn.discordapp.com/emojis/805449563606483025.png) Skeletal recipe

@@ -1,1 +1,1 @@
-![Woodland camo top](https://cdn.discordapp.com/emojis/2679122082994454568.png) Woodland camo top
+![Woodland camo top](https://cdn.discordapp.com/emojis/679122082994454568.png) Woodland camo top

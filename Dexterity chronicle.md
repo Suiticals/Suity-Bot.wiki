@@ -1,1 +1,1 @@
-![Dexterity chronicle](https://cdn.discordapp.com/emojis/31860931755976818718.png) Dexterity chronicle
+![Dexterity chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) Dexterity chronicle

@@ -1,1 +1,1 @@
-![Delicate parts](https://cdn.discordapp.com/emojis/44802910118835912754.png) Delicate parts
+![Delicate parts](https://cdn.discordapp.com/emojis/802910118835912754.png) Delicate parts

@@ -1,1 +1,1 @@
-![Yak hide stethoscope](https://cdn.discordapp.com/emojis/43860931755804065833.png) Yak hide stethoscope
+![Yak hide stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) Yak hide stethoscope

@@ -1,1 +1,1 @@
-![Sacred calf](https://cdn.discordapp.com/emojis/2786975773047128115.png) Sacred calf
+![Sacred calf](https://cdn.discordapp.com/emojis/786975773047128115.png) Sacred calf

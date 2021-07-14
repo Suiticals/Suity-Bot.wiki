@@ -1,1 +1,1 @@
-![Spottier cape](https://cdn.discordapp.com/emojis/2679122277769412659.png) Spottier cape
+![Spottier cape](https://cdn.discordapp.com/emojis/679122277769412659.png) Spottier cape

@@ -1,1 +1,1 @@
-![Rock-shell helm](https://cdn.discordapp.com/emojis/16805449563392835635.png) Rock-shell helm
+![Rock-shell helm](https://cdn.discordapp.com/emojis/805449563392835635.png) Rock-shell helm

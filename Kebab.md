@@ -1,1 +1,1 @@
-![Kebab](https://cdn.discordapp.com/emojis/1712612008905932810.png) Kebab
+![Kebab](https://cdn.discordapp.com/emojis/712612008905932810.png) Kebab

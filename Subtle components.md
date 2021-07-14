@@ -1,1 +1,1 @@
-![Subtle components](https://cdn.discordapp.com/emojis/18802914619702116404.png) Subtle components
+![Subtle components](https://cdn.discordapp.com/emojis/802914619702116404.png) Subtle components

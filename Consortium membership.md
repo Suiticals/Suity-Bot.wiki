@@ -1,1 +1,1 @@
-![Consortium membership](https://cdn.discordapp.com/emojis/5808817057843642368.png) Consortium membership
+![Consortium membership](https://cdn.discordapp.com/emojis/808817057843642368.png) Consortium membership

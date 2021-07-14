@@ -1,1 +1,1 @@
-![Xerician gloves](https://cdn.discordapp.com/emojis/1679745346435284996.png) Xerician gloves
+![Xerician gloves](https://cdn.discordapp.com/emojis/679745346435284996.png) Xerician gloves

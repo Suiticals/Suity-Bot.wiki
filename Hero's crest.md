@@ -1,1 +1,1 @@
-![Hero's crest](https://cdn.discordapp.com/emojis/2712616901351571486.png) Hero's crest
+![Hero's crest](https://cdn.discordapp.com/emojis/712616901351571486.png) Hero's crest

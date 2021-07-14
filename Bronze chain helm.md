@@ -1,1 +1,1 @@
-![Bronze chain helm](https://cdn.discordapp.com/emojis/18787453825690763266.png) Bronze chain helm
+![Bronze chain helm](https://cdn.discordapp.com/emojis/787453825690763266.png) Bronze chain helm

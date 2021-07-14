@@ -1,1 +1,1 @@
-![Blue dragon scale](https://cdn.discordapp.com/emojis/34786985712788176896.png) Blue dragon scale
+![Blue dragon scale](https://cdn.discordapp.com/emojis/786985712788176896.png) Blue dragon scale

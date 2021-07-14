@@ -1,1 +1,1 @@
-![Rune essence](https://cdn.discordapp.com/emojis/50789921787931525140.png) Rune essence
+![Rune essence](https://cdn.discordapp.com/emojis/789921787931525140.png) Rune essence

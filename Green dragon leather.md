@@ -1,1 +1,1 @@
-![Green dragon leather](https://cdn.discordapp.com/emojis/1666895656354578433.png) Green dragon leather
+![Green dragon leather](https://cdn.discordapp.com/emojis/666895656354578433.png) Green dragon leather

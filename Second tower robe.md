@@ -1,1 +1,1 @@
-![Second tower robe](https://cdn.discordapp.com/emojis/4789943860193263636.png) Second tower robe
+![Second tower robe](https://cdn.discordapp.com/emojis/789943860193263636.png) Second tower robe

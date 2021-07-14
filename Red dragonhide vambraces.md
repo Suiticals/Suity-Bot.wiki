@@ -1,1 +1,1 @@
-![Red dragonhide vambraces](https://cdn.discordapp.com/emojis/35787470062851719219.png) Red dragonhide vambraces
+![Red dragonhide vambraces](https://cdn.discordapp.com/emojis/787470062851719219.png) Red dragonhide vambraces

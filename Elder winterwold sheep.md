@@ -1,1 +1,1 @@
-![Elder winterwold sheep](https://cdn.discordapp.com/emojis/20786971837560782879.png) Elder winterwold sheep
+![Elder winterwold sheep](https://cdn.discordapp.com/emojis/786971837560782879.png) Elder winterwold sheep

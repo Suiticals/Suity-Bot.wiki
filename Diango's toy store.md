@@ -1,1 +1,1 @@
-![Diango's toy store](https://cdn.discordapp.com/emojis/1712437733347426305.png) Diango's toy store
+![Diango's toy store](https://cdn.discordapp.com/emojis/712437733347426305.png) Diango's toy store

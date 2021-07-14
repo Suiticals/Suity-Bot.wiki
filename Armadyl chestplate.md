@@ -1,1 +1,1 @@
-![Armadyl chestplate](https://cdn.discordapp.com/emojis/18805468014040186920.png) Armadyl chestplate
+![Armadyl chestplate](https://cdn.discordapp.com/emojis/805468014040186920.png) Armadyl chestplate

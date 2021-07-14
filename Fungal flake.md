@@ -1,1 +1,1 @@
-![Fungal flake](https://cdn.discordapp.com/emojis/8789924171663540254.png) Fungal flake
+![Fungal flake](https://cdn.discordapp.com/emojis/789924171663540254.png) Fungal flake

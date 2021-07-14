@@ -1,1 +1,1 @@
-![Affluent soul obelisk](https://cdn.discordapp.com/emojis/49855097266678792222.png) Affluent soul obelisk
+![Affluent soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) Affluent soul obelisk

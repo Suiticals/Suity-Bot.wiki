@@ -1,1 +1,1 @@
-![Super farming potion](https://cdn.discordapp.com/emojis/20787694886988152862.png) Super farming potion
+![Super farming potion](https://cdn.discordapp.com/emojis/787694886988152862.png) Super farming potion

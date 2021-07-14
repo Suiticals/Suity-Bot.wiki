@@ -1,1 +1,1 @@
-![Meteor Strike](https://cdn.discordapp.com/emojis/37800136914736644106.png) Meteor Strike
+![Meteor Strike](https://cdn.discordapp.com/emojis/800136914736644106.png) Meteor Strike

@@ -1,1 +1,1 @@
-![Resourceful relic of Crondis](https://cdn.discordapp.com/emojis/30860931755834081291.png) Resourceful relic of Crondis
+![Resourceful relic of Crondis](https://cdn.discordapp.com/emojis/860931755834081291.png) Resourceful relic of Crondis

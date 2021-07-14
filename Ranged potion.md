@@ -1,1 +1,1 @@
-![Ranged potion](https://cdn.discordapp.com/emojis/13787691862974660638.png) Ranged potion
+![Ranged potion](https://cdn.discordapp.com/emojis/787691862974660638.png) Ranged potion

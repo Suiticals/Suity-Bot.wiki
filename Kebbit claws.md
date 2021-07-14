@@ -1,1 +1,1 @@
-![Kebbit claws](https://cdn.discordapp.com/emojis/1679067137549139981.png) Kebbit claws
+![Kebbit claws](https://cdn.discordapp.com/emojis/679067137549139981.png) Kebbit claws

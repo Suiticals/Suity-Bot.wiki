@@ -1,1 +1,1 @@
-![Golden scarab](https://cdn.discordapp.com/emojis/44855097266585993276.png) Golden scarab
+![Golden scarab](https://cdn.discordapp.com/emojis/855097266585993276.png) Golden scarab

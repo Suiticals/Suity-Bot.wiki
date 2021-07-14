@@ -1,1 +1,1 @@
-![Lesser Sonic Wave](https://cdn.discordapp.com/emojis/1800146368584744970.png) Lesser Sonic Wave
+![Lesser Sonic Wave](https://cdn.discordapp.com/emojis/800146368584744970.png) Lesser Sonic Wave

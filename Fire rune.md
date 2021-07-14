@@ -1,1 +1,1 @@
-![Fire rune](https://cdn.discordapp.com/emojis/1666404389329698818.png) Fire rune
+![Fire rune](https://cdn.discordapp.com/emojis/666404389329698818.png) Fire rune

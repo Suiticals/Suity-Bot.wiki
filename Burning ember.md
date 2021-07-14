@@ -1,1 +1,1 @@
-![Burning ember](https://cdn.discordapp.com/emojis/22787002906183336006.png) Burning ember
+![Burning ember](https://cdn.discordapp.com/emojis/787002906183336006.png) Burning ember

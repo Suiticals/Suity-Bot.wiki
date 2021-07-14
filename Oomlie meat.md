@@ -1,1 +1,1 @@
-![Oomlie meat](https://cdn.discordapp.com/emojis/25786985712725000253.png) Oomlie meat
+![Oomlie meat](https://cdn.discordapp.com/emojis/786985712725000253.png) Oomlie meat

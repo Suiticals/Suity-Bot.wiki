@@ -1,1 +1,1 @@
-![Dark wizard skirt](https://cdn.discordapp.com/emojis/32789981238563700776.png) Dark wizard skirt
+![Dark wizard skirt](https://cdn.discordapp.com/emojis/789981238563700776.png) Dark wizard skirt

@@ -1,1 +1,1 @@
-![Needle Strike](https://cdn.discordapp.com/emojis/36800146368483688448.png) Needle Strike
+![Needle Strike](https://cdn.discordapp.com/emojis/800146368483688448.png) Needle Strike

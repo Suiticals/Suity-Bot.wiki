@@ -1,1 +1,1 @@
-![Barb tailed skew](https://cdn.discordapp.com/emojis/1679067344290447360.png) Barb tailed skew
+![Barb tailed skew](https://cdn.discordapp.com/emojis/679067344290447360.png) Barb tailed skew

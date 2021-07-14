@@ -1,1 +1,1 @@
-![Shadow Tendrils](https://cdn.discordapp.com/emojis/47800146368273842217.png) Shadow Tendrils
+![Shadow Tendrils](https://cdn.discordapp.com/emojis/800146368273842217.png) Shadow Tendrils

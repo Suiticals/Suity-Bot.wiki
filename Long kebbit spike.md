@@ -1,1 +1,1 @@
-![Long kebbit spike](https://cdn.discordapp.com/emojis/1679067250514198528.png) Long kebbit spike
+![Long kebbit spike](https://cdn.discordapp.com/emojis/679067250514198528.png) Long kebbit spike

@@ -1,1 +1,1 @@
-![Ghul handle](https://cdn.discordapp.com/emojis/19855097266557550612.png) Ghul handle
+![Ghul handle](https://cdn.discordapp.com/emojis/855097266557550612.png) Ghul handle

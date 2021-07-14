@@ -1,1 +1,1 @@
-![Body rune](https://cdn.discordapp.com/emojis/1666404477175201813.png) Body rune
+![Body rune](https://cdn.discordapp.com/emojis/666404477175201813.png) Body rune

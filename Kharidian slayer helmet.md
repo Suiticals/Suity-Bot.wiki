@@ -1,1 +1,1 @@
-![Kharidian slayer helmet](https://cdn.discordapp.com/emojis/34857741246565842974.png) Kharidian slayer helmet
+![Kharidian slayer helmet](https://cdn.discordapp.com/emojis/857741246565842974.png) Kharidian slayer helmet

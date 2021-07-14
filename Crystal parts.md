@@ -1,1 +1,1 @@
-![Crystal parts](https://cdn.discordapp.com/emojis/42802910118722273321.png) Crystal parts
+![Crystal parts](https://cdn.discordapp.com/emojis/802910118722273321.png) Crystal parts

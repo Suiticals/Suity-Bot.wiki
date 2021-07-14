@@ -1,1 +1,1 @@
-![Mystic cloth](https://cdn.discordapp.com/emojis/11789924171538759710.png) Mystic cloth
+![Mystic cloth](https://cdn.discordapp.com/emojis/789924171538759710.png) Mystic cloth

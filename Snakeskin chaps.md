@@ -1,1 +1,1 @@
-![Snakeskin chaps](https://cdn.discordapp.com/emojis/2666901381054988288.png) Snakeskin chaps
+![Snakeskin chaps](https://cdn.discordapp.com/emojis/666901381054988288.png) Snakeskin chaps

@@ -1,1 +1,1 @@
-![Steel chain helm](https://cdn.discordapp.com/emojis/20787453826126184449.png) Steel chain helm
+![Steel chain helm](https://cdn.discordapp.com/emojis/787453826126184449.png) Steel chain helm

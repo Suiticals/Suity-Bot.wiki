@@ -1,1 +1,1 @@
-![Studded leather gloves](https://cdn.discordapp.com/emojis/2666898825767551016.png) Studded leather gloves
+![Studded leather gloves](https://cdn.discordapp.com/emojis/666898825767551016.png) Studded leather gloves

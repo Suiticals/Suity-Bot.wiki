@@ -1,1 +1,1 @@
-![Incendiary Shot](https://cdn.discordapp.com/emojis/45800146368562724884.png) Incendiary Shot
+![Incendiary Shot](https://cdn.discordapp.com/emojis/800146368562724884.png) Incendiary Shot

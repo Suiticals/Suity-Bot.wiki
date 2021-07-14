@@ -1,1 +1,1 @@
-![Black mask](https://cdn.discordapp.com/emojis/14787000993463795742.png) Black mask
+![Black mask](https://cdn.discordapp.com/emojis/787000993463795742.png) Black mask

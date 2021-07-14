@@ -1,1 +1,1 @@
-![Xerician skirt](https://cdn.discordapp.com/emojis/2679135947748802563.png) Xerician skirt
+![Xerician skirt](https://cdn.discordapp.com/emojis/679135947748802563.png) Xerician skirt

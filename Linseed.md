@@ -1,1 +1,1 @@
-![Linseed](https://cdn.discordapp.com/emojis/2666902485088075776.png) Linseed
+![Linseed](https://cdn.discordapp.com/emojis/666902485088075776.png) Linseed

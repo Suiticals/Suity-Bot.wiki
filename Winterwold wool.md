@@ -1,1 +1,1 @@
-![Winterwold wool](https://cdn.discordapp.com/emojis/39786985712956342303.png) Winterwold wool
+![Winterwold wool](https://cdn.discordapp.com/emojis/786985712956342303.png) Winterwold wool

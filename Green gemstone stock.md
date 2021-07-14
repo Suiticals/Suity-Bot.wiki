@@ -1,1 +1,1 @@
-![Green gemstone stock](https://cdn.discordapp.com/emojis/15852661378489253949.png) Green gemstone stock
+![Green gemstone stock](https://cdn.discordapp.com/emojis/852661378489253949.png) Green gemstone stock

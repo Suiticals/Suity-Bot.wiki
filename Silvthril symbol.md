@@ -1,1 +1,1 @@
-![Silvthril symbol](https://cdn.discordapp.com/emojis/1712437648417095822.png) Silvthril symbol
+![Silvthril symbol](https://cdn.discordapp.com/emojis/712437648417095822.png) Silvthril symbol

@@ -1,1 +1,1 @@
-![Arrow shaft](https://cdn.discordapp.com/emojis/1674023927630135307.png) Arrow shaft
+![Arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) Arrow shaft

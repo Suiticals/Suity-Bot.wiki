@@ -1,1 +1,1 @@
-![Jug of wine](https://cdn.discordapp.com/emojis/1712614537182052405.png) Jug of wine
+![Jug of wine](https://cdn.discordapp.com/emojis/712614537182052405.png) Jug of wine

@@ -1,1 +1,1 @@
-![Farseer ring](https://cdn.discordapp.com/emojis/10805449563267399691.png) Farseer ring
+![Farseer ring](https://cdn.discordapp.com/emojis/805449563267399691.png) Farseer ring

@@ -1,1 +1,1 @@
-![Bandos godsword](https://cdn.discordapp.com/emojis/10805468014576402443.png) Bandos godsword
+![Bandos godsword](https://cdn.discordapp.com/emojis/805468014576402443.png) Bandos godsword

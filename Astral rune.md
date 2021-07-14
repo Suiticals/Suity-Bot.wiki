@@ -1,1 +1,1 @@
-![Astral rune](https://cdn.discordapp.com/emojis/1666404778170908725.png) Astral rune
+![Astral rune](https://cdn.discordapp.com/emojis/666404778170908725.png) Astral rune

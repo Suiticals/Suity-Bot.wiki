@@ -1,1 +1,1 @@
-![Royal dragonhide boots](https://cdn.discordapp.com/emojis/8787000993291567144.png) Royal dragonhide boots
+![Royal dragonhide boots](https://cdn.discordapp.com/emojis/787000993291567144.png) Royal dragonhide boots

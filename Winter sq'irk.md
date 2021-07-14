@@ -1,1 +1,1 @@
-![Winter sq'irk](https://cdn.discordapp.com/emojis/40786703772503506944.png) Winter sq'irk
+![Winter sq'irk](https://cdn.discordapp.com/emojis/786703772503506944.png) Winter sq'irk

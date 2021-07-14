@@ -1,1 +1,1 @@
-![Initiate hauberk](https://cdn.discordapp.com/emojis/28857741246700453902.png) Initiate hauberk
+![Initiate hauberk](https://cdn.discordapp.com/emojis/857741246700453902.png) Initiate hauberk

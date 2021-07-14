@@ -1,1 +1,1 @@
-![Snipe](https://cdn.discordapp.com/emojis/32800146368308051988.png) Snipe
+![Snipe](https://cdn.discordapp.com/emojis/800146368308051988.png) Snipe

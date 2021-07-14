@@ -1,1 +1,1 @@
-![Equa leaves](https://cdn.discordapp.com/emojis/1786963137365934110.png) Equa leaves
+![Equa leaves](https://cdn.discordapp.com/emojis/786963137365934110.png) Equa leaves

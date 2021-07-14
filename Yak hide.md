@@ -1,1 +1,1 @@
-![Yak hide](https://cdn.discordapp.com/emojis/1678347462053986331.png) Yak hide
+![Yak hide](https://cdn.discordapp.com/emojis/678347462053986331.png) Yak hide

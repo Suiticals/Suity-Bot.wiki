@@ -1,1 +1,1 @@
-![Golden nymph spirit](https://cdn.discordapp.com/emojis/25824773030509150289.png) Golden nymph spirit
+![Golden nymph spirit](https://cdn.discordapp.com/emojis/824773030509150289.png) Golden nymph spirit

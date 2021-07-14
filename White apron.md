@@ -1,1 +1,1 @@
-![White apron](https://cdn.discordapp.com/emojis/1712614807068737557.png) White apron
+![White apron](https://cdn.discordapp.com/emojis/712614807068737557.png) White apron

@@ -1,1 +1,1 @@
-![Pineappletini](https://cdn.discordapp.com/emojis/47857741246994186250.png) Pineappletini
+![Pineappletini](https://cdn.discordapp.com/emojis/857741246994186250.png) Pineappletini

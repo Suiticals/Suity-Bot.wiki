@@ -1,1 +1,1 @@
-![Bronze hatchet](https://cdn.discordapp.com/emojis/39836345678845313065.png) Bronze hatchet
+![Bronze hatchet](https://cdn.discordapp.com/emojis/836345678845313065.png) Bronze hatchet

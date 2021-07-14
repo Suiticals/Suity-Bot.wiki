@@ -1,1 +1,1 @@
-![Stone block](https://cdn.discordapp.com/emojis/1674023905068843008.png) Stone block
+![Stone block](https://cdn.discordapp.com/emojis/674023905068843008.png) Stone block

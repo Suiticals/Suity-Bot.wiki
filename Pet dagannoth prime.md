@@ -1,1 +1,1 @@
-![Pet dagannoth prime](https://cdn.discordapp.com/emojis/36805449563284570143.png) Pet dagannoth prime
+![Pet dagannoth prime](https://cdn.discordapp.com/emojis/805449563284570143.png) Pet dagannoth prime

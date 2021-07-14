@@ -1,1 +1,1 @@
-![Rolling pin](https://cdn.discordapp.com/emojis/1712614820322607104.png) Rolling pin
+![Rolling pin](https://cdn.discordapp.com/emojis/712614820322607104.png) Rolling pin

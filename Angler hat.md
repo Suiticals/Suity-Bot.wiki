@@ -1,1 +1,1 @@
-![Angler hat](https://cdn.discordapp.com/emojis/35824710823829176330.png) Angler hat
+![Angler hat](https://cdn.discordapp.com/emojis/824710823829176330.png) Angler hat

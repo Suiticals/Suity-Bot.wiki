@@ -1,1 +1,1 @@
-![Black gauntlets](https://cdn.discordapp.com/emojis/40787101533577412665.png) Black gauntlets
+![Black gauntlets](https://cdn.discordapp.com/emojis/787101533577412665.png) Black gauntlets

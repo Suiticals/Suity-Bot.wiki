@@ -1,1 +1,1 @@
-![Diseased kebbit fur](https://cdn.discordapp.com/emojis/2679067370752442391.png) Diseased kebbit fur
+![Diseased kebbit fur](https://cdn.discordapp.com/emojis/679067370752442391.png) Diseased kebbit fur

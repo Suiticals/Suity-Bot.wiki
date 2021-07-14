@@ -1,1 +1,1 @@
-![Mayoral jewels](https://cdn.discordapp.com/emojis/5786706363812282398.png) Mayoral jewels
+![Mayoral jewels](https://cdn.discordapp.com/emojis/786706363812282398.png) Mayoral jewels

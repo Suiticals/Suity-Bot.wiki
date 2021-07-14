@@ -1,1 +1,1 @@
-![Dense essence](https://cdn.discordapp.com/emojis/1789924170992451645.png) Dense essence
+![Dense essence](https://cdn.discordapp.com/emojis/789924170992451645.png) Dense essence

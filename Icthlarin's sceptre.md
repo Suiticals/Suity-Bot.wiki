@@ -1,1 +1,1 @@
-![Icthlarin's sceptre](https://cdn.discordapp.com/emojis/37855134874686717953.png) Icthlarin's sceptre
+![Icthlarin's sceptre](https://cdn.discordapp.com/emojis/855134874686717953.png) Icthlarin's sceptre

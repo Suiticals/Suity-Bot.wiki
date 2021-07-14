@@ -1,1 +1,1 @@
-![Citharede silk](https://cdn.discordapp.com/emojis/18860937884591980564.png) Citharede silk
+![Citharede silk](https://cdn.discordapp.com/emojis/860937884591980564.png) Citharede silk

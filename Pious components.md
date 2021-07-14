@@ -1,1 +1,1 @@
-![Pious components](https://cdn.discordapp.com/emojis/9802914620342927380.png) Pious components
+![Pious components](https://cdn.discordapp.com/emojis/802914620342927380.png) Pious components

@@ -1,1 +1,1 @@
-![Daemoncap zygomite](https://cdn.discordapp.com/emojis/47786971910679429150.png) Daemoncap zygomite
+![Daemoncap zygomite](https://cdn.discordapp.com/emojis/786971910679429150.png) Daemoncap zygomite

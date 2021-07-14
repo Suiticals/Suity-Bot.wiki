@@ -1,1 +1,1 @@
-![Brassican components](https://cdn.discordapp.com/emojis/24802914620141469736.png) Brassican components
+![Brassican components](https://cdn.discordapp.com/emojis/802914620141469736.png) Brassican components

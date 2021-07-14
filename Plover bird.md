@@ -1,1 +1,1 @@
-![Plover bird](https://cdn.discordapp.com/emojis/7855130952707604481.png) Plover bird
+![Plover bird](https://cdn.discordapp.com/emojis/855130952707604481.png) Plover bird

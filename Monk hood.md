@@ -1,1 +1,1 @@
-![Monk hood](https://cdn.discordapp.com/emojis/16860937884387377182.png) Monk hood
+![Monk hood](https://cdn.discordapp.com/emojis/860937884387377182.png) Monk hood

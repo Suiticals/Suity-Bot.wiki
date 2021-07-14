@@ -1,1 +1,1 @@
-![Thessalia's fine clothes](https://cdn.discordapp.com/emojis/2712440359535509525.png) Thessalia's fine clothes
+![Thessalia's fine clothes](https://cdn.discordapp.com/emojis/712440359535509525.png) Thessalia's fine clothes

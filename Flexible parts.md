@@ -1,1 +1,1 @@
-![Flexible parts](https://cdn.discordapp.com/emojis/1802914619852455947.png) Flexible parts
+![Flexible parts](https://cdn.discordapp.com/emojis/802914619852455947.png) Flexible parts

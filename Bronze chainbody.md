@@ -1,1 +1,1 @@
-![Bronze chainbody](https://cdn.discordapp.com/emojis/2678339419333459968.png) Bronze chainbody
+![Bronze chainbody](https://cdn.discordapp.com/emojis/678339419333459968.png) Bronze chainbody

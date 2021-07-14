@@ -1,1 +1,1 @@
-![Castle scout](https://cdn.discordapp.com/emojis/2712440199661224027.png) Castle scout
+![Castle scout](https://cdn.discordapp.com/emojis/712440199661224027.png) Castle scout

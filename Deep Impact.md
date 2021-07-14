@@ -1,1 +1,1 @@
-![Deep Impact](https://cdn.discordapp.com/emojis/7800146597761515520.png) Deep Impact
+![Deep Impact](https://cdn.discordapp.com/emojis/800146597761515520.png) Deep Impact

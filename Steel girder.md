@@ -1,1 +1,1 @@
-![Steel girder](https://cdn.discordapp.com/emojis/9583379214976417808.png) Steel girder
+![Steel girder](https://cdn.discordapp.com/emojis/583379214976417808.png) Steel girder

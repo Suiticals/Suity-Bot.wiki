@@ -1,1 +1,1 @@
-![Mystic orb](https://cdn.discordapp.com/emojis/15789947598596472893.png) Mystic orb
+![Mystic orb](https://cdn.discordapp.com/emojis/789947598596472893.png) Mystic orb

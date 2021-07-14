@@ -1,1 +1,1 @@
-![Orikalkum platebody](https://cdn.discordapp.com/emojis/3824750617813581835.png) Orikalkum platebody
+![Orikalkum platebody](https://cdn.discordapp.com/emojis/824750617813581835.png) Orikalkum platebody

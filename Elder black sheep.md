@@ -1,1 +1,1 @@
-![Elder black sheep](https://cdn.discordapp.com/emojis/15786971837341892639.png) Elder black sheep
+![Elder black sheep](https://cdn.discordapp.com/emojis/786971837341892639.png) Elder black sheep

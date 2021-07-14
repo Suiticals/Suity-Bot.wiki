@@ -1,1 +1,1 @@
-![Overpowering force](https://cdn.discordapp.com/emojis/21860931755526717481.png) Overpowering force
+![Overpowering force](https://cdn.discordapp.com/emojis/860931755526717481.png) Overpowering force

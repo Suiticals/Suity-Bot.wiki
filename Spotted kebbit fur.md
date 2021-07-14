@@ -1,1 +1,1 @@
-![Spotted kebbit fur](https://cdn.discordapp.com/emojis/1679067058905808956.png) Spotted kebbit fur
+![Spotted kebbit fur](https://cdn.discordapp.com/emojis/679067058905808956.png) Spotted kebbit fur

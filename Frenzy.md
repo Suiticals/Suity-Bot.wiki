@@ -1,1 +1,1 @@
-![Frenzy](https://cdn.discordapp.com/emojis/49800136914476728341.png) Frenzy
+![Frenzy](https://cdn.discordapp.com/emojis/800136914476728341.png) Frenzy

@@ -1,1 +1,1 @@
-![Mushy mush](https://cdn.discordapp.com/emojis/48786971910683623434.png) Mushy mush
+![Mushy mush](https://cdn.discordapp.com/emojis/786971910683623434.png) Mushy mush

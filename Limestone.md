@@ -1,1 +1,1 @@
-![Limestone](https://cdn.discordapp.com/emojis/1674023948912033820.png) Limestone
+![Limestone](https://cdn.discordapp.com/emojis/674023948912033820.png) Limestone

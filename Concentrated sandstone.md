@@ -1,1 +1,1 @@
-![Concentrated sandstone](https://cdn.discordapp.com/emojis/1663809012252540969.png) Concentrated sandstone
+![Concentrated sandstone](https://cdn.discordapp.com/emojis/663809012252540969.png) Concentrated sandstone

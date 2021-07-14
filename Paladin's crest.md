@@ -1,1 +1,1 @@
-![Paladin's crest](https://cdn.discordapp.com/emojis/2712617969833869333.png) Paladin's crest
+![Paladin's crest](https://cdn.discordapp.com/emojis/712617969833869333.png) Paladin's crest

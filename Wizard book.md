@@ -1,1 +1,1 @@
-![Wizard book](https://cdn.discordapp.com/emojis/31789940140755779614.png) Wizard book
+![Wizard book](https://cdn.discordapp.com/emojis/789940140755779614.png) Wizard book

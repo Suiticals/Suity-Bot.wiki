@@ -1,1 +1,1 @@
-![Flurry](https://cdn.discordapp.com/emojis/14797290614945349692.png) Flurry
+![Flurry](https://cdn.discordapp.com/emojis/797290614945349692.png) Flurry

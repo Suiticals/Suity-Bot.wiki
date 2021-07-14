@@ -1,1 +1,1 @@
-![Apprentice wand](https://cdn.discordapp.com/emojis/44789940140809912351.png) Apprentice wand
+![Apprentice wand](https://cdn.discordapp.com/emojis/789940140809912351.png) Apprentice wand

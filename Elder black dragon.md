@@ -1,1 +1,1 @@
-![Elder black dragon](https://cdn.discordapp.com/emojis/45786971910675365918.png) Elder black dragon
+![Elder black dragon](https://cdn.discordapp.com/emojis/786971910675365918.png) Elder black dragon

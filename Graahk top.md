@@ -1,1 +1,1 @@
-![Graahk top](https://cdn.discordapp.com/emojis/20824710829937131581.png) Graahk top
+![Graahk top](https://cdn.discordapp.com/emojis/824710829937131581.png) Graahk top

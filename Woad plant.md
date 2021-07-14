@@ -1,1 +1,1 @@
-![Woad plant](https://cdn.discordapp.com/emojis/1665791247763374080.png) Woad plant
+![Woad plant](https://cdn.discordapp.com/emojis/665791247763374080.png) Woad plant

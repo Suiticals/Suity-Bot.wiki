@@ -1,1 +1,1 @@
-![Adamant chain boots](https://cdn.discordapp.com/emojis/2678343799981735941.png) Adamant chain boots
+![Adamant chain boots](https://cdn.discordapp.com/emojis/678343799981735941.png) Adamant chain boots

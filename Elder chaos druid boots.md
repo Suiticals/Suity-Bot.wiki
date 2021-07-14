@@ -1,1 +1,1 @@
-![Elder chaos druid boots](https://cdn.discordapp.com/emojis/3679745783993860226.png) Elder chaos druid boots
+![Elder chaos druid boots](https://cdn.discordapp.com/emojis/679745783993860226.png) Elder chaos druid boots

@@ -1,1 +1,1 @@
-![Sabre-toothed kebbit](https://cdn.discordapp.com/emojis/2678358576195960868.png) Sabre-toothed kebbit
+![Sabre-toothed kebbit](https://cdn.discordapp.com/emojis/678358576195960868.png) Sabre-toothed kebbit

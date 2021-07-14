@@ -1,1 +1,1 @@
-![Spiked blue dragonhide body](https://cdn.discordapp.com/emojis/1679135658920509460.png) Spiked blue dragonhide body
+![Spiked blue dragonhide body](https://cdn.discordapp.com/emojis/679135658920509460.png) Spiked blue dragonhide body

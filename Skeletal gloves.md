@@ -1,1 +1,1 @@
-![Skeletal gloves](https://cdn.discordapp.com/emojis/29805449563753938994.png) Skeletal gloves
+![Skeletal gloves](https://cdn.discordapp.com/emojis/805449563753938994.png) Skeletal gloves

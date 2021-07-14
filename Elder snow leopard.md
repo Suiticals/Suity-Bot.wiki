@@ -1,1 +1,1 @@
-![Elder snow leopard](https://cdn.discordapp.com/emojis/41857741246570299432.png) Elder snow leopard
+![Elder snow leopard](https://cdn.discordapp.com/emojis/857741246570299432.png) Elder snow leopard

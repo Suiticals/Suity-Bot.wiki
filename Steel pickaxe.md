@@ -1,1 +1,1 @@
-![Steel pickaxe](https://cdn.discordapp.com/emojis/15824750617637421157.png) Steel pickaxe
+![Steel pickaxe](https://cdn.discordapp.com/emojis/824750617637421157.png) Steel pickaxe

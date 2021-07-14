@@ -1,1 +1,1 @@
-![Dragon gauntlets](https://cdn.discordapp.com/emojis/44787101533887791114.png) Dragon gauntlets
+![Dragon gauntlets](https://cdn.discordapp.com/emojis/787101533887791114.png) Dragon gauntlets

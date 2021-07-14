@@ -1,1 +1,1 @@
-![Brimhaven pirate](https://cdn.discordapp.com/emojis/2712443209451831386.png) Brimhaven pirate
+![Brimhaven pirate](https://cdn.discordapp.com/emojis/712443209451831386.png) Brimhaven pirate

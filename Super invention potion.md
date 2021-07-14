@@ -1,1 +1,1 @@
-![Super invention potion](https://cdn.discordapp.com/emojis/.png) Super invention potion
+None Super invention potion

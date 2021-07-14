@@ -1,1 +1,1 @@
-![Vetal handle](https://cdn.discordapp.com/emojis/36855097266741182504.png) Vetal handle
+![Vetal handle](https://cdn.discordapp.com/emojis/855097266741182504.png) Vetal handle

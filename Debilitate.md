@@ -1,1 +1,1 @@
-![Debilitate](https://cdn.discordapp.com/emojis/14800230074816266240.png) Debilitate
+![Debilitate](https://cdn.discordapp.com/emojis/800230074816266240.png) Debilitate

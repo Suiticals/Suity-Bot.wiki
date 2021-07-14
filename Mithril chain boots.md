@@ -1,1 +1,1 @@
-![Mithril chain boots](https://cdn.discordapp.com/emojis/2678343699431948306.png) Mithril chain boots
+![Mithril chain boots](https://cdn.discordapp.com/emojis/678343699431948306.png) Mithril chain boots

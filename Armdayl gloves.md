@@ -1,1 +1,1 @@
-![Armdayl gloves](https://cdn.discordapp.com/emojis/19805468014027735050.png) Armdayl gloves
+![Armdayl gloves](https://cdn.discordapp.com/emojis/805468014027735050.png) Armdayl gloves

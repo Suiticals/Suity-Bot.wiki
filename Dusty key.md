@@ -1,1 +1,1 @@
-![Dusty key](https://cdn.discordapp.com/emojis/22786711165715087390.png) Dusty key
+![Dusty key](https://cdn.discordapp.com/emojis/786711165715087390.png) Dusty key

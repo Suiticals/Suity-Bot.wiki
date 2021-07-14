@@ -1,1 +1,1 @@
-![Cave nightshade](https://cdn.discordapp.com/emojis/46808814341654183938.png) Cave nightshade
+![Cave nightshade](https://cdn.discordapp.com/emojis/808814341654183938.png) Cave nightshade

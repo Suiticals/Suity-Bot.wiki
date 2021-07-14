@@ -1,1 +1,1 @@
-![Parchment](https://cdn.discordapp.com/emojis/38855097266459901962.png) Parchment
+![Parchment](https://cdn.discordapp.com/emojis/855097266459901962.png) Parchment

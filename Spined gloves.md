@@ -1,1 +1,1 @@
-![Spined gloves](https://cdn.discordapp.com/emojis/24805449563603337266.png) Spined gloves
+![Spined gloves](https://cdn.discordapp.com/emojis/805449563603337266.png) Spined gloves

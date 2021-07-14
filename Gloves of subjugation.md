@@ -1,1 +1,1 @@
-![Gloves of subjugation](https://cdn.discordapp.com/emojis/31805468014103101471.png) Gloves of subjugation
+![Gloves of subjugation](https://cdn.discordapp.com/emojis/805468014103101471.png) Gloves of subjugation

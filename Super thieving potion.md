@@ -1,1 +1,1 @@
-![Super thieving potion](https://cdn.discordapp.com/emojis/12787691332315119636.png) Super thieving potion
+![Super thieving potion](https://cdn.discordapp.com/emojis/787691332315119636.png) Super thieving potion

@@ -1,1 +1,1 @@
-![Baby gloomshroom zygomite](https://cdn.discordapp.com/emojis/44786971910650200104.png) Baby gloomshroom zygomite
+![Baby gloomshroom zygomite](https://cdn.discordapp.com/emojis/786971910650200104.png) Baby gloomshroom zygomite

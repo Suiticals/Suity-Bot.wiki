@@ -1,1 +1,1 @@
-![Tattered shaman cloth](https://cdn.discordapp.com/emojis/49789921358124810241.png) Tattered shaman cloth
+![Tattered shaman cloth](https://cdn.discordapp.com/emojis/789921358124810241.png) Tattered shaman cloth

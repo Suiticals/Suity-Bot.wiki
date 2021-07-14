@@ -1,1 +1,1 @@
-![Ugthanki camel](https://cdn.discordapp.com/emojis/39860931756114575390.png) Ugthanki camel
+![Ugthanki camel](https://cdn.discordapp.com/emojis/860931756114575390.png) Ugthanki camel

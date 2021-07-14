@@ -1,1 +1,1 @@
-![Green dragonhide vambraces](https://cdn.discordapp.com/emojis/2666906552376229906.png) Green dragonhide vambraces
+![Green dragonhide vambraces](https://cdn.discordapp.com/emojis/666906552376229906.png) Green dragonhide vambraces

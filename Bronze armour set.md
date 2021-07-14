@@ -1,1 +1,1 @@
-![Bronze armour set](https://cdn.discordapp.com/emojis/1678356346801750025.png) Bronze armour set
+![Bronze armour set](https://cdn.discordapp.com/emojis/678356346801750025.png) Bronze armour set

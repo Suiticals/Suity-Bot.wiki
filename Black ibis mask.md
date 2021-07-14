@@ -1,1 +1,1 @@
-![Black ibis mask](https://cdn.discordapp.com/emojis/8857741246906236929.png) Black ibis mask
+![Black ibis mask](https://cdn.discordapp.com/emojis/857741246906236929.png) Black ibis mask

@@ -1,1 +1,1 @@
-![Cured yak hide](https://cdn.discordapp.com/emojis/1678347473680465960.png) Cured yak hide
+![Cured yak hide](https://cdn.discordapp.com/emojis/678347473680465960.png) Cured yak hide

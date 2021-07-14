@@ -1,1 +1,1 @@
-![Spiked green dragonhide legs](https://cdn.discordapp.com/emojis/1679134209390149641.png) Spiked green dragonhide legs
+![Spiked green dragonhide legs](https://cdn.discordapp.com/emojis/679134209390149641.png) Spiked green dragonhide legs

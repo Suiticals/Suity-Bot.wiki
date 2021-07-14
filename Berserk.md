@@ -1,1 +1,1 @@
-![Berserk](https://cdn.discordapp.com/emojis/11797290614860414976.png) Berserk
+![Berserk](https://cdn.discordapp.com/emojis/797290614860414976.png) Berserk

@@ -1,1 +1,1 @@
-![Blue dragonhide](https://cdn.discordapp.com/emojis/1674023997817487361.png) Blue dragonhide
+![Blue dragonhide](https://cdn.discordapp.com/emojis/674023997817487361.png) Blue dragonhide

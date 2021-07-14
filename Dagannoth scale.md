@@ -1,1 +1,1 @@
-![Dagannoth scale](https://cdn.discordapp.com/emojis/33805449563392573447.png) Dagannoth scale
+![Dagannoth scale](https://cdn.discordapp.com/emojis/805449563392573447.png) Dagannoth scale

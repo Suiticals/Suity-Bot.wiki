@@ -1,1 +1,1 @@
-![Snow leopard](https://cdn.discordapp.com/emojis/41857741246570299432.png) Snow leopard
+![Snow leopard](https://cdn.discordapp.com/emojis/857741246570299432.png) Snow leopard

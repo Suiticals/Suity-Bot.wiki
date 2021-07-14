@@ -1,1 +1,1 @@
-![Druidic silk](https://cdn.discordapp.com/emojis/19860937884651094057.png) Druidic silk
+![Druidic silk](https://cdn.discordapp.com/emojis/860937884651094057.png) Druidic silk

@@ -1,1 +1,1 @@
-![Monk robe top](https://cdn.discordapp.com/emojis/4860937885410263060.png) Monk robe top
+![Monk robe top](https://cdn.discordapp.com/emojis/860937885410263060.png) Monk robe top

@@ -1,1 +1,1 @@
-![Omnipower](https://cdn.discordapp.com/emojis/6800146368495747094.png) Omnipower
+![Omnipower](https://cdn.discordapp.com/emojis/800146368495747094.png) Omnipower

@@ -1,1 +1,1 @@
-![Maple shortbow](https://cdn.discordapp.com/emojis/1666892594885820437.png) Maple shortbow
+![Maple shortbow](https://cdn.discordapp.com/emojis/666892594885820437.png) Maple shortbow

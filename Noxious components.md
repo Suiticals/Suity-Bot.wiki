@@ -1,1 +1,1 @@
-![Noxious components](https://cdn.discordapp.com/emojis/38802914619944337409.png) Noxious components
+![Noxious components](https://cdn.discordapp.com/emojis/802914619944337409.png) Noxious components

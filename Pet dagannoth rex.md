@@ -1,1 +1,1 @@
-![Pet dagannoth rex](https://cdn.discordapp.com/emojis/35805449563698888706.png) Pet dagannoth rex
+![Pet dagannoth rex](https://cdn.discordapp.com/emojis/805449563698888706.png) Pet dagannoth rex

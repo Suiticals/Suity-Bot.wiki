@@ -1,1 +1,1 @@
-![Rune mace](https://cdn.discordapp.com/emojis/20857741247006113802.png) Rune mace
+![Rune mace](https://cdn.discordapp.com/emojis/857741247006113802.png) Rune mace

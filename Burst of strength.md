@@ -1,1 +1,1 @@
-![Burst of strength](https://cdn.discordapp.com/emojis/2860931756047466524.png) Burst of strength
+![Burst of strength](https://cdn.discordapp.com/emojis/860931756047466524.png) Burst of strength

@@ -1,1 +1,1 @@
-![Pulverise](https://cdn.discordapp.com/emojis/48800136914653020191.png) Pulverise
+![Pulverise](https://cdn.discordapp.com/emojis/800136914653020191.png) Pulverise

@@ -1,1 +1,1 @@
-![Nasturtium seed](https://cdn.discordapp.com/emojis/1665791210576805908.png) Nasturtium seed
+![Nasturtium seed](https://cdn.discordapp.com/emojis/665791210576805908.png) Nasturtium seed

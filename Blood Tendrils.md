@@ -1,1 +1,1 @@
-![Blood Tendrils](https://cdn.discordapp.com/emojis/36800136914551832587.png) Blood Tendrils
+![Blood Tendrils](https://cdn.discordapp.com/emojis/800136914551832587.png) Blood Tendrils

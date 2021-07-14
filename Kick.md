@@ -1,1 +1,1 @@
-![Kick](https://cdn.discordapp.com/emojis/12797290614911533106.png) Kick
+![Kick](https://cdn.discordapp.com/emojis/797290614911533106.png) Kick

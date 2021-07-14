@@ -1,1 +1,1 @@
-![Life rune](https://cdn.discordapp.com/emojis/19789929462518644777.png) Life rune
+![Life rune](https://cdn.discordapp.com/emojis/789929462518644777.png) Life rune

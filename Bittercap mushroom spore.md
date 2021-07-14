@@ -1,1 +1,1 @@
-![Bittercap mushroom spore](https://cdn.discordapp.com/emojis/3796492632268341279.png) Bittercap mushroom spore
+![Bittercap mushroom spore](https://cdn.discordapp.com/emojis/796492632268341279.png) Bittercap mushroom spore

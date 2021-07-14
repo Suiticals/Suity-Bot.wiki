@@ -1,1 +1,1 @@
-![Dragon full helm](https://cdn.discordapp.com/emojis/2787447942726156320.png) Dragon full helm
+![Dragon full helm](https://cdn.discordapp.com/emojis/787447942726156320.png) Dragon full helm

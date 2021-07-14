@@ -1,1 +1,1 @@
-![Spirit calf](https://cdn.discordapp.com/emojis/36786971910122242070.png) Spirit calf
+![Spirit calf](https://cdn.discordapp.com/emojis/786971910122242070.png) Spirit calf

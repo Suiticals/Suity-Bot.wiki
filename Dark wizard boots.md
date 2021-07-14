@@ -1,1 +1,1 @@
-![Dark wizard boots](https://cdn.discordapp.com/emojis/34789981238534340648.png) Dark wizard boots
+![Dark wizard boots](https://cdn.discordapp.com/emojis/789981238534340648.png) Dark wizard boots

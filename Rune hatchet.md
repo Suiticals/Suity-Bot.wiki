@@ -1,1 +1,1 @@
-![Rune hatchet](https://cdn.discordapp.com/emojis/44836345678673346592.png) Rune hatchet
+![Rune hatchet](https://cdn.discordapp.com/emojis/836345678673346592.png) Rune hatchet

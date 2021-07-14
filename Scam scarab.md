@@ -1,1 +1,1 @@
-![Scam scarab](https://cdn.discordapp.com/emojis/43855097266641043456.png) Scam scarab
+![Scam scarab](https://cdn.discordapp.com/emojis/855097266641043456.png) Scam scarab

@@ -1,1 +1,1 @@
-![Fishing trawler](https://cdn.discordapp.com/emojis/40824710823628243044.png) Fishing trawler
+![Fishing trawler](https://cdn.discordapp.com/emojis/824710823628243044.png) Fishing trawler

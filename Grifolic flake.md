@@ -1,1 +1,1 @@
-![Grifolic flake](https://cdn.discordapp.com/emojis/9789924171407687700.png) Grifolic flake
+![Grifolic flake](https://cdn.discordapp.com/emojis/789924171407687700.png) Grifolic flake

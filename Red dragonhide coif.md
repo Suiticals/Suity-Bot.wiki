@@ -1,1 +1,1 @@
-![Red dragonhide coif](https://cdn.discordapp.com/emojis/39787470062541209601.png) Red dragonhide coif
+![Red dragonhide coif](https://cdn.discordapp.com/emojis/787470062541209601.png) Red dragonhide coif

@@ -1,1 +1,1 @@
-![Magic arrow shaft](https://cdn.discordapp.com/emojis/1674023927630135307.png) Magic arrow shaft
+![Magic arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) Magic arrow shaft

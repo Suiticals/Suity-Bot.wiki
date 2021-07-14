@@ -1,1 +1,1 @@
-![Dungeoneering potion](https://cdn.discordapp.com/emojis/.png) Dungeoneering potion
+None Dungeoneering potion

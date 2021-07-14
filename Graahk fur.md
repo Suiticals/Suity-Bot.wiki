@@ -1,1 +1,1 @@
-![Graahk fur](https://cdn.discordapp.com/emojis/19824710829998997524.png) Graahk fur
+![Graahk fur](https://cdn.discordapp.com/emojis/824710829998997524.png) Graahk fur

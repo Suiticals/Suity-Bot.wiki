@@ -1,1 +1,1 @@
-![Extreme magic potion](https://cdn.discordapp.com/emojis/9860937885845946388.png) Extreme magic potion
+![Extreme magic potion](https://cdn.discordapp.com/emojis/860937885845946388.png) Extreme magic potion

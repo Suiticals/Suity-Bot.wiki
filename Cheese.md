@@ -1,1 +1,1 @@
-![Cheese](https://cdn.discordapp.com/emojis/41786991804339585035.png) Cheese
+![Cheese](https://cdn.discordapp.com/emojis/786991804339585035.png) Cheese

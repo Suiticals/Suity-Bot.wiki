@@ -1,1 +1,1 @@
-![Shifting tomb ladder](https://cdn.discordapp.com/emojis/14857741246767431690.png) Shifting tomb ladder
+![Shifting tomb ladder](https://cdn.discordapp.com/emojis/857741246767431690.png) Shifting tomb ladder

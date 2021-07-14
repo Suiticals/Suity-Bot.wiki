@@ -1,1 +1,1 @@
-![HAM member](https://cdn.discordapp.com/emojis/1712437773587447858.png) HAM member
+![HAM member](https://cdn.discordapp.com/emojis/712437773587447858.png) HAM member

@@ -1,1 +1,1 @@
-![Hard leather cowl](https://cdn.discordapp.com/emojis/1666898194738970626.png) Hard leather cowl
+![Hard leather cowl](https://cdn.discordapp.com/emojis/666898194738970626.png) Hard leather cowl

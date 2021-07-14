@@ -1,1 +1,1 @@
-![Brandy](https://cdn.discordapp.com/emojis/8786963136472285205.png) Brandy
+![Brandy](https://cdn.discordapp.com/emojis/786963136472285205.png) Brandy

@@ -1,1 +1,1 @@
-![Blood rune](https://cdn.discordapp.com/emojis/1666404927656165386.png) Blood rune
+![Blood rune](https://cdn.discordapp.com/emojis/666404927656165386.png) Blood rune

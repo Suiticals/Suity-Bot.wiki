@@ -1,1 +1,1 @@
-![Pickaxe-is-mine shop](https://cdn.discordapp.com/emojis/1808817057969078272.png) Pickaxe-is-mine shop
+![Pickaxe-is-mine shop](https://cdn.discordapp.com/emojis/808817057969078272.png) Pickaxe-is-mine shop

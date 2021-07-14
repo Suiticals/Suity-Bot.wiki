@@ -1,1 +1,1 @@
-![Splitbark body](https://cdn.discordapp.com/emojis/2666409185449213973.png) Splitbark body
+![Splitbark body](https://cdn.discordapp.com/emojis/666409185449213973.png) Splitbark body

@@ -1,1 +1,1 @@
-![Lesser Concentrated Blast](https://cdn.discordapp.com/emojis/3800146368118390846.png) Lesser Concentrated Blast
+![Lesser Concentrated Blast](https://cdn.discordapp.com/emojis/800146368118390846.png) Lesser Concentrated Blast

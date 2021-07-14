@@ -1,1 +1,1 @@
-![Hurricane](https://cdn.discordapp.com/emojis/33800136914661408779.png) Hurricane
+![Hurricane](https://cdn.discordapp.com/emojis/800136914661408779.png) Hurricane

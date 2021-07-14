@@ -1,1 +1,1 @@
-![Rock hammer](https://cdn.discordapp.com/emojis/49786991804612476958.png) Rock hammer
+![Rock hammer](https://cdn.discordapp.com/emojis/786991804612476958.png) Rock hammer

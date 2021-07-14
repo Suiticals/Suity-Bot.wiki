@@ -1,1 +1,1 @@
-![Shortbow](https://cdn.discordapp.com/emojis/1666892530578882560.png) Shortbow
+![Shortbow](https://cdn.discordapp.com/emojis/666892530578882560.png) Shortbow

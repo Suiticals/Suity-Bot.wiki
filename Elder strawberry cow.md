@@ -1,1 +1,1 @@
-![Elder strawberry cow](https://cdn.discordapp.com/emojis/30786971837782687764.png) Elder strawberry cow
+![Elder strawberry cow](https://cdn.discordapp.com/emojis/786971837782687764.png) Elder strawberry cow

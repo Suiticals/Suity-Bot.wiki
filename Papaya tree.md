@@ -1,1 +1,1 @@
-![Papaya tree](https://cdn.discordapp.com/emojis/12786963136291930203.png) Papaya tree
+![Papaya tree](https://cdn.discordapp.com/emojis/786963136291930203.png) Papaya tree

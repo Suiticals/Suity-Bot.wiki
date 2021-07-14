@@ -1,1 +1,1 @@
-![Silver ore](https://cdn.discordapp.com/emojis/2708473333141995620.png) Silver ore
+![Silver ore](https://cdn.discordapp.com/emojis/708473333141995620.png) Silver ore

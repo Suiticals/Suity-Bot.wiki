@@ -1,1 +1,1 @@
-![Winterwold sq'irk juice](https://cdn.discordapp.com/emojis/47786703772574810132.png) Winterwold sq'irk juice
+![Winterwold sq'irk juice](https://cdn.discordapp.com/emojis/786703772574810132.png) Winterwold sq'irk juice

@@ -1,1 +1,1 @@
-![Uncut opal](https://cdn.discordapp.com/emojis/1661749337797427202.png) Uncut opal
+![Uncut opal](https://cdn.discordapp.com/emojis/661749337797427202.png) Uncut opal

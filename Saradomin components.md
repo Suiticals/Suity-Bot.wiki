@@ -1,1 +1,1 @@
-![Saradomin components](https://cdn.discordapp.com/emojis/32802914620146188328.png) Saradomin components
+![Saradomin components](https://cdn.discordapp.com/emojis/802914620146188328.png) Saradomin components

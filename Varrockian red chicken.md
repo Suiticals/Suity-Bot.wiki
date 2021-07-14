@@ -1,1 +1,1 @@
-![Varrockian red chicken](https://cdn.discordapp.com/emojis/34786971838054924310.png) Varrockian red chicken
+![Varrockian red chicken](https://cdn.discordapp.com/emojis/786971838054924310.png) Varrockian red chicken

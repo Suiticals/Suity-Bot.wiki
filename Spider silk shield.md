@@ -1,1 +1,1 @@
-![Spider silk shield](https://cdn.discordapp.com/emojis/35789940140645679186.png) Spider silk shield
+![Spider silk shield](https://cdn.discordapp.com/emojis/789940140645679186.png) Spider silk shield

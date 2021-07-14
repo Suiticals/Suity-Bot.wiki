@@ -1,1 +1,1 @@
-![Batwing gloves](https://cdn.discordapp.com/emojis/38789940140944392223.png) Batwing gloves
+![Batwing gloves](https://cdn.discordapp.com/emojis/789940140944392223.png) Batwing gloves

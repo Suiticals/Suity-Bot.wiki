@@ -1,1 +1,1 @@
-![Crown jewels](https://cdn.discordapp.com/emojis/21786711165597253685.png) Crown jewels
+![Crown jewels](https://cdn.discordapp.com/emojis/786711165597253685.png) Crown jewels

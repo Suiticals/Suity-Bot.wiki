@@ -1,1 +1,1 @@
-![Mithril chainbody](https://cdn.discordapp.com/emojis/2678343610017644564.png) Mithril chainbody
+![Mithril chainbody](https://cdn.discordapp.com/emojis/678343610017644564.png) Mithril chainbody

@@ -1,1 +1,1 @@
-![Corporeal components](https://cdn.discordapp.com/emojis/29802914620267560990.png) Corporeal components
+![Corporeal components](https://cdn.discordapp.com/emojis/802914620267560990.png) Corporeal components

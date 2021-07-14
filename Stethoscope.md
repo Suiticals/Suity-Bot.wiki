@@ -1,1 +1,1 @@
-![Stethoscope](https://cdn.discordapp.com/emojis/43860931755804065833.png) Stethoscope
+![Stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) Stethoscope

@@ -1,1 +1,1 @@
-![Bribe palace guard](https://cdn.discordapp.com/emojis/1712439050925113344.png) Bribe palace guard
+![Bribe palace guard](https://cdn.discordapp.com/emojis/712439050925113344.png) Bribe palace guard

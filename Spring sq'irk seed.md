@@ -1,1 +1,1 @@
-![Spring sq'irk seed](https://cdn.discordapp.com/emojis/45787677171979780126.png) Spring sq'irk seed
+![Spring sq'irk seed](https://cdn.discordapp.com/emojis/787677171979780126.png) Spring sq'irk seed

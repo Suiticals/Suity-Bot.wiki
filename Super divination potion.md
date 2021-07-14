@@ -1,1 +1,1 @@
-![Super divination potion](https://cdn.discordapp.com/emojis/.png) Super divination potion
+None Super divination potion

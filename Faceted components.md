@@ -1,1 +1,1 @@
-![Faceted components](https://cdn.discordapp.com/emojis/2802916993966538776.png) Faceted components
+![Faceted components](https://cdn.discordapp.com/emojis/802916993966538776.png) Faceted components

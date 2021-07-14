@@ -1,1 +1,1 @@
-![Xerician robe](https://cdn.discordapp.com/emojis/2679135934322573326.png) Xerician robe
+![Xerician robe](https://cdn.discordapp.com/emojis/679135934322573326.png) Xerician robe

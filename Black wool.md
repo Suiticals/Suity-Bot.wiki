@@ -1,1 +1,1 @@
-![Black wool](https://cdn.discordapp.com/emojis/27786985712741384212.png) Black wool
+![Black wool](https://cdn.discordapp.com/emojis/786985712741384212.png) Black wool

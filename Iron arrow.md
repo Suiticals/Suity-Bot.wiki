@@ -1,1 +1,1 @@
-![Iron arrow](https://cdn.discordapp.com/emojis/1666892718680571944.png) Iron arrow
+![Iron arrow](https://cdn.discordapp.com/emojis/666892718680571944.png) Iron arrow

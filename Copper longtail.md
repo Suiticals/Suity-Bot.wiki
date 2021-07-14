@@ -1,1 +1,1 @@
-![Copper longtail](https://cdn.discordapp.com/emojis/1678356487483162655.png) Copper longtail
+![Copper longtail](https://cdn.discordapp.com/emojis/678356487483162655.png) Copper longtail

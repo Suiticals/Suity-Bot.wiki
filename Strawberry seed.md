@@ -1,1 +1,1 @@
-![Strawberry seed](https://cdn.discordapp.com/emojis/2663810600597717008.png) Strawberry seed
+![Strawberry seed](https://cdn.discordapp.com/emojis/663810600597717008.png) Strawberry seed

@@ -1,1 +1,1 @@
-![Black dragonhide boots](https://cdn.discordapp.com/emojis/28787464905640640512.png) Black dragonhide boots
+![Black dragonhide boots](https://cdn.discordapp.com/emojis/787464905640640512.png) Black dragonhide boots

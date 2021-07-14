@@ -1,1 +1,1 @@
-![Elder magical zygomite](https://cdn.discordapp.com/emojis/5786975773164044298.png) Elder magical zygomite
+![Elder magical zygomite](https://cdn.discordapp.com/emojis/786975773164044298.png) Elder magical zygomite

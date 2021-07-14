@@ -1,1 +1,1 @@
-![Extreme cooking potion](https://cdn.discordapp.com/emojis/9860937885845946388.png) Extreme cooking potion
+![Extreme cooking potion](https://cdn.discordapp.com/emojis/860937885845946388.png) Extreme cooking potion

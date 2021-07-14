@@ -1,1 +1,1 @@
-![Menaphite silk pack](https://cdn.discordapp.com/emojis/.png) Menaphite silk pack
+None Menaphite silk pack

@@ -1,1 +1,1 @@
-![Otto's firemaking book](https://cdn.discordapp.com/emojis/23786713093924585513.png) Otto's firemaking book
+![Otto's firemaking book](https://cdn.discordapp.com/emojis/786713093924585513.png) Otto's firemaking book

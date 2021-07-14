@@ -1,1 +1,1 @@
-![Dagonhai hat](https://cdn.discordapp.com/emojis/2679136016568680458.png) Dagonhai hat
+![Dagonhai hat](https://cdn.discordapp.com/emojis/679136016568680458.png) Dagonhai hat

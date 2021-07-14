@@ -1,1 +1,1 @@
-![Smoke Tendrils](https://cdn.discordapp.com/emojis/21800146368189562950.png) Smoke Tendrils
+![Smoke Tendrils](https://cdn.discordapp.com/emojis/800146368189562950.png) Smoke Tendrils

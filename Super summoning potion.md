@@ -1,1 +1,1 @@
-![Super summoning potion](https://cdn.discordapp.com/emojis/.png) Super summoning potion
+None Super summoning potion

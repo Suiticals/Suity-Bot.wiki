@@ -1,1 +1,1 @@
-![Otto's fishing book](https://cdn.discordapp.com/emojis/23786713093924585513.png) Otto's fishing book
+![Otto's fishing book](https://cdn.discordapp.com/emojis/786713093924585513.png) Otto's fishing book

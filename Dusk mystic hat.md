@@ -1,1 +1,1 @@
-![Dusk mystic hat](https://cdn.discordapp.com/emojis/21789948149476491304.png) Dusk mystic hat
+![Dusk mystic hat](https://cdn.discordapp.com/emojis/789948149476491304.png) Dusk mystic hat

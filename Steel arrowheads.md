@@ -1,1 +1,1 @@
-![Steel arrowheads](https://cdn.discordapp.com/emojis/1674024719456141322.png) Steel arrowheads
+![Steel arrowheads](https://cdn.discordapp.com/emojis/674024719456141322.png) Steel arrowheads

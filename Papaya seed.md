@@ -1,1 +1,1 @@
-![Papaya seed](https://cdn.discordapp.com/emojis/27786959340380487681.png) Papaya seed
+![Papaya seed](https://cdn.discordapp.com/emojis/786959340380487681.png) Papaya seed

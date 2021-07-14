@@ -1,1 +1,1 @@
-![Lesser Sever](https://cdn.discordapp.com/emojis/25800136915289374760.png) Lesser Sever
+![Lesser Sever](https://cdn.discordapp.com/emojis/800136915289374760.png) Lesser Sever

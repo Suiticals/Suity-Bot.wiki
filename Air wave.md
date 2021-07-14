@@ -1,1 +1,1 @@
-![Air wave](https://cdn.discordapp.com/emojis/48789986450019450921.png) Air wave
+![Air wave](https://cdn.discordapp.com/emojis/789986450019450921.png) Air wave

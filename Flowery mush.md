@@ -1,1 +1,1 @@
-![Flowery mush](https://cdn.discordapp.com/emojis/37786971910150946837.png) Flowery mush
+![Flowery mush](https://cdn.discordapp.com/emojis/786971910150946837.png) Flowery mush

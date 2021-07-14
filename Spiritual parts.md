@@ -1,1 +1,1 @@
-![Spiritual parts](https://cdn.discordapp.com/emojis/32802910118643367986.png) Spiritual parts
+![Spiritual parts](https://cdn.discordapp.com/emojis/802910118643367986.png) Spiritual parts

@@ -1,1 +1,1 @@
-![Leaping sturgeon](https://cdn.discordapp.com/emojis/48786959340938199080.png) Leaping sturgeon
+![Leaping sturgeon](https://cdn.discordapp.com/emojis/786959340938199080.png) Leaping sturgeon

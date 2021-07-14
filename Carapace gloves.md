@@ -1,1 +1,1 @@
-![Carapace gloves](https://cdn.discordapp.com/emojis/2666901103207776283.png) Carapace gloves
+![Carapace gloves](https://cdn.discordapp.com/emojis/666901103207776283.png) Carapace gloves

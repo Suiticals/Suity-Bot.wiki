@@ -1,1 +1,1 @@
-![Concoction chronicle](https://cdn.discordapp.com/emojis/31860931755976818718.png) Concoction chronicle
+![Concoction chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) Concoction chronicle

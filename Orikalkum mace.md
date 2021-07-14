@@ -1,1 +1,1 @@
-![Orikalkum mace](https://cdn.discordapp.com/emojis/21857741246999167006.png) Orikalkum mace
+![Orikalkum mace](https://cdn.discordapp.com/emojis/857741246999167006.png) Orikalkum mace

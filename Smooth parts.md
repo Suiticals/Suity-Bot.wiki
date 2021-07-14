@@ -1,1 +1,1 @@
-![Smooth parts](https://cdn.discordapp.com/emojis/46802910118705627136.png) Smooth parts
+![Smooth parts](https://cdn.discordapp.com/emojis/802910118705627136.png) Smooth parts

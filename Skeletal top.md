@@ -1,1 +1,1 @@
-![Skeletal top](https://cdn.discordapp.com/emojis/27805449563510276127.png) Skeletal top
+![Skeletal top](https://cdn.discordapp.com/emojis/805449563510276127.png) Skeletal top

@@ -1,1 +1,1 @@
-![Super fishing potion](https://cdn.discordapp.com/emojis/8787689698092515368.png) Super fishing potion
+![Super fishing potion](https://cdn.discordapp.com/emojis/787689698092515368.png) Super fishing potion

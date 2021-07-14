@@ -1,1 +1,1 @@
-![Shadow components](https://cdn.discordapp.com/emojis/49802914620079079485.png) Shadow components
+![Shadow components](https://cdn.discordapp.com/emojis/802914620079079485.png) Shadow components

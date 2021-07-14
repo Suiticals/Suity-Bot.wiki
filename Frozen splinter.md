@@ -1,1 +1,1 @@
-![Frozen splinter](https://cdn.discordapp.com/emojis/6786706363812020254.png) Frozen splinter
+![Frozen splinter](https://cdn.discordapp.com/emojis/786706363812020254.png) Frozen splinter

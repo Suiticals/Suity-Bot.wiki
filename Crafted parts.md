@@ -1,1 +1,1 @@
-![Crafted parts](https://cdn.discordapp.com/emojis/39802910118735249438.png) Crafted parts
+![Crafted parts](https://cdn.discordapp.com/emojis/802910118735249438.png) Crafted parts

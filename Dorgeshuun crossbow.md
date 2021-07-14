@@ -1,1 +1,1 @@
-![Dorgeshuun crossbow](https://cdn.discordapp.com/emojis/4787000993266270229.png) Dorgeshuun crossbow
+![Dorgeshuun crossbow](https://cdn.discordapp.com/emojis/787000993266270229.png) Dorgeshuun crossbow

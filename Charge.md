@@ -1,1 +1,1 @@
-![Charge](https://cdn.discordapp.com/emojis/7860931756168577085.png) Charge
+![Charge](https://cdn.discordapp.com/emojis/860931756168577085.png) Charge

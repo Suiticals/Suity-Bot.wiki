@@ -1,1 +1,1 @@
-![Rosemary seed](https://cdn.discordapp.com/emojis/1665791192189108244.png) Rosemary seed
+![Rosemary seed](https://cdn.discordapp.com/emojis/665791192189108244.png) Rosemary seed

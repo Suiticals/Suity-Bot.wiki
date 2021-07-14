@@ -1,1 +1,1 @@
-![Rune arrow](https://cdn.discordapp.com/emojis/1666892803992977418.png) Rune arrow
+![Rune arrow](https://cdn.discordapp.com/emojis/666892803992977418.png) Rune arrow

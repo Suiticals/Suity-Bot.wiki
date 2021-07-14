@@ -1,1 +1,1 @@
-![Rune pickaxe](https://cdn.discordapp.com/emojis/18824750617406734387.png) Rune pickaxe
+![Rune pickaxe](https://cdn.discordapp.com/emojis/824750617406734387.png) Rune pickaxe

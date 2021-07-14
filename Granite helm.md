@@ -1,1 +1,1 @@
-![Granite helm](https://cdn.discordapp.com/emojis/47786991804582854677.png) Granite helm
+![Granite helm](https://cdn.discordapp.com/emojis/786991804582854677.png) Granite helm

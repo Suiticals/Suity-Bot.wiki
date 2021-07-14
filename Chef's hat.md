@@ -1,1 +1,1 @@
-![Chef's hat](https://cdn.discordapp.com/emojis/2712440393379348481.png) Chef's hat
+![Chef's hat](https://cdn.discordapp.com/emojis/712440393379348481.png) Chef's hat

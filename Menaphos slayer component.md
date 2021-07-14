@@ -1,1 +1,1 @@
-![Menaphos slayer component](https://cdn.discordapp.com/emojis/47860931756046680095.png) Menaphos slayer component
+![Menaphos slayer component](https://cdn.discordapp.com/emojis/860931756046680095.png) Menaphos slayer component

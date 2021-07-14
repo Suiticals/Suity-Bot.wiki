@@ -1,1 +1,1 @@
-![Snap Shot](https://cdn.discordapp.com/emojis/29800146368047218700.png) Snap Shot
+![Snap Shot](https://cdn.discordapp.com/emojis/800146368047218700.png) Snap Shot

@@ -1,1 +1,1 @@
-![Corruption Blast](https://cdn.discordapp.com/emojis/20800146367724257311.png) Corruption Blast
+![Corruption Blast](https://cdn.discordapp.com/emojis/800146367724257311.png) Corruption Blast

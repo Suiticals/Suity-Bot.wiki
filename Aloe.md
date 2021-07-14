@@ -1,1 +1,1 @@
-![Aloe](https://cdn.discordapp.com/emojis/2857741247027085323.png) Aloe
+![Aloe](https://cdn.discordapp.com/emojis/857741247027085323.png) Aloe

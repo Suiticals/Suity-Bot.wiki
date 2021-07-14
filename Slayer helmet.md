@@ -1,1 +1,1 @@
-![Slayer helmet](https://cdn.discordapp.com/emojis/2793183854051590194.png) Slayer helmet
+![Slayer helmet](https://cdn.discordapp.com/emojis/793183854051590194.png) Slayer helmet

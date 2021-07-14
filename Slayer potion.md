@@ -1,1 +1,1 @@
-![Slayer potion](https://cdn.discordapp.com/emojis/23787695773454303242.png) Slayer potion
+![Slayer potion](https://cdn.discordapp.com/emojis/787695773454303242.png) Slayer potion

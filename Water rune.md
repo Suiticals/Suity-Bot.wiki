@@ -1,1 +1,1 @@
-![Water rune](https://cdn.discordapp.com/emojis/1666404349752246282.png) Water rune
+![Water rune](https://cdn.discordapp.com/emojis/666404349752246282.png) Water rune

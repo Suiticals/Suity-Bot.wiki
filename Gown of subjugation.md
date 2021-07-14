@@ -1,1 +1,1 @@
-![Gown of subjugation](https://cdn.discordapp.com/emojis/32805468014081212436.png) Gown of subjugation
+![Gown of subjugation](https://cdn.discordapp.com/emojis/805468014081212436.png) Gown of subjugation

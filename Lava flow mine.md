@@ -1,1 +1,1 @@
-![Lava flow mine](https://cdn.discordapp.com/emojis/11824750617741623347.png) Lava flow mine
+![Lava flow mine](https://cdn.discordapp.com/emojis/824750617741623347.png) Lava flow mine

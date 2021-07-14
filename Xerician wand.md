@@ -1,1 +1,1 @@
-![Xerician wand](https://cdn.discordapp.com/emojis/42789940140743065640.png) Xerician wand
+![Xerician wand](https://cdn.discordapp.com/emojis/789940140743065640.png) Xerician wand

@@ -1,1 +1,1 @@
-![Black dragonhide coif](https://cdn.discordapp.com/emojis/40787470062964441149.png) Black dragonhide coif
+![Black dragonhide coif](https://cdn.discordapp.com/emojis/787470062964441149.png) Black dragonhide coif

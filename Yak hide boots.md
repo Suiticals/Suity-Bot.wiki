@@ -1,1 +1,1 @@
-![Yak hide boots](https://cdn.discordapp.com/emojis/.png) Yak hide boots
+None Yak hide boots

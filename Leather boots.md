@@ -1,1 +1,1 @@
-![Leather boots](https://cdn.discordapp.com/emojis/1666898138354679812.png) Leather boots
+![Leather boots](https://cdn.discordapp.com/emojis/666898138354679812.png) Leather boots

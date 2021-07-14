@@ -1,1 +1,1 @@
-![Gardener Wyson](https://cdn.discordapp.com/emojis/2712439151374368780.png) Gardener Wyson
+![Gardener Wyson](https://cdn.discordapp.com/emojis/712439151374368780.png) Gardener Wyson

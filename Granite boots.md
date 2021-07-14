@@ -1,1 +1,1 @@
-![Granite boots](https://cdn.discordapp.com/emojis/19787002106404929589.png) Granite boots
+![Granite boots](https://cdn.discordapp.com/emojis/787002106404929589.png) Granite boots

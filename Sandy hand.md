@@ -1,1 +1,1 @@
-![Sandy hand](https://cdn.discordapp.com/emojis/10824710829190414357.png) Sandy hand
+![Sandy hand](https://cdn.discordapp.com/emojis/824710829190414357.png) Sandy hand

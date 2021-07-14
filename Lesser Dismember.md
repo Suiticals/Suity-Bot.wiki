@@ -1,1 +1,1 @@
-![Lesser Dismember](https://cdn.discordapp.com/emojis/38800136914769543179.png) Lesser Dismember
+![Lesser Dismember](https://cdn.discordapp.com/emojis/800136914769543179.png) Lesser Dismember

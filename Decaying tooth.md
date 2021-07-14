@@ -1,1 +1,1 @@
-![Decaying tooth](https://cdn.discordapp.com/emojis/49805449563909521428.png) Decaying tooth
+![Decaying tooth](https://cdn.discordapp.com/emojis/805449563909521428.png) Decaying tooth

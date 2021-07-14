@@ -1,1 +1,1 @@
-![Kharidian cocktails recipe book](https://cdn.discordapp.com/emojis/32860931756000280606.png) Kharidian cocktails recipe book
+![Kharidian cocktails recipe book](https://cdn.discordapp.com/emojis/860931756000280606.png) Kharidian cocktails recipe book

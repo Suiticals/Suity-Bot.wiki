@@ -1,1 +1,1 @@
-![Pestiferous components](https://cdn.discordapp.com/emojis/40802914620280537138.png) Pestiferous components
+![Pestiferous components](https://cdn.discordapp.com/emojis/802914620280537138.png) Pestiferous components

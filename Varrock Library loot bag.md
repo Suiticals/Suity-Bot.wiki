@@ -1,1 +1,1 @@
-![Varrock Library loot bag](https://cdn.discordapp.com/emojis/36786703772214099970.png) Varrock Library loot bag
+![Varrock Library loot bag](https://cdn.discordapp.com/emojis/786703772214099970.png) Varrock Library loot bag

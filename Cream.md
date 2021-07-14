@@ -1,1 +1,1 @@
-![Cream](https://cdn.discordapp.com/emojis/42786991804503293962.png) Cream
+![Cream](https://cdn.discordapp.com/emojis/786991804503293962.png) Cream

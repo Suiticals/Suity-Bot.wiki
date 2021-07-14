@@ -1,1 +1,1 @@
-![Iron pickaxe](https://cdn.discordapp.com/emojis/14824750617826295858.png) Iron pickaxe
+![Iron pickaxe](https://cdn.discordapp.com/emojis/824750617826295858.png) Iron pickaxe

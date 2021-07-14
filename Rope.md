@@ -1,1 +1,1 @@
-![Rope](https://cdn.discordapp.com/emojis/1712611929096454196.png) Rope
+![Rope](https://cdn.discordapp.com/emojis/712611929096454196.png) Rope

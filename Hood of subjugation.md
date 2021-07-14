@@ -1,1 +1,1 @@
-![Hood of subjugation](https://cdn.discordapp.com/emojis/29805468014064828426.png) Hood of subjugation
+![Hood of subjugation](https://cdn.discordapp.com/emojis/805468014064828426.png) Hood of subjugation

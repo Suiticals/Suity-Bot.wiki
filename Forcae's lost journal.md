@@ -1,1 +1,1 @@
-![Forcae's lost journal](https://cdn.discordapp.com/emojis/2787682804447707156.png) Forcae's lost journal
+![Forcae's lost journal](https://cdn.discordapp.com/emojis/787682804447707156.png) Forcae's lost journal

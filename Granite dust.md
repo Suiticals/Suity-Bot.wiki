@@ -1,1 +1,1 @@
-![Granite dust](https://cdn.discordapp.com/emojis/45786991804531867678.png) Granite dust
+![Granite dust](https://cdn.discordapp.com/emojis/786991804531867678.png) Granite dust

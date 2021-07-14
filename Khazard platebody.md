@@ -1,1 +1,1 @@
-![Khazard platebody](https://cdn.discordapp.com/emojis/9824710783492423700.png) Khazard platebody
+![Khazard platebody](https://cdn.discordapp.com/emojis/824710783492423700.png) Khazard platebody

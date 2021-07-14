@@ -1,1 +1,1 @@
-![Wimpy bird](https://cdn.discordapp.com/emojis/2678356680567816251.png) Wimpy bird
+![Wimpy bird](https://cdn.discordapp.com/emojis/678356680567816251.png) Wimpy bird

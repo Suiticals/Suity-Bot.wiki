@@ -1,1 +1,1 @@
-![Divination potion](https://cdn.discordapp.com/emojis/.png) Divination potion
+None Divination potion

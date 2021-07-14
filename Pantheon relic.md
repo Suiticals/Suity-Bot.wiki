@@ -1,1 +1,1 @@
-![Pantheon relic](https://cdn.discordapp.com/emojis/30860931755834081291.png) Pantheon relic
+![Pantheon relic](https://cdn.discordapp.com/emojis/860931755834081291.png) Pantheon relic

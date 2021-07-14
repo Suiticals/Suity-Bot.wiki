@@ -1,1 +1,1 @@
-![Armadyl hilt](https://cdn.discordapp.com/emojis/2805468014186987520.png) Armadyl hilt
+![Armadyl hilt](https://cdn.discordapp.com/emojis/805468014186987520.png) Armadyl hilt

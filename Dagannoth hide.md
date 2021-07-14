@@ -1,1 +1,1 @@
-![Dagannoth hide](https://cdn.discordapp.com/emojis/7805449537786478643.png) Dagannoth hide
+![Dagannoth hide](https://cdn.discordapp.com/emojis/805449537786478643.png) Dagannoth hide

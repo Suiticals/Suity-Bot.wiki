@@ -1,1 +1,1 @@
-![Angler gloves](https://cdn.discordapp.com/emojis/39824710822982582373.png) Angler gloves
+![Angler gloves](https://cdn.discordapp.com/emojis/824710822982582373.png) Angler gloves

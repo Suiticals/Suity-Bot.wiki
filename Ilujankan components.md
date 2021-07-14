@@ -1,1 +1,1 @@
-![Ilujankan components](https://cdn.discordapp.com/emojis/50802914620083011645.png) Ilujankan components
+![Ilujankan components](https://cdn.discordapp.com/emojis/802914620083011645.png) Ilujankan components

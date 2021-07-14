@@ -1,1 +1,1 @@
-![Lumbridge church](https://cdn.discordapp.com/emojis/1712437648417095822.png) Lumbridge church
+![Lumbridge church](https://cdn.discordapp.com/emojis/712437648417095822.png) Lumbridge church

@@ -1,1 +1,1 @@
-![Autumn sq'irk juice](https://cdn.discordapp.com/emojis/48786703772645982248.png) Autumn sq'irk juice
+![Autumn sq'irk juice](https://cdn.discordapp.com/emojis/786703772645982248.png) Autumn sq'irk juice

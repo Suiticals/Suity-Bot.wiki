@@ -1,1 +1,1 @@
-![Strawberry field](https://cdn.discordapp.com/emojis/1663810573175357460.png) Strawberry field
+![Strawberry field](https://cdn.discordapp.com/emojis/663810573175357460.png) Strawberry field

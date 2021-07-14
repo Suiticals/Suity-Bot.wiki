@@ -1,1 +1,1 @@
-![Golden mining trousers](https://cdn.discordapp.com/emojis/42824710821791268874.png) Golden mining trousers
+![Golden mining trousers](https://cdn.discordapp.com/emojis/824710821791268874.png) Golden mining trousers

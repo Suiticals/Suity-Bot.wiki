@@ -1,1 +1,1 @@
-![Winterwold lamb](https://cdn.discordapp.com/emojis/20786971837560782879.png) Winterwold lamb
+![Winterwold lamb](https://cdn.discordapp.com/emojis/786971837560782879.png) Winterwold lamb

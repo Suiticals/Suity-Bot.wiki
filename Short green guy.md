@@ -1,1 +1,1 @@
-![Short green guy](https://cdn.discordapp.com/emojis/34786959340631883816.png) Short green guy
+![Short green guy](https://cdn.discordapp.com/emojis/786959340631883816.png) Short green guy

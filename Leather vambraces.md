@@ -1,1 +1,1 @@
-![Leather vambraces](https://cdn.discordapp.com/emojis/1666898069878734878.png) Leather vambraces
+![Leather vambraces](https://cdn.discordapp.com/emojis/666898069878734878.png) Leather vambraces

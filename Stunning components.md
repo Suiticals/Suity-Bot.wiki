@@ -1,1 +1,1 @@
-![Stunning components](https://cdn.discordapp.com/emojis/5802914620426682368.png) Stunning components
+![Stunning components](https://cdn.discordapp.com/emojis/802914620426682368.png) Stunning components

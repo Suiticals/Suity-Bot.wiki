@@ -1,1 +1,1 @@
-![Dismember](https://cdn.discordapp.com/emojis/41800136914756829184.png) Dismember
+![Dismember](https://cdn.discordapp.com/emojis/800136914756829184.png) Dismember

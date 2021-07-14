@@ -1,1 +1,1 @@
-![Dagonhai robe](https://cdn.discordapp.com/emojis/2679136030401626113.png) Dagonhai robe
+![Dagonhai robe](https://cdn.discordapp.com/emojis/679136030401626113.png) Dagonhai robe

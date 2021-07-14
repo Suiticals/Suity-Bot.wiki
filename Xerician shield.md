@@ -1,1 +1,1 @@
-![Xerician shield](https://cdn.discordapp.com/emojis/35789981929889071134.png) Xerician shield
+![Xerician shield](https://cdn.discordapp.com/emojis/789981929889071134.png) Xerician shield

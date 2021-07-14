@@ -1,1 +1,1 @@
-![Antifire potion](https://cdn.discordapp.com/emojis/3787688491593105428.png) Antifire potion
+![Antifire potion](https://cdn.discordapp.com/emojis/787688491593105428.png) Antifire potion

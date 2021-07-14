@@ -1,1 +1,1 @@
-![Black mushroom ink](https://cdn.discordapp.com/emojis/6855130952568668201.png) Black mushroom ink
+![Black mushroom ink](https://cdn.discordapp.com/emojis/855130952568668201.png) Black mushroom ink

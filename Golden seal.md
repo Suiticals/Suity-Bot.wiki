@@ -1,1 +1,1 @@
-![Golden seal](https://cdn.discordapp.com/emojis/45855097266675384330.png) Golden seal
+![Golden seal](https://cdn.discordapp.com/emojis/855097266675384330.png) Golden seal

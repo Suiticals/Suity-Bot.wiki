@@ -1,1 +1,1 @@
-![Aloe seed](https://cdn.discordapp.com/emojis/1857741246961156156.png) Aloe seed
+![Aloe seed](https://cdn.discordapp.com/emojis/857741246961156156.png) Aloe seed

@@ -1,1 +1,1 @@
-![Pineapple seed](https://cdn.discordapp.com/emojis/38786959340691128359.png) Pineapple seed
+![Pineapple seed](https://cdn.discordapp.com/emojis/786959340691128359.png) Pineapple seed

@@ -1,1 +1,1 @@
-![Panther cub](https://cdn.discordapp.com/emojis/40857741246176165929.png) Panther cub
+![Panther cub](https://cdn.discordapp.com/emojis/857741246176165929.png) Panther cub

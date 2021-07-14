@@ -1,1 +1,1 @@
-![Mallet](https://cdn.discordapp.com/emojis/2712444595287490620.png) Mallet
+![Mallet](https://cdn.discordapp.com/emojis/712444595287490620.png) Mallet

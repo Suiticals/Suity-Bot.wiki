@@ -1,1 +1,1 @@
-![Cave brooch](https://cdn.discordapp.com/emojis/43786703772545056798.png) Cave brooch
+![Cave brooch](https://cdn.discordapp.com/emojis/786703772545056798.png) Cave brooch

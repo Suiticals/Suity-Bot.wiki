@@ -1,1 +1,1 @@
-![Lesser Dazing Shot](https://cdn.discordapp.com/emojis/28800146368223510598.png) Lesser Dazing Shot
+![Lesser Dazing Shot](https://cdn.discordapp.com/emojis/800146368223510598.png) Lesser Dazing Shot

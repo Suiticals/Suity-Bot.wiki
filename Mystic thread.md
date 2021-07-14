@@ -1,1 +1,1 @@
-![Mystic thread](https://cdn.discordapp.com/emojis/12789924171114872863.png) Mystic thread
+![Mystic thread](https://cdn.discordapp.com/emojis/789924171114872863.png) Mystic thread

@@ -1,1 +1,1 @@
-![Yew shortbow](https://cdn.discordapp.com/emojis/1666892658723127316.png) Yew shortbow
+![Yew shortbow](https://cdn.discordapp.com/emojis/666892658723127316.png) Yew shortbow

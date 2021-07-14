@@ -1,1 +1,1 @@
-![Imphide hood](https://cdn.discordapp.com/emojis/2666411948245778451.png) Imphide hood
+![Imphide hood](https://cdn.discordapp.com/emojis/666411948245778451.png) Imphide hood

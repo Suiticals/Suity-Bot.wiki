@@ -1,1 +1,1 @@
-![Mystic shield](https://cdn.discordapp.com/emojis/13789947598873952276.png) Mystic shield
+![Mystic shield](https://cdn.discordapp.com/emojis/789947598873952276.png) Mystic shield

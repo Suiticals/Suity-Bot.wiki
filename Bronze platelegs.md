@@ -1,1 +1,1 @@
-![Bronze platelegs](https://cdn.discordapp.com/emojis/1707365236587495505.png) Bronze platelegs
+![Bronze platelegs](https://cdn.discordapp.com/emojis/707365236587495505.png) Bronze platelegs

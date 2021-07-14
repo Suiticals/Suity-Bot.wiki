@@ -1,1 +1,1 @@
-![Master book](https://cdn.discordapp.com/emojis/49789940140742541382.png) Master book
+![Master book](https://cdn.discordapp.com/emojis/789940140742541382.png) Master book

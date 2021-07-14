@@ -1,1 +1,1 @@
-![Elder kandarin cow](https://cdn.discordapp.com/emojis/14786971837329965087.png) Elder kandarin cow
+![Elder kandarin cow](https://cdn.discordapp.com/emojis/786971837329965087.png) Elder kandarin cow

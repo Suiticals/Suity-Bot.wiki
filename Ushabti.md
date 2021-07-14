@@ -1,1 +1,1 @@
-![Ushabti](https://cdn.discordapp.com/emojis/49857741246906892299.png) Ushabti
+![Ushabti](https://cdn.discordapp.com/emojis/857741246906892299.png) Ushabti

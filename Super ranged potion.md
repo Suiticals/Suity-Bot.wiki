@@ -1,1 +1,1 @@
-![Super ranged potion](https://cdn.discordapp.com/emojis/14787691862994452490.png) Super ranged potion
+![Super ranged potion](https://cdn.discordapp.com/emojis/787691862994452490.png) Super ranged potion

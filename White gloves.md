@@ -1,1 +1,1 @@
-![White gloves](https://cdn.discordapp.com/emojis/11787449977219579924.png) White gloves
+![White gloves](https://cdn.discordapp.com/emojis/787449977219579924.png) White gloves

@@ -1,1 +1,1 @@
-![Golden sheep](https://cdn.discordapp.com/emojis/18786971837410050061.png) Golden sheep
+![Golden sheep](https://cdn.discordapp.com/emojis/786971837410050061.png) Golden sheep

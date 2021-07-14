@@ -1,1 +1,1 @@
-![Red dragonhide](https://cdn.discordapp.com/emojis/47786959340795854868.png) Red dragonhide
+![Red dragonhide](https://cdn.discordapp.com/emojis/786959340795854868.png) Red dragonhide

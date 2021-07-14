@@ -1,1 +1,1 @@
-![Vetal lamp](https://cdn.discordapp.com/emojis/34855097266616533022.png) Vetal lamp
+![Vetal lamp](https://cdn.discordapp.com/emojis/855097266616533022.png) Vetal lamp

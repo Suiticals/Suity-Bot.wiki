@@ -1,1 +1,1 @@
-![Dragon sq shield](https://cdn.discordapp.com/emojis/4787447942277627945.png) Dragon sq shield
+![Dragon sq shield](https://cdn.discordapp.com/emojis/787447942277627945.png) Dragon sq shield

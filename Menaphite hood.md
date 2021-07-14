@@ -1,1 +1,1 @@
-![Menaphite hood](https://cdn.discordapp.com/emojis/24857741246541725697.png) Menaphite hood
+![Menaphite hood](https://cdn.discordapp.com/emojis/857741246541725697.png) Menaphite hood

@@ -1,1 +1,1 @@
-![Red dragon](https://cdn.discordapp.com/emojis/43786971910571032646.png) Red dragon
+![Red dragon](https://cdn.discordapp.com/emojis/786971910571032646.png) Red dragon

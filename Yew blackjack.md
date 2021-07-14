@@ -1,1 +1,1 @@
-![Yew blackjack](https://cdn.discordapp.com/emojis/1712612190649319495.png) Yew blackjack
+![Yew blackjack](https://cdn.discordapp.com/emojis/712612190649319495.png) Yew blackjack

@@ -1,1 +1,1 @@
-![Spined recipe](https://cdn.discordapp.com/emojis/37805449563606483025.png) Spined recipe
+![Spined recipe](https://cdn.discordapp.com/emojis/805449563606483025.png) Spined recipe

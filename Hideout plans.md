@@ -1,1 +1,1 @@
-![Hideout plans](https://cdn.discordapp.com/emojis/2712444649800859708.png) Hideout plans
+![Hideout plans](https://cdn.discordapp.com/emojis/712444649800859708.png) Hideout plans

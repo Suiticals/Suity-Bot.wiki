@@ -1,1 +1,1 @@
-![Protect from missles](https://cdn.discordapp.com/emojis/.png) Protect from missles
+None Protect from missles

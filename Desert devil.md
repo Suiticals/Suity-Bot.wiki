@@ -1,1 +1,1 @@
-![Desert devil](https://cdn.discordapp.com/emojis/3678358732261949440.png) Desert devil
+![Desert devil](https://cdn.discordapp.com/emojis/678358732261949440.png) Desert devil

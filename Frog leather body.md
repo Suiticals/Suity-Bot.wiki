@@ -1,1 +1,1 @@
-![Frog leather body](https://cdn.discordapp.com/emojis/2666900490537402378.png) Frog leather body
+![Frog leather body](https://cdn.discordapp.com/emojis/666900490537402378.png) Frog leather body

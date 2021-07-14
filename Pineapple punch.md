@@ -1,1 +1,1 @@
-![Pineapple punch](https://cdn.discordapp.com/emojis/40786959340707905546.png) Pineapple punch
+![Pineapple punch](https://cdn.discordapp.com/emojis/786959340707905546.png) Pineapple punch

@@ -1,1 +1,1 @@
-![Rapid Fire](https://cdn.discordapp.com/emojis/40800146368365985802.png) Rapid Fire
+![Rapid Fire](https://cdn.discordapp.com/emojis/800146368365985802.png) Rapid Fire

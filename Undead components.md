@@ -1,1 +1,1 @@
-![Undead components](https://cdn.discordapp.com/emojis/47802914619920351275.png) Undead components
+![Undead components](https://cdn.discordapp.com/emojis/802914619920351275.png) Undead components

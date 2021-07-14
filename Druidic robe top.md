@@ -1,1 +1,1 @@
-![Druidic robe top](https://cdn.discordapp.com/emojis/15860937884193783849.png) Druidic robe top
+![Druidic robe top](https://cdn.discordapp.com/emojis/860937884193783849.png) Druidic robe top

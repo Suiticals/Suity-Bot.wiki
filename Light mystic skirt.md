@@ -1,1 +1,1 @@
-![Light mystic skirt](https://cdn.discordapp.com/emojis/18789948149497724978.png) Light mystic skirt
+![Light mystic skirt](https://cdn.discordapp.com/emojis/789948149497724978.png) Light mystic skirt

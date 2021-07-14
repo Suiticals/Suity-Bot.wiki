@@ -1,1 +1,1 @@
-![Bronze sq shield](https://cdn.discordapp.com/emojis/1707365254048251934.png) Bronze sq shield
+![Bronze sq shield](https://cdn.discordapp.com/emojis/707365254048251934.png) Bronze sq shield

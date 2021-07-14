@@ -1,1 +1,1 @@
-![Hand of mute](https://cdn.discordapp.com/emojis/46860931756034883604.png) Hand of mute
+![Hand of mute](https://cdn.discordapp.com/emojis/860931756034883604.png) Hand of mute

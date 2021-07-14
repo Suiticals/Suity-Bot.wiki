@@ -1,1 +1,1 @@
-![Barricade](https://cdn.discordapp.com/emojis/16800230074821246986.png) Barricade
+![Barricade](https://cdn.discordapp.com/emojis/800230074821246986.png) Barricade

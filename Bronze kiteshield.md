@@ -1,1 +1,1 @@
-![Bronze kiteshield](https://cdn.discordapp.com/emojis/2707365314190377071.png) Bronze kiteshield
+![Bronze kiteshield](https://cdn.discordapp.com/emojis/707365314190377071.png) Bronze kiteshield

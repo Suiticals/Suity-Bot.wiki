@@ -1,1 +1,1 @@
-![Brimhaven agility arena](https://cdn.discordapp.com/emojis/12824710828871122985.png) Brimhaven agility arena
+![Brimhaven agility arena](https://cdn.discordapp.com/emojis/824710828871122985.png) Brimhaven agility arena

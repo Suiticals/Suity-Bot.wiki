@@ -1,1 +1,1 @@
-![White kiteshield](https://cdn.discordapp.com/emojis/9787449977215516672.png) White kiteshield
+![White kiteshield](https://cdn.discordapp.com/emojis/787449977215516672.png) White kiteshield

@@ -1,1 +1,1 @@
-![Thread](https://cdn.discordapp.com/emojis/2666902539366694912.png) Thread
+![Thread](https://cdn.discordapp.com/emojis/666902539366694912.png) Thread

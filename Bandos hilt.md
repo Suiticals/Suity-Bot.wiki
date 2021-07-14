@@ -1,1 +1,1 @@
-![Bandos hilt](https://cdn.discordapp.com/emojis/3805468014287388672.png) Bandos hilt
+![Bandos hilt](https://cdn.discordapp.com/emojis/805468014287388672.png) Bandos hilt

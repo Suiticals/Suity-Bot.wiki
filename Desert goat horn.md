@@ -1,1 +1,1 @@
-![Desert goat horn](https://cdn.discordapp.com/emojis/40860931755967774770.png) Desert goat horn
+![Desert goat horn](https://cdn.discordapp.com/emojis/860931755967774770.png) Desert goat horn

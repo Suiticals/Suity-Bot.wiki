@@ -1,1 +1,1 @@
-![Elder jaguar](https://cdn.discordapp.com/emojis/38857741246943592448.png) Elder jaguar
+![Elder jaguar](https://cdn.discordapp.com/emojis/857741246943592448.png) Elder jaguar

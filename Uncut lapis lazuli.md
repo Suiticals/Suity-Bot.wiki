@@ -1,1 +1,1 @@
-![Uncut lapis lazuli](https://cdn.discordapp.com/emojis/4661749136025976838.png) Uncut lapis lazuli
+![Uncut lapis lazuli](https://cdn.discordapp.com/emojis/661749136025976838.png) Uncut lapis lazuli

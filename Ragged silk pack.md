@@ -1,1 +1,1 @@
-![Ragged silk pack](https://cdn.discordapp.com/emojis/.png) Ragged silk pack
+None Ragged silk pack

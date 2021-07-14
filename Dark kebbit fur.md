@@ -1,1 +1,1 @@
-![Dark kebbit fur](https://cdn.discordapp.com/emojis/1679067083891277826.png) Dark kebbit fur
+![Dark kebbit fur](https://cdn.discordapp.com/emojis/679067083891277826.png) Dark kebbit fur

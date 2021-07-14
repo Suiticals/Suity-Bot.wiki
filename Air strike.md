@@ -1,1 +1,1 @@
-![Air strike](https://cdn.discordapp.com/emojis/36789982929932910592.png) Air strike
+![Air strike](https://cdn.discordapp.com/emojis/789982929932910592.png) Air strike

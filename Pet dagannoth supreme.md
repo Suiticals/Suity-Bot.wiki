@@ -1,1 +1,1 @@
-![Pet dagannoth supreme](https://cdn.discordapp.com/emojis/34805449563766128680.png) Pet dagannoth supreme
+![Pet dagannoth supreme](https://cdn.discordapp.com/emojis/805449563766128680.png) Pet dagannoth supreme

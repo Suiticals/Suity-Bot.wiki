@@ -1,1 +1,1 @@
-![Impact](https://cdn.discordapp.com/emojis/4800146368551059476.png) Impact
+![Impact](https://cdn.discordapp.com/emojis/800146368551059476.png) Impact

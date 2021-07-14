@@ -1,1 +1,1 @@
-![Shifting tomb magical barrier](https://cdn.discordapp.com/emojis/14857741246767431690.png) Shifting tomb magical barrier
+![Shifting tomb magical barrier](https://cdn.discordapp.com/emojis/857741246767431690.png) Shifting tomb magical barrier

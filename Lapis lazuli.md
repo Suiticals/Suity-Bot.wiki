@@ -1,1 +1,1 @@
-![Lapis lazuli](https://cdn.discordapp.com/emojis/2661749321741500427.png) Lapis lazuli
+![Lapis lazuli](https://cdn.discordapp.com/emojis/661749321741500427.png) Lapis lazuli

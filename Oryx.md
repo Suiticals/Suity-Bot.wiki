@@ -1,1 +1,1 @@
-![Oryx](https://cdn.discordapp.com/emojis/.png) Oryx
+None Oryx

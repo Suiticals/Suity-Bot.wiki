@@ -1,1 +1,1 @@
-![Rune armour set](https://cdn.discordapp.com/emojis/1678356434655772682.png) Rune armour set
+![Rune armour set](https://cdn.discordapp.com/emojis/678356434655772682.png) Rune armour set

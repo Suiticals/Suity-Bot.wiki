@@ -1,1 +1,1 @@
-![Smash](https://cdn.discordapp.com/emojis/30800136914404769813.png) Smash
+![Smash](https://cdn.discordapp.com/emojis/800136914404769813.png) Smash

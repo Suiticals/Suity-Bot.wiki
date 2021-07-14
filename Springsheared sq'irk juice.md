@@ -1,1 +1,1 @@
-![Springsheared sq'irk juice](https://cdn.discordapp.com/emojis/49786703772734717963.png) Springsheared sq'irk juice
+![Springsheared sq'irk juice](https://cdn.discordapp.com/emojis/786703772734717963.png) Springsheared sq'irk juice

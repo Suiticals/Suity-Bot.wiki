@@ -1,1 +1,1 @@
-![Druidic silk pack](https://cdn.discordapp.com/emojis/.png) Druidic silk pack
+None Druidic silk pack

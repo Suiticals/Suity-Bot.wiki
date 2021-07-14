@@ -1,1 +1,1 @@
-![Lumberjack boots](https://cdn.discordapp.com/emojis/49836357580614795295.png) Lumberjack boots
+![Lumberjack boots](https://cdn.discordapp.com/emojis/836357580614795295.png) Lumberjack boots

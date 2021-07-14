@@ -1,1 +1,1 @@
-![Seercull](https://cdn.discordapp.com/emojis/1805468014148452363.png) Seercull
+![Seercull](https://cdn.discordapp.com/emojis/805468014148452363.png) Seercull

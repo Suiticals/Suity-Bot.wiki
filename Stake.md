@@ -1,1 +1,1 @@
-![Stake](https://cdn.discordapp.com/emojis/2712444710643564674.png) Stake
+![Stake](https://cdn.discordapp.com/emojis/712444710643564674.png) Stake

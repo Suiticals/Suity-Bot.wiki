@@ -1,1 +1,1 @@
-![Occultist robe bottom](https://cdn.discordapp.com/emojis/1679132205708214294.png) Occultist robe bottom
+![Occultist robe bottom](https://cdn.discordapp.com/emojis/679132205708214294.png) Occultist robe bottom

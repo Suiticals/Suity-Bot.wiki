@@ -1,1 +1,1 @@
-![Magic shortbow](https://cdn.discordapp.com/emojis/1666892677887033364.png) Magic shortbow
+![Magic shortbow](https://cdn.discordapp.com/emojis/666892677887033364.png) Magic shortbow

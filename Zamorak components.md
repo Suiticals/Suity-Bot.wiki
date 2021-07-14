@@ -1,1 +1,1 @@
-![Zamorak components](https://cdn.discordapp.com/emojis/34802914620687253564.png) Zamorak components
+![Zamorak components](https://cdn.discordapp.com/emojis/802914620687253564.png) Zamorak components

@@ -1,1 +1,1 @@
-![Summoning potion](https://cdn.discordapp.com/emojis/.png) Summoning potion
+None Summoning potion

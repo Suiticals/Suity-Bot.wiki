@@ -1,1 +1,1 @@
-![Negative energy](https://cdn.discordapp.com/emojis/5789924171358404629.png) Negative energy
+![Negative energy](https://cdn.discordapp.com/emojis/789924171358404629.png) Negative energy

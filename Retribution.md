@@ -1,1 +1,1 @@
-![Retribution](https://cdn.discordapp.com/emojis/25860931756159795210.png) Retribution
+![Retribution](https://cdn.discordapp.com/emojis/860931756159795210.png) Retribution

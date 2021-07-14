@@ -1,1 +1,1 @@
-![Frog leather gloves](https://cdn.discordapp.com/emojis/.png) Frog leather gloves
+None Frog leather gloves

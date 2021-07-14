@@ -1,1 +1,1 @@
-![Diamond marble statuette](https://cdn.discordapp.com/emojis/12857741246541856768.png) Diamond marble statuette
+![Diamond marble statuette](https://cdn.discordapp.com/emojis/857741246541856768.png) Diamond marble statuette

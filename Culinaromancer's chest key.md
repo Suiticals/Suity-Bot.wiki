@@ -1,1 +1,1 @@
-![Culinaromancer's chest key](https://cdn.discordapp.com/emojis/45786703772570091541.png) Culinaromancer's chest key
+![Culinaromancer's chest key](https://cdn.discordapp.com/emojis/786703772570091541.png) Culinaromancer's chest key

@@ -1,1 +1,1 @@
-![Jangerberry seed](https://cdn.discordapp.com/emojis/1665791355154464768.png) Jangerberry seed
+![Jangerberry seed](https://cdn.discordapp.com/emojis/665791355154464768.png) Jangerberry seed

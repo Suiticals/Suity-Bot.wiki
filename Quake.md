@@ -1,1 +1,1 @@
-![Quake](https://cdn.discordapp.com/emojis/44800136914933252127.png) Quake
+![Quake](https://cdn.discordapp.com/emojis/800136914933252127.png) Quake

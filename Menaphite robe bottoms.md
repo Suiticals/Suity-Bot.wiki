@@ -1,1 +1,1 @@
-![Menaphite robe bottoms](https://cdn.discordapp.com/emojis/26857741246540808202.png) Menaphite robe bottoms
+![Menaphite robe bottoms](https://cdn.discordapp.com/emojis/857741246540808202.png) Menaphite robe bottoms

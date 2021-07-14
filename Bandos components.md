@@ -1,1 +1,1 @@
-![Bandos components](https://cdn.discordapp.com/emojis/31802914620356296774.png) Bandos components
+![Bandos components](https://cdn.discordapp.com/emojis/802914620356296774.png) Bandos components

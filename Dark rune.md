@@ -1,1 +1,1 @@
-![Dark rune](https://cdn.discordapp.com/emojis/22789930194848448582.png) Dark rune
+![Dark rune](https://cdn.discordapp.com/emojis/789930194848448582.png) Dark rune

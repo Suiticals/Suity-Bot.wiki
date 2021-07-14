@@ -1,1 +1,1 @@
-![Splitbark helm](https://cdn.discordapp.com/emojis/2666409140477755392.png) Splitbark helm
+![Splitbark helm](https://cdn.discordapp.com/emojis/666409140477755392.png) Splitbark helm

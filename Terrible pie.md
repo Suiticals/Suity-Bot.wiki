@@ -1,1 +1,1 @@
-![Terrible pie](https://cdn.discordapp.com/emojis/6808817057495253039.png) Terrible pie
+![Terrible pie](https://cdn.discordapp.com/emojis/808817057495253039.png) Terrible pie

@@ -1,1 +1,1 @@
-![Steam rune](https://cdn.discordapp.com/emojis/1666405251821207560.png) Steam rune
+![Steam rune](https://cdn.discordapp.com/emojis/666405251821207560.png) Steam rune

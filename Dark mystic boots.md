@@ -1,1 +1,1 @@
-![Dark mystic boots](https://cdn.discordapp.com/emojis/2679137089941667841.png) Dark mystic boots
+![Dark mystic boots](https://cdn.discordapp.com/emojis/679137089941667841.png) Dark mystic boots

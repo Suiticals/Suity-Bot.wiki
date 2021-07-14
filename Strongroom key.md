@@ -1,1 +1,1 @@
-![Strongroom key](https://cdn.discordapp.com/emojis/1712616808544469042.png) Strongroom key
+![Strongroom key](https://cdn.discordapp.com/emojis/712616808544469042.png) Strongroom key

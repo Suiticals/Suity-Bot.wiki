@@ -1,1 +1,1 @@
-![Frayed angler cloth](https://cdn.discordapp.com/emojis/34824710821706858517.png) Frayed angler cloth
+![Frayed angler cloth](https://cdn.discordapp.com/emojis/824710821706858517.png) Frayed angler cloth

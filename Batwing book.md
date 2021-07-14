@@ -1,1 +1,1 @@
-![Batwing book](https://cdn.discordapp.com/emojis/41789940140789071912.png) Batwing book
+![Batwing book](https://cdn.discordapp.com/emojis/789940140789071912.png) Batwing book

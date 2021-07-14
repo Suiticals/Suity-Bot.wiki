@@ -1,1 +1,1 @@
-![Black ibis boots](https://cdn.discordapp.com/emojis/7857741246998904862.png) Black ibis boots
+![Black ibis boots](https://cdn.discordapp.com/emojis/857741246998904862.png) Black ibis boots

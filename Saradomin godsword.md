@@ -1,1 +1,1 @@
-![Saradomin godsword](https://cdn.discordapp.com/emojis/12805468013985398835.png) Saradomin godsword
+![Saradomin godsword](https://cdn.discordapp.com/emojis/805468013985398835.png) Saradomin godsword

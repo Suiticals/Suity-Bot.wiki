@@ -1,1 +1,1 @@
-![Snow leopard pelt](https://cdn.discordapp.com/emojis/1679066971270283314.png) Snow leopard pelt
+![Snow leopard pelt](https://cdn.discordapp.com/emojis/679066971270283314.png) Snow leopard pelt

@@ -1,1 +1,1 @@
-![Minnow](https://cdn.discordapp.com/emojis/2663808867452321813.png) Minnow
+![Minnow](https://cdn.discordapp.com/emojis/663808867452321813.png) Minnow

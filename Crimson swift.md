@@ -1,1 +1,1 @@
-![Crimson swift](https://cdn.discordapp.com/emojis/1678356590402994186.png) Crimson swift
+![Crimson swift](https://cdn.discordapp.com/emojis/678356590402994186.png) Crimson swift

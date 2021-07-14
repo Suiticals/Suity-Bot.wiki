@@ -1,1 +1,1 @@
-![Orikalkum bar](https://cdn.discordapp.com/emojis/50824710822952697938.png) Orikalkum bar
+![Orikalkum bar](https://cdn.discordapp.com/emojis/824710822952697938.png) Orikalkum bar

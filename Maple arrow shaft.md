@@ -1,1 +1,1 @@
-![Maple arrow shaft](https://cdn.discordapp.com/emojis/1674023927630135307.png) Maple arrow shaft
+![Maple arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) Maple arrow shaft

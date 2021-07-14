@@ -1,1 +1,1 @@
-![Iron hatchet](https://cdn.discordapp.com/emojis/40836345678807957504.png) Iron hatchet
+![Iron hatchet](https://cdn.discordapp.com/emojis/836345678807957504.png) Iron hatchet

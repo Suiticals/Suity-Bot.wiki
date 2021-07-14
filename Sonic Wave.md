@@ -1,1 +1,1 @@
-![Sonic Wave](https://cdn.discordapp.com/emojis/9800146368609386536.png) Sonic Wave
+![Sonic Wave](https://cdn.discordapp.com/emojis/800146368609386536.png) Sonic Wave

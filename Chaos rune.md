@@ -1,1 +1,1 @@
-![Chaos rune](https://cdn.discordapp.com/emojis/1666404571211497494.png) Chaos rune
+![Chaos rune](https://cdn.discordapp.com/emojis/666404571211497494.png) Chaos rune

@@ -1,1 +1,1 @@
-![Steel hatchet](https://cdn.discordapp.com/emojis/41836345678917271582.png) Steel hatchet
+![Steel hatchet](https://cdn.discordapp.com/emojis/836345678917271582.png) Steel hatchet

@@ -1,1 +1,1 @@
-![Immortality](https://cdn.discordapp.com/emojis/8800230030562820107.png) Immortality
+![Immortality](https://cdn.discordapp.com/emojis/800230030562820107.png) Immortality

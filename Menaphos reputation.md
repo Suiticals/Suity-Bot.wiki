@@ -1,1 +1,1 @@
-![Menaphos reputation](https://cdn.discordapp.com/emojis/48855136391696482314.png) Menaphos reputation
+![Menaphos reputation](https://cdn.discordapp.com/emojis/855136391696482314.png) Menaphos reputation

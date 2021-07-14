@@ -1,1 +1,1 @@
-![Agility pyramid](https://cdn.discordapp.com/emojis/42855097266352291851.png) Agility pyramid
+![Agility pyramid](https://cdn.discordapp.com/emojis/855097266352291851.png) Agility pyramid

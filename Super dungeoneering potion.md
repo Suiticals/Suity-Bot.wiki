@@ -1,1 +1,1 @@
-![Super dungeoneering potion](https://cdn.discordapp.com/emojis/.png) Super dungeoneering potion
+None Super dungeoneering potion

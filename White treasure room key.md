@@ -1,1 +1,1 @@
-![White treasure room key](https://cdn.discordapp.com/emojis/1712614785279197234.png) White treasure room key
+![White treasure room key](https://cdn.discordapp.com/emojis/712614785279197234.png) White treasure room key

@@ -1,1 +1,1 @@
-![Chemistry book](https://cdn.discordapp.com/emojis/2787682804447707156.png) Chemistry book
+![Chemistry book](https://cdn.discordapp.com/emojis/787682804447707156.png) Chemistry book

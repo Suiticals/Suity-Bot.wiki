@@ -1,1 +1,1 @@
-![Oak arrow shaft](https://cdn.discordapp.com/emojis/1674023927630135307.png) Oak arrow shaft
+![Oak arrow shaft](https://cdn.discordapp.com/emojis/674023927630135307.png) Oak arrow shaft

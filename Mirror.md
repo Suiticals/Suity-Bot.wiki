@@ -1,1 +1,1 @@
-![Mirror](https://cdn.discordapp.com/emojis/2786706363841118219.png) Mirror
+![Mirror](https://cdn.discordapp.com/emojis/786706363841118219.png) Mirror

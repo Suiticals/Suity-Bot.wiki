@@ -1,1 +1,1 @@
-![Bone staff](https://cdn.discordapp.com/emojis/6787000993291305031.png) Bone staff
+![Bone staff](https://cdn.discordapp.com/emojis/787000993291305031.png) Bone staff

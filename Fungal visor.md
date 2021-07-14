@@ -1,1 +1,1 @@
-![Fungal visor](https://cdn.discordapp.com/emojis/2666408914174345226.png) Fungal visor
+![Fungal visor](https://cdn.discordapp.com/emojis/666408914174345226.png) Fungal visor

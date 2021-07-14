@@ -1,1 +1,1 @@
-![Elder springsheared sheep](https://cdn.discordapp.com/emojis/16786971837362995242.png) Elder springsheared sheep
+![Elder springsheared sheep](https://cdn.discordapp.com/emojis/786971837362995242.png) Elder springsheared sheep

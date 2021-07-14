@@ -1,1 +1,1 @@
-![Larupia top](https://cdn.discordapp.com/emojis/15824710830054309908.png) Larupia top
+![Larupia top](https://cdn.discordapp.com/emojis/824710830054309908.png) Larupia top

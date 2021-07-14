@@ -1,1 +1,1 @@
-![Lesser Havoc](https://cdn.discordapp.com/emojis/24800136914480791573.png) Lesser Havoc
+![Lesser Havoc](https://cdn.discordapp.com/emojis/800136914480791573.png) Lesser Havoc

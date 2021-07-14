@@ -1,1 +1,1 @@
-![Black dragonhide chaps](https://cdn.discordapp.com/emojis/37787470062537801769.png) Black dragonhide chaps
+![Black dragonhide chaps](https://cdn.discordapp.com/emojis/787470062537801769.png) Black dragonhide chaps

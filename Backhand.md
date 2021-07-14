@@ -1,1 +1,1 @@
-![Backhand](https://cdn.discordapp.com/emojis/13797290614751494155.png) Backhand
+![Backhand](https://cdn.discordapp.com/emojis/797290614751494155.png) Backhand

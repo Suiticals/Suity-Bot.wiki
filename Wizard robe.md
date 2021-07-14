@@ -1,1 +1,1 @@
-![Wizard robe](https://cdn.discordapp.com/emojis/3679130648593825833.png) Wizard robe
+![Wizard robe](https://cdn.discordapp.com/emojis/679130648593825833.png) Wizard robe

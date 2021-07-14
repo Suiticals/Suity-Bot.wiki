@@ -1,1 +1,1 @@
-![Tortured scream](https://cdn.discordapp.com/emojis/21787002906011500635.png) Tortured scream
+![Tortured scream](https://cdn.discordapp.com/emojis/787002906011500635.png) Tortured scream

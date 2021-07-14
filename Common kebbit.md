@@ -1,1 +1,1 @@
-![Common kebbit](https://cdn.discordapp.com/emojis/2678356698787741706.png) Common kebbit
+![Common kebbit](https://cdn.discordapp.com/emojis/678356698787741706.png) Common kebbit

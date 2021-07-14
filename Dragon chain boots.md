@@ -1,1 +1,1 @@
-![Dragon chain boots](https://cdn.discordapp.com/emojis/46787447300443865138.png) Dragon chain boots
+![Dragon chain boots](https://cdn.discordapp.com/emojis/787447300443865138.png) Dragon chain boots

@@ -1,1 +1,1 @@
-![Water strike](https://cdn.discordapp.com/emojis/37789983462438076426.png) Water strike
+![Water strike](https://cdn.discordapp.com/emojis/789983462438076426.png) Water strike

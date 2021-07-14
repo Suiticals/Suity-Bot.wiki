@@ -1,1 +1,1 @@
-![White Knight loot bag](https://cdn.discordapp.com/emojis/36786703772214099970.png) White Knight loot bag
+![White Knight loot bag](https://cdn.discordapp.com/emojis/786703772214099970.png) White Knight loot bag

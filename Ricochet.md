@@ -1,1 +1,1 @@
-![Ricochet](https://cdn.discordapp.com/emojis/42800146368332693514.png) Ricochet
+![Ricochet](https://cdn.discordapp.com/emojis/800146368332693514.png) Ricochet

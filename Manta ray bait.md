@@ -1,1 +1,1 @@
-![Manta ray bait](https://cdn.discordapp.com/emojis/28824710828207898652.png) Manta ray bait
+![Manta ray bait](https://cdn.discordapp.com/emojis/824710828207898652.png) Manta ray bait

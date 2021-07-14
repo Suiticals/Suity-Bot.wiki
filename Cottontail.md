@@ -1,1 +1,1 @@
-![Cottontail](https://cdn.discordapp.com/emojis/30786985712754229249.png) Cottontail
+![Cottontail](https://cdn.discordapp.com/emojis/786985712754229249.png) Cottontail

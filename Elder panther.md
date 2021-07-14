@@ -1,1 +1,1 @@
-![Elder panther](https://cdn.discordapp.com/emojis/40857741246176165929.png) Elder panther
+![Elder panther](https://cdn.discordapp.com/emojis/857741246176165929.png) Elder panther

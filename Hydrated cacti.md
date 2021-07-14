@@ -1,1 +1,1 @@
-![Hydrated cacti](https://cdn.discordapp.com/emojis/49855138360322818098.png) Hydrated cacti
+![Hydrated cacti](https://cdn.discordapp.com/emojis/855138360322818098.png) Hydrated cacti

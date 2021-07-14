@@ -1,1 +1,1 @@
-![Beast nails](https://cdn.discordapp.com/emojis/44787711047955513345.png) Beast nails
+![Beast nails](https://cdn.discordapp.com/emojis/787711047955513345.png) Beast nails

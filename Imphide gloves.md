@@ -1,1 +1,1 @@
-![Imphide gloves](https://cdn.discordapp.com/emojis/2666407221248393256.png) Imphide gloves
+![Imphide gloves](https://cdn.discordapp.com/emojis/666407221248393256.png) Imphide gloves

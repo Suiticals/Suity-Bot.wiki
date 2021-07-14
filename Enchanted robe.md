@@ -1,1 +1,1 @@
-![Enchanted robe](https://cdn.discordapp.com/emojis/8789944334043971604.png) Enchanted robe
+![Enchanted robe](https://cdn.discordapp.com/emojis/789944334043971604.png) Enchanted robe

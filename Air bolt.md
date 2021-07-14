@@ -1,1 +1,1 @@
-![Air bolt](https://cdn.discordapp.com/emojis/40789984826131218432.png) Air bolt
+![Air bolt](https://cdn.discordapp.com/emojis/789984826131218432.png) Air bolt

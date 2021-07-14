@@ -1,1 +1,1 @@
-![Wizard gloves](https://cdn.discordapp.com/emojis/2679130823471005747.png) Wizard gloves
+![Wizard gloves](https://cdn.discordapp.com/emojis/679130823471005747.png) Wizard gloves

@@ -1,1 +1,1 @@
-![Lemon seed](https://cdn.discordapp.com/emojis/1787681514363027476.png) Lemon seed
+![Lemon seed](https://cdn.discordapp.com/emojis/787681514363027476.png) Lemon seed

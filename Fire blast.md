@@ -1,1 +1,1 @@
-![Fire blast](https://cdn.discordapp.com/emojis/47789985704741830667.png) Fire blast
+![Fire blast](https://cdn.discordapp.com/emojis/789985704741830667.png) Fire blast

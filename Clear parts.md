@@ -1,1 +1,1 @@
-![Clear parts](https://cdn.discordapp.com/emojis/45802910118781779989.png) Clear parts
+![Clear parts](https://cdn.discordapp.com/emojis/802910118781779989.png) Clear parts

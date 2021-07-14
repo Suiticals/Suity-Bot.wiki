@@ -1,1 +1,1 @@
-![Willow shortbow](https://cdn.discordapp.com/emojis/1666892580864262155.png) Willow shortbow
+![Willow shortbow](https://cdn.discordapp.com/emojis/666892580864262155.png) Willow shortbow

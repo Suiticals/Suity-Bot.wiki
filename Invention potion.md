@@ -1,1 +1,1 @@
-![Invention potion](https://cdn.discordapp.com/emojis/.png) Invention potion
+None Invention potion

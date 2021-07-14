@@ -1,1 +1,1 @@
-![Superhuman strength](https://cdn.discordapp.com/emojis/9860931755989139476.png) Superhuman strength
+![Superhuman strength](https://cdn.discordapp.com/emojis/860931755989139476.png) Superhuman strength

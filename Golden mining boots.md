@@ -1,1 +1,1 @@
-![Golden mining boots](https://cdn.discordapp.com/emojis/44824710829319389185.png) Golden mining boots
+![Golden mining boots](https://cdn.discordapp.com/emojis/824710829319389185.png) Golden mining boots

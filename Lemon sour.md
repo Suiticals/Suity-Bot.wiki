@@ -1,1 +1,1 @@
-![Lemon sour](https://cdn.discordapp.com/emojis/45857741246969413642.png) Lemon sour
+![Lemon sour](https://cdn.discordapp.com/emojis/857741246969413642.png) Lemon sour

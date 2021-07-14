@@ -1,1 +1,1 @@
-![Sheepskin](https://cdn.discordapp.com/emojis/1712611962504085524.png) Sheepskin
+![Sheepskin](https://cdn.discordapp.com/emojis/712611962504085524.png) Sheepskin

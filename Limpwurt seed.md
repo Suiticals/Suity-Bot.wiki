@@ -1,1 +1,1 @@
-![Limpwurt seed](https://cdn.discordapp.com/emojis/1665791260120055809.png) Limpwurt seed
+![Limpwurt seed](https://cdn.discordapp.com/emojis/665791260120055809.png) Limpwurt seed

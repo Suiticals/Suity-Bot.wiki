@@ -1,1 +1,1 @@
-![Hidden mine loot bag](https://cdn.discordapp.com/emojis/39786703772365357067.png) Hidden mine loot bag
+![Hidden mine loot bag](https://cdn.discordapp.com/emojis/786703772365357067.png) Hidden mine loot bag

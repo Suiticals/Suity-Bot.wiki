@@ -1,1 +1,1 @@
-![White boots](https://cdn.discordapp.com/emojis/10787449977197821954.png) White boots
+![White boots](https://cdn.discordapp.com/emojis/787449977197821954.png) White boots

@@ -1,1 +1,1 @@
-![Banana](https://cdn.discordapp.com/emojis/5786963136548438086.png) Banana
+![Banana](https://cdn.discordapp.com/emojis/786963136548438086.png) Banana

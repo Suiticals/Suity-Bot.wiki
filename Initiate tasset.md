@@ -1,1 +1,1 @@
-![Initiate tasset](https://cdn.discordapp.com/emojis/29857741247002312784.png) Initiate tasset
+![Initiate tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) Initiate tasset

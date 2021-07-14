@@ -1,1 +1,1 @@
-![Bandos chestplate](https://cdn.discordapp.com/emojis/25805468013762838591.png) Bandos chestplate
+![Bandos chestplate](https://cdn.discordapp.com/emojis/805468013762838591.png) Bandos chestplate

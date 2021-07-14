@@ -1,1 +1,1 @@
-![Archer ring](https://cdn.discordapp.com/emojis/11805449563585642576.png) Archer ring
+![Archer ring](https://cdn.discordapp.com/emojis/805449563585642576.png) Archer ring

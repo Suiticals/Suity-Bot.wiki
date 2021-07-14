@@ -1,1 +1,1 @@
-![Devotion](https://cdn.discordapp.com/emojis/50800146368563642378.png) Devotion
+![Devotion](https://cdn.discordapp.com/emojis/800146368563642378.png) Devotion

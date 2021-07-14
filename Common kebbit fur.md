@@ -1,1 +1,1 @@
-![Common kebbit fur](https://cdn.discordapp.com/emojis/1679066938839662624.png) Common kebbit fur
+![Common kebbit fur](https://cdn.discordapp.com/emojis/679066938839662624.png) Common kebbit fur

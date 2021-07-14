@@ -1,1 +1,1 @@
-![Sabre-toothed kyatt](https://cdn.discordapp.com/emojis/22824710830079344691.png) Sabre-toothed kyatt
+![Sabre-toothed kyatt](https://cdn.discordapp.com/emojis/824710830079344691.png) Sabre-toothed kyatt

@@ -1,1 +1,1 @@
-![Cave rubble](https://cdn.discordapp.com/emojis/44786703772561834004.png) Cave rubble
+![Cave rubble](https://cdn.discordapp.com/emojis/786703772561834004.png) Cave rubble

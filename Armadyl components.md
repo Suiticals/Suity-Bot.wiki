@@ -1,1 +1,1 @@
-![Armadyl components](https://cdn.discordapp.com/emojis/30802914620205039636.png) Armadyl components
+![Armadyl components](https://cdn.discordapp.com/emojis/802914620205039636.png) Armadyl components

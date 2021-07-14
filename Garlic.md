@@ -1,1 +1,1 @@
-![Garlic](https://cdn.discordapp.com/emojis/35786703772138471475.png) Garlic
+![Garlic](https://cdn.discordapp.com/emojis/786703772138471475.png) Garlic

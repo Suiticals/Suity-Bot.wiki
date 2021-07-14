@@ -1,1 +1,1 @@
-![Light mystic gloves](https://cdn.discordapp.com/emojis/19789948149698920448.png) Light mystic gloves
+![Light mystic gloves](https://cdn.discordapp.com/emojis/789948149698920448.png) Light mystic gloves

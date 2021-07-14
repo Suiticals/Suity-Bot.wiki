@@ -1,1 +1,1 @@
-![Orikalkum gloves](https://cdn.discordapp.com/emojis/5824750617876234261.png) Orikalkum gloves
+![Orikalkum gloves](https://cdn.discordapp.com/emojis/824750617876234261.png) Orikalkum gloves

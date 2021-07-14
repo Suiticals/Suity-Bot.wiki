@@ -1,1 +1,1 @@
-![Bronze platebody](https://cdn.discordapp.com/emojis/1707365220640751636.png) Bronze platebody
+![Bronze platebody](https://cdn.discordapp.com/emojis/707365220640751636.png) Bronze platebody

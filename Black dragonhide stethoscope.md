@@ -1,1 +1,1 @@
-![Black dragonhide stethoscope](https://cdn.discordapp.com/emojis/43860931755804065833.png) Black dragonhide stethoscope
+![Black dragonhide stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) Black dragonhide stethoscope

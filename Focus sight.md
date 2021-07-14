@@ -1,1 +1,1 @@
-![Focus sight](https://cdn.discordapp.com/emojis/18787000993560789053.png) Focus sight
+![Focus sight](https://cdn.discordapp.com/emojis/787000993560789053.png) Focus sight

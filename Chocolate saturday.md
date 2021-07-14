@@ -1,1 +1,1 @@
-![Chocolate saturday](https://cdn.discordapp.com/emojis/42786959340716163093.png) Chocolate saturday
+![Chocolate saturday](https://cdn.discordapp.com/emojis/786959340716163093.png) Chocolate saturday

@@ -1,1 +1,1 @@
-![Warlock hood](https://cdn.discordapp.com/emojis/46789921098711433246.png) Warlock hood
+![Warlock hood](https://cdn.discordapp.com/emojis/789921098711433246.png) Warlock hood

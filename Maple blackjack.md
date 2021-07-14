@@ -1,1 +1,1 @@
-![Maple blackjack](https://cdn.discordapp.com/emojis/1712612172169084939.png) Maple blackjack
+![Maple blackjack](https://cdn.discordapp.com/emojis/712612172169084939.png) Maple blackjack

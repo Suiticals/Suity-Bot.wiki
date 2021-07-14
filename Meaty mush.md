@@ -1,1 +1,1 @@
-![Meaty mush](https://cdn.discordapp.com/emojis/38786971910222118944.png) Meaty mush
+![Meaty mush](https://cdn.discordapp.com/emojis/786971910222118944.png) Meaty mush

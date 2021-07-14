@@ -1,1 +1,1 @@
-![Godsword shard 2](https://cdn.discordapp.com/emojis/7805468014212415498.png) Godsword shard 2
+![Godsword shard 2](https://cdn.discordapp.com/emojis/805468014212415498.png) Godsword shard 2

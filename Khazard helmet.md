@@ -1,1 +1,1 @@
-![Khazard helmet](https://cdn.discordapp.com/emojis/8824710783463063603.png) Khazard helmet
+![Khazard helmet](https://cdn.discordapp.com/emojis/824710783463063603.png) Khazard helmet

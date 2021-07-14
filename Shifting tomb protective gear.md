@@ -1,1 +1,1 @@
-![Shifting tomb protective gear](https://cdn.discordapp.com/emojis/14857741246767431690.png) Shifting tomb protective gear
+![Shifting tomb protective gear](https://cdn.discordapp.com/emojis/857741246767431690.png) Shifting tomb protective gear

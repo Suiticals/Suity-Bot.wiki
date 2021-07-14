@@ -1,1 +1,1 @@
-![Proselyte tasset](https://cdn.discordapp.com/emojis/29857741247002312784.png) Proselyte tasset
+![Proselyte tasset](https://cdn.discordapp.com/emojis/857741247002312784.png) Proselyte tasset

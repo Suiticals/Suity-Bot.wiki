@@ -1,1 +1,1 @@
-![Darkness shield](https://cdn.discordapp.com/emojis/26789949664539574272.png) Darkness shield
+![Darkness shield](https://cdn.discordapp.com/emojis/789949664539574272.png) Darkness shield

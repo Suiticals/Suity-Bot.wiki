@@ -1,1 +1,1 @@
-![Wheat](https://cdn.discordapp.com/emojis/2663809258567106569.png) Wheat
+![Wheat](https://cdn.discordapp.com/emojis/663809258567106569.png) Wheat

@@ -1,1 +1,1 @@
-![Chewed bones](https://cdn.discordapp.com/emojis/12786711165261578261.png) Chewed bones
+![Chewed bones](https://cdn.discordapp.com/emojis/786711165261578261.png) Chewed bones

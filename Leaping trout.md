@@ -1,1 +1,1 @@
-![Leaping trout](https://cdn.discordapp.com/emojis/36786959340643811340.png) Leaping trout
+![Leaping trout](https://cdn.discordapp.com/emojis/786959340643811340.png) Leaping trout

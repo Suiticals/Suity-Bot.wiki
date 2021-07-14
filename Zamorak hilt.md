@@ -1,1 +1,1 @@
-![Zamorak hilt](https://cdn.discordapp.com/emojis/4805468014300233758.png) Zamorak hilt
+![Zamorak hilt](https://cdn.discordapp.com/emojis/805468014300233758.png) Zamorak hilt

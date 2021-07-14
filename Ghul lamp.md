@@ -1,1 +1,1 @@
-![Ghul lamp](https://cdn.discordapp.com/emojis/18855097266390302720.png) Ghul lamp
+![Ghul lamp](https://cdn.discordapp.com/emojis/855097266390302720.png) Ghul lamp

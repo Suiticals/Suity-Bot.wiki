@@ -1,1 +1,1 @@
-![Desert mining camp map](https://cdn.discordapp.com/emojis/1786706363886862368.png) Desert mining camp map
+![Desert mining camp map](https://cdn.discordapp.com/emojis/786706363886862368.png) Desert mining camp map

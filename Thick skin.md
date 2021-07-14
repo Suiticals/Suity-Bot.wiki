@@ -1,1 +1,1 @@
-![Thick skin](https://cdn.discordapp.com/emojis/1860931755673124876.png) Thick skin
+![Thick skin](https://cdn.discordapp.com/emojis/860931755673124876.png) Thick skin

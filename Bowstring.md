@@ -1,1 +1,1 @@
-![Bowstring](https://cdn.discordapp.com/emojis/1666895700659011614.png) Bowstring
+![Bowstring](https://cdn.discordapp.com/emojis/666895700659011614.png) Bowstring

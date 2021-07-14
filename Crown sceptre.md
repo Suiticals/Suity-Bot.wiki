@@ -1,1 +1,1 @@
-![Crown sceptre](https://cdn.discordapp.com/emojis/18786711165526867999.png) Crown sceptre
+![Crown sceptre](https://cdn.discordapp.com/emojis/786711165526867999.png) Crown sceptre

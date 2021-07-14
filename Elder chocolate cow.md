@@ -1,1 +1,1 @@
-![Elder chocolate cow](https://cdn.discordapp.com/emojis/23786971837640343572.png) Elder chocolate cow
+![Elder chocolate cow](https://cdn.discordapp.com/emojis/786971837640343572.png) Elder chocolate cow

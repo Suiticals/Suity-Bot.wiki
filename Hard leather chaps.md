@@ -1,1 +1,1 @@
-![Hard leather chaps](https://cdn.discordapp.com/emojis/1666898348640567304.png) Hard leather chaps
+![Hard leather chaps](https://cdn.discordapp.com/emojis/666898348640567304.png) Hard leather chaps

@@ -1,1 +1,1 @@
-![Armadyl godsword](https://cdn.discordapp.com/emojis/9805468014250033152.png) Armadyl godsword
+![Armadyl godsword](https://cdn.discordapp.com/emojis/805468014250033152.png) Armadyl godsword

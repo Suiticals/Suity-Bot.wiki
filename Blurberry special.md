@@ -1,1 +1,1 @@
-![Blurberry special](https://cdn.discordapp.com/emojis/35786959340636209183.png) Blurberry special
+![Blurberry special](https://cdn.discordapp.com/emojis/786959340636209183.png) Blurberry special

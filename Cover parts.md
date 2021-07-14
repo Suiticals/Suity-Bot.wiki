@@ -1,1 +1,1 @@
-![Cover parts](https://cdn.discordapp.com/emojis/37802910118810222652.png) Cover parts
+![Cover parts](https://cdn.discordapp.com/emojis/802910118810222652.png) Cover parts

@@ -1,1 +1,1 @@
-![Saradomin's hiss](https://cdn.discordapp.com/emojis/45805449563715534858.png) Saradomin's hiss
+![Saradomin's hiss](https://cdn.discordapp.com/emojis/805449563715534858.png) Saradomin's hiss

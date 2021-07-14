@@ -1,1 +1,1 @@
-![Al Kharid loot bag](https://cdn.discordapp.com/emojis/50786703772806021120.png) Al Kharid loot bag
+![Al Kharid loot bag](https://cdn.discordapp.com/emojis/786703772806021120.png) Al Kharid loot bag

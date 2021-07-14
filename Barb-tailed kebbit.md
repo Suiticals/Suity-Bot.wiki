@@ -1,1 +1,1 @@
-![Barb-tailed kebbit](https://cdn.discordapp.com/emojis/2678358671243214890.png) Barb-tailed kebbit
+![Barb-tailed kebbit](https://cdn.discordapp.com/emojis/678358671243214890.png) Barb-tailed kebbit

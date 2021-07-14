@@ -1,1 +1,1 @@
-![Menaphite silk](https://cdn.discordapp.com/emojis/23860938991532638289.png) Menaphite silk
+![Menaphite silk](https://cdn.discordapp.com/emojis/860938991532638289.png) Menaphite silk

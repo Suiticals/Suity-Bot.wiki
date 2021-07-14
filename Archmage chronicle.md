@@ -1,1 +1,1 @@
-![Archmage chronicle](https://cdn.discordapp.com/emojis/31860931755976818718.png) Archmage chronicle
+![Archmage chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) Archmage chronicle

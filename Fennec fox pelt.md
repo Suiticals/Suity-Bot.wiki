@@ -1,1 +1,1 @@
-![Fennec fox pelt](https://cdn.discordapp.com/emojis/42860931756181815326.png) Fennec fox pelt
+![Fennec fox pelt](https://cdn.discordapp.com/emojis/860931756181815326.png) Fennec fox pelt

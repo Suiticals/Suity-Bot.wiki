@@ -1,1 +1,1 @@
-![Archaeology potion](https://cdn.discordapp.com/emojis/.png) Archaeology potion
+None Archaeology potion

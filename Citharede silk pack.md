@@ -1,1 +1,1 @@
-![Citharede silk pack](https://cdn.discordapp.com/emojis/.png) Citharede silk pack
+None Citharede silk pack

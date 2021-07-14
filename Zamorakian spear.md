@@ -1,1 +1,1 @@
-![Zamorakian spear](https://cdn.discordapp.com/emojis/15805468013989855262.png) Zamorakian spear
+![Zamorakian spear](https://cdn.discordapp.com/emojis/805468013989855262.png) Zamorakian spear

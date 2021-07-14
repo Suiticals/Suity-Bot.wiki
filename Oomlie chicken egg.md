@@ -1,1 +1,1 @@
-![Oomlie chicken egg](https://cdn.discordapp.com/emojis/25786971837723836455.png) Oomlie chicken egg
+![Oomlie chicken egg](https://cdn.discordapp.com/emojis/786971837723836455.png) Oomlie chicken egg

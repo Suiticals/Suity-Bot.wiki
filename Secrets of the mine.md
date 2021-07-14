@@ -1,1 +1,1 @@
-![Secrets of the mine](https://cdn.discordapp.com/emojis/3808817057537851433.png) Secrets of the mine
+![Secrets of the mine](https://cdn.discordapp.com/emojis/808817057537851433.png) Secrets of the mine

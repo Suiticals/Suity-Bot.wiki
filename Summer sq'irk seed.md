@@ -1,1 +1,1 @@
-![Summer sq'irk seed](https://cdn.discordapp.com/emojis/44787677171598360578.png) Summer sq'irk seed
+![Summer sq'irk seed](https://cdn.discordapp.com/emojis/787677171598360578.png) Summer sq'irk seed

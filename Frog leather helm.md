@@ -1,1 +1,1 @@
-![Frog leather helm](https://cdn.discordapp.com/emojis/.png) Frog leather helm
+None Frog leather helm

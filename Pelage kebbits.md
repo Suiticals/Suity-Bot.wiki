@@ -1,1 +1,1 @@
-![Pelage kebbits](https://cdn.discordapp.com/emojis/2678356698787741706.png) Pelage kebbits
+![Pelage kebbits](https://cdn.discordapp.com/emojis/678356698787741706.png) Pelage kebbits

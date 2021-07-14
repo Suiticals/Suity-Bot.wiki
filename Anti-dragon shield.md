@@ -1,1 +1,1 @@
-![Anti-dragon shield](https://cdn.discordapp.com/emojis/48824710829504856115.png) Anti-dragon shield
+![Anti-dragon shield](https://cdn.discordapp.com/emojis/824710829504856115.png) Anti-dragon shield

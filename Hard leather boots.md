@@ -1,1 +1,1 @@
-![Hard leather boots](https://cdn.discordapp.com/emojis/1666898429070540801.png) Hard leather boots
+![Hard leather boots](https://cdn.discordapp.com/emojis/666898429070540801.png) Hard leather boots
