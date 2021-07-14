@@ -1,0 +1,1 @@
+<:a6:786975824884400179> **Royal dragon leather**

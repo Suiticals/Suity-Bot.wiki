@@ -1,0 +1,1 @@
+<:25:787457795300786222> **Blue dragonhide shield**

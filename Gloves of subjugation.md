@@ -1,0 +1,1 @@
+<:31:805468014103101471> **Gloves of subjugation**

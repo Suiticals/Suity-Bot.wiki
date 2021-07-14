@@ -1,0 +1,1 @@
+<:30:860931755834081291> **Resourceful relic of Crondis**

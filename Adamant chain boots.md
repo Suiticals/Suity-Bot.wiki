@@ -1,0 +1,1 @@
+<:v2:678343799981735941> **Adamant chain boots**

@@ -1,0 +1,1 @@
+<:32:787071991151722526>  **Chocolate bomb gnomebowl**

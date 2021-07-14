@@ -1,0 +1,1 @@
+<:1s:663809012252540969> **Concentrated sandstone**

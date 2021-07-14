@@ -1,0 +1,1 @@
+<:31:787464905304440863> **Green dragonhide boots**

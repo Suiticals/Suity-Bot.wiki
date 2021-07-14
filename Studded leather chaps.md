@@ -1,0 +1,1 @@
+<:c2:666898847439519747> **Studded leather chaps**

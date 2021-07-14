@@ -1,0 +1,1 @@
+<:j2:712618163967098931> **Menaphite tax purse**

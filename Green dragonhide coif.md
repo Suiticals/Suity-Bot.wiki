@@ -1,0 +1,1 @@
+<:d2:666906506431561728> **Green dragonhide coif**

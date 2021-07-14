@@ -1,0 +1,1 @@
+<:27:786971837753589760> **Bandosian bantam chicken**

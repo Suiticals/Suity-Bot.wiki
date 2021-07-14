@@ -1,0 +1,1 @@
+<:u2:678343786102784022> **Adamant chainskirt**

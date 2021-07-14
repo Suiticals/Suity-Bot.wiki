@@ -1,0 +1,1 @@
+<:x1:679135674833829898> **Spiked blue dragonhide legs**

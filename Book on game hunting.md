@@ -1,0 +1,1 @@
+<:a2:787682804447707156> **Book on game hunting**

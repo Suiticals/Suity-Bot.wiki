@@ -1,0 +1,1 @@
+<:a2:860937885523771462> **Ruined dragon shard**

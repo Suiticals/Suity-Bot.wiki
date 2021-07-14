@@ -1,0 +1,1 @@
+<:a9:852661378719809566> **Purple pewter stock**

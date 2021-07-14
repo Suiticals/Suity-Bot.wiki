@@ -1,0 +1,1 @@
+<:w1:666898302075404291> **Hard leather vambraces**

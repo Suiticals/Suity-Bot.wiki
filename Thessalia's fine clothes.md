@@ -1,0 +1,1 @@
+<:g2:712440359535509525> **Thessalia's fine clothes**

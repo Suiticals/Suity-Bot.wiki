@@ -1,0 +1,1 @@
+<:a2:666906432645365760> **Blue dragonhide vambraces**

@@ -1,0 +1,1 @@
+<:a2:808817058035793960> **Keldagrim consortium**

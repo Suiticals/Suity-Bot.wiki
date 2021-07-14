@@ -1,0 +1,1 @@
+<:a5:679746044094971946> **Adamant chain gloves**

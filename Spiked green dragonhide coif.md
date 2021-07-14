@@ -1,0 +1,1 @@
+<:q1:679134183221886979> **Spiked green dragonhide coif**

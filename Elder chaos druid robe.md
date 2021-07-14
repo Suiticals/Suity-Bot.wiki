@@ -1,0 +1,1 @@
+<:o1:679134122379182100> **Elder chaos druid robe**

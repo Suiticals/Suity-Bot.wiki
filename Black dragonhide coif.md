@@ -1,0 +1,1 @@
+<:40:787470062964441149> **Black dragonhide coif**

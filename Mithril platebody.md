@@ -1,0 +1,1 @@
+<:mp:665311724504743956> **Mithril platebody**

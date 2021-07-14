@@ -1,0 +1,1 @@
+<:x2:666902654768644108> **Blue dragonhide body**

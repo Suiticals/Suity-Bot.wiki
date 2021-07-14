@@ -1,0 +1,1 @@
+<:t1:679134300884566016> **Spiked green dragonhide vambraces**

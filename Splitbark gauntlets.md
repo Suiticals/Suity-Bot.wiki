@@ -1,0 +1,1 @@
+<:w2:666409226935205898> **Splitbark gauntlets**

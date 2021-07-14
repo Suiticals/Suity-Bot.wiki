@@ -1,0 +1,1 @@
+<:z1:679135730160631839> **Spiked blue dragonhide boots**

@@ -1,0 +1,1 @@
+<:a6:787689029617451029> **Super firemaking potion**

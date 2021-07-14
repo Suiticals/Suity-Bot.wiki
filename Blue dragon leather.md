@@ -1,0 +1,1 @@
+<:n1:666895676717793300> **Blue dragon leather**

@@ -1,0 +1,1 @@
+<:a4:679745784484200503> **Elder chaos druid gloves**

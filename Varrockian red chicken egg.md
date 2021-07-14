@@ -1,0 +1,1 @@
+<:25:786971837723836455> **Varrockian red chicken egg**

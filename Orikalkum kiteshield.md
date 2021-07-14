@@ -1,0 +1,1 @@
+<:a7:824750617939148810> **Orikalkum kiteshield**

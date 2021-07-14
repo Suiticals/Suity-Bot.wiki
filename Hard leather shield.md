@@ -1,0 +1,1 @@
+<:l1:678347690903470080> **Hard leather shield**

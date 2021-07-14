@@ -1,0 +1,1 @@
+<:a9:860931755989139476> **Superhuman strength**

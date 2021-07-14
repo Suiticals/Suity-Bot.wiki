@@ -1,0 +1,1 @@
+<:f2:666906552376229906> **Green dragonhide vambraces**

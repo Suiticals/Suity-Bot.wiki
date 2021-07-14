@@ -1,0 +1,1 @@
+<:a2:824750617943474216> **Orikalkum full helm**

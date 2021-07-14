@@ -1,0 +1,1 @@
+<:26:787457794973499403> **Red dragonhide shield**

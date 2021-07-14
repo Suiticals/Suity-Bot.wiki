@@ -1,0 +1,1 @@
+<:24:787457794731278399> **Green dragonhide shield**

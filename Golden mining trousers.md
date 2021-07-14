@@ -1,0 +1,1 @@
+<:42:824710821791268874> **Golden mining trousers**

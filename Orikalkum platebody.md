@@ -1,0 +1,1 @@
+<:a3:824750617813581835> **Orikalkum platebody**

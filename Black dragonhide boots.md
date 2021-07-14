@@ -1,0 +1,1 @@
+<:28:787464905640640512> **Black dragonhide boots**

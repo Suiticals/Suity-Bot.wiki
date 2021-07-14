@@ -1,0 +1,1 @@
+<:w1:679135658920509460> **Spiked blue dragonhide body**

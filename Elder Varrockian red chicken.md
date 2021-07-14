@@ -1,0 +1,1 @@
+<:34:786971838054924310> **Elder Varrockian red chicken**

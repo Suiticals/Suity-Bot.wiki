@@ -1,0 +1,1 @@
+<:13:787000993379516458> **Royal dragonhide chaps**

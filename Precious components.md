@@ -1,0 +1,1 @@
+<:a8:802914620376481812> **Precious components**

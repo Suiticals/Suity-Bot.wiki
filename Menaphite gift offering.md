@@ -1,0 +1,1 @@
+<:47:855097266594643968> **Menaphite gift offering**

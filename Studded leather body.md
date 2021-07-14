@@ -1,0 +1,1 @@
+<:a2:666898796415942656> **Studded leather body**

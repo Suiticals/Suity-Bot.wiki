@@ -1,0 +1,1 @@
+<:s2:678343716032741404> **Mithril chain gloves**

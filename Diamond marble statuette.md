@@ -1,0 +1,1 @@
+<:12:857741246541856768> **Diamond marble statuette**

@@ -1,0 +1,1 @@
+<:11:787000993338359849> **Royal dragonhide body**

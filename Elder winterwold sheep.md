@@ -1,0 +1,1 @@
+<:20:786971837560782879> **Elder winterwold sheep**

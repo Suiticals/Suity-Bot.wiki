@@ -1,0 +1,1 @@
+<:a1:786706363886862368> **Desert mining camp map**

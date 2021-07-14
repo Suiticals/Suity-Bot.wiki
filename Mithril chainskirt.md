@@ -1,0 +1,1 @@
+<:q2:678343673167085599> **Mithril chainskirt**

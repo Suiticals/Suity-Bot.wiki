@@ -1,0 +1,1 @@
+<:e2:666906526790844416> **Green dragonhide body**

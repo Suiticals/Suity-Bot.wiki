@@ -1,0 +1,1 @@
+<:a8:787000993291567144> **Royal dragonhide boots**

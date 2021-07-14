@@ -1,0 +1,1 @@
+<:17:787000993506000916> **Royal dragonhide coif**

@@ -1,0 +1,1 @@
+<:g2:666906581182709760> **Green dragonhide chaps**

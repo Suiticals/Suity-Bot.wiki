@@ -1,0 +1,1 @@
+<:g2:678339468750618624> **Bronze chain gloves**

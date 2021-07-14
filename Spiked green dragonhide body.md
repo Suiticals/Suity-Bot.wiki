@@ -1,0 +1,1 @@
+<:r1:679134198073655363> **Spiked green dragonhide body**

@@ -1,0 +1,1 @@
+<:r2:678343699431948306> **Mithril chain boots**

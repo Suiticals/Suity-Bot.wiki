@@ -1,0 +1,1 @@
+<:39:786703772365357067> **Wizard's guild loot bag**

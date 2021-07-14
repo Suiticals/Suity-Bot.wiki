@@ -1,0 +1,1 @@
+<:a9:824750617804275712> **Orikalkum warhammer**

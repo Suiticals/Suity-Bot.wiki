@@ -1,0 +1,1 @@
+<:38:787470062843330590> **Black dragonhide vambraces**

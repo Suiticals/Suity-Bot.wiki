@@ -1,0 +1,1 @@
+<:34:857741246565842974> **Kharidian slayer helmet**

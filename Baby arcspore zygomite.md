@@ -1,0 +1,1 @@
+<:a3:786975773059711047> **Baby arcspore zygomite**

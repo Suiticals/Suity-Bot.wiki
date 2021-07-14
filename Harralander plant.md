@@ -1,0 +1,1 @@
+<:ha:663135789424574507> **Harralander plant**

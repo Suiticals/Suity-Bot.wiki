@@ -1,0 +1,1 @@
+<:d2:666898912237453333> **Studded leather boots**

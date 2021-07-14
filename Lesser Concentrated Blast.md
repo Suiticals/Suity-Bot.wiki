@@ -1,0 +1,1 @@
+<:a3:800146368118390846> **Lesser Concentrated Blast**

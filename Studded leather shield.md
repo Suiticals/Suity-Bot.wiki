@@ -1,0 +1,1 @@
+<:m1:678347713309310978> **Studded leather shield**

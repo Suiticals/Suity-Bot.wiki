@@ -1,0 +1,1 @@
+<:a9:787000993300086804> **Royal dragonhide vambraces**

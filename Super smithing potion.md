@@ -1,0 +1,1 @@
+<:24:787695773289807904> **Super smithing potion**

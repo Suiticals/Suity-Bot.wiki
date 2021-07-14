@@ -1,0 +1,1 @@
+<:s1:679134209390149641> **Spiked green dragonhide legs**

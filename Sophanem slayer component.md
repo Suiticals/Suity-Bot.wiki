@@ -1,0 +1,1 @@
+<:48:860931755862261781> **Sophanem slayer component**

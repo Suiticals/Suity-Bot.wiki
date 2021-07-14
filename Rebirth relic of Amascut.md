@@ -1,0 +1,1 @@
+<:30:860931755834081291> **Rebirth relic of Amascut**

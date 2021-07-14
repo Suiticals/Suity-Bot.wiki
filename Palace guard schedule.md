@@ -1,0 +1,1 @@
+<:e1:712612032322600981> **Palace guard schedule**

@@ -1,0 +1,1 @@
+<:a3:679745783993860226> **Elder chaos druid boots**

@@ -1,0 +1,1 @@
+<:37:787470062537801769> **Black dragonhide chaps**

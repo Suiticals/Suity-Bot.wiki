@@ -1,0 +1,1 @@
+<:b2:666906473154215936> **Blue dragonhide chaps**

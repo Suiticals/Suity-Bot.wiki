@@ -1,0 +1,1 @@
+<:a2:800230030537785364> **Lesser Fragmentation Shot**

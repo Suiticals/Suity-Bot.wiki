@@ -1,0 +1,1 @@
+<:37:860931755971969034> **Corrupted lizard skull**

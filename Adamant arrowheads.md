@@ -1,0 +1,1 @@
+<:n1:674024771234693126> **Adamant arrowheads**

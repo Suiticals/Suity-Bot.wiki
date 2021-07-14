@@ -1,0 +1,1 @@
+<:47:786971910679429150> **Elder daemoncap zygomite**

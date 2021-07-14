@@ -1,0 +1,1 @@
+<:z1:666898764543295525> **Studded leather coif**

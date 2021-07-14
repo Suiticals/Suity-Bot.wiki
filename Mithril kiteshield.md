@@ -1,0 +1,1 @@
+<:mt:665311790321893407> **Mithril kiteshield**

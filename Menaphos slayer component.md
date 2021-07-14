@@ -1,0 +1,1 @@
+<:47:860931756046680095> **Menaphos slayer component**

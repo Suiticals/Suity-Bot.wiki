@@ -1,0 +1,1 @@
+<:f1:712612069072961588> **Kharidian headpiece**

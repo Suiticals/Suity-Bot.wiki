@@ -1,0 +1,1 @@
+<:v1:679135635675545610> **Spiked blue dragonhide coif**

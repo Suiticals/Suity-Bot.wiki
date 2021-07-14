@@ -1,0 +1,1 @@
+<:a4:824750617867845653> **Orikalkum platelegs**

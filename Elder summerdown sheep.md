@@ -1,0 +1,1 @@
+<:19:786971837505732629> **Elder summerdown sheep**

@@ -1,0 +1,1 @@
+<:u1:679134340067885067> **Spiked green dragonhide boots**

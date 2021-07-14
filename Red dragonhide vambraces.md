@@ -1,0 +1,1 @@
+<:35:787470062851719219> **Red dragonhide vambraces**

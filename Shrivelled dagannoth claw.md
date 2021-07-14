@@ -1,0 +1,1 @@
+<:32:805449563732836402> **Shrivelled dagannoth claw**

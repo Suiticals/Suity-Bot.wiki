@@ -1,0 +1,1 @@
+<:36:786703772214099970> **Varrock Library loot bag**

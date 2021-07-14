@@ -1,0 +1,1 @@
+<:a4:855130952702623744> **Ruined dragon slice**

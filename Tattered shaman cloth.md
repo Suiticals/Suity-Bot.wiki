@@ -1,0 +1,1 @@
+<:49:789921358124810241> **Tattered shaman cloth**

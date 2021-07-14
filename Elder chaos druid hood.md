@@ -1,0 +1,1 @@
+<:n1:679134107183218691> **Elder chaos druid hood**

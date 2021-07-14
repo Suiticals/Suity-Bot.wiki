@@ -1,0 +1,1 @@
+<:27:787457795053191168> **Black dragonhide shield**

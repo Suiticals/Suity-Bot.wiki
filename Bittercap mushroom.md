@@ -1,0 +1,1 @@
+<:a4:796492632397709364> **Bittercap mushroom**

@@ -1,0 +1,1 @@
+<:b2:666898825767551016> **Studded leather gloves**

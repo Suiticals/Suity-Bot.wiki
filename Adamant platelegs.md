@@ -1,0 +1,1 @@
+<:al:665787062615801906> **Adamant platelegs**

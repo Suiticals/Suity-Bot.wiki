@@ -1,0 +1,1 @@
+<:a2:679067370752442391> **Diseased kebbit fur**

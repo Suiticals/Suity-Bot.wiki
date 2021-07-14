@@ -1,0 +1,1 @@
+<:q2:666901354077487104> **Snakeskin vambraces**

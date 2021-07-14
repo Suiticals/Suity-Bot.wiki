@@ -1,0 +1,1 @@
+<:11:857741246546313286> **Crimson marble statuette**

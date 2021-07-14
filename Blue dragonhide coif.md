@@ -1,0 +1,1 @@
+<:w2:666902640302751760> **Blue dragonhide coif**

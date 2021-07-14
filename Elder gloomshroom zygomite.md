@@ -1,0 +1,1 @@
+<:44:786971910650200104> **Elder gloomshroom zygomite**

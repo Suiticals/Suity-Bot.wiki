@@ -1,0 +1,1 @@
+<:y1:679135714301968425> **Spiked blue dragonhide vambraces**

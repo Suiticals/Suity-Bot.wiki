@@ -1,0 +1,1 @@
+<:a4:802916994345074718> **Fortunate components**

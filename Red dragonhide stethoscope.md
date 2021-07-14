@@ -1,0 +1,1 @@
+<:43:860931755804065833> **Red dragonhide stethoscope**

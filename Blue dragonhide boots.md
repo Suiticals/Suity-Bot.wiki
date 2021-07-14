@@ -1,0 +1,1 @@
+<:32:787465696858079304> **Blue dragonhide boots**

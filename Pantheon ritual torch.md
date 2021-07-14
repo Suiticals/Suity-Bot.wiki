@@ -1,0 +1,1 @@
+<:32:857741246901256193> **Pantheon ritual torch**

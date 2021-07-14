@@ -1,0 +1,1 @@
+<:mo:673880725631795230> **Gnome stronghold agility course**

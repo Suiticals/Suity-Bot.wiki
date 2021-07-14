@@ -1,0 +1,1 @@
+<:a1:786975772799664159> **Elder fremennik yak**

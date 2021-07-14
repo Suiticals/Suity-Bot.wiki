@@ -1,0 +1,1 @@
+<:10:857741246536613948> **Azure marble statuette**

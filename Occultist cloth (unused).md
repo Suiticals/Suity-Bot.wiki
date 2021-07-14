@@ -1,0 +1,1 @@
+<:b1:666406204481732614> **Occultist cloth (unused)**

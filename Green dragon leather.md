@@ -1,0 +1,1 @@
+<:m1:666895656354578433> **Green dragon leather**

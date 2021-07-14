@@ -1,0 +1,1 @@
+<:36:802914620163620894> **Resilient components**

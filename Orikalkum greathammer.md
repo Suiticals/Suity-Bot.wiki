@@ -1,0 +1,1 @@
+<:10:824750617758793778> **Orikalkum greathammer**

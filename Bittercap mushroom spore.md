@@ -1,0 +1,1 @@
+<:a3:796492632268341279> **Bittercap mushroom spore**

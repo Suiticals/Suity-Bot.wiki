@@ -1,0 +1,1 @@
+<:a4:787000993266270229> **Dorgeshuun crossbow**
