@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787000993266270229.png =32x32 width=32 height=32> [Dorgeshuun crossbow](https://github.com/Suiticals/Suity-Bot/wiki/Dorgeshuun-crossbow)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787000993266270229.png width=32 height=32> [Dorgeshuun crossbow](https://github.com/Suiticals/Suity-Bot/wiki/Dorgeshuun-crossbow)<br><br>

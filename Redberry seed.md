@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/665791287613587459.png =32x32 width=32 height=32> [Redberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Redberry-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/665791287613587459.png width=32 height=32> [Redberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Redberry-seed)<br><br>

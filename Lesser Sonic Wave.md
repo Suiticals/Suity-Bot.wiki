@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368584744970.png =32x32 width=32 height=32> [Lesser Sonic Wave](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Sonic-Wave)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368584744970.png width=32 height=32> [Lesser Sonic Wave](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Sonic-Wave)<br><br>

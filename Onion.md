@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/663139060012810241.png =32x32 width=32 height=32> [Onion](https://github.com/Suiticals/Suity-Bot/wiki/Onion)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663139060012810241.png width=32 height=32> [Onion](https://github.com/Suiticals/Suity-Bot/wiki/Onion)<br><br>

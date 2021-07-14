@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786971837410050061.png =32x32 width=32 height=32> [Golden lamb](https://github.com/Suiticals/Suity-Bot/wiki/Golden-lamb)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=32 height=32> [Golden lamb](https://github.com/Suiticals/Suity-Bot/wiki/Golden-lamb)<br><br>

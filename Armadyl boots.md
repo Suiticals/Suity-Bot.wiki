@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468014132723712.png =32x32 width=32 height=32> [Armadyl boots](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-boots)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014132723712.png width=32 height=32> [Armadyl boots](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-boots)<br><br>

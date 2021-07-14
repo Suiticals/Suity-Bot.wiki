@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786963136556171274.png =32x32 width=32 height=32> [Apple](https://github.com/Suiticals/Suity-Bot/wiki/Apple)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786963136556171274.png width=32 height=32> [Apple](https://github.com/Suiticals/Suity-Bot/wiki/Apple)<br><br>

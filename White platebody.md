@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787449977294553158.png =32x32 width=32 height=32> [White platebody](https://github.com/Suiticals/Suity-Bot/wiki/White-platebody)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787449977294553158.png width=32 height=32> [White platebody](https://github.com/Suiticals/Suity-Bot/wiki/White-platebody)<br><br>

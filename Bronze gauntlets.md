@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787101533656711169.png =32x32 width=32 height=32> [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787101533656711169.png width=32 height=32> [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/825799878969524275.png =32x32 width=32 height=32> [Dwarven firemaking manual](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-firemaking-manual)<br><br>
+<img src=https://cdn.discordapp.com/emojis/825799878969524275.png width=32 height=32> [Dwarven firemaking manual](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-firemaking-manual)<br><br>

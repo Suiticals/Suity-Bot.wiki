@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/663136642227503154.png =32x32 width=32 height=32> [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=32 height=32> [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm)<br><br>

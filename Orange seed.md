@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786959340333957131.png =32x32 width=32 height=32> [Orange seed](https://github.com/Suiticals/Suity-Bot/wiki/Orange-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786959340333957131.png width=32 height=32> [Orange seed](https://github.com/Suiticals/Suity-Bot/wiki/Orange-seed)<br><br>

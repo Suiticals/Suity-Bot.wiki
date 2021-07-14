@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/852661379164667953.png =32x32 width=32 height=32> [Blue opal stock](https://github.com/Suiticals/Suity-Bot/wiki/Blue-opal-stock)<br><br>
+<img src=https://cdn.discordapp.com/emojis/852661379164667953.png width=32 height=32> [Blue opal stock](https://github.com/Suiticals/Suity-Bot/wiki/Blue-opal-stock)<br><br>

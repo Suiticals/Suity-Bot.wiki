@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802910118701170698.png =32x32 width=32 height=32> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802910118701170698.png width=32 height=32> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts)<br><br>

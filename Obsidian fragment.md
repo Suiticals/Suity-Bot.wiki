@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786711165245456415.png =32x32 width=32 height=32> [Obsidian fragment](https://github.com/Suiticals/Suity-Bot/wiki/Obsidian-fragment)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165245456415.png width=32 height=32> [Obsidian fragment](https://github.com/Suiticals/Suity-Bot/wiki/Obsidian-fragment)<br><br>

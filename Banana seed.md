@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786959340619563068.png =32x32 width=32 height=32> [Banana seed](https://github.com/Suiticals/Suity-Bot/wiki/Banana-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786959340619563068.png width=32 height=32> [Banana seed](https://github.com/Suiticals/Suity-Bot/wiki/Banana-seed)<br><br>

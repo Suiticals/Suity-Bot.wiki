@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712618163967098931.png =32x32 width=32 height=32> [Menaphite tax purse](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-tax-purse)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712618163967098931.png width=32 height=32> [Menaphite tax purse](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-tax-purse)<br><br>

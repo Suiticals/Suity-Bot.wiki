@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563720384572.png =32x32 width=32 height=32> [Archer helm](https://github.com/Suiticals/Suity-Bot/wiki/Archer-helm)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563720384572.png width=32 height=32> [Archer helm](https://github.com/Suiticals/Suity-Bot/wiki/Archer-helm)<br><br>

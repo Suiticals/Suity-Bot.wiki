@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/857741246901256193.png =32x32 width=32 height=32> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch)<br><br>
+<img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=32 height=32> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch)<br><br>

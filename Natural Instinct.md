@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800230074979844136.png =32x32 width=32 height=32> [Natural Instinct](https://github.com/Suiticals/Suity-Bot/wiki/Natural-Instinct)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800230074979844136.png width=32 height=32> [Natural Instinct](https://github.com/Suiticals/Suity-Bot/wiki/Natural-Instinct)<br><br>

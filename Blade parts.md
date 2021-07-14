@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802910118441648199.png =32x32 width=32 height=32> [Blade parts](https://github.com/Suiticals/Suity-Bot/wiki/Blade-parts)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802910118441648199.png width=32 height=32> [Blade parts](https://github.com/Suiticals/Suity-Bot/wiki/Blade-parts)<br><br>

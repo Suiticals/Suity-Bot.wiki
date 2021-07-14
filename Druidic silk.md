@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860937884651094057.png =32x32 width=32 height=32> [Druidic silk](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860937884651094057.png width=32 height=32> [Druidic silk](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk)<br><br>

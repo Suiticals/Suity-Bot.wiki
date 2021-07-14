@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824759358738268161.png =32x32 width=32 height=32> [Toolbelt pack](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt-pack)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824759358738268161.png width=32 height=32> [Toolbelt pack](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt-pack)<br><br>

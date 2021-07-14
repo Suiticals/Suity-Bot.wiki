@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802914619902394410.png =32x32 width=32 height=32> [Harnessed components](https://github.com/Suiticals/Suity-Bot/wiki/Harnessed-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914619902394410.png width=32 height=32> [Harnessed components](https://github.com/Suiticals/Suity-Bot/wiki/Harnessed-components)<br><br>

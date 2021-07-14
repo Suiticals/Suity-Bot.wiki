@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786703772214099970.png =32x32 width=32 height=32> [White Knight loot bag](https://github.com/Suiticals/Suity-Bot/wiki/White-Knight-loot-bag)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=32 height=32> [White Knight loot bag](https://github.com/Suiticals/Suity-Bot/wiki/White-Knight-loot-bag)<br><br>

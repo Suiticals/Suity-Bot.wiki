@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/825808057598083104.png =32x32 width=32 height=32> [Tower of life pamphlet](https://github.com/Suiticals/Suity-Bot/wiki/Tower-of-life-pamphlet)<br><br>
+<img src=https://cdn.discordapp.com/emojis/825808057598083104.png width=32 height=32> [Tower of life pamphlet](https://github.com/Suiticals/Suity-Bot/wiki/Tower-of-life-pamphlet)<br><br>

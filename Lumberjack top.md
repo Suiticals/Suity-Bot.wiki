@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/836357580540084274.png =32x32 width=32 height=32> [Lumberjack top](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-top)<br><br>
+<img src=https://cdn.discordapp.com/emojis/836357580540084274.png width=32 height=32> [Lumberjack top](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-top)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787000993505214474.png =32x32 width=32 height=32> [Iron chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-recipe)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=32 height=32> [Iron chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-recipe)<br><br>

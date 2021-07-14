@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860931755817435197.png =32x32 width=32 height=32> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931755817435197.png width=32 height=32> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark)<br><br>

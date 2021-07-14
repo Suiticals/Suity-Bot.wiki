@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787002906011500635.png =32x32 width=32 height=32> [Tortured scream](https://github.com/Suiticals/Suity-Bot/wiki/Tortured-scream)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787002906011500635.png width=32 height=32> [Tortured scream](https://github.com/Suiticals/Suity-Bot/wiki/Tortured-scream)<br><br>

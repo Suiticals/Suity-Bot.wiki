@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/855135585551384618.png =32x32 width=32 height=32> [Worker district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-reputation)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855135585551384618.png width=32 height=32> [Worker district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-reputation)<br><br>

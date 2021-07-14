@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824710828871122985.png =32x32 width=32 height=32> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=32 height=32> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket)<br><br>

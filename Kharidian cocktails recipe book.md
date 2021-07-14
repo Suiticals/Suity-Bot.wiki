@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860931756000280606.png =32x32 width=32 height=32> [Kharidian cocktails recipe book](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-cocktails-recipe-book)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=32 height=32> [Kharidian cocktails recipe book](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-cocktails-recipe-book)<br><br>

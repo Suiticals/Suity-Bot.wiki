@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786971838181277716.png =32x32 width=32 height=32> [Baby Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Baby-Jackalope)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=32 height=32> [Baby Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Baby-Jackalope)<br><br>

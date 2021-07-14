@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/789921098711433246.png =32x32 width=32 height=32> [Warlock hood](https://github.com/Suiticals/Suity-Bot/wiki/Warlock-hood)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789921098711433246.png width=32 height=32> [Warlock hood](https://github.com/Suiticals/Suity-Bot/wiki/Warlock-hood)<br><br>

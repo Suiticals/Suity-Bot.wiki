@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787000993291305031.png =32x32 width=32 height=32> [Bone staff](https://github.com/Suiticals/Suity-Bot/wiki/Bone-staff)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787000993291305031.png width=32 height=32> [Bone staff](https://github.com/Suiticals/Suity-Bot/wiki/Bone-staff)<br><br>

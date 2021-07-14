@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787003258441957477.png =32x32 width=32 height=32> [Granny potterington's will](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-will)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787003258441957477.png width=32 height=32> [Granny potterington's will](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-will)<br><br>

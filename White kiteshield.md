@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787449977215516672.png =32x32 width=32 height=32> [White kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/White-kiteshield)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787449977215516672.png width=32 height=32> [White kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/White-kiteshield)<br><br>

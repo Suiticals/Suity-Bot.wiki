@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786985712632332319.png =32x32 width=32 height=32> [Yak milk](https://github.com/Suiticals/Suity-Bot/wiki/Yak-milk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712632332319.png width=32 height=32> [Yak milk](https://github.com/Suiticals/Suity-Bot/wiki/Yak-milk)<br><br>

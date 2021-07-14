@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787711047955513345.png =32x32 width=32 height=32> [Beast nails](https://github.com/Suiticals/Suity-Bot/wiki/Beast-nails)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787711047955513345.png width=32 height=32> [Beast nails](https://github.com/Suiticals/Suity-Bot/wiki/Beast-nails)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/855130952950874182.png =32x32 width=32 height=32> [Ruined dragon lump](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-lump)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855130952950874182.png width=32 height=32> [Ruined dragon lump](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-lump)<br><br>

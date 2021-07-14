@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/857741246906892299.png =32x32 width=32 height=32> [Ushabti](https://github.com/Suiticals/Suity-Bot/wiki/Ushabti)<br><br>
+<img src=https://cdn.discordapp.com/emojis/857741246906892299.png width=32 height=32> [Ushabti](https://github.com/Suiticals/Suity-Bot/wiki/Ushabti)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712440414136959006.png =32x32 width=32 height=32> [Palace gossip](https://github.com/Suiticals/Suity-Bot/wiki/Palace-gossip)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712440414136959006.png width=32 height=32> [Palace gossip](https://github.com/Suiticals/Suity-Bot/wiki/Palace-gossip)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712618141913710713.png =32x32 width=32 height=32> [Hideout key](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-key)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712618141913710713.png width=32 height=32> [Hideout key](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-key)<br><br>

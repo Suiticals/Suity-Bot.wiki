@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/789921098720477264.png =32x32 width=32 height=32> [Warlock robe bottom](https://github.com/Suiticals/Suity-Bot/wiki/Warlock-robe-bottom)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789921098720477264.png width=32 height=32> [Warlock robe bottom](https://github.com/Suiticals/Suity-Bot/wiki/Warlock-robe-bottom)<br><br>

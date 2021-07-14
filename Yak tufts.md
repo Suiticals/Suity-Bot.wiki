@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786985712775200788.png =32x32 width=32 height=32> [Yak tufts](https://github.com/Suiticals/Suity-Bot/wiki/Yak-tufts)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712775200788.png width=32 height=32> [Yak tufts](https://github.com/Suiticals/Suity-Bot/wiki/Yak-tufts)<br><br>

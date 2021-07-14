@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/857741246998904862.png =32x32 width=32 height=32> [Black ibis boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-boots)<br><br>
+<img src=https://cdn.discordapp.com/emojis/857741246998904862.png width=32 height=32> [Black ibis boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-boots)<br><br>

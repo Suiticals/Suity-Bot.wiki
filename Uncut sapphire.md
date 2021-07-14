@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/661749372060696576.png =32x32 width=32 height=32> [Uncut sapphire](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-sapphire)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749372060696576.png width=32 height=32> [Uncut sapphire](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-sapphire)<br><br>

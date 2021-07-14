@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/666406204481732614.png =32x32 width=32 height=32> [Occultist cloth (unused)](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-cloth-(unused))<br><br>
+<img src=https://cdn.discordapp.com/emojis/666406204481732614.png width=32 height=32> [Occultist cloth (unused)](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-cloth-(unused))<br><br>

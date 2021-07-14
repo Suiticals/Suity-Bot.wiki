@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449537913094154.png =32x32 width=32 height=32> [Warrior ring](https://github.com/Suiticals/Suity-Bot/wiki/Warrior-ring)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449537913094154.png width=32 height=32> [Warrior ring](https://github.com/Suiticals/Suity-Bot/wiki/Warrior-ring)<br><br>

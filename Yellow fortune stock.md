@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/852661378531852299.png =32x32 width=32 height=32> [Yellow fortune stock](https://github.com/Suiticals/Suity-Bot/wiki/Yellow-fortune-stock)<br><br>
+<img src=https://cdn.discordapp.com/emojis/852661378531852299.png width=32 height=32> [Yellow fortune stock](https://github.com/Suiticals/Suity-Bot/wiki/Yellow-fortune-stock)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787451151548153876.png =32x32 width=32 height=32> [White chainbody](https://github.com/Suiticals/Suity-Bot/wiki/White-chainbody)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787451151548153876.png width=32 height=32> [White chainbody](https://github.com/Suiticals/Suity-Bot/wiki/White-chainbody)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712444595287490620.png =32x32 width=32 height=32> [Mallet](https://github.com/Suiticals/Suity-Bot/wiki/Mallet)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712444595287490620.png width=32 height=32> [Mallet](https://github.com/Suiticals/Suity-Bot/wiki/Mallet)<br><br>

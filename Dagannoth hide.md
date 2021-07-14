@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449537786478643.png =32x32 width=32 height=32> [Dagannoth hide](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-hide)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449537786478643.png width=32 height=32> [Dagannoth hide](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-hide)<br><br>

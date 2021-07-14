@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712617969833869333.png =32x32 width=32 height=32> [Paladin's crest](https://github.com/Suiticals/Suity-Bot/wiki/Paladin's-crest)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712617969833869333.png width=32 height=32> [Paladin's crest](https://github.com/Suiticals/Suity-Bot/wiki/Paladin's-crest)<br><br>

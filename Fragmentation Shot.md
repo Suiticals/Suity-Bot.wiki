@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368542539866.png =32x32 width=32 height=32> [Fragmentation Shot](https://github.com/Suiticals/Suity-Bot/wiki/Fragmentation-Shot)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368542539866.png width=32 height=32> [Fragmentation Shot](https://github.com/Suiticals/Suity-Bot/wiki/Fragmentation-Shot)<br><br>

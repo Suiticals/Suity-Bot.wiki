@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/679067058905808956.png =32x32 width=32 height=32> [Spotted kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-kebbit-fur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067058905808956.png width=32 height=32> [Spotted kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-kebbit-fur)<br><br>

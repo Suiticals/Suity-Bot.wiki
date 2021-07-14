@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800230030562820107.png =32x32 width=32 height=32> [Immortality](https://github.com/Suiticals/Suity-Bot/wiki/Immortality)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800230030562820107.png width=32 height=32> [Immortality](https://github.com/Suiticals/Suity-Bot/wiki/Immortality)<br><br>

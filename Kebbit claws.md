@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/679067137549139981.png =32x32 width=32 height=32> [Kebbit claws](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-claws)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067137549139981.png width=32 height=32> [Kebbit claws](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-claws)<br><br>

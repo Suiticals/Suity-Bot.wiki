@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468013762838591.png =32x32 width=32 height=32> [Bandos chestplate](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-chestplate)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468013762838591.png width=32 height=32> [Bandos chestplate](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-chestplate)<br><br>

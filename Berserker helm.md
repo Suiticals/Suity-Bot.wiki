@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563737554994.png =32x32 width=32 height=32> [Berserker helm](https://github.com/Suiticals/Suity-Bot/wiki/Berserker-helm)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563737554994.png width=32 height=32> [Berserker helm](https://github.com/Suiticals/Suity-Bot/wiki/Berserker-helm)<br><br>

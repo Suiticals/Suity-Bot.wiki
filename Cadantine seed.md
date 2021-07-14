@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/661749391065088030.png =32x32 width=32 height=32> [Cadantine seed](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=32 height=32> [Cadantine seed](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-seed)<br><br>

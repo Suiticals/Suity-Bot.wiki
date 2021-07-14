@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/796492632397709364.png =32x32 width=32 height=32> [Bittercap mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Bittercap-mushroom)<br><br>
+<img src=https://cdn.discordapp.com/emojis/796492632397709364.png width=32 height=32> [Bittercap mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Bittercap-mushroom)<br><br>

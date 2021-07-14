@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/678347462053986331.png =32x32 width=32 height=32> [Yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide)<br><br>
+<img src=https://cdn.discordapp.com/emojis/678347462053986331.png width=32 height=32> [Yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide)<br><br>

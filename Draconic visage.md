@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824710822818218084.png =32x32 width=32 height=32> [Draconic visage](https://github.com/Suiticals/Suity-Bot/wiki/Draconic-visage)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710822818218084.png width=32 height=32> [Draconic visage](https://github.com/Suiticals/Suity-Bot/wiki/Draconic-visage)<br><br>

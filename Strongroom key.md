@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712616808544469042.png =32x32 width=32 height=32> [Strongroom key](https://github.com/Suiticals/Suity-Bot/wiki/Strongroom-key)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712616808544469042.png width=32 height=32> [Strongroom key](https://github.com/Suiticals/Suity-Bot/wiki/Strongroom-key)<br><br>

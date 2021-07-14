@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824710821308268614.png =32x32 width=32 height=32> [Unicorn horn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-horn)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710821308268614.png width=32 height=32> [Unicorn horn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-horn)<br><br>

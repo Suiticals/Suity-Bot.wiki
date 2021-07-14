@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824750617809256468.png =32x32 width=32 height=32> [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=32 height=32> [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786959340795854868.png =32x32 width=32 height=32> [Red dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786959340795854868.png width=32 height=32> [Red dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368189562950.png =32x32 width=32 height=32> [Smoke Tendrils](https://github.com/Suiticals/Suity-Bot/wiki/Smoke-Tendrils)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368189562950.png width=32 height=32> [Smoke Tendrils](https://github.com/Suiticals/Suity-Bot/wiki/Smoke-Tendrils)<br><br>

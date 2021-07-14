@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800136914942427156.png =32x32 width=32 height=32> [Cleave](https://github.com/Suiticals/Suity-Bot/wiki/Cleave)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914942427156.png width=32 height=32> [Cleave](https://github.com/Suiticals/Suity-Bot/wiki/Cleave)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/797290614945349692.png =32x32 width=32 height=32> [Flurry](https://github.com/Suiticals/Suity-Bot/wiki/Flurry)<br><br>
+<img src=https://cdn.discordapp.com/emojis/797290614945349692.png width=32 height=32> [Flurry](https://github.com/Suiticals/Suity-Bot/wiki/Flurry)<br><br>

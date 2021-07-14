@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712616783303147590.png =32x32 width=32 height=32> [Agility dungeon key](https://github.com/Suiticals/Suity-Bot/wiki/Agility-dungeon-key)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712616783303147590.png width=32 height=32> [Agility dungeon key](https://github.com/Suiticals/Suity-Bot/wiki/Agility-dungeon-key)<br><br>

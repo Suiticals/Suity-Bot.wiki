@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/825799879086571611.png =32x32 width=32 height=32> [Rabbit meat](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-meat)<br><br>
+<img src=https://cdn.discordapp.com/emojis/825799879086571611.png width=32 height=32> [Rabbit meat](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-meat)<br><br>

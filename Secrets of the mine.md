@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/808817057537851433.png =32x32 width=32 height=32> [Secrets of the mine](https://github.com/Suiticals/Suity-Bot/wiki/Secrets-of-the-mine)<br><br>
+<img src=https://cdn.discordapp.com/emojis/808817057537851433.png width=32 height=32> [Secrets of the mine](https://github.com/Suiticals/Suity-Bot/wiki/Secrets-of-the-mine)<br><br>

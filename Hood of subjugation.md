@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468014064828426.png =32x32 width=32 height=32> [Hood of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Hood-of-subjugation)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014064828426.png width=32 height=32> [Hood of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Hood-of-subjugation)<br><br>

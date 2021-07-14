@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860931756017844254.png =32x32 width=32 height=32> [Beetle bits](https://github.com/Suiticals/Suity-Bot/wiki/Beetle-bits)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931756017844254.png width=32 height=32> [Beetle bits](https://github.com/Suiticals/Suity-Bot/wiki/Beetle-bits)<br><br>

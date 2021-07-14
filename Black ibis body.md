@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/857741247028527124.png =32x32 width=32 height=32> [Black ibis body](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-body)<br><br>
+<img src=https://cdn.discordapp.com/emojis/857741247028527124.png width=32 height=32> [Black ibis body](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-body)<br><br>

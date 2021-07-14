@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786711165475881010.png =32x32 width=32 height=32> [Dragonkin tablet](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin-tablet)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165475881010.png width=32 height=32> [Dragonkin tablet](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin-tablet)<br><br>

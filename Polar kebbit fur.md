@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/679066971270283314.png =32x32 width=32 height=32> [Polar kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-fur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679066971270283314.png width=32 height=32> [Polar kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-fur)<br><br>

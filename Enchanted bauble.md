@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/789924171408343060.png =32x32 width=32 height=32> [Enchanted bauble](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-bauble)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789924171408343060.png width=32 height=32> [Enchanted bauble](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-bauble)<br><br>

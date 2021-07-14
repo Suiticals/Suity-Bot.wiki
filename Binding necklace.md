@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/789924171336515585.png =32x32 width=32 height=32> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=32 height=32> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace)<br><br>

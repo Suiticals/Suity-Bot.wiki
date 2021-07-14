@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/855134874751205417.png =32x32 width=32 height=32> [Pharoah's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharoah's-sceptre)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=32 height=32> [Pharoah's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharoah's-sceptre)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860937885401219132.png =32x32 width=32 height=32> [Cedarwood seed](https://github.com/Suiticals/Suity-Bot/wiki/Cedarwood-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860937885401219132.png width=32 height=32> [Cedarwood seed](https://github.com/Suiticals/Suity-Bot/wiki/Cedarwood-seed)<br><br>

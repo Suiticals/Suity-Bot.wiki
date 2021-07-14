@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/808814341793120336.png =32x32 width=32 height=32> [Belladonna seed](https://github.com/Suiticals/Suity-Bot/wiki/Belladonna-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/808814341793120336.png width=32 height=32> [Belladonna seed](https://github.com/Suiticals/Suity-Bot/wiki/Belladonna-seed)<br><br>

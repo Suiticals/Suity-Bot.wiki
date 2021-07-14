@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/808817057969078272.png =32x32 width=32 height=32> [Rusty pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-pickaxe)<br><br>
+<img src=https://cdn.discordapp.com/emojis/808817057969078272.png width=32 height=32> [Rusty pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-pickaxe)<br><br>

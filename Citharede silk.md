@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860937884591980564.png =32x32 width=32 height=32> [Citharede silk](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-silk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860937884591980564.png width=32 height=32> [Citharede silk](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-silk)<br><br>

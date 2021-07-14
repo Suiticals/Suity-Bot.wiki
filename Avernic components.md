@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802914619974352927.png =32x32 width=32 height=32> [Avernic components](https://github.com/Suiticals/Suity-Bot/wiki/Avernic-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914619974352927.png width=32 height=32> [Avernic components](https://github.com/Suiticals/Suity-Bot/wiki/Avernic-components)<br><br>

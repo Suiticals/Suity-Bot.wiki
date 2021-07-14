@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/679132205708214294.png =32x32 width=32 height=32> [Occultist robe bottom](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-bottom)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679132205708214294.png width=32 height=32> [Occultist robe bottom](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-bottom)<br><br>

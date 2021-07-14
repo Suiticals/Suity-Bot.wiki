@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786975773047128115.png =32x32 width=32 height=32> [Sacred calf](https://github.com/Suiticals/Suity-Bot/wiki/Sacred-calf)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=32 height=32> [Sacred calf](https://github.com/Suiticals/Suity-Bot/wiki/Sacred-calf)<br><br>

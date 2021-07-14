@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/857741246797709314.png =32x32 width=32 height=32> [Corruption](https://github.com/Suiticals/Suity-Bot/wiki/Corruption)<br><br>
+<img src=https://cdn.discordapp.com/emojis/857741246797709314.png width=32 height=32> [Corruption](https://github.com/Suiticals/Suity-Bot/wiki/Corruption)<br><br>

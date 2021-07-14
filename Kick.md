@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/797290614911533106.png =32x32 width=32 height=32> [Kick](https://github.com/Suiticals/Suity-Bot/wiki/Kick)<br><br>
+<img src=https://cdn.discordapp.com/emojis/797290614911533106.png width=32 height=32> [Kick](https://github.com/Suiticals/Suity-Bot/wiki/Kick)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563887501312.png =32x32 width=32 height=32> [Fremennik blade](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-blade)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563887501312.png width=32 height=32> [Fremennik blade](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-blade)<br><br>

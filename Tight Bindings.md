@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368223248485.png =32x32 width=32 height=32> [Tight Bindings](https://github.com/Suiticals/Suity-Bot/wiki/Tight-Bindings)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368223248485.png width=32 height=32> [Tight Bindings](https://github.com/Suiticals/Suity-Bot/wiki/Tight-Bindings)<br><br>

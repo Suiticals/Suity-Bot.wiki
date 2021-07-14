@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/679067344290447360.png =32x32 width=32 height=32> [Barb tailed skew](https://github.com/Suiticals/Suity-Bot/wiki/Barb-tailed-skew)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067344290447360.png width=32 height=32> [Barb tailed skew](https://github.com/Suiticals/Suity-Bot/wiki/Barb-tailed-skew)<br><br>

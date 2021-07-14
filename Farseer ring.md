@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563267399691.png =32x32 width=32 height=32> [Farseer ring](https://github.com/Suiticals/Suity-Bot/wiki/Farseer-ring)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563267399691.png width=32 height=32> [Farseer ring](https://github.com/Suiticals/Suity-Bot/wiki/Farseer-ring)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712612032322600981.png =32x32 width=32 height=32> [Palace guard schedule](https://github.com/Suiticals/Suity-Bot/wiki/Palace-guard-schedule)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712612032322600981.png width=32 height=32> [Palace guard schedule](https://github.com/Suiticals/Suity-Bot/wiki/Palace-guard-schedule)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/661749408236306447.png =32x32 width=32 height=32> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=32 height=32> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather)<br><br>

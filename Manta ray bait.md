@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824710828207898652.png =32x32 width=32 height=32> [Manta ray bait](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-bait)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710828207898652.png width=32 height=32> [Manta ray bait](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-bait)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800136914551832587.png =32x32 width=32 height=32> [Blood Tendrils](https://github.com/Suiticals/Suity-Bot/wiki/Blood-Tendrils)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914551832587.png width=32 height=32> [Blood Tendrils](https://github.com/Suiticals/Suity-Bot/wiki/Blood-Tendrils)<br><br>

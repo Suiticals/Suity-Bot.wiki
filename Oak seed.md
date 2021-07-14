@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/665782210808512535.png =32x32 width=32 height=32> [Oak seed](https://github.com/Suiticals/Suity-Bot/wiki/Oak-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/665782210808512535.png width=32 height=32> [Oak seed](https://github.com/Suiticals/Suity-Bot/wiki/Oak-seed)<br><br>

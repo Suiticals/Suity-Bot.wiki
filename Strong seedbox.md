@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787679133223223356.png =32x32 width=32 height=32> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=32 height=32> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox)<br><br>
