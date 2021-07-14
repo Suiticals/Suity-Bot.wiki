@@ -1,1 +1,1 @@
-![Batwing shield](https://cdn.discordapp.com/emojis/789940140789071882.png) Batwing shield
+![Batwing shield](https://cdn.discordapp.com/emojis/789940140789071882.png) [Batwing shield](https://github.com/Suiticals/Suity-Bot/wiki/Batwing shield)

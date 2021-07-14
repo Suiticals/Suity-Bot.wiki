@@ -1,1 +1,1 @@
-![Sardine](https://cdn.discordapp.com/emojis/663805698718564352.png) Sardine
+![Sardine](https://cdn.discordapp.com/emojis/663805698718564352.png) [Sardine](https://github.com/Suiticals/Suity-Bot/wiki/Sardine)

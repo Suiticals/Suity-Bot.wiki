@@ -1,1 +1,1 @@
-![Armadyl boots](https://cdn.discordapp.com/emojis/805468014132723712.png) Armadyl boots
+![Armadyl boots](https://cdn.discordapp.com/emojis/805468014132723712.png) [Armadyl boots](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl boots)

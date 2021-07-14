@@ -1,1 +1,1 @@
-![Super charge](https://cdn.discordapp.com/emojis/860931755846664192.png) Super charge
+![Super charge](https://cdn.discordapp.com/emojis/860931755846664192.png) [Super charge](https://github.com/Suiticals/Suity-Bot/wiki/Super charge)

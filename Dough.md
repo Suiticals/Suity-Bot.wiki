@@ -1,1 +1,1 @@
-![Dough](https://cdn.discordapp.com/emojis/663808762120896526.png) Dough
+![Dough](https://cdn.discordapp.com/emojis/663808762120896526.png) [Dough](https://github.com/Suiticals/Suity-Bot/wiki/Dough)

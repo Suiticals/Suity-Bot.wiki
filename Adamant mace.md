@@ -1,1 +1,1 @@
-![Adamant mace](https://cdn.discordapp.com/emojis/857741247014764554.png) Adamant mace
+![Adamant mace](https://cdn.discordapp.com/emojis/857741247014764554.png) [Adamant mace](https://github.com/Suiticals/Suity-Bot/wiki/Adamant mace)

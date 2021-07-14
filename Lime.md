@@ -1,1 +1,1 @@
-![Lime](https://cdn.discordapp.com/emojis/786963136552239104.png) Lime
+![Lime](https://cdn.discordapp.com/emojis/786963136552239104.png) [Lime](https://github.com/Suiticals/Suity-Bot/wiki/Lime)

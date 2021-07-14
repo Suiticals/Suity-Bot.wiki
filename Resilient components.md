@@ -1,1 +1,1 @@
-![Resilient components](https://cdn.discordapp.com/emojis/802914620163620894.png) Resilient components
+![Resilient components](https://cdn.discordapp.com/emojis/802914620163620894.png) [Resilient components](https://github.com/Suiticals/Suity-Bot/wiki/Resilient components)

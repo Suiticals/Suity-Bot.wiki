@@ -1,1 +1,1 @@
-![Dragon med helm](https://cdn.discordapp.com/emojis/787447300502192178.png) Dragon med helm
+![Dragon med helm](https://cdn.discordapp.com/emojis/787447300502192178.png) [Dragon med helm](https://github.com/Suiticals/Suity-Bot/wiki/Dragon med helm)

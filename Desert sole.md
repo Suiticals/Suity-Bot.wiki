@@ -1,1 +1,1 @@
-![Desert sole](https://cdn.discordapp.com/emojis/663803388957294638.png) Desert sole
+![Desert sole](https://cdn.discordapp.com/emojis/663803388957294638.png) [Desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Desert sole)

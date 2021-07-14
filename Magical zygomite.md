@@ -1,1 +1,1 @@
-![Magical zygomite](https://cdn.discordapp.com/emojis/786975773164044298.png) Magical zygomite
+![Magical zygomite](https://cdn.discordapp.com/emojis/786975773164044298.png) [Magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Magical zygomite)

@@ -1,1 +1,1 @@
-![Ship yard](https://cdn.discordapp.com/emojis/712440290538946631.png) Ship yard
+![Ship yard](https://cdn.discordapp.com/emojis/712440290538946631.png) [Ship yard](https://github.com/Suiticals/Suity-Bot/wiki/Ship yard)

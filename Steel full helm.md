@@ -1,1 +1,1 @@
-![Steel full helm](https://cdn.discordapp.com/emojis/665310900026212352.png) Steel full helm
+![Steel full helm](https://cdn.discordapp.com/emojis/665310900026212352.png) [Steel full helm](https://github.com/Suiticals/Suity-Bot/wiki/Steel full helm)

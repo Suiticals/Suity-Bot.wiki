@@ -1,1 +1,1 @@
-![Meat](https://cdn.discordapp.com/emojis/661749024914800689.png) Meat
+![Meat](https://cdn.discordapp.com/emojis/661749024914800689.png) [Meat](https://github.com/Suiticals/Suity-Bot/wiki/Meat)

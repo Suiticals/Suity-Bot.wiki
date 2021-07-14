@@ -1,1 +1,1 @@
-![Raw beltfish](https://cdn.discordapp.com/emojis/663803402937171970.png) Raw beltfish
+![Raw beltfish](https://cdn.discordapp.com/emojis/663803402937171970.png) [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw beltfish)

@@ -1,1 +1,1 @@
-None Desert animals
+None [Desert animals](https://github.com/Suiticals/Suity-Bot/wiki/Desert animals)

@@ -1,1 +1,1 @@
-![Rellekkan cream bunny](https://cdn.discordapp.com/emojis/786971837850583073.png) Rellekkan cream bunny
+![Rellekkan cream bunny](https://cdn.discordapp.com/emojis/786971837850583073.png) [Rellekkan cream bunny](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan cream bunny)

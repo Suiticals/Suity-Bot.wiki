@@ -1,1 +1,1 @@
-![Milk](https://cdn.discordapp.com/emojis/786985712707698718.png) Milk
+![Milk](https://cdn.discordapp.com/emojis/786985712707698718.png) [Milk](https://github.com/Suiticals/Suity-Bot/wiki/Milk)

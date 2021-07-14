@@ -1,1 +1,1 @@
-![Ardougne Hero](https://cdn.discordapp.com/emojis/712440255609045002.png) Ardougne Hero
+![Ardougne Hero](https://cdn.discordapp.com/emojis/712440255609045002.png) [Ardougne Hero](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne Hero)

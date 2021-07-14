@@ -1,1 +1,1 @@
-![Fremennik calf](https://cdn.discordapp.com/emojis/786975772799664159.png) Fremennik calf
+![Fremennik calf](https://cdn.discordapp.com/emojis/786975772799664159.png) [Fremennik calf](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik calf)

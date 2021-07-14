@@ -1,1 +1,1 @@
-![Keldagrim hidden mine heist](https://cdn.discordapp.com/emojis/786707088701259826.png) Keldagrim hidden mine heist
+![Keldagrim hidden mine heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Keldagrim hidden mine heist](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim hidden mine heist)

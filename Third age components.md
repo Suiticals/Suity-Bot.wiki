@@ -1,1 +1,1 @@
-![Third age components](https://cdn.discordapp.com/emojis/802914620188786708.png) Third age components
+![Third age components](https://cdn.discordapp.com/emojis/802914620188786708.png) [Third age components](https://github.com/Suiticals/Suity-Bot/wiki/Third age components)

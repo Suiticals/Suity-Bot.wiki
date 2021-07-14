@@ -1,1 +1,1 @@
-![Elder chaos druid hood](https://cdn.discordapp.com/emojis/679134107183218691.png) Elder chaos druid hood
+![Elder chaos druid hood](https://cdn.discordapp.com/emojis/679134107183218691.png) [Elder chaos druid hood](https://github.com/Suiticals/Suity-Bot/wiki/Elder chaos druid hood)

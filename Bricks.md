@@ -1,1 +1,1 @@
-![Bricks](https://cdn.discordapp.com/emojis/582634804651229196.png) Bricks
+![Bricks](https://cdn.discordapp.com/emojis/582634804651229196.png) [Bricks](https://github.com/Suiticals/Suity-Bot/wiki/Bricks)

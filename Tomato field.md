@@ -1,1 +1,1 @@
-![Tomato field](https://cdn.discordapp.com/emojis/663139215768289290.png) Tomato field
+![Tomato field](https://cdn.discordapp.com/emojis/663139215768289290.png) [Tomato field](https://github.com/Suiticals/Suity-Bot/wiki/Tomato field)

@@ -1,1 +1,1 @@
-![Fruity gnomebowl](https://cdn.discordapp.com/emojis/787071991156703262.png) Fruity gnomebowl
+![Fruity gnomebowl](https://cdn.discordapp.com/emojis/787071991156703262.png) [Fruity gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Fruity gnomebowl)

@@ -1,1 +1,1 @@
-![Iron chainbody](https://cdn.discordapp.com/emojis/678339486584930335.png) Iron chainbody
+![Iron chainbody](https://cdn.discordapp.com/emojis/678339486584930335.png) [Iron chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Iron chainbody)

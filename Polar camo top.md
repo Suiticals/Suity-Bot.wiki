@@ -1,1 +1,1 @@
-![Polar camo top](https://cdn.discordapp.com/emojis/680942294458826770.png) Polar camo top
+![Polar camo top](https://cdn.discordapp.com/emojis/680942294458826770.png) [Polar camo top](https://github.com/Suiticals/Suity-Bot/wiki/Polar camo top)

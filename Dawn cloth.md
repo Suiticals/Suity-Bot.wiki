@@ -1,1 +1,1 @@
-![Dawn cloth](https://cdn.discordapp.com/emojis/789924171365875732.png) Dawn cloth
+![Dawn cloth](https://cdn.discordapp.com/emojis/789924171365875732.png) [Dawn cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dawn cloth)

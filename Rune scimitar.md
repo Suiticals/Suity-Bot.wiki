@@ -1,1 +1,1 @@
-![Rune scimitar](https://cdn.discordapp.com/emojis/665787573313994804.png) Rune scimitar
+![Rune scimitar](https://cdn.discordapp.com/emojis/665787573313994804.png) [Rune scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Rune scimitar)

@@ -1,1 +1,1 @@
-![Coal](https://cdn.discordapp.com/emojis/582634804609024008.png) Coal
+![Coal](https://cdn.discordapp.com/emojis/582634804609024008.png) [Coal](https://github.com/Suiticals/Suity-Bot/wiki/Coal)

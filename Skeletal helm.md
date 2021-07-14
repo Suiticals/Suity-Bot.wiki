@@ -1,1 +1,1 @@
-![Skeletal helm](https://cdn.discordapp.com/emojis/805449563359543347.png) Skeletal helm
+![Skeletal helm](https://cdn.discordapp.com/emojis/805449563359543347.png) [Skeletal helm](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal helm)

@@ -1,1 +1,1 @@
-![Red hot sauce](https://cdn.discordapp.com/emojis/786706363816083466.png) Red hot sauce
+![Red hot sauce](https://cdn.discordapp.com/emojis/786706363816083466.png) [Red hot sauce](https://github.com/Suiticals/Suity-Bot/wiki/Red hot sauce)

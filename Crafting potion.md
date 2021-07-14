@@ -1,1 +1,1 @@
-![Crafting potion](https://cdn.discordapp.com/emojis/787699156511752273.png) Crafting potion
+![Crafting potion](https://cdn.discordapp.com/emojis/787699156511752273.png) [Crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Crafting potion)

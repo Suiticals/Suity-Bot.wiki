@@ -1,1 +1,1 @@
-![Imphide skirt](https://cdn.discordapp.com/emojis/666407178906763274.png) Imphide skirt
+![Imphide skirt](https://cdn.discordapp.com/emojis/666407178906763274.png) [Imphide skirt](https://github.com/Suiticals/Suity-Bot/wiki/Imphide skirt)

@@ -1,1 +1,1 @@
-![Elder green dragon](https://cdn.discordapp.com/emojis/786971910692405248.png) Elder green dragon
+![Elder green dragon](https://cdn.discordapp.com/emojis/786971910692405248.png) [Elder green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder green dragon)

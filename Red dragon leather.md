@@ -1,1 +1,1 @@
-![Red dragon leather](https://cdn.discordapp.com/emojis/786959340988268564.png) Red dragon leather
+![Red dragon leather](https://cdn.discordapp.com/emojis/786959340988268564.png) [Red dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Red dragon leather)

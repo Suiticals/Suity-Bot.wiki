@@ -1,1 +1,1 @@
-![Lobster](https://cdn.discordapp.com/emojis/663805166318780439.png) Lobster
+![Lobster](https://cdn.discordapp.com/emojis/663805166318780439.png) [Lobster](https://github.com/Suiticals/Suity-Bot/wiki/Lobster)

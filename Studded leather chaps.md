@@ -1,1 +1,1 @@
-![Studded leather chaps](https://cdn.discordapp.com/emojis/666898847439519747.png) Studded leather chaps
+![Studded leather chaps](https://cdn.discordapp.com/emojis/666898847439519747.png) [Studded leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Studded leather chaps)

@@ -1,1 +1,1 @@
-![Enchanted robe](https://cdn.discordapp.com/emojis/789944334043971604.png) Enchanted robe
+![Enchanted robe](https://cdn.discordapp.com/emojis/789944334043971604.png) [Enchanted robe](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted robe)

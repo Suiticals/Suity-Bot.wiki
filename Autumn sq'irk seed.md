@@ -1,1 +1,1 @@
-![Autumn sq'irk seed](https://cdn.discordapp.com/emojis/787677171606749215.png) Autumn sq'irk seed
+![Autumn sq'irk seed](https://cdn.discordapp.com/emojis/787677171606749215.png) [Autumn sq'irk seed](https://github.com/Suiticals/Suity-Bot/wiki/Autumn sq'irk seed)

@@ -1,1 +1,1 @@
-![Mud rune](https://cdn.discordapp.com/emojis/666405151162105883.png) Mud rune
+![Mud rune](https://cdn.discordapp.com/emojis/666405151162105883.png) [Mud rune](https://github.com/Suiticals/Suity-Bot/wiki/Mud rune)

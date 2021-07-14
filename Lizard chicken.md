@@ -1,1 +1,1 @@
-![Lizard chicken](https://cdn.discordapp.com/emojis/786971837585817640.png) Lizard chicken
+![Lizard chicken](https://cdn.discordapp.com/emojis/786971837585817640.png) [Lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Lizard chicken)

@@ -1,1 +1,1 @@
-![Green dragonhide body](https://cdn.discordapp.com/emojis/666906526790844416.png) Green dragonhide body
+![Green dragonhide body](https://cdn.discordapp.com/emojis/666906526790844416.png) [Green dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Green dragonhide body)

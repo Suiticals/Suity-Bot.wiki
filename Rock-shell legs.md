@@ -1,1 +1,1 @@
-![Rock-shell legs](https://cdn.discordapp.com/emojis/805449563653668914.png) Rock-shell legs
+![Rock-shell legs](https://cdn.discordapp.com/emojis/805449563653668914.png) [Rock-shell legs](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell legs)

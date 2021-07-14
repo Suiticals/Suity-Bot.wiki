@@ -1,1 +1,1 @@
-![Feldip weasel](https://cdn.discordapp.com/emojis/678358621389717516.png) Feldip weasel
+![Feldip weasel](https://cdn.discordapp.com/emojis/678358621389717516.png) [Feldip weasel](https://github.com/Suiticals/Suity-Bot/wiki/Feldip weasel)

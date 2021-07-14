@@ -1,1 +1,1 @@
-![Larupia legs](https://cdn.discordapp.com/emojis/824710823099760721.png) Larupia legs
+![Larupia legs](https://cdn.discordapp.com/emojis/824710823099760721.png) [Larupia legs](https://github.com/Suiticals/Suity-Bot/wiki/Larupia legs)

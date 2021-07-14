@@ -1,1 +1,1 @@
-![Bribe customs officer](https://cdn.discordapp.com/emojis/712440255609045002.png) Bribe customs officer
+![Bribe customs officer](https://cdn.discordapp.com/emojis/712440255609045002.png) [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe customs officer)

@@ -1,1 +1,1 @@
-![Lantadyme seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Lantadyme seed
+![Lantadyme seed](https://cdn.discordapp.com/emojis/661749391065088030.png) [Lantadyme seed](https://github.com/Suiticals/Suity-Bot/wiki/Lantadyme seed)

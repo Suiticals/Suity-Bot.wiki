@@ -1,1 +1,1 @@
-![Garlic bulb](https://cdn.discordapp.com/emojis/786703772138471475.png) Garlic bulb
+![Garlic bulb](https://cdn.discordapp.com/emojis/786703772138471475.png) [Garlic bulb](https://github.com/Suiticals/Suity-Bot/wiki/Garlic bulb)

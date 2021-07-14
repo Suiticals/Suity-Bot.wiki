@@ -1,1 +1,1 @@
-None Divination potion
+None [Divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Divination potion)

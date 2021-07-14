@@ -1,1 +1,1 @@
-![Adamant full helm](https://cdn.discordapp.com/emojis/665782764859162631.png) Adamant full helm
+![Adamant full helm](https://cdn.discordapp.com/emojis/665782764859162631.png) [Adamant full helm](https://github.com/Suiticals/Suity-Bot/wiki/Adamant full helm)

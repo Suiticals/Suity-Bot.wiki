@@ -1,1 +1,1 @@
-![Granite longsword](https://cdn.discordapp.com/emojis/786991804523216976.png) Granite longsword
+![Granite longsword](https://cdn.discordapp.com/emojis/786991804523216976.png) [Granite longsword](https://github.com/Suiticals/Suity-Bot/wiki/Granite longsword)

@@ -1,1 +1,1 @@
-![Vanilla calf](https://cdn.discordapp.com/emojis/786971837653057577.png) Vanilla calf
+![Vanilla calf](https://cdn.discordapp.com/emojis/786971837653057577.png) [Vanilla calf](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla calf)

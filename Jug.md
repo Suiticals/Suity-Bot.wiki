@@ -1,1 +1,1 @@
-![Jug](https://cdn.discordapp.com/emojis/663809112588419083.png) Jug
+![Jug](https://cdn.discordapp.com/emojis/663809112588419083.png) [Jug](https://github.com/Suiticals/Suity-Bot/wiki/Jug)

@@ -1,1 +1,1 @@
-![Clay](https://cdn.discordapp.com/emojis/663808774204817462.png) Clay
+![Clay](https://cdn.discordapp.com/emojis/663808774204817462.png) [Clay](https://github.com/Suiticals/Suity-Bot/wiki/Clay)

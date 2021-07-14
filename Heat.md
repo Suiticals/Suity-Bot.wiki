@@ -1,1 +1,1 @@
-![Heat](https://cdn.discordapp.com/emojis/673880716379029504.png) Heat
+![Heat](https://cdn.discordapp.com/emojis/673880716379029504.png) [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat)

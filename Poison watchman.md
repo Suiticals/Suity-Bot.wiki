@@ -1,1 +1,1 @@
-![Poison watchman](https://cdn.discordapp.com/emojis/808814341805047828.png) Poison watchman
+![Poison watchman](https://cdn.discordapp.com/emojis/808814341805047828.png) [Poison watchman](https://github.com/Suiticals/Suity-Bot/wiki/Poison watchman)

@@ -1,1 +1,1 @@
-![Redberry seed](https://cdn.discordapp.com/emojis/665791287613587459.png) Redberry seed
+![Redberry seed](https://cdn.discordapp.com/emojis/665791287613587459.png) [Redberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Redberry seed)

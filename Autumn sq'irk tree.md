@@ -1,1 +1,1 @@
-![Autumn sq'irk tree](https://cdn.discordapp.com/emojis/786703772536799242.png) Autumn sq'irk tree
+![Autumn sq'irk tree](https://cdn.discordapp.com/emojis/786703772536799242.png) [Autumn sq'irk tree](https://github.com/Suiticals/Suity-Bot/wiki/Autumn sq'irk tree)

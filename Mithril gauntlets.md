@@ -1,1 +1,1 @@
-![Mithril gauntlets](https://cdn.discordapp.com/emojis/787101533887135814.png) Mithril gauntlets
+![Mithril gauntlets](https://cdn.discordapp.com/emojis/787101533887135814.png) [Mithril gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Mithril gauntlets)

@@ -1,1 +1,1 @@
-![Yew funeral pyre](https://cdn.discordapp.com/emojis/786985712926195722.png) Yew funeral pyre
+![Yew funeral pyre](https://cdn.discordapp.com/emojis/786985712926195722.png) [Yew funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Yew funeral pyre)

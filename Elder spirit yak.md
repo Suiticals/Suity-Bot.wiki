@@ -1,1 +1,1 @@
-![Elder spirit yak](https://cdn.discordapp.com/emojis/786971910122242070.png) Elder spirit yak
+![Elder spirit yak](https://cdn.discordapp.com/emojis/786971910122242070.png) [Elder spirit yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder spirit yak)

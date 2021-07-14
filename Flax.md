@@ -1,1 +1,1 @@
-![Flax](https://cdn.discordapp.com/emojis/666902513387175956.png) Flax
+![Flax](https://cdn.discordapp.com/emojis/666902513387175956.png) [Flax](https://github.com/Suiticals/Suity-Bot/wiki/Flax)

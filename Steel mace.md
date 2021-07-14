@@ -1,1 +1,1 @@
-![Steel mace](https://cdn.discordapp.com/emojis/857741246994186280.png) Steel mace
+![Steel mace](https://cdn.discordapp.com/emojis/857741246994186280.png) [Steel mace](https://github.com/Suiticals/Suity-Bot/wiki/Steel mace)

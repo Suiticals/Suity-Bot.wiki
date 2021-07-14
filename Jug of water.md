@@ -1,1 +1,1 @@
-![Jug of water](https://cdn.discordapp.com/emojis/663809131844468738.png) Jug of water
+![Jug of water](https://cdn.discordapp.com/emojis/663809131844468738.png) [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug of water)

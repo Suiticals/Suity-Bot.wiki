@@ -1,1 +1,1 @@
-![Giant feather](https://cdn.discordapp.com/emojis/805449563606614027.png) Giant feather
+![Giant feather](https://cdn.discordapp.com/emojis/805449563606614027.png) [Giant feather](https://github.com/Suiticals/Suity-Bot/wiki/Giant feather)

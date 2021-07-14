@@ -1,1 +1,1 @@
-![Sheepskin](https://cdn.discordapp.com/emojis/712611962504085524.png) Sheepskin
+![Sheepskin](https://cdn.discordapp.com/emojis/712611962504085524.png) [Sheepskin](https://github.com/Suiticals/Suity-Bot/wiki/Sheepskin)

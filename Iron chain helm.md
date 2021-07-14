@@ -1,1 +1,1 @@
-![Iron chain helm](https://cdn.discordapp.com/emojis/787453825715666945.png) Iron chain helm
+![Iron chain helm](https://cdn.discordapp.com/emojis/787453825715666945.png) [Iron chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Iron chain helm)

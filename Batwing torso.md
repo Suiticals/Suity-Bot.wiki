@@ -1,1 +1,1 @@
-![Batwing torso](https://cdn.discordapp.com/emojis/666409097746186280.png) Batwing torso
+![Batwing torso](https://cdn.discordapp.com/emojis/666409097746186280.png) [Batwing torso](https://github.com/Suiticals/Suity-Bot/wiki/Batwing torso)

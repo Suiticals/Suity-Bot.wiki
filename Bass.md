@@ -1,1 +1,1 @@
-![Bass](https://cdn.discordapp.com/emojis/663803052800606236.png) Bass
+![Bass](https://cdn.discordapp.com/emojis/663803052800606236.png) [Bass](https://github.com/Suiticals/Suity-Bot/wiki/Bass)

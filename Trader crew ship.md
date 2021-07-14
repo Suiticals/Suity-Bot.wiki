@@ -1,1 +1,1 @@
-![Trader crew ship](https://cdn.discordapp.com/emojis/712440290538946631.png) Trader crew ship
+![Trader crew ship](https://cdn.discordapp.com/emojis/712440290538946631.png) [Trader crew ship](https://github.com/Suiticals/Suity-Bot/wiki/Trader crew ship)

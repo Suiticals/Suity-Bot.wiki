@@ -1,1 +1,1 @@
-![Steel sq shield](https://cdn.discordapp.com/emojis/665311037221765146.png) Steel sq shield
+![Steel sq shield](https://cdn.discordapp.com/emojis/665311037221765146.png) [Steel sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Steel sq shield)

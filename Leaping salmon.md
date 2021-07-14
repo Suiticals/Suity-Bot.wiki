@@ -1,1 +1,1 @@
-![Leaping salmon](https://cdn.discordapp.com/emojis/786959340752863232.png) Leaping salmon
+![Leaping salmon](https://cdn.discordapp.com/emojis/786959340752863232.png) [Leaping salmon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping salmon)

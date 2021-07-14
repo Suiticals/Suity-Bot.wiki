@@ -1,1 +1,1 @@
-![Avantoe seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Avantoe seed
+![Avantoe seed](https://cdn.discordapp.com/emojis/661749391065088030.png) [Avantoe seed](https://github.com/Suiticals/Suity-Bot/wiki/Avantoe seed)

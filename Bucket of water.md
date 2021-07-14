@@ -1,1 +1,1 @@
-![Bucket of water](https://cdn.discordapp.com/emojis/675901869884702733.png) Bucket of water
+![Bucket of water](https://cdn.discordapp.com/emojis/675901869884702733.png) [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket of water)

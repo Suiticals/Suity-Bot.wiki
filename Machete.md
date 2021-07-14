@@ -1,1 +1,1 @@
-![Machete](https://cdn.discordapp.com/emojis/712618004432814117.png) Machete
+![Machete](https://cdn.discordapp.com/emojis/712618004432814117.png) [Machete](https://github.com/Suiticals/Suity-Bot/wiki/Machete)

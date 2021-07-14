@@ -1,1 +1,1 @@
-![Grimy lantadyme](https://cdn.discordapp.com/emojis/663137275160297492.png) Grimy lantadyme
+![Grimy lantadyme](https://cdn.discordapp.com/emojis/663137275160297492.png) [Grimy lantadyme](https://github.com/Suiticals/Suity-Bot/wiki/Grimy lantadyme)

@@ -1,1 +1,1 @@
-![Yew logs](https://cdn.discordapp.com/emojis/660628986199539722.png) Yew logs
+![Yew logs](https://cdn.discordapp.com/emojis/660628986199539722.png) [Yew logs](https://github.com/Suiticals/Suity-Bot/wiki/Yew logs)

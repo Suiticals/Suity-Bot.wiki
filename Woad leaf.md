@@ -1,1 +1,1 @@
-![Woad leaf](https://cdn.discordapp.com/emojis/665782476899221504.png) Woad leaf
+![Woad leaf](https://cdn.discordapp.com/emojis/665782476899221504.png) [Woad leaf](https://github.com/Suiticals/Suity-Bot/wiki/Woad leaf)

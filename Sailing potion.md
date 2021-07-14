@@ -1,1 +1,1 @@
-None Sailing potion
+None [Sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Sailing potion)

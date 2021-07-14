@@ -1,1 +1,1 @@
-![Orange](https://cdn.discordapp.com/emojis/712614763980652564.png) Orange
+![Orange](https://cdn.discordapp.com/emojis/712614763980652564.png) [Orange](https://github.com/Suiticals/Suity-Bot/wiki/Orange)

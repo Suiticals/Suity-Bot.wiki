@@ -1,1 +1,1 @@
-![Sever](https://cdn.discordapp.com/emojis/800136914404638761.png) Sever
+![Sever](https://cdn.discordapp.com/emojis/800136914404638761.png) [Sever](https://github.com/Suiticals/Suity-Bot/wiki/Sever)

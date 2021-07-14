@@ -1,1 +1,1 @@
-![Raw catfish](https://cdn.discordapp.com/emojis/663803477159444544.png) Raw catfish
+![Raw catfish](https://cdn.discordapp.com/emojis/663803477159444544.png) [Raw catfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw catfish)

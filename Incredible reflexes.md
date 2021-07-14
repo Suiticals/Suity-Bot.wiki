@@ -1,1 +1,1 @@
-![Incredible reflexes](https://cdn.discordapp.com/emojis/860931755942477905.png) Incredible reflexes
+![Incredible reflexes](https://cdn.discordapp.com/emojis/860931755942477905.png) [Incredible reflexes](https://github.com/Suiticals/Suity-Bot/wiki/Incredible reflexes)

@@ -1,1 +1,1 @@
-![Obsidian fragment](https://cdn.discordapp.com/emojis/786711165245456415.png) Obsidian fragment
+![Obsidian fragment](https://cdn.discordapp.com/emojis/786711165245456415.png) [Obsidian fragment](https://github.com/Suiticals/Suity-Bot/wiki/Obsidian fragment)

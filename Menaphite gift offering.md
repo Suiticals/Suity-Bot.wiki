@@ -1,1 +1,1 @@
-![Menaphite gift offering](https://cdn.discordapp.com/emojis/855097266594643968.png) Menaphite gift offering
+![Menaphite gift offering](https://cdn.discordapp.com/emojis/855097266594643968.png) [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite gift offering)

@@ -1,1 +1,1 @@
-![Deflecting parts](https://cdn.discordapp.com/emojis/802910118701563945.png) Deflecting parts
+![Deflecting parts](https://cdn.discordapp.com/emojis/802910118701563945.png) [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting parts)

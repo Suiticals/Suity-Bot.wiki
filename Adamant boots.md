@@ -1,1 +1,1 @@
-![Adamant boots](https://cdn.discordapp.com/emojis/665787320728813568.png) Adamant boots
+![Adamant boots](https://cdn.discordapp.com/emojis/665787320728813568.png) [Adamant boots](https://github.com/Suiticals/Suity-Bot/wiki/Adamant boots)

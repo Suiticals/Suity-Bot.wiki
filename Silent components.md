@@ -1,1 +1,1 @@
-![Silent components](https://cdn.discordapp.com/emojis/802914620163620895.png) Silent components
+![Silent components](https://cdn.discordapp.com/emojis/802914620163620895.png) [Silent components](https://github.com/Suiticals/Suity-Bot/wiki/Silent components)

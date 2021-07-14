@@ -1,1 +1,1 @@
-![Dragon ward](https://cdn.discordapp.com/emojis/789925293434601503.png) Dragon ward
+![Dragon ward](https://cdn.discordapp.com/emojis/789925293434601503.png) [Dragon ward](https://github.com/Suiticals/Suity-Bot/wiki/Dragon ward)

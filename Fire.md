@@ -1,1 +1,1 @@
-![Fire](https://cdn.discordapp.com/emojis/673880716379029504.png) Fire
+![Fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire)

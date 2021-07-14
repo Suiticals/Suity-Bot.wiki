@@ -1,1 +1,1 @@
-![Seaweed](https://cdn.discordapp.com/emojis/663135529151365141.png) Seaweed
+![Seaweed](https://cdn.discordapp.com/emojis/663135529151365141.png) [Seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Seaweed)

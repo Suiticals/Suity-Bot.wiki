@@ -1,1 +1,1 @@
-![Rune gloves](https://cdn.discordapp.com/emojis/665793147564982272.png) Rune gloves
+![Rune gloves](https://cdn.discordapp.com/emojis/665793147564982272.png) [Rune gloves](https://github.com/Suiticals/Suity-Bot/wiki/Rune gloves)

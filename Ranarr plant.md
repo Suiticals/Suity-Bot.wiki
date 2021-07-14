@@ -1,1 +1,1 @@
-![Ranarr plant](https://cdn.discordapp.com/emojis/663135962636877844.png) Ranarr plant
+![Ranarr plant](https://cdn.discordapp.com/emojis/663135962636877844.png) [Ranarr plant](https://github.com/Suiticals/Suity-Bot/wiki/Ranarr plant)

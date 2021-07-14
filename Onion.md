@@ -1,1 +1,1 @@
-![Onion](https://cdn.discordapp.com/emojis/663139060012810241.png) Onion
+![Onion](https://cdn.discordapp.com/emojis/663139060012810241.png) [Onion](https://github.com/Suiticals/Suity-Bot/wiki/Onion)

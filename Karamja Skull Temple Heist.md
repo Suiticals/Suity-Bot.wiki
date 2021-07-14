@@ -1,1 +1,1 @@
-![Karamja Skull Temple Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) Karamja Skull Temple Heist
+![Karamja Skull Temple Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Karamja Skull Temple Heist](https://github.com/Suiticals/Suity-Bot/wiki/Karamja Skull Temple Heist)

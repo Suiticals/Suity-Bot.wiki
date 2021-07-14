@@ -1,1 +1,1 @@
-![Dwarf weed plant](https://cdn.discordapp.com/emojis/663137369813286962.png) Dwarf weed plant
+![Dwarf weed plant](https://cdn.discordapp.com/emojis/663137369813286962.png) [Dwarf weed plant](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf weed plant)

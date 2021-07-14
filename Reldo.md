@@ -1,1 +1,1 @@
-![Reldo](https://cdn.discordapp.com/emojis/712441537660977169.png) Reldo
+![Reldo](https://cdn.discordapp.com/emojis/712441537660977169.png) [Reldo](https://github.com/Suiticals/Suity-Bot/wiki/Reldo)

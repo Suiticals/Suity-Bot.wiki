@@ -1,1 +1,1 @@
-![Tomato](https://cdn.discordapp.com/emojis/663139215768289290.png) Tomato
+![Tomato](https://cdn.discordapp.com/emojis/663139215768289290.png) [Tomato](https://github.com/Suiticals/Suity-Bot/wiki/Tomato)

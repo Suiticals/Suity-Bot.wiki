@@ -1,1 +1,1 @@
-![Granny potterington's will](https://cdn.discordapp.com/emojis/787003258441957477.png) Granny potterington's will
+![Granny potterington's will](https://cdn.discordapp.com/emojis/787003258441957477.png) [Granny potterington's will](https://github.com/Suiticals/Suity-Bot/wiki/Granny potterington's will)

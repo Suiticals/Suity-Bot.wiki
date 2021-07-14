@@ -1,1 +1,1 @@
-![Imphide robe](https://cdn.discordapp.com/emojis/666407155477381163.png) Imphide robe
+![Imphide robe](https://cdn.discordapp.com/emojis/666407155477381163.png) [Imphide robe](https://github.com/Suiticals/Suity-Bot/wiki/Imphide robe)

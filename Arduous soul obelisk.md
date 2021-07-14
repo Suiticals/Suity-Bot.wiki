@@ -1,1 +1,1 @@
-![Arduous soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) Arduous soul obelisk
+![Arduous soul obelisk](https://cdn.discordapp.com/emojis/855097266678792222.png) [Arduous soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Arduous soul obelisk)

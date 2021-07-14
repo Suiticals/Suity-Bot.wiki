@@ -1,1 +1,1 @@
-![Gnome](https://cdn.discordapp.com/emojis/712441559983063051.png) Gnome
+![Gnome](https://cdn.discordapp.com/emojis/712441559983063051.png) [Gnome](https://github.com/Suiticals/Suity-Bot/wiki/Gnome)

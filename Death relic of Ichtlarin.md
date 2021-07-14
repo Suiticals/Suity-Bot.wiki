@@ -1,1 +1,1 @@
-![Death relic of Ichtlarin](https://cdn.discordapp.com/emojis/860931755834081291.png) Death relic of Ichtlarin
+![Death relic of Ichtlarin](https://cdn.discordapp.com/emojis/860931755834081291.png) [Death relic of Ichtlarin](https://github.com/Suiticals/Suity-Bot/wiki/Death relic of Ichtlarin)

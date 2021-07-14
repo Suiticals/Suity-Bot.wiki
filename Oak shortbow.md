@@ -1,1 +1,1 @@
-![Oak shortbow](https://cdn.discordapp.com/emojis/666892554268311573.png) Oak shortbow
+![Oak shortbow](https://cdn.discordapp.com/emojis/666892554268311573.png) [Oak shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Oak shortbow)

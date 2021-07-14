@@ -1,1 +1,1 @@
-![Spiked blue dragonhide coif](https://cdn.discordapp.com/emojis/679135635675545610.png) Spiked blue dragonhide coif
+![Spiked blue dragonhide coif](https://cdn.discordapp.com/emojis/679135635675545610.png) [Spiked blue dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Spiked blue dragonhide coif)

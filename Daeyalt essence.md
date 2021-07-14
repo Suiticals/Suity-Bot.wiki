@@ -1,1 +1,1 @@
-![Daeyalt essence](https://cdn.discordapp.com/emojis/789924171295358976.png) Daeyalt essence
+![Daeyalt essence](https://cdn.discordapp.com/emojis/789924171295358976.png) [Daeyalt essence](https://github.com/Suiticals/Suity-Bot/wiki/Daeyalt essence)

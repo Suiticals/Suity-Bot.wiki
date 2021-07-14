@@ -1,1 +1,1 @@
-![Adamant platelegs](https://cdn.discordapp.com/emojis/665787062615801906.png) Adamant platelegs
+![Adamant platelegs](https://cdn.discordapp.com/emojis/665787062615801906.png) [Adamant platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Adamant platelegs)

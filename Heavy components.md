@@ -1,1 +1,1 @@
-![Heavy components](https://cdn.discordapp.com/emojis/802914620196913153.png) Heavy components
+![Heavy components](https://cdn.discordapp.com/emojis/802914620196913153.png) [Heavy components](https://github.com/Suiticals/Suity-Bot/wiki/Heavy components)

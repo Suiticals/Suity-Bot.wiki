@@ -1,1 +1,1 @@
-![Baby Zanarian zygomite](https://cdn.discordapp.com/emojis/786975773104799764.png) Baby Zanarian zygomite
+![Baby Zanarian zygomite](https://cdn.discordapp.com/emojis/786975773104799764.png) [Baby Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby Zanarian zygomite)

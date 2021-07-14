@@ -1,1 +1,1 @@
-![Blessing](https://cdn.discordapp.com/emojis/860943041429635082.png) Blessing
+![Blessing](https://cdn.discordapp.com/emojis/860943041429635082.png) [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing)

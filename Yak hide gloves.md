@@ -1,1 +1,1 @@
-![Yak hide gloves](https://cdn.discordapp.com/emojis/679137158694699018.png) Yak hide gloves
+![Yak hide gloves](https://cdn.discordapp.com/emojis/679137158694699018.png) [Yak hide gloves](https://github.com/Suiticals/Suity-Bot/wiki/Yak hide gloves)

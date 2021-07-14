@@ -1,1 +1,1 @@
-![Bronze chain gloves](https://cdn.discordapp.com/emojis/678339468750618624.png) Bronze chain gloves
+![Bronze chain gloves](https://cdn.discordapp.com/emojis/678339468750618624.png) [Bronze chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bronze chain gloves)

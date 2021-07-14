@@ -1,1 +1,1 @@
-![Al Kharid Palace Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) Al Kharid Palace Heist
+![Al Kharid Palace Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Al Kharid Palace Heist](https://github.com/Suiticals/Suity-Bot/wiki/Al Kharid Palace Heist)

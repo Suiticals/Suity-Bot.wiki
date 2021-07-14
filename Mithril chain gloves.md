@@ -1,1 +1,1 @@
-![Mithril chain gloves](https://cdn.discordapp.com/emojis/678343716032741404.png) Mithril chain gloves
+![Mithril chain gloves](https://cdn.discordapp.com/emojis/678343716032741404.png) [Mithril chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Mithril chain gloves)

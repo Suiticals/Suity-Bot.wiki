@@ -1,1 +1,1 @@
-![Royal dragonhide vambraces](https://cdn.discordapp.com/emojis/787000993300086804.png) Royal dragonhide vambraces
+![Royal dragonhide vambraces](https://cdn.discordapp.com/emojis/787000993300086804.png) [Royal dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Royal dragonhide vambraces)

@@ -1,1 +1,1 @@
-None Super summoning potion
+None [Super summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Super summoning potion)

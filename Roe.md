@@ -1,1 +1,1 @@
-![Roe](https://cdn.discordapp.com/emojis/786959340702531604.png) Roe
+![Roe](https://cdn.discordapp.com/emojis/786959340702531604.png) [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe)

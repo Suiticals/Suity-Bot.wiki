@@ -1,1 +1,1 @@
-![Wrench](https://cdn.discordapp.com/emojis/712616862071914599.png) Wrench
+![Wrench](https://cdn.discordapp.com/emojis/712616862071914599.png) [Wrench](https://github.com/Suiticals/Suity-Bot/wiki/Wrench)

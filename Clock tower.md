@@ -1,1 +1,1 @@
-![Clock tower](https://cdn.discordapp.com/emojis/712443126274588734.png) Clock tower
+![Clock tower](https://cdn.discordapp.com/emojis/712443126274588734.png) [Clock tower](https://github.com/Suiticals/Suity-Bot/wiki/Clock tower)

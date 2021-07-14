@@ -1,1 +1,1 @@
-![Super fletching potion](https://cdn.discordapp.com/emojis/787700511247826985.png) Super fletching potion
+![Super fletching potion](https://cdn.discordapp.com/emojis/787700511247826985.png) [Super fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Super fletching potion)

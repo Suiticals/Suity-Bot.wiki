@@ -1,1 +1,1 @@
-![Slaughter](https://cdn.discordapp.com/emojis/800136918318710824.png) Slaughter
+![Slaughter](https://cdn.discordapp.com/emojis/800136918318710824.png) [Slaughter](https://github.com/Suiticals/Suity-Bot/wiki/Slaughter)

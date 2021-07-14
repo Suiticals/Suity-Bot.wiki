@@ -1,1 +1,1 @@
-![Salmon](https://cdn.discordapp.com/emojis/663805268165001236.png) Salmon
+![Salmon](https://cdn.discordapp.com/emojis/663805268165001236.png) [Salmon](https://github.com/Suiticals/Suity-Bot/wiki/Salmon)

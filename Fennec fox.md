@@ -1,1 +1,1 @@
-None Fennec fox
+None [Fennec fox](https://github.com/Suiticals/Suity-Bot/wiki/Fennec fox)

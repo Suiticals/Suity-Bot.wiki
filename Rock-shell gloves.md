@@ -1,1 +1,1 @@
-![Rock-shell gloves](https://cdn.discordapp.com/emojis/805449563636236288.png) Rock-shell gloves
+![Rock-shell gloves](https://cdn.discordapp.com/emojis/805449563636236288.png) [Rock-shell gloves](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell gloves)

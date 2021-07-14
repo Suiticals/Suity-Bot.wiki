@@ -1,1 +1,1 @@
-![Whisky](https://cdn.discordapp.com/emojis/786963136414351371.png) Whisky
+![Whisky](https://cdn.discordapp.com/emojis/786963136414351371.png) [Whisky](https://github.com/Suiticals/Suity-Bot/wiki/Whisky)

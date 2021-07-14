@@ -1,1 +1,1 @@
-![Uncut sapphire](https://cdn.discordapp.com/emojis/661749372060696576.png) Uncut sapphire
+![Uncut sapphire](https://cdn.discordapp.com/emojis/661749372060696576.png) [Uncut sapphire](https://github.com/Suiticals/Suity-Bot/wiki/Uncut sapphire)

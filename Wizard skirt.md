@@ -1,1 +1,1 @@
-![Wizard skirt](https://cdn.discordapp.com/emojis/679130792617705472.png) Wizard skirt
+![Wizard skirt](https://cdn.discordapp.com/emojis/679130792617705472.png) [Wizard skirt](https://github.com/Suiticals/Suity-Bot/wiki/Wizard skirt)

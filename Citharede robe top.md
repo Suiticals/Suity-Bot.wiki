@@ -1,1 +1,1 @@
-![Citharede robe top](https://cdn.discordapp.com/emojis/860937885519839242.png) Citharede robe top
+![Citharede robe top](https://cdn.discordapp.com/emojis/860937885519839242.png) [Citharede robe top](https://github.com/Suiticals/Suity-Bot/wiki/Citharede robe top)

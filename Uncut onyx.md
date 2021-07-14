@@ -1,1 +1,1 @@
-![Uncut onyx](https://cdn.discordapp.com/emojis/661749485940113438.png) Uncut onyx
+![Uncut onyx](https://cdn.discordapp.com/emojis/661749485940113438.png) [Uncut onyx](https://github.com/Suiticals/Suity-Bot/wiki/Uncut onyx)

@@ -1,1 +1,1 @@
-![Irit plant](https://cdn.discordapp.com/emojis/663136225464549377.png) Irit plant
+![Irit plant](https://cdn.discordapp.com/emojis/663136225464549377.png) [Irit plant](https://github.com/Suiticals/Suity-Bot/wiki/Irit plant)

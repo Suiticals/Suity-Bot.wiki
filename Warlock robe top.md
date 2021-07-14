@@ -1,1 +1,1 @@
-![Warlock robe top](https://cdn.discordapp.com/emojis/789921098434084875.png) Warlock robe top
+![Warlock robe top](https://cdn.discordapp.com/emojis/789921098434084875.png) [Warlock robe top](https://github.com/Suiticals/Suity-Bot/wiki/Warlock robe top)

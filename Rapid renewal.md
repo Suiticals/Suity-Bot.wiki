@@ -1,1 +1,1 @@
-![Rapid renewal](https://cdn.discordapp.com/emojis/860931755917967380.png) Rapid renewal
+![Rapid renewal](https://cdn.discordapp.com/emojis/860931755917967380.png) [Rapid renewal](https://github.com/Suiticals/Suity-Bot/wiki/Rapid renewal)

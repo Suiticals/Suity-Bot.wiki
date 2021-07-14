@@ -1,1 +1,1 @@
-![Leather body](https://cdn.discordapp.com/emojis/666895827788234768.png) Leather body
+![Leather body](https://cdn.discordapp.com/emojis/666895827788234768.png) [Leather body](https://github.com/Suiticals/Suity-Bot/wiki/Leather body)

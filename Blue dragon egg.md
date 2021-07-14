@@ -1,1 +1,1 @@
-![Blue dragon egg](https://cdn.discordapp.com/emojis/786975825093328946.png) Blue dragon egg
+![Blue dragon egg](https://cdn.discordapp.com/emojis/786975825093328946.png) [Blue dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Blue dragon egg)

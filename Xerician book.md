@@ -1,1 +1,1 @@
-![Xerician book](https://cdn.discordapp.com/emojis/789940140519981057.png) Xerician book
+![Xerician book](https://cdn.discordapp.com/emojis/789940140519981057.png) [Xerician book](https://github.com/Suiticals/Suity-Bot/wiki/Xerician book)

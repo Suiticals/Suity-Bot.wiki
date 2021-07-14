@@ -1,1 +1,1 @@
-![Common kebbit](https://cdn.discordapp.com/emojis/678356698787741706.png) Common kebbit
+![Common kebbit](https://cdn.discordapp.com/emojis/678356698787741706.png) [Common kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Common kebbit)

@@ -1,1 +1,1 @@
-![Elder gloomshroom zygomite](https://cdn.discordapp.com/emojis/786971910650200104.png) Elder gloomshroom zygomite
+![Elder gloomshroom zygomite](https://cdn.discordapp.com/emojis/786971910650200104.png) [Elder gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder gloomshroom zygomite)

@@ -1,1 +1,1 @@
-![Flax plant](https://cdn.discordapp.com/emojis/666902513387175956.png) Flax plant
+![Flax plant](https://cdn.discordapp.com/emojis/666902513387175956.png) [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax plant)

@@ -1,1 +1,1 @@
-![Pineapple bush](https://cdn.discordapp.com/emojis/786963136438730773.png) Pineapple bush
+![Pineapple bush](https://cdn.discordapp.com/emojis/786963136438730773.png) [Pineapple bush](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple bush)

@@ -1,1 +1,1 @@
-![Varrock agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) Varrock agility course
+![Varrock agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Varrock agility course](https://github.com/Suiticals/Suity-Bot/wiki/Varrock agility course)

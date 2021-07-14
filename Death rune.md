@@ -1,1 +1,1 @@
-![Death rune](https://cdn.discordapp.com/emojis/666404727218503691.png) Death rune
+![Death rune](https://cdn.discordapp.com/emojis/666404727218503691.png) [Death rune](https://github.com/Suiticals/Suity-Bot/wiki/Death rune)

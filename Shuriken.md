@@ -1,1 +1,1 @@
-![Shuriken](https://cdn.discordapp.com/emojis/857741247052382228.png) Shuriken
+![Shuriken](https://cdn.discordapp.com/emojis/857741247052382228.png) [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken)

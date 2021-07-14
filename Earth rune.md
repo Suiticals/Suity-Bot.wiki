@@ -1,1 +1,1 @@
-![Earth rune](https://cdn.discordapp.com/emojis/666404413048356880.png) Earth rune
+![Earth rune](https://cdn.discordapp.com/emojis/666404413048356880.png) [Earth rune](https://github.com/Suiticals/Suity-Bot/wiki/Earth rune)

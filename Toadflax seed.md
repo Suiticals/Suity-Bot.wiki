@@ -1,1 +1,1 @@
-![Toadflax seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Toadflax seed
+![Toadflax seed](https://cdn.discordapp.com/emojis/661749391065088030.png) [Toadflax seed](https://github.com/Suiticals/Suity-Bot/wiki/Toadflax seed)

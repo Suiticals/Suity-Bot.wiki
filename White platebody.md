@@ -1,1 +1,1 @@
-![White platebody](https://cdn.discordapp.com/emojis/787449977294553158.png) White platebody
+![White platebody](https://cdn.discordapp.com/emojis/787449977294553158.png) [White platebody](https://github.com/Suiticals/Suity-Bot/wiki/White platebody)

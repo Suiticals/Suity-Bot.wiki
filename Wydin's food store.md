@@ -1,1 +1,1 @@
-![Wydin's food store](https://cdn.discordapp.com/emojis/712439126003023882.png) Wydin's food store
+![Wydin's food store](https://cdn.discordapp.com/emojis/712439126003023882.png) [Wydin's food store](https://github.com/Suiticals/Suity-Bot/wiki/Wydin's food store)

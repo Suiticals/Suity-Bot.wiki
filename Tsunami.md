@@ -1,1 +1,1 @@
-![Tsunami](https://cdn.discordapp.com/emojis/800146368177242163.png) Tsunami
+![Tsunami](https://cdn.discordapp.com/emojis/800146368177242163.png) [Tsunami](https://github.com/Suiticals/Suity-Bot/wiki/Tsunami)

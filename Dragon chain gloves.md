@@ -1,1 +1,1 @@
-![Dragon chain gloves](https://cdn.discordapp.com/emojis/787447300553310218.png) Dragon chain gloves
+![Dragon chain gloves](https://cdn.discordapp.com/emojis/787447300553310218.png) [Dragon chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dragon chain gloves)

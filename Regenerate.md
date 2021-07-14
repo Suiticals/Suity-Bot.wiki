@@ -1,1 +1,1 @@
-![Regenerate](https://cdn.discordapp.com/emojis/800230074888093706.png) Regenerate
+![Regenerate](https://cdn.discordapp.com/emojis/800230074888093706.png) [Regenerate](https://github.com/Suiticals/Suity-Bot/wiki/Regenerate)

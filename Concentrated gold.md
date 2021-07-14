@@ -1,1 +1,1 @@
-![Concentrated gold](https://cdn.discordapp.com/emojis/708473343816368129.png) Concentrated gold
+![Concentrated gold](https://cdn.discordapp.com/emojis/708473343816368129.png) [Concentrated gold](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated gold)

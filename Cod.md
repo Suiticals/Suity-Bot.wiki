@@ -1,1 +1,1 @@
-![Cod](https://cdn.discordapp.com/emojis/663813965138231300.png) Cod
+![Cod](https://cdn.discordapp.com/emojis/663813965138231300.png) [Cod](https://github.com/Suiticals/Suity-Bot/wiki/Cod)

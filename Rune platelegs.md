@@ -1,1 +1,1 @@
-![Rune platelegs](https://cdn.discordapp.com/emojis/665787452354592818.png) Rune platelegs
+![Rune platelegs](https://cdn.discordapp.com/emojis/665787452354592818.png) [Rune platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Rune platelegs)

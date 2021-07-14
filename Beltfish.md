@@ -1,1 +1,1 @@
-![Beltfish](https://cdn.discordapp.com/emojis/663803441285693450.png) Beltfish
+![Beltfish](https://cdn.discordapp.com/emojis/663803441285693450.png) [Beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Beltfish)

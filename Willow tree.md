@@ -1,1 +1,1 @@
-![Willow tree](https://cdn.discordapp.com/emojis/665782084882923520.png) Willow tree
+![Willow tree](https://cdn.discordapp.com/emojis/665782084882923520.png) [Willow tree](https://github.com/Suiticals/Suity-Bot/wiki/Willow tree)

@@ -1,1 +1,1 @@
-![Dextrous components](https://cdn.discordapp.com/emojis/802914620071084082.png) Dextrous components
+![Dextrous components](https://cdn.discordapp.com/emojis/802914620071084082.png) [Dextrous components](https://github.com/Suiticals/Suity-Bot/wiki/Dextrous components)

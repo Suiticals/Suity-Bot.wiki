@@ -1,1 +1,1 @@
-![Elder cheetah](https://cdn.discordapp.com/emojis/857741246943592448.png) Elder cheetah
+![Elder cheetah](https://cdn.discordapp.com/emojis/857741246943592448.png) [Elder cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Elder cheetah)

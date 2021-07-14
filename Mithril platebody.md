@@ -1,1 +1,1 @@
-![Mithril platebody](https://cdn.discordapp.com/emojis/665311724504743956.png) Mithril platebody
+![Mithril platebody](https://cdn.discordapp.com/emojis/665311724504743956.png) [Mithril platebody](https://github.com/Suiticals/Suity-Bot/wiki/Mithril platebody)

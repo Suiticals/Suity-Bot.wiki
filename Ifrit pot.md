@@ -1,1 +1,1 @@
-![Ifrit pot](https://cdn.discordapp.com/emojis/855097266603163678.png) Ifrit pot
+![Ifrit pot](https://cdn.discordapp.com/emojis/855097266603163678.png) [Ifrit pot](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit pot)

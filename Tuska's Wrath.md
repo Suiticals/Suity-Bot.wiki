@@ -1,1 +1,1 @@
-![Tuska's Wrath](https://cdn.discordapp.com/emojis/800230074695548939.png) Tuska's Wrath
+![Tuska's Wrath](https://cdn.discordapp.com/emojis/800230074695548939.png) [Tuska's Wrath](https://github.com/Suiticals/Suity-Bot/wiki/Tuska's Wrath)

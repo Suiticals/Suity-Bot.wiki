@@ -1,1 +1,1 @@
-![Steel scimitar](https://cdn.discordapp.com/emojis/665311104171376642.png) Steel scimitar
+![Steel scimitar](https://cdn.discordapp.com/emojis/665311104171376642.png) [Steel scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Steel scimitar)

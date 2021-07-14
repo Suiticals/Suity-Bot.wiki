@@ -1,1 +1,1 @@
-![Blue dragonhide stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) Blue dragonhide stethoscope
+![Blue dragonhide stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) [Blue dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Blue dragonhide stethoscope)

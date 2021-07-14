@@ -1,1 +1,1 @@
-![Kwuarm plant](https://cdn.discordapp.com/emojis/663136642227503154.png) Kwuarm plant
+![Kwuarm plant](https://cdn.discordapp.com/emojis/663136642227503154.png) [Kwuarm plant](https://github.com/Suiticals/Suity-Bot/wiki/Kwuarm plant)

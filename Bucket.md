@@ -1,1 +1,1 @@
-![Bucket](https://cdn.discordapp.com/emojis/663809066296016909.png) Bucket
+![Bucket](https://cdn.discordapp.com/emojis/663809066296016909.png) [Bucket](https://github.com/Suiticals/Suity-Bot/wiki/Bucket)

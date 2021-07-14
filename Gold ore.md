@@ -1,1 +1,1 @@
-![Gold ore](https://cdn.discordapp.com/emojis/708473343816368129.png) Gold ore
+![Gold ore](https://cdn.discordapp.com/emojis/708473343816368129.png) [Gold ore](https://github.com/Suiticals/Suity-Bot/wiki/Gold ore)

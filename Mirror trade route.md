@@ -1,1 +1,1 @@
-![Mirror trade route](https://cdn.discordapp.com/emojis/786706363635728455.png) Mirror trade route
+![Mirror trade route](https://cdn.discordapp.com/emojis/786706363635728455.png) [Mirror trade route](https://github.com/Suiticals/Suity-Bot/wiki/Mirror trade route)

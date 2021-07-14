@@ -1,1 +1,1 @@
-![Ardougne Paladin](https://cdn.discordapp.com/emojis/712443159665180792.png) Ardougne Paladin
+![Ardougne Paladin](https://cdn.discordapp.com/emojis/712443159665180792.png) [Ardougne Paladin](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne Paladin)

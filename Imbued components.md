@@ -1,1 +1,1 @@
-![Imbued components](https://cdn.discordapp.com/emojis/802914619936342028.png) Imbued components
+![Imbued components](https://cdn.discordapp.com/emojis/802914619936342028.png) [Imbued components](https://github.com/Suiticals/Suity-Bot/wiki/Imbued components)

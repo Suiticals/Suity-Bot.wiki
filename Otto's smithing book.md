@@ -1,1 +1,1 @@
-![Otto's smithing book](https://cdn.discordapp.com/emojis/786713093924585513.png) Otto's smithing book
+![Otto's smithing book](https://cdn.discordapp.com/emojis/786713093924585513.png) [Otto's smithing book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's smithing book)

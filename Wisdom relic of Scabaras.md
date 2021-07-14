@@ -1,1 +1,1 @@
-![Wisdom relic of Scabaras](https://cdn.discordapp.com/emojis/860931755834081291.png) Wisdom relic of Scabaras
+![Wisdom relic of Scabaras](https://cdn.discordapp.com/emojis/860931755834081291.png) [Wisdom relic of Scabaras](https://github.com/Suiticals/Suity-Bot/wiki/Wisdom relic of Scabaras)

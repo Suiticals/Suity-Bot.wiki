@@ -1,1 +1,1 @@
-![White lamb](https://cdn.discordapp.com/emojis/786971837623566386.png) White lamb
+![White lamb](https://cdn.discordapp.com/emojis/786971837623566386.png) [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White lamb)

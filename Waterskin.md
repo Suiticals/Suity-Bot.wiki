@@ -1,1 +1,1 @@
-![Waterskin](https://cdn.discordapp.com/emojis/712611984977166378.png) Waterskin
+![Waterskin](https://cdn.discordapp.com/emojis/712611984977166378.png) [Waterskin](https://github.com/Suiticals/Suity-Bot/wiki/Waterskin)

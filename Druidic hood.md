@@ -1,1 +1,1 @@
-![Druidic hood](https://cdn.discordapp.com/emojis/860937884100984842.png) Druidic hood
+![Druidic hood](https://cdn.discordapp.com/emojis/860937884100984842.png) [Druidic hood](https://github.com/Suiticals/Suity-Bot/wiki/Druidic hood)

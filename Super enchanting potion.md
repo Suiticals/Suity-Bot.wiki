@@ -1,1 +1,1 @@
-![Super enchanting potion](https://cdn.discordapp.com/emojis/787701297126047794.png) Super enchanting potion
+![Super enchanting potion](https://cdn.discordapp.com/emojis/787701297126047794.png) [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super enchanting potion)

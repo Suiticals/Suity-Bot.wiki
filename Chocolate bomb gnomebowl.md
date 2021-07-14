@@ -1,1 +1,1 @@
-![Chocolate bomb gnomebowl](https://cdn.discordapp.com/emojis/787071991151722526.png) Chocolate bomb gnomebowl
+![Chocolate bomb gnomebowl](https://cdn.discordapp.com/emojis/787071991151722526.png) [Chocolate bomb gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate bomb gnomebowl)

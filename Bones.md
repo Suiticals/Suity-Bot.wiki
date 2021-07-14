@@ -1,1 +1,1 @@
-![Bones](https://cdn.discordapp.com/emojis/660626058286202922.png) Bones
+![Bones](https://cdn.discordapp.com/emojis/660626058286202922.png) [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones)

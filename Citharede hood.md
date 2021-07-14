@@ -1,1 +1,1 @@
-![Citharede hood](https://cdn.discordapp.com/emojis/860937885435822090.png) Citharede hood
+![Citharede hood](https://cdn.discordapp.com/emojis/860937885435822090.png) [Citharede hood](https://github.com/Suiticals/Suity-Bot/wiki/Citharede hood)

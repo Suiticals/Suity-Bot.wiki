@@ -1,1 +1,1 @@
-![Sila handle](https://cdn.discordapp.com/emojis/855097266650349598.png) Sila handle
+![Sila handle](https://cdn.discordapp.com/emojis/855097266650349598.png) [Sila handle](https://github.com/Suiticals/Suity-Bot/wiki/Sila handle)

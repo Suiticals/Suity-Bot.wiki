@@ -1,1 +1,1 @@
-![Mycelium visor](https://cdn.discordapp.com/emojis/666407043221028894.png) Mycelium visor
+![Mycelium visor](https://cdn.discordapp.com/emojis/666407043221028894.png) [Mycelium visor](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium visor)

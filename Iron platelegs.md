@@ -1,1 +1,1 @@
-![Iron platelegs](https://cdn.discordapp.com/emojis/665309780973322280.png) Iron platelegs
+![Iron platelegs](https://cdn.discordapp.com/emojis/665309780973322280.png) [Iron platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Iron platelegs)

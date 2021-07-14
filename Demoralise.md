@@ -1,1 +1,1 @@
-![Demoralise](https://cdn.discordapp.com/emojis/800146368316178462.png) Demoralise
+![Demoralise](https://cdn.discordapp.com/emojis/800146368316178462.png) [Demoralise](https://github.com/Suiticals/Suity-Bot/wiki/Demoralise)

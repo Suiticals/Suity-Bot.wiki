@@ -1,1 +1,1 @@
-![Orichalcite ore](https://cdn.discordapp.com/emojis/824710827713626112.png) Orichalcite ore
+![Orichalcite ore](https://cdn.discordapp.com/emojis/824710827713626112.png) [Orichalcite ore](https://github.com/Suiticals/Suity-Bot/wiki/Orichalcite ore)

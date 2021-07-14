@@ -1,1 +1,1 @@
-![Bombardment](https://cdn.discordapp.com/emojis/800146368337281034.png) Bombardment
+![Bombardment](https://cdn.discordapp.com/emojis/800146368337281034.png) [Bombardment](https://github.com/Suiticals/Suity-Bot/wiki/Bombardment)

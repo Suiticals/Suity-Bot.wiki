@@ -1,1 +1,1 @@
-![Assault](https://cdn.discordapp.com/emojis/800136914828394556.png) Assault
+![Assault](https://cdn.discordapp.com/emojis/800136914828394556.png) [Assault](https://github.com/Suiticals/Suity-Bot/wiki/Assault)

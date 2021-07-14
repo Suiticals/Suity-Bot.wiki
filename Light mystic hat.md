@@ -1,1 +1,1 @@
-![Light mystic hat](https://cdn.discordapp.com/emojis/789948149430353950.png) Light mystic hat
+![Light mystic hat](https://cdn.discordapp.com/emojis/789948149430353950.png) [Light mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Light mystic hat)

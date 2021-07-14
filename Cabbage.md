@@ -1,1 +1,1 @@
-![Cabbage](https://cdn.discordapp.com/emojis/663139108029333547.png) Cabbage
+![Cabbage](https://cdn.discordapp.com/emojis/663139108029333547.png) [Cabbage](https://github.com/Suiticals/Suity-Bot/wiki/Cabbage)

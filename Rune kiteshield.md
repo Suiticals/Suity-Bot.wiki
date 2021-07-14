@@ -1,1 +1,1 @@
-![Rune kiteshield](https://cdn.discordapp.com/emojis/665787514774093844.png) Rune kiteshield
+![Rune kiteshield](https://cdn.discordapp.com/emojis/665787514774093844.png) [Rune kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Rune kiteshield)

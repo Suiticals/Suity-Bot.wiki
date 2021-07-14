@@ -1,1 +1,1 @@
-![Darkness hood](https://cdn.discordapp.com/emojis/679134002531008572.png) Darkness hood
+![Darkness hood](https://cdn.discordapp.com/emojis/679134002531008572.png) [Darkness hood](https://github.com/Suiticals/Suity-Bot/wiki/Darkness hood)

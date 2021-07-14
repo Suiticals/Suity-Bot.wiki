@@ -1,1 +1,1 @@
-![Blue dragonhide vambraces](https://cdn.discordapp.com/emojis/666906432645365760.png) Blue dragonhide vambraces
+![Blue dragonhide vambraces](https://cdn.discordapp.com/emojis/666906432645365760.png) [Blue dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Blue dragonhide vambraces)

@@ -1,1 +1,1 @@
-![Enchanted hat](https://cdn.discordapp.com/emojis/789944333934788638.png) Enchanted hat
+![Enchanted hat](https://cdn.discordapp.com/emojis/789944333934788638.png) [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted hat)

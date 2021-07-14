@@ -1,1 +1,1 @@
-![Robust sandstone](https://cdn.discordapp.com/emojis/857741247015157791.png) Robust sandstone
+![Robust sandstone](https://cdn.discordapp.com/emojis/857741247015157791.png) [Robust sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Robust sandstone)

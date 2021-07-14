@@ -1,1 +1,1 @@
-None Protect from melee
+None [Protect from melee](https://github.com/Suiticals/Suity-Bot/wiki/Protect from melee)

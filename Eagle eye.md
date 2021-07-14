@@ -1,1 +1,1 @@
-![Eagle eye](https://cdn.discordapp.com/emojis/860931755955060807.png) Eagle eye
+![Eagle eye](https://cdn.discordapp.com/emojis/860931755955060807.png) [Eagle eye](https://github.com/Suiticals/Suity-Bot/wiki/Eagle eye)

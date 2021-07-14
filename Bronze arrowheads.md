@@ -1,1 +1,1 @@
-![Bronze arrowheads](https://cdn.discordapp.com/emojis/674024660274249772.png) Bronze arrowheads
+![Bronze arrowheads](https://cdn.discordapp.com/emojis/674024660274249772.png) [Bronze arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Bronze arrowheads)

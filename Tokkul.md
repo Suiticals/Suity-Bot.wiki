@@ -1,1 +1,1 @@
-![Tokkul](https://cdn.discordapp.com/emojis/787000992998621206.png) Tokkul
+![Tokkul](https://cdn.discordapp.com/emojis/787000992998621206.png) [Tokkul](https://github.com/Suiticals/Suity-Bot/wiki/Tokkul)

@@ -1,1 +1,1 @@
-![Dragonstone](https://cdn.discordapp.com/emojis/661749070175666207.png) Dragonstone
+![Dragonstone](https://cdn.discordapp.com/emojis/661749070175666207.png) [Dragonstone](https://github.com/Suiticals/Suity-Bot/wiki/Dragonstone)

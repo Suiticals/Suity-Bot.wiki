@@ -1,1 +1,1 @@
-![Agility arena ticket](https://cdn.discordapp.com/emojis/824710828871122985.png) Agility arena ticket
+![Agility arena ticket](https://cdn.discordapp.com/emojis/824710828871122985.png) [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility arena ticket)

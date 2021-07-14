@@ -1,1 +1,1 @@
-![Emerald](https://cdn.discordapp.com/emojis/661749086957076482.png) Emerald
+![Emerald](https://cdn.discordapp.com/emojis/661749086957076482.png) [Emerald](https://github.com/Suiticals/Suity-Bot/wiki/Emerald)

@@ -1,1 +1,1 @@
-![Light relic of Tumeken](https://cdn.discordapp.com/emojis/860931755834081291.png) Light relic of Tumeken
+![Light relic of Tumeken](https://cdn.discordapp.com/emojis/860931755834081291.png) [Light relic of Tumeken](https://github.com/Suiticals/Suity-Bot/wiki/Light relic of Tumeken)

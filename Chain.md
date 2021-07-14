@@ -1,1 +1,1 @@
-![Chain](https://cdn.discordapp.com/emojis/800146367942623243.png) Chain
+![Chain](https://cdn.discordapp.com/emojis/800146367942623243.png) [Chain](https://github.com/Suiticals/Suity-Bot/wiki/Chain)

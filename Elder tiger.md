@@ -1,1 +1,1 @@
-![Elder tiger](https://cdn.discordapp.com/emojis/857741246977277962.png) Elder tiger
+![Elder tiger](https://cdn.discordapp.com/emojis/857741246977277962.png) [Elder tiger](https://github.com/Suiticals/Suity-Bot/wiki/Elder tiger)

@@ -1,1 +1,1 @@
-![Super mining potion](https://cdn.discordapp.com/emojis/787704949626765313.png) Super mining potion
+![Super mining potion](https://cdn.discordapp.com/emojis/787704949626765313.png) [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super mining potion)

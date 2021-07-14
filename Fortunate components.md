@@ -1,1 +1,1 @@
-![Fortunate components](https://cdn.discordapp.com/emojis/802916994345074718.png) Fortunate components
+![Fortunate components](https://cdn.discordapp.com/emojis/802916994345074718.png) [Fortunate components](https://github.com/Suiticals/Suity-Bot/wiki/Fortunate components)

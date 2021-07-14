@@ -1,1 +1,1 @@
-![Runite ore](https://cdn.discordapp.com/emojis/661025130964844555.png) Runite ore
+![Runite ore](https://cdn.discordapp.com/emojis/661025130964844555.png) [Runite ore](https://github.com/Suiticals/Suity-Bot/wiki/Runite ore)

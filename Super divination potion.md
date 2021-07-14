@@ -1,1 +1,1 @@
-None Super divination potion
+None [Super divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Super divination potion)

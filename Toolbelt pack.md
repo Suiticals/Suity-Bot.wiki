@@ -1,1 +1,1 @@
-![Toolbelt pack](https://cdn.discordapp.com/emojis/824759358738268161.png) Toolbelt pack
+![Toolbelt pack](https://cdn.discordapp.com/emojis/824759358738268161.png) [Toolbelt pack](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt pack)

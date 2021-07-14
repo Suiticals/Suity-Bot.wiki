@@ -1,1 +1,1 @@
-![Strong gembox](https://cdn.discordapp.com/emojis/787679133231743016.png) Strong gembox
+![Strong gembox](https://cdn.discordapp.com/emojis/787679133231743016.png) [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong gembox)

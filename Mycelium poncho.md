@@ -1,1 +1,1 @@
-![Mycelium poncho](https://cdn.discordapp.com/emojis/666407105527283723.png) Mycelium poncho
+![Mycelium poncho](https://cdn.discordapp.com/emojis/666407105527283723.png) [Mycelium poncho](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium poncho)

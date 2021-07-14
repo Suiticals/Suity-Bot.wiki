@@ -1,1 +1,1 @@
-![Spiked parts](https://cdn.discordapp.com/emojis/802910118735380490.png) Spiked parts
+![Spiked parts](https://cdn.discordapp.com/emojis/802910118735380490.png) [Spiked parts](https://github.com/Suiticals/Suity-Bot/wiki/Spiked parts)

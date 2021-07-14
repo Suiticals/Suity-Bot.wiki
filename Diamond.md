@@ -1,1 +1,1 @@
-![Diamond](https://cdn.discordapp.com/emojis/661749172998897675.png) Diamond
+![Diamond](https://cdn.discordapp.com/emojis/661749172998897675.png) [Diamond](https://github.com/Suiticals/Suity-Bot/wiki/Diamond)

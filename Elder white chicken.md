@@ -1,1 +1,1 @@
-![Elder white chicken](https://cdn.discordapp.com/emojis/786971838046797834.png) Elder white chicken
+![Elder white chicken](https://cdn.discordapp.com/emojis/786971838046797834.png) [Elder white chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder white chicken)

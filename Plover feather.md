@@ -1,1 +1,1 @@
-![Plover feather](https://cdn.discordapp.com/emojis/855130952455946306.png) Plover feather
+![Plover feather](https://cdn.discordapp.com/emojis/855130952455946306.png) [Plover feather](https://github.com/Suiticals/Suity-Bot/wiki/Plover feather)

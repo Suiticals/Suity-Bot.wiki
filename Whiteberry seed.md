@@ -1,1 +1,1 @@
-![Whiteberry seed](https://cdn.discordapp.com/emojis/665792979687964675.png) Whiteberry seed
+![Whiteberry seed](https://cdn.discordapp.com/emojis/665792979687964675.png) [Whiteberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberry seed)

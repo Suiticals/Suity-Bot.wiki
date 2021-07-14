@@ -1,1 +1,1 @@
-![Chicken leg](https://cdn.discordapp.com/emojis/786985712683057203.png) Chicken leg
+![Chicken leg](https://cdn.discordapp.com/emojis/786985712683057203.png) [Chicken leg](https://github.com/Suiticals/Suity-Bot/wiki/Chicken leg)

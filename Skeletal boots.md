@@ -1,1 +1,1 @@
-![Skeletal boots](https://cdn.discordapp.com/emojis/805449563808333844.png) Skeletal boots
+![Skeletal boots](https://cdn.discordapp.com/emojis/805449563808333844.png) [Skeletal boots](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal boots)

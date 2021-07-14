@@ -1,1 +1,1 @@
-![Law rune](https://cdn.discordapp.com/emojis/666404670029430834.png) Law rune
+![Law rune](https://cdn.discordapp.com/emojis/666404670029430834.png) [Law rune](https://github.com/Suiticals/Suity-Bot/wiki/Law rune)

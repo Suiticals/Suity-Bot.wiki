@@ -1,1 +1,1 @@
-![Green dragonhide coif](https://cdn.discordapp.com/emojis/666906506431561728.png) Green dragonhide coif
+![Green dragonhide coif](https://cdn.discordapp.com/emojis/666906506431561728.png) [Green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Green dragonhide coif)

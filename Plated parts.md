@@ -1,1 +1,1 @@
-![Plated parts](https://cdn.discordapp.com/emojis/802910118681247794.png) Plated parts
+![Plated parts](https://cdn.discordapp.com/emojis/802910118681247794.png) [Plated parts](https://github.com/Suiticals/Suity-Bot/wiki/Plated parts)

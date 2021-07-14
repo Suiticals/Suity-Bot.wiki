@@ -1,1 +1,1 @@
-![Dagonhai skirt](https://cdn.discordapp.com/emojis/679136043865341993.png) Dagonhai skirt
+![Dagonhai skirt](https://cdn.discordapp.com/emojis/679136043865341993.png) [Dagonhai skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai skirt)

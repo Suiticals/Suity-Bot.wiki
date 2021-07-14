@@ -1,1 +1,1 @@
-![Tiger](https://cdn.discordapp.com/emojis/857741246977277962.png) Tiger
+![Tiger](https://cdn.discordapp.com/emojis/857741246977277962.png) [Tiger](https://github.com/Suiticals/Suity-Bot/wiki/Tiger)

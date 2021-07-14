@@ -1,1 +1,1 @@
-![Elder Piscatorian cottontail rabbit](https://cdn.discordapp.com/emojis/786971837762240573.png) Elder Piscatorian cottontail rabbit
+![Elder Piscatorian cottontail rabbit](https://cdn.discordapp.com/emojis/786971837762240573.png) [Elder Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder Piscatorian cottontail rabbit)

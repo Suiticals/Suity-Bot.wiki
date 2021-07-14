@@ -1,1 +1,1 @@
-![Lumberjack hat](https://cdn.discordapp.com/emojis/836357580531826738.png) Lumberjack hat
+![Lumberjack hat](https://cdn.discordapp.com/emojis/836357580531826738.png) [Lumberjack hat](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack hat)

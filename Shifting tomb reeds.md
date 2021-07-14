@@ -1,1 +1,1 @@
-![Shifting tomb reeds](https://cdn.discordapp.com/emojis/857741246767431690.png) Shifting tomb reeds
+![Shifting tomb reeds](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb reeds](https://github.com/Suiticals/Suity-Bot/wiki/Shifting tomb reeds)

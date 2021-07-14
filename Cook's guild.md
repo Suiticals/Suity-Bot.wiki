@@ -1,1 +1,1 @@
-![Cook's guild](https://cdn.discordapp.com/emojis/712440393379348481.png) Cook's guild
+![Cook's guild](https://cdn.discordapp.com/emojis/712440393379348481.png) [Cook's guild](https://github.com/Suiticals/Suity-Bot/wiki/Cook's guild)

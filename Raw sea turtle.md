@@ -1,1 +1,1 @@
-![Raw sea turtle](https://cdn.discordapp.com/emojis/824710827730665473.png) Raw sea turtle
+![Raw sea turtle](https://cdn.discordapp.com/emojis/824710827730665473.png) [Raw sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Raw sea turtle)

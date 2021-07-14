@@ -1,1 +1,1 @@
-![Anchovies](https://cdn.discordapp.com/emojis/660626044457320468.png) Anchovies
+![Anchovies](https://cdn.discordapp.com/emojis/660626044457320468.png) [Anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Anchovies)

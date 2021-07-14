@@ -1,1 +1,1 @@
-![Falador White Knight's Castle Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) Falador White Knight's Castle Heist
+![Falador White Knight's Castle Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Falador White Knight's Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Falador White Knight's Castle Heist)

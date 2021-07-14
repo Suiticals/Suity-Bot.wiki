@@ -1,1 +1,1 @@
-![Equa bush](https://cdn.discordapp.com/emojis/786963137365934110.png) Equa bush
+![Equa bush](https://cdn.discordapp.com/emojis/786963137365934110.png) [Equa bush](https://github.com/Suiticals/Suity-Bot/wiki/Equa bush)

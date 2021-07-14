@@ -1,1 +1,1 @@
-![Spiked green dragonhide body](https://cdn.discordapp.com/emojis/679134198073655363.png) Spiked green dragonhide body
+![Spiked green dragonhide body](https://cdn.discordapp.com/emojis/679134198073655363.png) [Spiked green dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Spiked green dragonhide body)

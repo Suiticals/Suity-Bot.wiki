@@ -1,1 +1,1 @@
-![Wool](https://cdn.discordapp.com/emojis/707365349791891528.png) Wool
+![Wool](https://cdn.discordapp.com/emojis/707365349791891528.png) [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool)

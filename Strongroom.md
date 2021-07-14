@@ -1,1 +1,1 @@
-![Strongroom](https://cdn.discordapp.com/emojis/712441626135625750.png) Strongroom
+![Strongroom](https://cdn.discordapp.com/emojis/712441626135625750.png) [Strongroom](https://github.com/Suiticals/Suity-Bot/wiki/Strongroom)

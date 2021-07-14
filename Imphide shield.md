@@ -1,1 +1,1 @@
-![Imphide shield](https://cdn.discordapp.com/emojis/789940140776226896.png) Imphide shield
+![Imphide shield](https://cdn.discordapp.com/emojis/789940140776226896.png) [Imphide shield](https://github.com/Suiticals/Suity-Bot/wiki/Imphide shield)

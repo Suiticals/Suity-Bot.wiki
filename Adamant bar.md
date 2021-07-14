@@ -1,1 +1,1 @@
-![Adamant bar](https://cdn.discordapp.com/emojis/707365135244591164.png) Adamant bar
+![Adamant bar](https://cdn.discordapp.com/emojis/707365135244591164.png) [Adamant bar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant bar)

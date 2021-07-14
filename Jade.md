@@ -1,1 +1,1 @@
-![Jade](https://cdn.discordapp.com/emojis/661749118732992513.png) Jade
+![Jade](https://cdn.discordapp.com/emojis/661749118732992513.png) [Jade](https://github.com/Suiticals/Suity-Bot/wiki/Jade)

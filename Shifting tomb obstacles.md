@@ -1,1 +1,1 @@
-![Shifting tomb obstacles](https://cdn.discordapp.com/emojis/857741246767431690.png) Shifting tomb obstacles
+![Shifting tomb obstacles](https://cdn.discordapp.com/emojis/857741246767431690.png) [Shifting tomb obstacles](https://github.com/Suiticals/Suity-Bot/wiki/Shifting tomb obstacles)

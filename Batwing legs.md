@@ -1,1 +1,1 @@
-![Batwing legs](https://cdn.discordapp.com/emojis/666409082181124118.png) Batwing legs
+![Batwing legs](https://cdn.discordapp.com/emojis/666409082181124118.png) [Batwing legs](https://github.com/Suiticals/Suity-Bot/wiki/Batwing legs)

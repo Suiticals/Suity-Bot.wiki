@@ -1,1 +1,1 @@
-![Orange seed](https://cdn.discordapp.com/emojis/786959340333957131.png) Orange seed
+![Orange seed](https://cdn.discordapp.com/emojis/786959340333957131.png) [Orange seed](https://github.com/Suiticals/Suity-Bot/wiki/Orange seed)

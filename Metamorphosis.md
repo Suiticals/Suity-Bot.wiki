@@ -1,1 +1,1 @@
-![Metamorphosis](https://cdn.discordapp.com/emojis/800146368094011403.png) Metamorphosis
+![Metamorphosis](https://cdn.discordapp.com/emojis/800146368094011403.png) [Metamorphosis](https://github.com/Suiticals/Suity-Bot/wiki/Metamorphosis)

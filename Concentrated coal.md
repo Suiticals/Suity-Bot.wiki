@@ -1,1 +1,1 @@
-![Concentrated coal](https://cdn.discordapp.com/emojis/582634804609024008.png) Concentrated coal
+![Concentrated coal](https://cdn.discordapp.com/emojis/582634804609024008.png) [Concentrated coal](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated coal)

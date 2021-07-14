@@ -1,1 +1,1 @@
-![Guam plant](https://cdn.discordapp.com/emojis/663134982197215262.png) Guam plant
+![Guam plant](https://cdn.discordapp.com/emojis/663134982197215262.png) [Guam plant](https://github.com/Suiticals/Suity-Bot/wiki/Guam plant)

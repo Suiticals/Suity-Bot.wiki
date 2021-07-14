@@ -1,1 +1,1 @@
-![Steel gloves](https://cdn.discordapp.com/emojis/665793065436315674.png) Steel gloves
+![Steel gloves](https://cdn.discordapp.com/emojis/665793065436315674.png) [Steel gloves](https://github.com/Suiticals/Suity-Bot/wiki/Steel gloves)

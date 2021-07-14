@@ -1,1 +1,1 @@
-![Curry tree](https://cdn.discordapp.com/emojis/786963136515276820.png) Curry tree
+![Curry tree](https://cdn.discordapp.com/emojis/786963136515276820.png) [Curry tree](https://github.com/Suiticals/Suity-Bot/wiki/Curry tree)

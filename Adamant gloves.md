@@ -1,1 +1,1 @@
-![Adamant gloves](https://cdn.discordapp.com/emojis/665793134533279774.png) Adamant gloves
+![Adamant gloves](https://cdn.discordapp.com/emojis/665793134533279774.png) [Adamant gloves](https://github.com/Suiticals/Suity-Bot/wiki/Adamant gloves)

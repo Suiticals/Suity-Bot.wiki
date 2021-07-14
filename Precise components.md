@@ -1,1 +1,1 @@
-![Precise components](https://cdn.discordapp.com/emojis/802914619789803532.png) Precise components
+![Precise components](https://cdn.discordapp.com/emojis/802914619789803532.png) [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise components)

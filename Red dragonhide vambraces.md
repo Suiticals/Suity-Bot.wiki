@@ -1,1 +1,1 @@
-![Red dragonhide vambraces](https://cdn.discordapp.com/emojis/787470062851719219.png) Red dragonhide vambraces
+![Red dragonhide vambraces](https://cdn.discordapp.com/emojis/787470062851719219.png) [Red dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Red dragonhide vambraces)

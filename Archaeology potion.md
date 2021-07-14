@@ -1,1 +1,1 @@
-None Archaeology potion
+None [Archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Archaeology potion)

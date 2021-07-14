@@ -1,1 +1,1 @@
-![Mycelium leggings](https://cdn.discordapp.com/emojis/666407129896321056.png) Mycelium leggings
+![Mycelium leggings](https://cdn.discordapp.com/emojis/666407129896321056.png) [Mycelium leggings](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium leggings)

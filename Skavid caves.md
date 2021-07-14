@@ -1,1 +1,1 @@
-![Skavid caves](https://cdn.discordapp.com/emojis/808814341704122440.png) Skavid caves
+![Skavid caves](https://cdn.discordapp.com/emojis/808814341704122440.png) [Skavid caves](https://github.com/Suiticals/Suity-Bot/wiki/Skavid caves)

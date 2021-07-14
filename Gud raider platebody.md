@@ -1,1 +1,1 @@
-![Gud raider platebody](https://cdn.discordapp.com/emojis/805449563598094387.png) Gud raider platebody
+![Gud raider platebody](https://cdn.discordapp.com/emojis/805449563598094387.png) [Gud raider platebody](https://github.com/Suiticals/Suity-Bot/wiki/Gud raider platebody)

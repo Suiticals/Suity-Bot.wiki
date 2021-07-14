@@ -1,1 +1,1 @@
-![Bronze full helm](https://cdn.discordapp.com/emojis/707365184900956230.png) Bronze full helm
+![Bronze full helm](https://cdn.discordapp.com/emojis/707365184900956230.png) [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze full helm)

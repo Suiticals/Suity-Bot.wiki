@@ -1,1 +1,1 @@
-![Golden mining helmet](https://cdn.discordapp.com/emojis/824710829961510943.png) Golden mining helmet
+![Golden mining helmet](https://cdn.discordapp.com/emojis/824710829961510943.png) [Golden mining helmet](https://github.com/Suiticals/Suity-Bot/wiki/Golden mining helmet)

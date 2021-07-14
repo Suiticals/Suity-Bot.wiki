@@ -1,1 +1,1 @@
-![Fallfaced lamb](https://cdn.discordapp.com/emojis/786971837388161065.png) Fallfaced lamb
+![Fallfaced lamb](https://cdn.discordapp.com/emojis/786971837388161065.png) [Fallfaced lamb](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced lamb)

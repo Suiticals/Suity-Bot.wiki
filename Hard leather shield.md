@@ -1,1 +1,1 @@
-![Hard leather shield](https://cdn.discordapp.com/emojis/678347690903470080.png) Hard leather shield
+![Hard leather shield](https://cdn.discordapp.com/emojis/678347690903470080.png) [Hard leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Hard leather shield)

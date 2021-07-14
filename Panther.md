@@ -1,1 +1,1 @@
-![Panther](https://cdn.discordapp.com/emojis/857741246176165929.png) Panther
+![Panther](https://cdn.discordapp.com/emojis/857741246176165929.png) [Panther](https://github.com/Suiticals/Suity-Bot/wiki/Panther)

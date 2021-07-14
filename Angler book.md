@@ -1,1 +1,1 @@
-![Angler book](https://cdn.discordapp.com/emojis/825799878969524275.png) Angler book
+![Angler book](https://cdn.discordapp.com/emojis/825799878969524275.png) [Angler book](https://github.com/Suiticals/Suity-Bot/wiki/Angler book)

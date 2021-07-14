@@ -1,1 +1,1 @@
-![Knight's crest](https://cdn.discordapp.com/emojis/712616882187796491.png) Knight's crest
+![Knight's crest](https://cdn.discordapp.com/emojis/712616882187796491.png) [Knight's crest](https://github.com/Suiticals/Suity-Bot/wiki/Knight's crest)

@@ -1,1 +1,1 @@
-![Armadyl crossbow](https://cdn.discordapp.com/emojis/805468013964689450.png) Armadyl crossbow
+![Armadyl crossbow](https://cdn.discordapp.com/emojis/805468013964689450.png) [Armadyl crossbow](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl crossbow)

@@ -1,1 +1,1 @@
-![Grimy guam](https://cdn.discordapp.com/emojis/663134982197215262.png) Grimy guam
+![Grimy guam](https://cdn.discordapp.com/emojis/663134982197215262.png) [Grimy guam](https://github.com/Suiticals/Suity-Bot/wiki/Grimy guam)

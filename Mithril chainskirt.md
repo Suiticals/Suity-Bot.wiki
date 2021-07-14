@@ -1,1 +1,1 @@
-![Mithril chainskirt](https://cdn.discordapp.com/emojis/678343673167085599.png) Mithril chainskirt
+![Mithril chainskirt](https://cdn.discordapp.com/emojis/678343673167085599.png) [Mithril chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Mithril chainskirt)

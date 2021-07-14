@@ -1,1 +1,1 @@
-![Sunshine](https://cdn.discordapp.com/emojis/800146368282361886.png) Sunshine
+![Sunshine](https://cdn.discordapp.com/emojis/800146368282361886.png) [Sunshine](https://github.com/Suiticals/Suity-Bot/wiki/Sunshine)

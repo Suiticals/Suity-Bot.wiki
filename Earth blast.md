@@ -1,1 +1,1 @@
-![Earth blast](https://cdn.discordapp.com/emojis/789985704855863298.png) Earth blast
+![Earth blast](https://cdn.discordapp.com/emojis/789985704855863298.png) [Earth blast](https://github.com/Suiticals/Suity-Bot/wiki/Earth blast)

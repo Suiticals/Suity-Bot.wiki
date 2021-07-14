@@ -1,1 +1,1 @@
-![Adamant scimitar](https://cdn.discordapp.com/emojis/665787341507526666.png) Adamant scimitar
+![Adamant scimitar](https://cdn.discordapp.com/emojis/665787341507526666.png) [Adamant scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant scimitar)

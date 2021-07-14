@@ -1,1 +1,1 @@
-![Splitbark legs](https://cdn.discordapp.com/emojis/666413758809243681.png) Splitbark legs
+![Splitbark legs](https://cdn.discordapp.com/emojis/666413758809243681.png) [Splitbark legs](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark legs)

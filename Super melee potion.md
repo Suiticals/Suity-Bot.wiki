@@ -1,1 +1,1 @@
-![Super melee potion](https://cdn.discordapp.com/emojis/787708298882711553.png) Super melee potion
+![Super melee potion](https://cdn.discordapp.com/emojis/787708298882711553.png) [Super melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Super melee potion)

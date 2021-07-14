@@ -1,1 +1,1 @@
-![Destroy](https://cdn.discordapp.com/emojis/800136914623135796.png) Destroy
+![Destroy](https://cdn.discordapp.com/emojis/800136914623135796.png) [Destroy](https://github.com/Suiticals/Suity-Bot/wiki/Destroy)

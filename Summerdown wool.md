@@ -1,1 +1,1 @@
-![Summerdown wool](https://cdn.discordapp.com/emojis/786985712750297108.png) Summerdown wool
+![Summerdown wool](https://cdn.discordapp.com/emojis/786985712750297108.png) [Summerdown wool](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown wool)

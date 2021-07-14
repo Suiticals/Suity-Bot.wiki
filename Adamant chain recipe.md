@@ -1,1 +1,1 @@
-![Adamant chain recipe](https://cdn.discordapp.com/emojis/787000993505214474.png) Adamant chain recipe
+![Adamant chain recipe](https://cdn.discordapp.com/emojis/787000993505214474.png) [Adamant chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant chain recipe)

@@ -1,1 +1,1 @@
-![Blue dragon](https://cdn.discordapp.com/emojis/786971910536691712.png) Blue dragon
+![Blue dragon](https://cdn.discordapp.com/emojis/786971910536691712.png) [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue dragon)

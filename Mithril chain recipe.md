@@ -1,1 +1,1 @@
-![Mithril chain recipe](https://cdn.discordapp.com/emojis/787000993505214474.png) Mithril chain recipe
+![Mithril chain recipe](https://cdn.discordapp.com/emojis/787000993505214474.png) [Mithril chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril chain recipe)

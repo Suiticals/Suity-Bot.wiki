@@ -1,1 +1,1 @@
-![Summerdown sheep](https://cdn.discordapp.com/emojis/786971837505732629.png) Summerdown sheep
+![Summerdown sheep](https://cdn.discordapp.com/emojis/786971837505732629.png) [Summerdown sheep](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown sheep)

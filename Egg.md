@@ -1,1 +1,1 @@
-![Egg](https://cdn.discordapp.com/emojis/786985712749641749.png) Egg
+![Egg](https://cdn.discordapp.com/emojis/786985712749641749.png) [Egg](https://github.com/Suiticals/Suity-Bot/wiki/Egg)

@@ -1,1 +1,1 @@
-![Smoke rune](https://cdn.discordapp.com/emojis/666405178202652713.png) Smoke rune
+![Smoke rune](https://cdn.discordapp.com/emojis/666405178202652713.png) [Smoke rune](https://github.com/Suiticals/Suity-Bot/wiki/Smoke rune)

@@ -1,1 +1,1 @@
-![Elder vanilla cow](https://cdn.discordapp.com/emojis/786971837653057577.png) Elder vanilla cow
+![Elder vanilla cow](https://cdn.discordapp.com/emojis/786971837653057577.png) [Elder vanilla cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder vanilla cow)

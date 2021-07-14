@@ -1,1 +1,1 @@
-![Glass bottle](https://cdn.discordapp.com/emojis/808814341825626142.png) Glass bottle
+![Glass bottle](https://cdn.discordapp.com/emojis/808814341825626142.png) [Glass bottle](https://github.com/Suiticals/Suity-Bot/wiki/Glass bottle)

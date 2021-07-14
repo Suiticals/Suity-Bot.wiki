@@ -1,1 +1,1 @@
-![Teak fire](https://cdn.discordapp.com/emojis/673880716379029504.png) Teak fire
+![Teak fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Teak fire](https://github.com/Suiticals/Suity-Bot/wiki/Teak fire)

@@ -1,1 +1,1 @@
-![Nature rune ](https://cdn.discordapp.com/emojis/666404628765737000.png) Nature rune 
+![Nature rune ](https://cdn.discordapp.com/emojis/666404628765737000.png) [Nature rune ](https://github.com/Suiticals/Suity-Bot/wiki/Nature rune )

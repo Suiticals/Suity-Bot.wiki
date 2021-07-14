@@ -1,1 +1,1 @@
-![Simple parts](https://cdn.discordapp.com/emojis/802910118512820265.png) Simple parts
+![Simple parts](https://cdn.discordapp.com/emojis/802910118512820265.png) [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple parts)

@@ -1,1 +1,1 @@
-![Frog leather boots](https://cdn.discordapp.com/emojis/666900547059843092.png) Frog leather boots
+![Frog leather boots](https://cdn.discordapp.com/emojis/666900547059843092.png) [Frog leather boots](https://github.com/Suiticals/Suity-Bot/wiki/Frog leather boots)

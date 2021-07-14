@@ -1,1 +1,1 @@
-![Super hunter potion](https://cdn.discordapp.com/emojis/787701297126047794.png) Super hunter potion
+![Super hunter potion](https://cdn.discordapp.com/emojis/787701297126047794.png) [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super hunter potion)

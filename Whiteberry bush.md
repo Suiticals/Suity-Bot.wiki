@@ -1,1 +1,1 @@
-![Whiteberry bush](https://cdn.discordapp.com/emojis/665782670890106880.png) Whiteberry bush
+![Whiteberry bush](https://cdn.discordapp.com/emojis/665782670890106880.png) [Whiteberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberry bush)

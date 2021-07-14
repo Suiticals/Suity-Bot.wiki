@@ -1,1 +1,1 @@
-![Chocolate milk](https://cdn.discordapp.com/emojis/786985712905879592.png) Chocolate milk
+![Chocolate milk](https://cdn.discordapp.com/emojis/786985712905879592.png) [Chocolate milk](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate milk)

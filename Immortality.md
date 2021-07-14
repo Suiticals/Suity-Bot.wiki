@@ -1,1 +1,1 @@
-![Immortality](https://cdn.discordapp.com/emojis/800230030562820107.png) Immortality
+![Immortality](https://cdn.discordapp.com/emojis/800230030562820107.png) [Immortality](https://github.com/Suiticals/Suity-Bot/wiki/Immortality)

@@ -1,1 +1,1 @@
-![Oak seed](https://cdn.discordapp.com/emojis/665782210808512535.png) Oak seed
+![Oak seed](https://cdn.discordapp.com/emojis/665782210808512535.png) [Oak seed](https://github.com/Suiticals/Suity-Bot/wiki/Oak seed)

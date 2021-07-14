@@ -1,1 +1,1 @@
-![Fungal components](https://cdn.discordapp.com/emojis/802914620075409468.png) Fungal components
+![Fungal components](https://cdn.discordapp.com/emojis/802914620075409468.png) [Fungal components](https://github.com/Suiticals/Suity-Bot/wiki/Fungal components)

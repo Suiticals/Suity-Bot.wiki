@@ -1,1 +1,1 @@
-![Spined body](https://cdn.discordapp.com/emojis/805449563686174740.png) Spined body
+![Spined body](https://cdn.discordapp.com/emojis/805449563686174740.png) [Spined body](https://github.com/Suiticals/Suity-Bot/wiki/Spined body)

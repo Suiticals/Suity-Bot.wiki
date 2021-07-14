@@ -1,1 +1,1 @@
-![Occultist cloth (unused)](https://cdn.discordapp.com/emojis/666406204481732614.png) Occultist cloth (unused)
+![Occultist cloth (unused)](https://cdn.discordapp.com/emojis/666406204481732614.png) [Occultist cloth (unused)](https://github.com/Suiticals/Suity-Bot/wiki/Occultist cloth (unused))

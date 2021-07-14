@@ -1,1 +1,1 @@
-![Golden nugget](https://cdn.discordapp.com/emojis/824750617741623347.png) Golden nugget
+![Golden nugget](https://cdn.discordapp.com/emojis/824750617741623347.png) [Golden nugget](https://github.com/Suiticals/Suity-Bot/wiki/Golden nugget)

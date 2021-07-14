@@ -1,1 +1,1 @@
-![Druidic robe bottoms](https://cdn.discordapp.com/emojis/860937884084338718.png) Druidic robe bottoms
+![Druidic robe bottoms](https://cdn.discordapp.com/emojis/860937884084338718.png) [Druidic robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Druidic robe bottoms)

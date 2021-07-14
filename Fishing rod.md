@@ -1,1 +1,1 @@
-![Fishing rod](https://cdn.discordapp.com/emojis/824750617809256468.png) Fishing rod
+![Fishing rod](https://cdn.discordapp.com/emojis/824750617809256468.png) [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing rod)

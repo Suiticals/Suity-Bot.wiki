@@ -1,1 +1,1 @@
-![Willow fishing rod](https://cdn.discordapp.com/emojis/824750617809256468.png) Willow fishing rod
+![Willow fishing rod](https://cdn.discordapp.com/emojis/824750617809256468.png) [Willow fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Willow fishing rod)

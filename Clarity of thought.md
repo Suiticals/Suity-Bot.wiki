@@ -1,1 +1,1 @@
-![Clarity of thought](https://cdn.discordapp.com/emojis/860931756047073310.png) Clarity of thought
+![Clarity of thought](https://cdn.discordapp.com/emojis/860931756047073310.png) [Clarity of thought](https://github.com/Suiticals/Suity-Bot/wiki/Clarity of thought)

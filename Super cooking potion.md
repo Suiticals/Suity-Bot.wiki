@@ -1,1 +1,1 @@
-![Super cooking potion](https://cdn.discordapp.com/emojis/787706739679297586.png) Super cooking potion
+![Super cooking potion](https://cdn.discordapp.com/emojis/787706739679297586.png) [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super cooking potion)

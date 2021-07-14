@@ -1,1 +1,1 @@
-![Darkness boots](https://cdn.discordapp.com/emojis/679134087516127232.png) Darkness boots
+![Darkness boots](https://cdn.discordapp.com/emojis/679134087516127232.png) [Darkness boots](https://github.com/Suiticals/Suity-Bot/wiki/Darkness boots)

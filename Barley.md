@@ -1,1 +1,1 @@
-![Barley](https://cdn.discordapp.com/emojis/663808742864977961.png) Barley
+![Barley](https://cdn.discordapp.com/emojis/663808742864977961.png) [Barley](https://github.com/Suiticals/Suity-Bot/wiki/Barley)

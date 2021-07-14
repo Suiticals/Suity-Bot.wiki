@@ -1,1 +1,1 @@
-![Mithril arrowheads](https://cdn.discordapp.com/emojis/674024746618322944.png) Mithril arrowheads
+![Mithril arrowheads](https://cdn.discordapp.com/emojis/674024746618322944.png) [Mithril arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Mithril arrowheads)

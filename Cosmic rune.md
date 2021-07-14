@@ -1,1 +1,1 @@
-![Cosmic rune](https://cdn.discordapp.com/emojis/666404505713377281.png) Cosmic rune
+![Cosmic rune](https://cdn.discordapp.com/emojis/666404505713377281.png) [Cosmic rune](https://github.com/Suiticals/Suity-Bot/wiki/Cosmic rune)

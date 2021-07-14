@@ -1,1 +1,1 @@
-![Chaos druidic cloth](https://cdn.discordapp.com/emojis/789927087371845682.png) Chaos druidic cloth
+![Chaos druidic cloth](https://cdn.discordapp.com/emojis/789927087371845682.png) [Chaos druidic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Chaos druidic cloth)

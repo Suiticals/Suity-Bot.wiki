@@ -1,1 +1,1 @@
-![Extreme smithing potion](https://cdn.discordapp.com/emojis/860937885845946388.png) Extreme smithing potion
+![Extreme smithing potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme smithing potion)

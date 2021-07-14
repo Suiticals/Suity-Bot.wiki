@@ -1,1 +1,1 @@
-![Sandstone](https://cdn.discordapp.com/emojis/663809012252540969.png) Sandstone
+![Sandstone](https://cdn.discordapp.com/emojis/663809012252540969.png) [Sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Sandstone)

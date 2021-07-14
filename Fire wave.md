@@ -1,1 +1,1 @@
-![Fire wave](https://cdn.discordapp.com/emojis/789986905684574220.png) Fire wave
+![Fire wave](https://cdn.discordapp.com/emojis/789986905684574220.png) [Fire wave](https://github.com/Suiticals/Suity-Bot/wiki/Fire wave)

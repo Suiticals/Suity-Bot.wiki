@@ -1,1 +1,1 @@
-![Snare](https://cdn.discordapp.com/emojis/808814341654315100.png) Snare
+![Snare](https://cdn.discordapp.com/emojis/808814341654315100.png) [Snare](https://github.com/Suiticals/Suity-Bot/wiki/Snare)

@@ -1,1 +1,1 @@
-![Dragon boots](https://cdn.discordapp.com/emojis/787447942667304976.png) Dragon boots
+![Dragon boots](https://cdn.discordapp.com/emojis/787447942667304976.png) [Dragon boots](https://github.com/Suiticals/Suity-Bot/wiki/Dragon boots)

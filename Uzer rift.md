@@ -1,1 +1,1 @@
-![Uzer rift](https://cdn.discordapp.com/emojis/860923763813777499.png) Uzer rift
+![Uzer rift](https://cdn.discordapp.com/emojis/860923763813777499.png) [Uzer rift](https://github.com/Suiticals/Suity-Bot/wiki/Uzer rift)

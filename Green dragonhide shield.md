@@ -1,1 +1,1 @@
-![Green dragonhide shield](https://cdn.discordapp.com/emojis/787457794731278399.png) Green dragonhide shield
+![Green dragonhide shield](https://cdn.discordapp.com/emojis/787457794731278399.png) [Green dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Green dragonhide shield)

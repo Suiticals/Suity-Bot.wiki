@@ -1,1 +1,1 @@
-![Mackerel](https://cdn.discordapp.com/emojis/663805590711304243.png) Mackerel
+![Mackerel](https://cdn.discordapp.com/emojis/663805590711304243.png) [Mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Mackerel)

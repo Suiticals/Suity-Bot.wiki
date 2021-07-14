@@ -1,1 +1,1 @@
-![Living components](https://cdn.discordapp.com/emojis/802914619819294782.png) Living components
+![Living components](https://cdn.discordapp.com/emojis/802914619819294782.png) [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living components)

@@ -1,1 +1,1 @@
-![Black dragon](https://cdn.discordapp.com/emojis/786971910675365918.png) Black dragon
+![Black dragon](https://cdn.discordapp.com/emojis/786971910675365918.png) [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black dragon)

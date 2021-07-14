@@ -1,1 +1,1 @@
-![Feldip weasel fur](https://cdn.discordapp.com/emojis/679066993277534221.png) Feldip weasel fur
+![Feldip weasel fur](https://cdn.discordapp.com/emojis/679066993277534221.png) [Feldip weasel fur](https://github.com/Suiticals/Suity-Bot/wiki/Feldip weasel fur)

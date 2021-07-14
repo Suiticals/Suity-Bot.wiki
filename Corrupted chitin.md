@@ -1,1 +1,1 @@
-![Corrupted chitin](https://cdn.discordapp.com/emojis/860937885350625330.png) Corrupted chitin
+![Corrupted chitin](https://cdn.discordapp.com/emojis/860937885350625330.png) [Corrupted chitin](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted chitin)

@@ -1,1 +1,1 @@
-![Marid pot](https://cdn.discordapp.com/emojis/855097266464751626.png) Marid pot
+![Marid pot](https://cdn.discordapp.com/emojis/855097266464751626.png) [Marid pot](https://github.com/Suiticals/Suity-Bot/wiki/Marid pot)

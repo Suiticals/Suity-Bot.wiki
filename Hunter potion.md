@@ -1,1 +1,1 @@
-![Hunter potion](https://cdn.discordapp.com/emojis/787701296965746719.png) Hunter potion
+![Hunter potion](https://cdn.discordapp.com/emojis/787701296965746719.png) [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter potion)

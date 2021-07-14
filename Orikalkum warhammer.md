@@ -1,1 +1,1 @@
-![Orikalkum warhammer](https://cdn.discordapp.com/emojis/824750617804275712.png) Orikalkum warhammer
+![Orikalkum warhammer](https://cdn.discordapp.com/emojis/824750617804275712.png) [Orikalkum warhammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum warhammer)

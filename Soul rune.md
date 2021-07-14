@@ -1,1 +1,1 @@
-![Soul rune](https://cdn.discordapp.com/emojis/666404954113572895.png) Soul rune
+![Soul rune](https://cdn.discordapp.com/emojis/666404954113572895.png) [Soul rune](https://github.com/Suiticals/Suity-Bot/wiki/Soul rune)

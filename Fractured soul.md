@@ -1,1 +1,1 @@
-![Fractured soul](https://cdn.discordapp.com/emojis/857741247116869673.png) Fractured soul
+![Fractured soul](https://cdn.discordapp.com/emojis/857741247116869673.png) [Fractured soul](https://github.com/Suiticals/Suity-Bot/wiki/Fractured soul)

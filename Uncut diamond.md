@@ -1,1 +1,1 @@
-![Uncut diamond](https://cdn.discordapp.com/emojis/661749280691716145.png) Uncut diamond
+![Uncut diamond](https://cdn.discordapp.com/emojis/661749280691716145.png) [Uncut diamond](https://github.com/Suiticals/Suity-Bot/wiki/Uncut diamond)

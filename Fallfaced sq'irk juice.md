@@ -1,1 +1,1 @@
-![Fallfaced sq'irk juice](https://cdn.discordapp.com/emojis/786703772645982248.png) Fallfaced sq'irk juice
+![Fallfaced sq'irk juice](https://cdn.discordapp.com/emojis/786703772645982248.png) [Fallfaced sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced sq'irk juice)

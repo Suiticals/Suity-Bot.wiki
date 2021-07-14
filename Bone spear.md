@@ -1,1 +1,1 @@
-![Bone spear](https://cdn.discordapp.com/emojis/787000993287766047.png) Bone spear
+![Bone spear](https://cdn.discordapp.com/emojis/787000993287766047.png) [Bone spear](https://github.com/Suiticals/Suity-Bot/wiki/Bone spear)

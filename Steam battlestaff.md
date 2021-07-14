@@ -1,1 +1,1 @@
-![Steam battlestaff](https://cdn.discordapp.com/emojis/805468014250164274.png) Steam battlestaff
+![Steam battlestaff](https://cdn.discordapp.com/emojis/805468014250164274.png) [Steam battlestaff](https://github.com/Suiticals/Suity-Bot/wiki/Steam battlestaff)

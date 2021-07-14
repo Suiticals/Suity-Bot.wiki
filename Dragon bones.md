@@ -1,1 +1,1 @@
-![Dragon bones](https://cdn.discordapp.com/emojis/707366121904275457.png) Dragon bones
+![Dragon bones](https://cdn.discordapp.com/emojis/707366121904275457.png) [Dragon bones](https://github.com/Suiticals/Suity-Bot/wiki/Dragon bones)

@@ -1,1 +1,1 @@
-![Feather](https://cdn.discordapp.com/emojis/661749408236306447.png) Feather
+![Feather](https://cdn.discordapp.com/emojis/661749408236306447.png) [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather)

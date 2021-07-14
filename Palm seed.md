@@ -1,1 +1,1 @@
-![Palm seed](https://cdn.discordapp.com/emojis/786959340589678603.png) Palm seed
+![Palm seed](https://cdn.discordapp.com/emojis/786959340589678603.png) [Palm seed](https://github.com/Suiticals/Suity-Bot/wiki/Palm seed)

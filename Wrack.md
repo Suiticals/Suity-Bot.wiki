@@ -1,1 +1,1 @@
-![Wrack](https://cdn.discordapp.com/emojis/800136914866929704.png) Wrack
+![Wrack](https://cdn.discordapp.com/emojis/800136914866929704.png) [Wrack](https://github.com/Suiticals/Suity-Bot/wiki/Wrack)

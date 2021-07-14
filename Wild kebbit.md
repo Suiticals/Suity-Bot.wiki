@@ -1,1 +1,1 @@
-![Wild kebbit](https://cdn.discordapp.com/emojis/678358305889845266.png) Wild kebbit
+![Wild kebbit](https://cdn.discordapp.com/emojis/678358305889845266.png) [Wild kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Wild kebbit)

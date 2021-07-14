@@ -1,1 +1,1 @@
-![Desert devil fur](https://cdn.discordapp.com/emojis/679067020595167232.png) Desert devil fur
+![Desert devil fur](https://cdn.discordapp.com/emojis/679067020595167232.png) [Desert devil fur](https://github.com/Suiticals/Suity-Bot/wiki/Desert devil fur)

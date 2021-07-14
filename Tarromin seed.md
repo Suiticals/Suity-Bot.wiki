@@ -1,1 +1,1 @@
-![Tarromin seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Tarromin seed
+![Tarromin seed](https://cdn.discordapp.com/emojis/661749391065088030.png) [Tarromin seed](https://github.com/Suiticals/Suity-Bot/wiki/Tarromin seed)

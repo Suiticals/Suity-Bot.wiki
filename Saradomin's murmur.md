@@ -1,1 +1,1 @@
-![Saradomin's murmur](https://cdn.discordapp.com/emojis/805449563673985034.png) Saradomin's murmur
+![Saradomin's murmur](https://cdn.discordapp.com/emojis/805449563673985034.png) [Saradomin's murmur](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's murmur)

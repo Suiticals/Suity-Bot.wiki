@@ -1,1 +1,1 @@
-None Oryx
+None [Oryx](https://github.com/Suiticals/Suity-Bot/wiki/Oryx)

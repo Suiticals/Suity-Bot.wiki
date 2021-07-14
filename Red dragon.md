@@ -1,1 +1,1 @@
-![Red dragon](https://cdn.discordapp.com/emojis/786971910571032646.png) Red dragon
+![Red dragon](https://cdn.discordapp.com/emojis/786971910571032646.png) [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red dragon)

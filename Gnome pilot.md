@@ -1,1 +1,1 @@
-![Gnome pilot](https://cdn.discordapp.com/emojis/712441666874638487.png) Gnome pilot
+![Gnome pilot](https://cdn.discordapp.com/emojis/712441666874638487.png) [Gnome pilot](https://github.com/Suiticals/Suity-Bot/wiki/Gnome pilot)

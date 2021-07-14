@@ -1,1 +1,1 @@
-![Master wand](https://cdn.discordapp.com/emojis/789940140746997800.png) Master wand
+![Master wand](https://cdn.discordapp.com/emojis/789940140746997800.png) [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master wand)

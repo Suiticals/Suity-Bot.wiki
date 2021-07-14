@@ -1,1 +1,1 @@
-![Orikalkum platelegs](https://cdn.discordapp.com/emojis/824750617867845653.png) Orikalkum platelegs
+![Orikalkum platelegs](https://cdn.discordapp.com/emojis/824750617867845653.png) [Orikalkum platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum platelegs)

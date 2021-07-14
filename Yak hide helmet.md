@@ -1,1 +1,1 @@
-![Yak hide helmet](https://cdn.discordapp.com/emojis/680496796505604107.png) Yak hide helmet
+![Yak hide helmet](https://cdn.discordapp.com/emojis/680496796505604107.png) [Yak hide helmet](https://github.com/Suiticals/Suity-Bot/wiki/Yak hide helmet)

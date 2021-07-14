@@ -1,1 +1,1 @@
-![Cerulian twitch](https://cdn.discordapp.com/emojis/678356552104673300.png) Cerulian twitch
+![Cerulian twitch](https://cdn.discordapp.com/emojis/678356552104673300.png) [Cerulian twitch](https://github.com/Suiticals/Suity-Bot/wiki/Cerulian twitch)

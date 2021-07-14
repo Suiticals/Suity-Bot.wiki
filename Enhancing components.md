@@ -1,1 +1,1 @@
-![Enhancing components](https://cdn.discordapp.com/emojis/802914620489990174.png) Enhancing components
+![Enhancing components](https://cdn.discordapp.com/emojis/802914620489990174.png) [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing components)

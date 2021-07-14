@@ -1,1 +1,1 @@
-![Velocity chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) Velocity chronicle
+![Velocity chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Velocity chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Velocity chronicle)

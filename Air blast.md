@@ -1,1 +1,1 @@
-![Air blast](https://cdn.discordapp.com/emojis/789985704980512778.png) Air blast
+![Air blast](https://cdn.discordapp.com/emojis/789985704980512778.png) [Air blast](https://github.com/Suiticals/Suity-Bot/wiki/Air blast)

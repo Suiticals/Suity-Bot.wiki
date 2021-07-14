@@ -1,1 +1,1 @@
-![Roots](https://cdn.discordapp.com/emojis/786959340686540860.png) Roots
+![Roots](https://cdn.discordapp.com/emojis/786959340686540860.png) [Roots](https://github.com/Suiticals/Suity-Bot/wiki/Roots)

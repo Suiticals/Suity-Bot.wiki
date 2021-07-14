@@ -1,1 +1,1 @@
-![Noxious components](https://cdn.discordapp.com/emojis/802914619944337409.png) Noxious components
+![Noxious components](https://cdn.discordapp.com/emojis/802914619944337409.png) [Noxious components](https://github.com/Suiticals/Suity-Bot/wiki/Noxious components)

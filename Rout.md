@@ -1,1 +1,1 @@
-![Rout](https://cdn.discordapp.com/emojis/800146368252477451.png) Rout
+![Rout](https://cdn.discordapp.com/emojis/800146368252477451.png) [Rout](https://github.com/Suiticals/Suity-Bot/wiki/Rout)

@@ -1,1 +1,1 @@
-![Shrimp](https://cdn.discordapp.com/emojis/660626011402272778.png) Shrimp
+![Shrimp](https://cdn.discordapp.com/emojis/660626011402272778.png) [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp)

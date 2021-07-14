@@ -1,1 +1,1 @@
-![Bandos gloves](https://cdn.discordapp.com/emojis/805468013834928129.png) Bandos gloves
+![Bandos gloves](https://cdn.discordapp.com/emojis/805468013834928129.png) [Bandos gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bandos gloves)

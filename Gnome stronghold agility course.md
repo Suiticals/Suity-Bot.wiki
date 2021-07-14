@@ -1,1 +1,1 @@
-![Gnome stronghold agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) Gnome stronghold agility course
+![Gnome stronghold agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) [Gnome stronghold agility course](https://github.com/Suiticals/Suity-Bot/wiki/Gnome stronghold agility course)

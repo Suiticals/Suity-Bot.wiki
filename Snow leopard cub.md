@@ -1,1 +1,1 @@
-![Snow leopard cub](https://cdn.discordapp.com/emojis/857741246570299432.png) Snow leopard cub
+![Snow leopard cub](https://cdn.discordapp.com/emojis/857741246570299432.png) [Snow leopard cub](https://github.com/Suiticals/Suity-Bot/wiki/Snow leopard cub)

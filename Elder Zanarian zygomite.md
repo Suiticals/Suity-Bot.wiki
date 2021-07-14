@@ -1,1 +1,1 @@
-![Elder Zanarian zygomite](https://cdn.discordapp.com/emojis/786975773104799764.png) Elder Zanarian zygomite
+![Elder Zanarian zygomite](https://cdn.discordapp.com/emojis/786975773104799764.png) [Elder Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder Zanarian zygomite)

@@ -1,1 +1,1 @@
-None Invention potion
+None [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention potion)

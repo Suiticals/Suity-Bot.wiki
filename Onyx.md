@@ -1,1 +1,1 @@
-![Onyx](https://cdn.discordapp.com/emojis/661749156658020401.png) Onyx
+![Onyx](https://cdn.discordapp.com/emojis/661749156658020401.png) [Onyx](https://github.com/Suiticals/Suity-Bot/wiki/Onyx)

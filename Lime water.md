@@ -1,1 +1,1 @@
-![Lime water](https://cdn.discordapp.com/emojis/674023963713863700.png) Lime water
+![Lime water](https://cdn.discordapp.com/emojis/674023963713863700.png) [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime water)

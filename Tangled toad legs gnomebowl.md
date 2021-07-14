@@ -1,1 +1,1 @@
-![Tangled toad legs gnomebowl](https://cdn.discordapp.com/emojis/787071991177412668.png) Tangled toad legs gnomebowl
+![Tangled toad legs gnomebowl](https://cdn.discordapp.com/emojis/787071991177412668.png) [Tangled toad legs gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Tangled toad legs gnomebowl)

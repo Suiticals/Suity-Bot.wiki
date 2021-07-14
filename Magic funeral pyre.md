@@ -1,1 +1,1 @@
-![Magic funeral pyre](https://cdn.discordapp.com/emojis/786985712670081055.png) Magic funeral pyre
+![Magic funeral pyre](https://cdn.discordapp.com/emojis/786985712670081055.png) [Magic funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Magic funeral pyre)

@@ -1,1 +1,1 @@
-![Granite mace](https://cdn.discordapp.com/emojis/860931756148785153.png) Granite mace
+![Granite mace](https://cdn.discordapp.com/emojis/860931756148785153.png) [Granite mace](https://github.com/Suiticals/Suity-Bot/wiki/Granite mace)

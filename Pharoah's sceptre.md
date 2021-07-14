@@ -1,1 +1,1 @@
-![Pharoah's sceptre](https://cdn.discordapp.com/emojis/855134874751205417.png) Pharoah's sceptre
+![Pharoah's sceptre](https://cdn.discordapp.com/emojis/855134874751205417.png) [Pharoah's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharoah's sceptre)

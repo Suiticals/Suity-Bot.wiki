@@ -1,1 +1,1 @@
-![Ugthanki camel](https://cdn.discordapp.com/emojis/860931756114575390.png) Ugthanki camel
+![Ugthanki camel](https://cdn.discordapp.com/emojis/860931756114575390.png) [Ugthanki camel](https://github.com/Suiticals/Suity-Bot/wiki/Ugthanki camel)

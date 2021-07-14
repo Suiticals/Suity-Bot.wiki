@@ -1,1 +1,1 @@
-![Smash](https://cdn.discordapp.com/emojis/800136914404769813.png) Smash
+![Smash](https://cdn.discordapp.com/emojis/800136914404769813.png) [Smash](https://github.com/Suiticals/Suity-Bot/wiki/Smash)

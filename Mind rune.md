@@ -1,1 +1,1 @@
-![Mind rune](https://cdn.discordapp.com/emojis/666404439560683544.png) Mind rune
+![Mind rune](https://cdn.discordapp.com/emojis/666404439560683544.png) [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind rune)

@@ -1,1 +1,1 @@
-![Wizard hat](https://cdn.discordapp.com/emojis/679130628943380502.png) Wizard hat
+![Wizard hat](https://cdn.discordapp.com/emojis/679130628943380502.png) [Wizard hat](https://github.com/Suiticals/Suity-Bot/wiki/Wizard hat)

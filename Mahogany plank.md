@@ -1,1 +1,1 @@
-![Mahogany plank](https://cdn.discordapp.com/emojis/708862917340037154.png) Mahogany plank
+![Mahogany plank](https://cdn.discordapp.com/emojis/708862917340037154.png) [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany plank)

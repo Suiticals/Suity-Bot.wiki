@@ -1,1 +1,1 @@
-![Rune chain boots](https://cdn.discordapp.com/emojis/678344619859378207.png) Rune chain boots
+![Rune chain boots](https://cdn.discordapp.com/emojis/678344619859378207.png) [Rune chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Rune chain boots)

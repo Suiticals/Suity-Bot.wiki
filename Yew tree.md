@@ -1,1 +1,1 @@
-![Yew tree](https://cdn.discordapp.com/emojis/665782136359354378.png) Yew tree
+![Yew tree](https://cdn.discordapp.com/emojis/665782136359354378.png) [Yew tree](https://github.com/Suiticals/Suity-Bot/wiki/Yew tree)

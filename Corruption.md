@@ -1,1 +1,1 @@
-![Corruption](https://cdn.discordapp.com/emojis/857741246797709314.png) Corruption
+![Corruption](https://cdn.discordapp.com/emojis/857741246797709314.png) [Corruption](https://github.com/Suiticals/Suity-Bot/wiki/Corruption)

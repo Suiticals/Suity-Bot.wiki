@@ -1,1 +1,1 @@
-![Gloomshroom zygomite](https://cdn.discordapp.com/emojis/786971910650200104.png) Gloomshroom zygomite
+![Gloomshroom zygomite](https://cdn.discordapp.com/emojis/786971910650200104.png) [Gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Gloomshroom zygomite)

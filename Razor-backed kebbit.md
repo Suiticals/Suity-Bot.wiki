@@ -1,1 +1,1 @@
-![Razor-backed kebbit](https://cdn.discordapp.com/emojis/678358380196134913.png) Razor-backed kebbit
+![Razor-backed kebbit](https://cdn.discordapp.com/emojis/678358380196134913.png) [Razor-backed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Razor-backed kebbit)

@@ -1,1 +1,1 @@
-![Fungal poncho](https://cdn.discordapp.com/emojis/666408940137086986.png) Fungal poncho
+![Fungal poncho](https://cdn.discordapp.com/emojis/666408940137086986.png) [Fungal poncho](https://github.com/Suiticals/Suity-Bot/wiki/Fungal poncho)

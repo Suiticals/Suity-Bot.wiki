@@ -1,1 +1,1 @@
-![Sulphur](https://cdn.discordapp.com/emojis/787000993178058774.png) Sulphur
+![Sulphur](https://cdn.discordapp.com/emojis/787000993178058774.png) [Sulphur](https://github.com/Suiticals/Suity-Bot/wiki/Sulphur)

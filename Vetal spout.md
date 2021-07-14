@@ -1,1 +1,1 @@
-![Vetal spout](https://cdn.discordapp.com/emojis/855097266498699264.png) Vetal spout
+![Vetal spout](https://cdn.discordapp.com/emojis/855097266498699264.png) [Vetal spout](https://github.com/Suiticals/Suity-Bot/wiki/Vetal spout)

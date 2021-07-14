@@ -1,1 +1,1 @@
-![Piscatorian cottontail rabbit](https://cdn.discordapp.com/emojis/786971837762240573.png) Piscatorian cottontail rabbit
+![Piscatorian cottontail rabbit](https://cdn.discordapp.com/emojis/786971837762240573.png) [Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian cottontail rabbit)

@@ -1,1 +1,1 @@
-![Raw crayfish](https://cdn.discordapp.com/emojis/663808814105231372.png) Raw crayfish
+![Raw crayfish](https://cdn.discordapp.com/emojis/663808814105231372.png) [Raw crayfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw crayfish)

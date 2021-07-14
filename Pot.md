@@ -1,1 +1,1 @@
-![Pot](https://cdn.discordapp.com/emojis/663809030950617109.png) Pot
+![Pot](https://cdn.discordapp.com/emojis/663809030950617109.png) [Pot](https://github.com/Suiticals/Suity-Bot/wiki/Pot)

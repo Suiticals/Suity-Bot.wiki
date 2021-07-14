@@ -1,1 +1,1 @@
-![Oceanic components](https://cdn.discordapp.com/emojis/802914620435988480.png) Oceanic components
+![Oceanic components](https://cdn.discordapp.com/emojis/802914620435988480.png) [Oceanic components](https://github.com/Suiticals/Suity-Bot/wiki/Oceanic components)

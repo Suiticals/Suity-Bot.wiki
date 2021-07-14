@@ -1,1 +1,1 @@
-![Iron kiteshield](https://cdn.discordapp.com/emojis/665309863835992095.png) Iron kiteshield
+![Iron kiteshield](https://cdn.discordapp.com/emojis/665309863835992095.png) [Iron kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Iron kiteshield)

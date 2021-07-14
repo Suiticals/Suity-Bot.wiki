@@ -1,1 +1,1 @@
-![Angler top](https://cdn.discordapp.com/emojis/824710823594295316.png) Angler top
+![Angler top](https://cdn.discordapp.com/emojis/824710823594295316.png) [Angler top](https://github.com/Suiticals/Suity-Bot/wiki/Angler top)

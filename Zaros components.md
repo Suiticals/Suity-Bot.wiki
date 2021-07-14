@@ -1,1 +1,1 @@
-![Zaros components](https://cdn.discordapp.com/emojis/802914619965833217.png) Zaros components
+![Zaros components](https://cdn.discordapp.com/emojis/802914619965833217.png) [Zaros components](https://github.com/Suiticals/Suity-Bot/wiki/Zaros components)

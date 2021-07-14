@@ -1,1 +1,1 @@
-![Cave nightshade plant](https://cdn.discordapp.com/emojis/808814341654183938.png) Cave nightshade plant
+![Cave nightshade plant](https://cdn.discordapp.com/emojis/808814341654183938.png) [Cave nightshade plant](https://github.com/Suiticals/Suity-Bot/wiki/Cave nightshade plant)

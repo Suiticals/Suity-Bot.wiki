@@ -1,1 +1,1 @@
-![Elder Bandosian bantam chicken](https://cdn.discordapp.com/emojis/786971837753589760.png) Elder Bandosian bantam chicken
+![Elder Bandosian bantam chicken](https://cdn.discordapp.com/emojis/786971837753589760.png) [Elder Bandosian bantam chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder Bandosian bantam chicken)

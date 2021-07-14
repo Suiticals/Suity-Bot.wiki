@@ -1,1 +1,1 @@
-![Mithril bar](https://cdn.discordapp.com/emojis/660625926903693362.png) Mithril bar
+![Mithril bar](https://cdn.discordapp.com/emojis/660625926903693362.png) [Mithril bar](https://github.com/Suiticals/Suity-Bot/wiki/Mithril bar)

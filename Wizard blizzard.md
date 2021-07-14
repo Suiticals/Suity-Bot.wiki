@@ -1,1 +1,1 @@
-![Wizard blizzard](https://cdn.discordapp.com/emojis/786959340607242260.png) Wizard blizzard
+![Wizard blizzard](https://cdn.discordapp.com/emojis/786959340607242260.png) [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard blizzard)

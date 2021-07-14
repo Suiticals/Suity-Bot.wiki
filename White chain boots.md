@@ -1,1 +1,1 @@
-![White chain boots](https://cdn.discordapp.com/emojis/787451151544221696.png) White chain boots
+![White chain boots](https://cdn.discordapp.com/emojis/787451151544221696.png) [White chain boots](https://github.com/Suiticals/Suity-Bot/wiki/White chain boots)

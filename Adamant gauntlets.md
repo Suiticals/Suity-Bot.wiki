@@ -1,1 +1,1 @@
-![Adamant gauntlets](https://cdn.discordapp.com/emojis/787101533472030731.png) Adamant gauntlets
+![Adamant gauntlets](https://cdn.discordapp.com/emojis/787101533472030731.png) [Adamant gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Adamant gauntlets)

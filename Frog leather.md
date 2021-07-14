@@ -1,1 +1,1 @@
-None Frog leather
+None [Frog leather](https://github.com/Suiticals/Suity-Bot/wiki/Frog leather)

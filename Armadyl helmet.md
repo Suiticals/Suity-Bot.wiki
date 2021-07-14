@@ -1,1 +1,1 @@
-![Armadyl helmet](https://cdn.discordapp.com/emojis/805468014027472906.png) Armadyl helmet
+![Armadyl helmet](https://cdn.discordapp.com/emojis/805468014027472906.png) [Armadyl helmet](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl helmet)

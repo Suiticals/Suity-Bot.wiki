@@ -1,1 +1,1 @@
-![Black lamb](https://cdn.discordapp.com/emojis/786971837341892639.png) Black lamb
+![Black lamb](https://cdn.discordapp.com/emojis/786971837341892639.png) [Black lamb](https://github.com/Suiticals/Suity-Bot/wiki/Black lamb)

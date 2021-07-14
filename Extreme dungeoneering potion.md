@@ -1,1 +1,1 @@
-![Extreme dungeoneering potion](https://cdn.discordapp.com/emojis/860937885845946388.png) Extreme dungeoneering potion
+![Extreme dungeoneering potion](https://cdn.discordapp.com/emojis/860937885845946388.png) [Extreme dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme dungeoneering potion)

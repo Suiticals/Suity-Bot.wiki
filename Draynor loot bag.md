@@ -1,1 +1,1 @@
-![Draynor loot bag](https://cdn.discordapp.com/emojis/786703772806021120.png) Draynor loot bag
+![Draynor loot bag](https://cdn.discordapp.com/emojis/786703772806021120.png) [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor loot bag)

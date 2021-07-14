@@ -1,1 +1,1 @@
-![Bronze chainskirt](https://cdn.discordapp.com/emojis/678339438367211573.png) Bronze chainskirt
+![Bronze chainskirt](https://cdn.discordapp.com/emojis/678339438367211573.png) [Bronze chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Bronze chainskirt)

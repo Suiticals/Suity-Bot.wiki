@@ -1,1 +1,1 @@
-![Dusk mystic gloves](https://cdn.discordapp.com/emojis/789948149455781888.png) Dusk mystic gloves
+![Dusk mystic gloves](https://cdn.discordapp.com/emojis/789948149455781888.png) [Dusk mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dusk mystic gloves)

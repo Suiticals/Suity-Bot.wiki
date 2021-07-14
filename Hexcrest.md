@@ -1,1 +1,1 @@
-![Hexcrest](https://cdn.discordapp.com/emojis/787000993291436083.png) Hexcrest
+![Hexcrest](https://cdn.discordapp.com/emojis/787000993291436083.png) [Hexcrest](https://github.com/Suiticals/Suity-Bot/wiki/Hexcrest)

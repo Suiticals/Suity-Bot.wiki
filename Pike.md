@@ -1,1 +1,1 @@
-![Pike](https://cdn.discordapp.com/emojis/663813993344794672.png) Pike
+![Pike](https://cdn.discordapp.com/emojis/663813993344794672.png) [Pike](https://github.com/Suiticals/Suity-Bot/wiki/Pike)

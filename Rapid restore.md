@@ -1,1 +1,1 @@
-![Rapid restore](https://cdn.discordapp.com/emojis/860931755614535681.png) Rapid restore
+![Rapid restore](https://cdn.discordapp.com/emojis/860931755614535681.png) [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid restore)

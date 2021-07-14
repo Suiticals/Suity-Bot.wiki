@@ -1,1 +1,1 @@
-![Mystic thread](https://cdn.discordapp.com/emojis/789924171114872863.png) Mystic thread
+![Mystic thread](https://cdn.discordapp.com/emojis/789924171114872863.png) [Mystic thread](https://github.com/Suiticals/Suity-Bot/wiki/Mystic thread)

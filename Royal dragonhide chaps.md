@@ -1,1 +1,1 @@
-![Royal dragonhide chaps](https://cdn.discordapp.com/emojis/787000993379516458.png) Royal dragonhide chaps
+![Royal dragonhide chaps](https://cdn.discordapp.com/emojis/787000993379516458.png) [Royal dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Royal dragonhide chaps)

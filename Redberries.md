@@ -1,1 +1,1 @@
-![Redberries](https://cdn.discordapp.com/emojis/676236765417308208.png) Redberries
+![Redberries](https://cdn.discordapp.com/emojis/676236765417308208.png) [Redberries](https://github.com/Suiticals/Suity-Bot/wiki/Redberries)

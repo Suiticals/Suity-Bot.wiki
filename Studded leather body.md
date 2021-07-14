@@ -1,1 +1,1 @@
-![Studded leather body](https://cdn.discordapp.com/emojis/666898796415942656.png) Studded leather body
+![Studded leather body](https://cdn.discordapp.com/emojis/666898796415942656.png) [Studded leather body](https://github.com/Suiticals/Suity-Bot/wiki/Studded leather body)

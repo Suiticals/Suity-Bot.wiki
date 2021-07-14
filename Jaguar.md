@@ -1,1 +1,1 @@
-![Jaguar](https://cdn.discordapp.com/emojis/857741246943592448.png) Jaguar
+![Jaguar](https://cdn.discordapp.com/emojis/857741246943592448.png) [Jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar)

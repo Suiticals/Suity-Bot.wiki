@@ -1,1 +1,1 @@
-![Steel chainbody](https://cdn.discordapp.com/emojis/678339749722980355.png) Steel chainbody
+![Steel chainbody](https://cdn.discordapp.com/emojis/678339749722980355.png) [Steel chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Steel chainbody)

@@ -1,1 +1,1 @@
-![Friendship relic of Apkemen](https://cdn.discordapp.com/emojis/860931755834081291.png) Friendship relic of Apkemen
+![Friendship relic of Apkemen](https://cdn.discordapp.com/emojis/860931755834081291.png) [Friendship relic of Apkemen](https://github.com/Suiticals/Suity-Bot/wiki/Friendship relic of Apkemen)

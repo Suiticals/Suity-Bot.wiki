@@ -1,1 +1,1 @@
-![Dragonkin tablet](https://cdn.discordapp.com/emojis/786711165475881010.png) Dragonkin tablet
+![Dragonkin tablet](https://cdn.discordapp.com/emojis/786711165475881010.png) [Dragonkin tablet](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin tablet)

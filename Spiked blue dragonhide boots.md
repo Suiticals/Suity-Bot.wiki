@@ -1,1 +1,1 @@
-![Spiked blue dragonhide boots](https://cdn.discordapp.com/emojis/679135730160631839.png) Spiked blue dragonhide boots
+![Spiked blue dragonhide boots](https://cdn.discordapp.com/emojis/679135730160631839.png) [Spiked blue dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Spiked blue dragonhide boots)

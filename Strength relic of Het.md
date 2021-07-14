@@ -1,1 +1,1 @@
-![Strength relic of Het](https://cdn.discordapp.com/emojis/860931755834081291.png) Strength relic of Het
+![Strength relic of Het](https://cdn.discordapp.com/emojis/860931755834081291.png) [Strength relic of Het](https://github.com/Suiticals/Suity-Bot/wiki/Strength relic of Het)

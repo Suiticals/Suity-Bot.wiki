@@ -1,1 +1,1 @@
-![Gnome Stronghold Grand Tree Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) Gnome Stronghold Grand Tree Heist
+![Gnome Stronghold Grand Tree Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Gnome Stronghold Grand Tree Heist](https://github.com/Suiticals/Suity-Bot/wiki/Gnome Stronghold Grand Tree Heist)

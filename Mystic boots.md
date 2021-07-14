@@ -1,1 +1,1 @@
-![Mystic boots](https://cdn.discordapp.com/emojis/666413928431091735.png) Mystic boots
+![Mystic boots](https://cdn.discordapp.com/emojis/666413928431091735.png) [Mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Mystic boots)

@@ -1,1 +1,1 @@
-![Clockwork components](https://cdn.discordapp.com/emojis/802916994068381760.png) Clockwork components
+![Clockwork components](https://cdn.discordapp.com/emojis/802916994068381760.png) [Clockwork components](https://github.com/Suiticals/Suity-Bot/wiki/Clockwork components)

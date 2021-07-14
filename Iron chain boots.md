@@ -1,1 +1,1 @@
-![Iron chain boots](https://cdn.discordapp.com/emojis/678339705686720532.png) Iron chain boots
+![Iron chain boots](https://cdn.discordapp.com/emojis/678339705686720532.png) [Iron chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Iron chain boots)

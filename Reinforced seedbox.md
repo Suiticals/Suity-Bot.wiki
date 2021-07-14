@@ -1,1 +1,1 @@
-![Reinforced seedbox](https://cdn.discordapp.com/emojis/787774104806752288.png) Reinforced seedbox
+![Reinforced seedbox](https://cdn.discordapp.com/emojis/787774104806752288.png) [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced seedbox)

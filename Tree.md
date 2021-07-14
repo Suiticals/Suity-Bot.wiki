@@ -1,1 +1,1 @@
-![Tree](https://cdn.discordapp.com/emojis/665782046458773544.png) Tree
+![Tree](https://cdn.discordapp.com/emojis/665782046458773544.png) [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree)

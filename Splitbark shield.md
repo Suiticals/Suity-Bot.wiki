@@ -1,1 +1,1 @@
-![Splitbark shield](https://cdn.discordapp.com/emojis/789949945624526849.png) Splitbark shield
+![Splitbark shield](https://cdn.discordapp.com/emojis/789949945624526849.png) [Splitbark shield](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark shield)

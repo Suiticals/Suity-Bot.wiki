@@ -1,1 +1,1 @@
-![Lesser Snipe](https://cdn.discordapp.com/emojis/800146367845761045.png) Lesser Snipe
+![Lesser Snipe](https://cdn.discordapp.com/emojis/800146367845761045.png) [Lesser Snipe](https://github.com/Suiticals/Suity-Bot/wiki/Lesser Snipe)

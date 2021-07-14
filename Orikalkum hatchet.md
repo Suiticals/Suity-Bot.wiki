@@ -1,1 +1,1 @@
-![Orikalkum hatchet](https://cdn.discordapp.com/emojis/836345678829060157.png) Orikalkum hatchet
+![Orikalkum hatchet](https://cdn.discordapp.com/emojis/836345678829060157.png) [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum hatchet)

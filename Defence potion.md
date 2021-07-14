@@ -1,1 +1,1 @@
-![Defence potion](https://cdn.discordapp.com/emojis/787695173730828318.png) Defence potion
+![Defence potion](https://cdn.discordapp.com/emojis/787695173730828318.png) [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence potion)

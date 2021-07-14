@@ -1,1 +1,1 @@
-![Sheepskin merchant](https://cdn.discordapp.com/emojis/712437918681006181.png) Sheepskin merchant
+![Sheepskin merchant](https://cdn.discordapp.com/emojis/712437918681006181.png) [Sheepskin merchant](https://github.com/Suiticals/Suity-Bot/wiki/Sheepskin merchant)

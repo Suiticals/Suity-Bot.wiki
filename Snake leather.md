@@ -1,1 +1,1 @@
-![Snake leather](https://cdn.discordapp.com/emojis/678347574742351889.png) Snake leather
+![Snake leather](https://cdn.discordapp.com/emojis/678347574742351889.png) [Snake leather](https://github.com/Suiticals/Suity-Bot/wiki/Snake leather)

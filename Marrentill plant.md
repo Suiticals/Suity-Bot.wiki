@@ -1,1 +1,1 @@
-![Marrentill plant](https://cdn.discordapp.com/emojis/663135648076529668.png) Marrentill plant
+![Marrentill plant](https://cdn.discordapp.com/emojis/663135648076529668.png) [Marrentill plant](https://github.com/Suiticals/Suity-Bot/wiki/Marrentill plant)

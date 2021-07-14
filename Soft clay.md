@@ -1,1 +1,1 @@
-![Soft clay](https://cdn.discordapp.com/emojis/663809086453841953.png) Soft clay
+![Soft clay](https://cdn.discordapp.com/emojis/663809086453841953.png) [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft clay)

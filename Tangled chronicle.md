@@ -1,1 +1,1 @@
-![Tangled chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) Tangled chronicle
+![Tangled chronicle](https://cdn.discordapp.com/emojis/860931755976818718.png) [Tangled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Tangled chronicle)

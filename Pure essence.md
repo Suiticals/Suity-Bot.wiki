@@ -1,1 +1,1 @@
-![Pure essence](https://cdn.discordapp.com/emojis/666404259767779416.png) Pure essence
+![Pure essence](https://cdn.discordapp.com/emojis/666404259767779416.png) [Pure essence](https://github.com/Suiticals/Suity-Bot/wiki/Pure essence)

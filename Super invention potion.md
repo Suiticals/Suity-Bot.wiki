@@ -1,1 +1,1 @@
-None Super invention potion
+None [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super invention potion)

@@ -1,1 +1,1 @@
-![Jackalope](https://cdn.discordapp.com/emojis/786971838181277716.png) Jackalope
+![Jackalope](https://cdn.discordapp.com/emojis/786971838181277716.png) [Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Jackalope)

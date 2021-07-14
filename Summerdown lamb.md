@@ -1,1 +1,1 @@
-![Summerdown lamb](https://cdn.discordapp.com/emojis/786971837505732629.png) Summerdown lamb
+![Summerdown lamb](https://cdn.discordapp.com/emojis/786971837505732629.png) [Summerdown lamb](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown lamb)

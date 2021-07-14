@@ -1,1 +1,1 @@
-![Logs](https://cdn.discordapp.com/emojis/582613493077901364.png) Logs
+![Logs](https://cdn.discordapp.com/emojis/582613493077901364.png) [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs)

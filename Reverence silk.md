@@ -1,1 +1,1 @@
-![Reverence silk](https://cdn.discordapp.com/emojis/860937884534308885.png) Reverence silk
+![Reverence silk](https://cdn.discordapp.com/emojis/860937884534308885.png) [Reverence silk](https://github.com/Suiticals/Suity-Bot/wiki/Reverence silk)

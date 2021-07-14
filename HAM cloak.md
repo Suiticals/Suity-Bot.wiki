@@ -1,1 +1,1 @@
-![HAM cloak](https://cdn.discordapp.com/emojis/673880814194262026.png) HAM cloak
+![HAM cloak](https://cdn.discordapp.com/emojis/673880814194262026.png) [HAM cloak](https://github.com/Suiticals/Suity-Bot/wiki/HAM cloak)

@@ -1,1 +1,1 @@
-![Tuna](https://cdn.discordapp.com/emojis/663805249500348416.png) Tuna
+![Tuna](https://cdn.discordapp.com/emojis/663805249500348416.png) [Tuna](https://github.com/Suiticals/Suity-Bot/wiki/Tuna)

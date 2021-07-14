@@ -1,1 +1,1 @@
-![Lemon](https://cdn.discordapp.com/emojis/786963136635863070.png) Lemon
+![Lemon](https://cdn.discordapp.com/emojis/786963136635863070.png) [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon)

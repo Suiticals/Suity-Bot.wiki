@@ -1,1 +1,1 @@
-![Birds](https://cdn.discordapp.com/emojis/678356487483162655.png) Birds
+![Birds](https://cdn.discordapp.com/emojis/678356487483162655.png) [Birds](https://github.com/Suiticals/Suity-Bot/wiki/Birds)

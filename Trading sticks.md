@@ -1,1 +1,1 @@
-![Trading sticks](https://cdn.discordapp.com/emojis/786711165501571083.png) Trading sticks
+![Trading sticks](https://cdn.discordapp.com/emojis/786711165501571083.png) [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading sticks)

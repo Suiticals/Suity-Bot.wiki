@@ -1,1 +1,1 @@
-![Horned graahk](https://cdn.discordapp.com/emojis/824710823687356527.png) Horned graahk
+![Horned graahk](https://cdn.discordapp.com/emojis/824710823687356527.png) [Horned graahk](https://github.com/Suiticals/Suity-Bot/wiki/Horned graahk)

@@ -1,1 +1,1 @@
-![Sapphire](https://cdn.discordapp.com/emojis/661749250643722240.png) Sapphire
+![Sapphire](https://cdn.discordapp.com/emojis/661749250643722240.png) [Sapphire](https://github.com/Suiticals/Suity-Bot/wiki/Sapphire)

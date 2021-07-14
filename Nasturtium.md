@@ -1,1 +1,1 @@
-![Nasturtium](https://cdn.discordapp.com/emojis/665782454358900784.png) Nasturtium
+![Nasturtium](https://cdn.discordapp.com/emojis/665782454358900784.png) [Nasturtium](https://github.com/Suiticals/Suity-Bot/wiki/Nasturtium)

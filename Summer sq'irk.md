@@ -1,1 +1,1 @@
-![Summer sq'irk](https://cdn.discordapp.com/emojis/786703772525002792.png) Summer sq'irk
+![Summer sq'irk](https://cdn.discordapp.com/emojis/786703772525002792.png) [Summer sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Summer sq'irk)

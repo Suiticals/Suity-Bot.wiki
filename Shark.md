@@ -1,1 +1,1 @@
-![Shark](https://cdn.discordapp.com/emojis/663803302743375932.png) Shark
+![Shark](https://cdn.discordapp.com/emojis/663803302743375932.png) [Shark](https://github.com/Suiticals/Suity-Bot/wiki/Shark)

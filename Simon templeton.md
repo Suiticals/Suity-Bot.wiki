@@ -1,1 +1,1 @@
-None Simon templeton
+None [Simon templeton](https://github.com/Suiticals/Suity-Bot/wiki/Simon templeton)

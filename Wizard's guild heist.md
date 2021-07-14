@@ -1,1 +1,1 @@
-![Wizard's guild heist](https://cdn.discordapp.com/emojis/786707088701259826.png) Wizard's guild heist
+![Wizard's guild heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Wizard's guild heist](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's guild heist)

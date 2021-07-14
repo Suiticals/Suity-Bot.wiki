@@ -1,1 +1,1 @@
-![Potato cactus](https://cdn.discordapp.com/emojis/855130952702623785.png) Potato cactus
+![Potato cactus](https://cdn.discordapp.com/emojis/855130952702623785.png) [Potato cactus](https://github.com/Suiticals/Suity-Bot/wiki/Potato cactus)

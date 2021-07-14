@@ -1,1 +1,1 @@
-![Sir Tiffy](https://cdn.discordapp.com/emojis/712440341256470560.png) Sir Tiffy
+![Sir Tiffy](https://cdn.discordapp.com/emojis/712440341256470560.png) [Sir Tiffy](https://github.com/Suiticals/Suity-Bot/wiki/Sir Tiffy)

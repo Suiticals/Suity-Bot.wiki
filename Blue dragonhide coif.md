@@ -1,1 +1,1 @@
-![Blue dragonhide coif](https://cdn.discordapp.com/emojis/666902640302751760.png) Blue dragonhide coif
+![Blue dragonhide coif](https://cdn.discordapp.com/emojis/666902640302751760.png) [Blue dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Blue dragonhide coif)

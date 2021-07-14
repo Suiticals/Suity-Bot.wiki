@@ -1,1 +1,1 @@
-![Rune bar](https://cdn.discordapp.com/emojis/660625962328784908.png) Rune bar
+![Rune bar](https://cdn.discordapp.com/emojis/660625962328784908.png) [Rune bar](https://github.com/Suiticals/Suity-Bot/wiki/Rune bar)

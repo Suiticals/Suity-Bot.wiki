@@ -1,1 +1,1 @@
-![Smite](https://cdn.discordapp.com/emojis/860931755606933545.png) Smite
+![Smite](https://cdn.discordapp.com/emojis/860931755606933545.png) [Smite](https://github.com/Suiticals/Suity-Bot/wiki/Smite)

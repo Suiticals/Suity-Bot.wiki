@@ -1,1 +1,1 @@
-![Protective components](https://cdn.discordapp.com/emojis/802914620103720980.png) Protective components
+![Protective components](https://cdn.discordapp.com/emojis/802914620103720980.png) [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective components)

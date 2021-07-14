@@ -1,1 +1,1 @@
-![Vodka](https://cdn.discordapp.com/emojis/786963136464420916.png) Vodka
+![Vodka](https://cdn.discordapp.com/emojis/786963136464420916.png) [Vodka](https://github.com/Suiticals/Suity-Bot/wiki/Vodka)

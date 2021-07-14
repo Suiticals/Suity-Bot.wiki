@@ -1,1 +1,1 @@
-![Fruit blast](https://cdn.discordapp.com/emojis/786959340393070594.png) Fruit blast
+![Fruit blast](https://cdn.discordapp.com/emojis/786959340393070594.png) [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit blast)

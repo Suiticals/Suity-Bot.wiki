@@ -1,1 +1,1 @@
-![Raw herring](https://cdn.discordapp.com/emojis/663805614404665377.png) Raw herring
+![Raw herring](https://cdn.discordapp.com/emojis/663805614404665377.png) [Raw herring](https://github.com/Suiticals/Suity-Bot/wiki/Raw herring)

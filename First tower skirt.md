@@ -1,1 +1,1 @@
-![First tower skirt](https://cdn.discordapp.com/emojis/789943860209909780.png) First tower skirt
+![First tower skirt](https://cdn.discordapp.com/emojis/789943860209909780.png) [First tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/First tower skirt)

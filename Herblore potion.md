@@ -1,1 +1,1 @@
-![Herblore potion](https://cdn.discordapp.com/emojis/787696466587418695.png) Herblore potion
+![Herblore potion](https://cdn.discordapp.com/emojis/787696466587418695.png) [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore potion)

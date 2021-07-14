@@ -1,1 +1,1 @@
-![Black dragonhide body](https://cdn.discordapp.com/emojis/787470062851981393.png) Black dragonhide body
+![Black dragonhide body](https://cdn.discordapp.com/emojis/787470062851981393.png) [Black dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Black dragonhide body)

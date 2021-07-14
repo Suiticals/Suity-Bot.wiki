@@ -1,1 +1,1 @@
-![Bandosian bantam chicken egg](https://cdn.discordapp.com/emojis/786971837723836455.png) Bandosian bantam chicken egg
+![Bandosian bantam chicken egg](https://cdn.discordapp.com/emojis/786971837723836455.png) [Bandosian bantam chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Bandosian bantam chicken egg)

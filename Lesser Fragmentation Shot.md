@@ -1,1 +1,1 @@
-![Lesser Fragmentation Shot](https://cdn.discordapp.com/emojis/800230030537785364.png) Lesser Fragmentation Shot
+![Lesser Fragmentation Shot](https://cdn.discordapp.com/emojis/800230030537785364.png) [Lesser Fragmentation Shot](https://github.com/Suiticals/Suity-Bot/wiki/Lesser Fragmentation Shot)

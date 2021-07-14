@@ -1,1 +1,1 @@
-![Harlequin calf](https://cdn.discordapp.com/emojis/786971837741006858.png) Harlequin calf
+![Harlequin calf](https://cdn.discordapp.com/emojis/786971837741006858.png) [Harlequin calf](https://github.com/Suiticals/Suity-Bot/wiki/Harlequin calf)

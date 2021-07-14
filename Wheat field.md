@@ -1,1 +1,1 @@
-![Wheat field](https://cdn.discordapp.com/emojis/663809258567106569.png) Wheat field
+![Wheat field](https://cdn.discordapp.com/emojis/663809258567106569.png) [Wheat field](https://github.com/Suiticals/Suity-Bot/wiki/Wheat field)

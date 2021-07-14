@@ -1,1 +1,1 @@
-![Iron bar](https://cdn.discordapp.com/emojis/582634804256702530.png) Iron bar
+![Iron bar](https://cdn.discordapp.com/emojis/582634804256702530.png) [Iron bar](https://github.com/Suiticals/Suity-Bot/wiki/Iron bar)

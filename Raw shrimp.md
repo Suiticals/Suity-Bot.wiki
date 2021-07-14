@@ -1,1 +1,1 @@
-![Raw shrimp](https://cdn.discordapp.com/emojis/660625978665599006.png) Raw shrimp
+![Raw shrimp](https://cdn.discordapp.com/emojis/660625978665599006.png) [Raw shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Raw shrimp)

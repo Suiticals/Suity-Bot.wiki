@@ -1,1 +1,1 @@
-![Purple pewter stock](https://cdn.discordapp.com/emojis/852661378719809566.png) Purple pewter stock
+![Purple pewter stock](https://cdn.discordapp.com/emojis/852661378719809566.png) [Purple pewter stock](https://github.com/Suiticals/Suity-Bot/wiki/Purple pewter stock)

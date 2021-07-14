@@ -1,1 +1,1 @@
-![Prickly kebbit](https://cdn.discordapp.com/emojis/678358346666999823.png) Prickly kebbit
+![Prickly kebbit](https://cdn.discordapp.com/emojis/678358346666999823.png) [Prickly kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Prickly kebbit)

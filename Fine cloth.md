@@ -1,1 +1,1 @@
-![Fine cloth](https://cdn.discordapp.com/emojis/666413815344267269.png) Fine cloth
+![Fine cloth](https://cdn.discordapp.com/emojis/666413815344267269.png) [Fine cloth](https://github.com/Suiticals/Suity-Bot/wiki/Fine cloth)

@@ -1,1 +1,1 @@
-![Herring](https://cdn.discordapp.com/emojis/663805555210453002.png) Herring
+![Herring](https://cdn.discordapp.com/emojis/663805555210453002.png) [Herring](https://github.com/Suiticals/Suity-Bot/wiki/Herring)

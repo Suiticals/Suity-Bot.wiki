@@ -1,1 +1,1 @@
-![Mahogany fire](https://cdn.discordapp.com/emojis/673880716379029504.png) Mahogany fire
+![Mahogany fire](https://cdn.discordapp.com/emojis/673880716379029504.png) [Mahogany fire](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany fire)

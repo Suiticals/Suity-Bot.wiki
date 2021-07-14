@@ -1,1 +1,1 @@
-![Bone bolt](https://cdn.discordapp.com/emojis/787000993313194061.png) Bone bolt
+![Bone bolt](https://cdn.discordapp.com/emojis/787000993313194061.png) [Bone bolt](https://github.com/Suiticals/Suity-Bot/wiki/Bone bolt)

@@ -1,1 +1,1 @@
-![Fruity mush](https://cdn.discordapp.com/emojis/786971910504185896.png) Fruity mush
+![Fruity mush](https://cdn.discordapp.com/emojis/786971910504185896.png) [Fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Fruity mush)

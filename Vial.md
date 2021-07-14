@@ -1,1 +1,1 @@
-![Vial](https://cdn.discordapp.com/emojis/663135442769805318.png) Vial
+![Vial](https://cdn.discordapp.com/emojis/663135442769805318.png) [Vial](https://github.com/Suiticals/Suity-Bot/wiki/Vial)

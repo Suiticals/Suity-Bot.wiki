@@ -1,1 +1,1 @@
-![Dagannoth egg](https://cdn.discordapp.com/emojis/805449563670446130.png) Dagannoth egg
+![Dagannoth egg](https://cdn.discordapp.com/emojis/805449563670446130.png) [Dagannoth egg](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth egg)

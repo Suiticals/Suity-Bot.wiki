@@ -1,1 +1,1 @@
-![Carapace stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) Carapace stethoscope
+![Carapace stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png) [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace stethoscope)

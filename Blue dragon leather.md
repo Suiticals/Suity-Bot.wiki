@@ -1,1 +1,1 @@
-![Blue dragon leather](https://cdn.discordapp.com/emojis/666895676717793300.png) Blue dragon leather
+![Blue dragon leather](https://cdn.discordapp.com/emojis/666895676717793300.png) [Blue dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Blue dragon leather)

@@ -1,1 +1,1 @@
-![Hard leather body](https://cdn.discordapp.com/emojis/666898229421408275.png) Hard leather body
+![Hard leather body](https://cdn.discordapp.com/emojis/666898229421408275.png) [Hard leather body](https://github.com/Suiticals/Suity-Bot/wiki/Hard leather body)

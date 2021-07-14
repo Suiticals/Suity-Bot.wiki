@@ -1,1 +1,1 @@
-![Studded leather boots](https://cdn.discordapp.com/emojis/666898912237453333.png) Studded leather boots
+![Studded leather boots](https://cdn.discordapp.com/emojis/666898912237453333.png) [Studded leather boots](https://github.com/Suiticals/Suity-Bot/wiki/Studded leather boots)

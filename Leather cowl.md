@@ -1,1 +1,1 @@
-![Leather cowl](https://cdn.discordapp.com/emojis/666895762373869568.png) Leather cowl
+![Leather cowl](https://cdn.discordapp.com/emojis/666895762373869568.png) [Leather cowl](https://github.com/Suiticals/Suity-Bot/wiki/Leather cowl)

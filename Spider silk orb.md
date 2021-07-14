@@ -1,1 +1,1 @@
-![Spider silk orb](https://cdn.discordapp.com/emojis/789940140763512894.png) Spider silk orb
+![Spider silk orb](https://cdn.discordapp.com/emojis/789940140763512894.png) [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider silk orb)

@@ -1,1 +1,1 @@
-![Rune platebody](https://cdn.discordapp.com/emojis/665787429071880222.png) Rune platebody
+![Rune platebody](https://cdn.discordapp.com/emojis/665787429071880222.png) [Rune platebody](https://github.com/Suiticals/Suity-Bot/wiki/Rune platebody)

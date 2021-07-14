@@ -1,1 +1,1 @@
-![Steel gauntlets](https://cdn.discordapp.com/emojis/787101533807443969.png) Steel gauntlets
+![Steel gauntlets](https://cdn.discordapp.com/emojis/787101533807443969.png) [Steel gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Steel gauntlets)

@@ -1,1 +1,1 @@
-![Dark mystic skirt](https://cdn.discordapp.com/emojis/679137038196539402.png) Dark mystic skirt
+![Dark mystic skirt](https://cdn.discordapp.com/emojis/679137038196539402.png) [Dark mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dark mystic skirt)

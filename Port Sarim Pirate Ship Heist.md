@@ -1,1 +1,1 @@
-![Port Sarim Pirate Ship Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) Port Sarim Pirate Ship Heist
+![Port Sarim Pirate Ship Heist](https://cdn.discordapp.com/emojis/786707088701259826.png) [Port Sarim Pirate Ship Heist](https://github.com/Suiticals/Suity-Bot/wiki/Port Sarim Pirate Ship Heist)

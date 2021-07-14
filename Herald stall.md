@@ -1,1 +1,1 @@
-![Herald stall](https://cdn.discordapp.com/emojis/712440414136959006.png) Herald stall
+![Herald stall](https://cdn.discordapp.com/emojis/712440414136959006.png) [Herald stall](https://github.com/Suiticals/Suity-Bot/wiki/Herald stall)

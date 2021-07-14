@@ -1,1 +1,1 @@
-![Ruined dragon lump](https://cdn.discordapp.com/emojis/855130952950874182.png) Ruined dragon lump
+![Ruined dragon lump](https://cdn.discordapp.com/emojis/855130952950874182.png) [Ruined dragon lump](https://github.com/Suiticals/Suity-Bot/wiki/Ruined dragon lump)

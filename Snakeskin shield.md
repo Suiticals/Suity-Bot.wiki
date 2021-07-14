@@ -1,1 +1,1 @@
-None Snakeskin shield
+None [Snakeskin shield](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin shield)

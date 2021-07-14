@@ -1,1 +1,1 @@
-![Ward of subjugation](https://cdn.discordapp.com/emojis/805468014039269386.png) Ward of subjugation
+![Ward of subjugation](https://cdn.discordapp.com/emojis/805468014039269386.png) [Ward of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Ward of subjugation)
