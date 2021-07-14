@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786703772561834004.png width=32 height=32> [Cave rubble](https://github.com/Suiticals/Suity-Bot/wiki/Cave-rubble)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772561834004.png width=25 height=25> [Cave rubble](https://github.com/Suiticals/Suity-Bot/wiki/Cave-rubble)<br><br>

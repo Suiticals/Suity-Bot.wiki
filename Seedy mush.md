@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786971910679429130.png width=32 height=32> [Seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Seedy-mush)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786971910679429130.png width=25 height=25> [Seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Seedy-mush)<br><br>

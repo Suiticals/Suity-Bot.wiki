@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787101533577412665.png width=32 height=32> [Black gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Black-gauntlets)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787101533577412665.png width=25 height=25> [Black gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Black-gauntlets)<br><br>

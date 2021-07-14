@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/661749546275045411.png width=32 height=32> [Uncut red topaz](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-red-topaz)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749546275045411.png width=25 height=25> [Uncut red topaz](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-red-topaz)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/789927087371845682.png width=32 height=32> [Chaos druidic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-druidic-cloth)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789927087371845682.png width=25 height=25> [Chaos druidic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-druidic-cloth)<br><br>

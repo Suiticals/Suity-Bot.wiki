@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=32 height=32> [Potato](https://github.com/Suiticals/Suity-Bot/wiki/Potato)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=25 height=25> [Potato](https://github.com/Suiticals/Suity-Bot/wiki/Potato)<br><br>

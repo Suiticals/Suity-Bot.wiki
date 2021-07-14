@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=32 height=32> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points)<br><br>
+<img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=25 height=25> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points)<br><br>

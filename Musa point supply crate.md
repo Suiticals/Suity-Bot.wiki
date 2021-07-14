@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712618056483995669.png width=32 height=32> [Musa point supply crate](https://github.com/Suiticals/Suity-Bot/wiki/Musa-point-supply-crate)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712618056483995669.png width=25 height=25> [Musa point supply crate](https://github.com/Suiticals/Suity-Bot/wiki/Musa-point-supply-crate)<br><br>

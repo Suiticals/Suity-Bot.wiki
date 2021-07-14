@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802916994068381760.png width=32 height=32> [Clockwork components](https://github.com/Suiticals/Suity-Bot/wiki/Clockwork-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802916994068381760.png width=25 height=25> [Clockwork components](https://github.com/Suiticals/Suity-Bot/wiki/Clockwork-components)<br><br>

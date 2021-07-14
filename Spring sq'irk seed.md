@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787677171979780126.png width=32 height=32> [Spring sq'irk seed](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787677171979780126.png width=25 height=25> [Spring sq'irk seed](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-seed)<br><br>

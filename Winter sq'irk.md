@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786703772503506944.png width=32 height=32> [Winter sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772503506944.png width=25 height=25> [Winter sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk)<br><br>

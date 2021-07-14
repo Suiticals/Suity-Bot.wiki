@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=32 height=32> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=25 height=25> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368273842217.png width=32 height=32> [Shadow Tendrils](https://github.com/Suiticals/Suity-Bot/wiki/Shadow-Tendrils)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368273842217.png width=25 height=25> [Shadow Tendrils](https://github.com/Suiticals/Suity-Bot/wiki/Shadow-Tendrils)<br><br>

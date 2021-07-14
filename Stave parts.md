@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802910118832242759.png width=32 height=32> [Stave parts](https://github.com/Suiticals/Suity-Bot/wiki/Stave-parts)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802910118832242759.png width=25 height=25> [Stave parts](https://github.com/Suiticals/Suity-Bot/wiki/Stave-parts)<br><br>

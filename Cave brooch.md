@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786703772545056798.png width=32 height=32> [Cave brooch](https://github.com/Suiticals/Suity-Bot/wiki/Cave-brooch)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772545056798.png width=25 height=25> [Cave brooch](https://github.com/Suiticals/Suity-Bot/wiki/Cave-brooch)<br><br>

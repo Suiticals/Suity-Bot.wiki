@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563678441514.png width=32 height=32> [Ourg bones](https://github.com/Suiticals/Suity-Bot/wiki/Ourg-bones)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563678441514.png width=25 height=25> [Ourg bones](https://github.com/Suiticals/Suity-Bot/wiki/Ourg-bones)<br><br>

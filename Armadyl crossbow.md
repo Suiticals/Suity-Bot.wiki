@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468013964689450.png width=32 height=32> [Armadyl crossbow](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-crossbow)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468013964689450.png width=25 height=25> [Armadyl crossbow](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-crossbow)<br><br>

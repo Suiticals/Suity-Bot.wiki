@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787000993560789053.png width=32 height=32> [Focus sight](https://github.com/Suiticals/Suity-Bot/wiki/Focus-sight)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787000993560789053.png width=25 height=25> [Focus sight](https://github.com/Suiticals/Suity-Bot/wiki/Focus-sight)<br><br>

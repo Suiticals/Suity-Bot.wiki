@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563527315467.png width=32 height=32> [Saradomin's whisper](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-whisper)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563527315467.png width=25 height=25> [Saradomin's whisper](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-whisper)<br><br>

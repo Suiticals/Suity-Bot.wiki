@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468013972291594.png width=32 height=32> [Armadyl chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-chainskirt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468013972291594.png width=25 height=25> [Armadyl chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-chainskirt)<br><br>

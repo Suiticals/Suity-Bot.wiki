@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800230030520221717.png width=32 height=32> [Asphyxiate](https://github.com/Suiticals/Suity-Bot/wiki/Asphyxiate)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800230030520221717.png width=25 height=25> [Asphyxiate](https://github.com/Suiticals/Suity-Bot/wiki/Asphyxiate)<br><br>

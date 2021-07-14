@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368308051988.png width=32 height=32> [Snipe](https://github.com/Suiticals/Suity-Bot/wiki/Snipe)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368308051988.png width=25 height=25> [Snipe](https://github.com/Suiticals/Suity-Bot/wiki/Snipe)<br><br>

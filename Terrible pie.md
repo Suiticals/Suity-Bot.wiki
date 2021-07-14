@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/808817057495253039.png width=32 height=32> [Terrible pie](https://github.com/Suiticals/Suity-Bot/wiki/Terrible-pie)<br><br>
+<img src=https://cdn.discordapp.com/emojis/808817057495253039.png width=25 height=25> [Terrible pie](https://github.com/Suiticals/Suity-Bot/wiki/Terrible-pie)<br><br>

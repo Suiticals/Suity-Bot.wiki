@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712612069072961588.png width=32 height=32> [Kharidian headpiece](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-headpiece)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712612069072961588.png width=25 height=25> [Kharidian headpiece](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-headpiece)<br><br>

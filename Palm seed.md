@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786959340589678603.png width=32 height=32> [Palm seed](https://github.com/Suiticals/Suity-Bot/wiki/Palm-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786959340589678603.png width=25 height=25> [Palm seed](https://github.com/Suiticals/Suity-Bot/wiki/Palm-seed)<br><br>

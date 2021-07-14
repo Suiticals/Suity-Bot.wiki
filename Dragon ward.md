@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/789925293434601503.png width=32 height=32> [Dragon ward](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-ward)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789925293434601503.png width=25 height=25> [Dragon ward](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-ward)<br><br>

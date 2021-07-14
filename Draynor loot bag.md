@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=32 height=32> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=25 height=25> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag)<br><br>

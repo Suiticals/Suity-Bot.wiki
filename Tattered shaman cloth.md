@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=32 height=32> [Tattered shaman cloth](https://github.com/Suiticals/Suity-Bot/wiki/Tattered-shaman-cloth)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=25 height=25> [Tattered shaman cloth](https://github.com/Suiticals/Suity-Bot/wiki/Tattered-shaman-cloth)<br><br>

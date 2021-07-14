@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368671776808.png width=32 height=32> [Dragon Breath](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-Breath)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368671776808.png width=25 height=25> [Dragon Breath](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-Breath)<br><br>

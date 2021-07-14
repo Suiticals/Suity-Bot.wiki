@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468014148452363.png width=32 height=32> [Seercull](https://github.com/Suiticals/Suity-Bot/wiki/Seercull)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014148452363.png width=25 height=25> [Seercull](https://github.com/Suiticals/Suity-Bot/wiki/Seercull)<br><br>

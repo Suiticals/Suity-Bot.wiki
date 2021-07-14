@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/855097266225283073.png width=32 height=32> [Ifrit handle](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-handle)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855097266225283073.png width=25 height=25> [Ifrit handle](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-handle)<br><br>

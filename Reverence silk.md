@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860937884534308885.png width=32 height=32> [Reverence silk](https://github.com/Suiticals/Suity-Bot/wiki/Reverence-silk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860937884534308885.png width=25 height=25> [Reverence silk](https://github.com/Suiticals/Suity-Bot/wiki/Reverence-silk)<br><br>

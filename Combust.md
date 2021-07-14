@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368042631198.png width=32 height=32> [Combust](https://github.com/Suiticals/Suity-Bot/wiki/Combust)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368042631198.png width=25 height=25> [Combust](https://github.com/Suiticals/Suity-Bot/wiki/Combust)<br><br>

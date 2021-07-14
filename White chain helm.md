@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787451151381299261.png width=32 height=32> [White chain helm](https://github.com/Suiticals/Suity-Bot/wiki/White-chain-helm)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787451151381299261.png width=25 height=25> [White chain helm](https://github.com/Suiticals/Suity-Bot/wiki/White-chain-helm)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=32 height=32> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=25 height=25> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=32 height=32> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=25 height=25> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation)<br><br>

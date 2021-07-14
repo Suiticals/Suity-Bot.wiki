@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800136914661408779.png width=32 height=32> [Hurricane](https://github.com/Suiticals/Suity-Bot/wiki/Hurricane)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914661408779.png width=25 height=25> [Hurricane](https://github.com/Suiticals/Suity-Bot/wiki/Hurricane)<br><br>

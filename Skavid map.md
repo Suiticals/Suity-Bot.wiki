@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/808814341704122440.png width=32 height=32> [Skavid map](https://github.com/Suiticals/Suity-Bot/wiki/Skavid-map)<br><br>
+<img src=https://cdn.discordapp.com/emojis/808814341704122440.png width=25 height=25> [Skavid map](https://github.com/Suiticals/Suity-Bot/wiki/Skavid-map)<br><br>

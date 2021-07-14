@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/808814341654183938.png width=32 height=32> [Cave nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade)<br><br>
+<img src=https://cdn.discordapp.com/emojis/808814341654183938.png width=25 height=25> [Cave nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade)<br><br>

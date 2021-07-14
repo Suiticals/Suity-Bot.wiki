@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786975825105911808.png width=32 height=32> [Royal dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-egg)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786975825105911808.png width=25 height=25> [Royal dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-egg)<br><br>

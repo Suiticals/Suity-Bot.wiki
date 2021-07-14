@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787000993178058774.png width=32 height=32> [Sulphur](https://github.com/Suiticals/Suity-Bot/wiki/Sulphur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787000993178058774.png width=25 height=25> [Sulphur](https://github.com/Suiticals/Suity-Bot/wiki/Sulphur)<br><br>

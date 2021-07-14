@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712616882187796491.png width=32 height=32> [Knight's crest](https://github.com/Suiticals/Suity-Bot/wiki/Knight's-crest)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712616882187796491.png width=25 height=25> [Knight's crest](https://github.com/Suiticals/Suity-Bot/wiki/Knight's-crest)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802910118781779968.png width=32 height=32> [Junk](https://github.com/Suiticals/Suity-Bot/wiki/Junk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802910118781779968.png width=25 height=25> [Junk](https://github.com/Suiticals/Suity-Bot/wiki/Junk)<br><br>

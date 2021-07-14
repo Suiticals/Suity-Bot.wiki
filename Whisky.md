@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786963136414351371.png width=32 height=32> [Whisky](https://github.com/Suiticals/Suity-Bot/wiki/Whisky)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786963136414351371.png width=25 height=25> [Whisky](https://github.com/Suiticals/Suity-Bot/wiki/Whisky)<br><br>

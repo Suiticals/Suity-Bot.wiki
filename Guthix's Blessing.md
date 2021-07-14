@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800232732465692683.png width=32 height=32> [Guthix's Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Guthix's-Blessing)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800232732465692683.png width=25 height=25> [Guthix's Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Guthix's-Blessing)<br><br>

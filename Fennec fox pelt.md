@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860931756181815326.png width=32 height=32> [Fennec fox pelt](https://github.com/Suiticals/Suity-Bot/wiki/Fennec-fox-pelt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931756181815326.png width=25 height=25> [Fennec fox pelt](https://github.com/Suiticals/Suity-Bot/wiki/Fennec-fox-pelt)<br><br>

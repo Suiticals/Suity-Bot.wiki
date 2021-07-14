@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/665791192189108244.png width=32 height=32> [Rosemary seed](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/665791192189108244.png width=25 height=25> [Rosemary seed](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-seed)<br><br>

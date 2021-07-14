@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712616825967345676.png width=32 height=32> [Squad sigil](https://github.com/Suiticals/Suity-Bot/wiki/Squad-sigil)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712616825967345676.png width=25 height=25> [Squad sigil](https://github.com/Suiticals/Suity-Bot/wiki/Squad-sigil)<br><br>

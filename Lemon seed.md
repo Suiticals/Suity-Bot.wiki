@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787681514363027476.png width=32 height=32> [Lemon seed](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787681514363027476.png width=25 height=25> [Lemon seed](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-seed)<br><br>

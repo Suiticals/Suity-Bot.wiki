@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786711165513367552.png width=32 height=32> [Cape of legends](https://github.com/Suiticals/Suity-Bot/wiki/Cape-of-legends)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165513367552.png width=25 height=25> [Cape of legends](https://github.com/Suiticals/Suity-Bot/wiki/Cape-of-legends)<br><br>

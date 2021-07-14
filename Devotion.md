@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368563642378.png width=32 height=32> [Devotion](https://github.com/Suiticals/Suity-Bot/wiki/Devotion)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368563642378.png width=25 height=25> [Devotion](https://github.com/Suiticals/Suity-Bot/wiki/Devotion)<br><br>

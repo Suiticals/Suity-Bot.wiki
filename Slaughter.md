@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800136918318710824.png width=32 height=32> [Slaughter](https://github.com/Suiticals/Suity-Bot/wiki/Slaughter)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136918318710824.png width=25 height=25> [Slaughter](https://github.com/Suiticals/Suity-Bot/wiki/Slaughter)<br><br>

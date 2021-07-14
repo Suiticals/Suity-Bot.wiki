@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787000992990232617.png width=32 height=32> [Tortoise shell](https://github.com/Suiticals/Suity-Bot/wiki/Tortoise-shell)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787000992990232617.png width=25 height=25> [Tortoise shell](https://github.com/Suiticals/Suity-Bot/wiki/Tortoise-shell)<br><br>

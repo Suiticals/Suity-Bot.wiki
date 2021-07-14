@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786971910150946837.png width=32 height=32> [Flowery mush](https://github.com/Suiticals/Suity-Bot/wiki/Flowery-mush)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786971910150946837.png width=25 height=25> [Flowery mush](https://github.com/Suiticals/Suity-Bot/wiki/Flowery-mush)<br><br>

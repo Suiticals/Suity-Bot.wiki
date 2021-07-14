@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=32 height=32> [Mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mirror)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=25 height=25> [Mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mirror)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802910118722273321.png width=32 height=32> [Crystal parts](https://github.com/Suiticals/Suity-Bot/wiki/Crystal-parts)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802910118722273321.png width=25 height=25> [Crystal parts](https://github.com/Suiticals/Suity-Bot/wiki/Crystal-parts)<br><br>

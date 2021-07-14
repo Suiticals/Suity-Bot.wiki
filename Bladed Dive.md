@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800136914433867787.png width=32 height=32> [Bladed Dive](https://github.com/Suiticals/Suity-Bot/wiki/Bladed-Dive)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914433867787.png width=25 height=25> [Bladed Dive](https://github.com/Suiticals/Suity-Bot/wiki/Bladed-Dive)<br><br>

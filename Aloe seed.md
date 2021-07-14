@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/857741246961156156.png width=32 height=32> [Aloe seed](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/857741246961156156.png width=25 height=25> [Aloe seed](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-seed)<br><br>

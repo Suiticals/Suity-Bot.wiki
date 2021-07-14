@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800136914476728341.png width=32 height=32> [Frenzy](https://github.com/Suiticals/Suity-Bot/wiki/Frenzy)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914476728341.png width=25 height=25> [Frenzy](https://github.com/Suiticals/Suity-Bot/wiki/Frenzy)<br><br>

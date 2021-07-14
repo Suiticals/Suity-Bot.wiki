@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/679067020595167232.png width=32 height=32> [Desert devil fur](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-fur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067020595167232.png width=25 height=25> [Desert devil fur](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-fur)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=32 height=32> [Garden of tranquility log](https://github.com/Suiticals/Suity-Bot/wiki/Garden-of-tranquility-log)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=25 height=25> [Garden of tranquility log](https://github.com/Suiticals/Suity-Bot/wiki/Garden-of-tranquility-log)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802914619970420757.png width=32 height=32> [Shifting components](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914619970420757.png width=25 height=25> [Shifting components](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-components)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786959340555993101.png width=32 height=32> [Black dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786959340555993101.png width=25 height=25> [Black dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide)<br><br>

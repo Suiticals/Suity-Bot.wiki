@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563674116147.png width=32 height=32> [Farseer helm](https://github.com/Suiticals/Suity-Bot/wiki/Farseer-helm)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563674116147.png width=25 height=25> [Farseer helm](https://github.com/Suiticals/Suity-Bot/wiki/Farseer-helm)<br><br>

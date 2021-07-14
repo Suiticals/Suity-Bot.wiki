@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=32 height=32> [Lumberjack gloves](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-gloves)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=25 height=25> [Lumberjack gloves](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-gloves)<br><br>

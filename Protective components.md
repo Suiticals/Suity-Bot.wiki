@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=32 height=32> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=25 height=25> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components)<br><br>

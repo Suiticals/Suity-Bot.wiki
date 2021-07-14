@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712616901351571486.png width=32 height=32> [Hero's crest](https://github.com/Suiticals/Suity-Bot/wiki/Hero's-crest)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712616901351571486.png width=25 height=25> [Hero's crest](https://github.com/Suiticals/Suity-Bot/wiki/Hero's-crest)<br><br>

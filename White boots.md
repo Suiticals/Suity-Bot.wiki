@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787449977197821954.png width=32 height=32> [White boots](https://github.com/Suiticals/Suity-Bot/wiki/White-boots)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787449977197821954.png width=25 height=25> [White boots](https://github.com/Suiticals/Suity-Bot/wiki/White-boots)<br><br>

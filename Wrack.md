@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800136914866929704.png width=32 height=32> [Wrack](https://github.com/Suiticals/Suity-Bot/wiki/Wrack)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914866929704.png width=25 height=25> [Wrack](https://github.com/Suiticals/Suity-Bot/wiki/Wrack)<br><br>

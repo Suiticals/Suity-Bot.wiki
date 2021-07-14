@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786711165530144788.png width=32 height=32> [Excalibur](https://github.com/Suiticals/Suity-Bot/wiki/Excalibur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165530144788.png width=25 height=25> [Excalibur](https://github.com/Suiticals/Suity-Bot/wiki/Excalibur)<br><br>

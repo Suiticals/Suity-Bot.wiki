@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=32 height=32> [Irit seed](https://github.com/Suiticals/Suity-Bot/wiki/Irit-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=25 height=25> [Irit seed](https://github.com/Suiticals/Suity-Bot/wiki/Irit-seed)<br><br>

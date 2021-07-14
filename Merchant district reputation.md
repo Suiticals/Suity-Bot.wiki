@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/855135585627013150.png width=32 height=32> [Merchant district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-reputation)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855135585627013150.png width=25 height=25> [Merchant district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-reputation)<br><br>

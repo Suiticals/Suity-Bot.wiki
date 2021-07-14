@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786711165597253685.png width=32 height=32> [Crown jewels](https://github.com/Suiticals/Suity-Bot/wiki/Crown-jewels)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165597253685.png width=25 height=25> [Crown jewels](https://github.com/Suiticals/Suity-Bot/wiki/Crown-jewels)<br><br>

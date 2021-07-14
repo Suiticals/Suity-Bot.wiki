@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786711165506027550.png width=32 height=32> [Toad's legs](https://github.com/Suiticals/Suity-Bot/wiki/Toad's-legs)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165506027550.png width=25 height=25> [Toad's legs](https://github.com/Suiticals/Suity-Bot/wiki/Toad's-legs)<br><br>

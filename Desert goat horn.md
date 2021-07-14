@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860931755967774770.png width=32 height=32> [Desert goat horn](https://github.com/Suiticals/Suity-Bot/wiki/Desert-goat-horn)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931755967774770.png width=25 height=25> [Desert goat horn](https://github.com/Suiticals/Suity-Bot/wiki/Desert-goat-horn)<br><br>

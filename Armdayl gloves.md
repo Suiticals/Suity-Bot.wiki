@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468014027735050.png width=32 height=32> [Armdayl gloves](https://github.com/Suiticals/Suity-Bot/wiki/Armdayl-gloves)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014027735050.png width=25 height=25> [Armdayl gloves](https://github.com/Suiticals/Suity-Bot/wiki/Armdayl-gloves)<br><br>

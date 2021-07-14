@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=32 height=32> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=25 height=25> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering)<br><br>

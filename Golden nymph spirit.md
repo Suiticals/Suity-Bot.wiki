@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824773030509150289.png width=32 height=32> [Golden nymph spirit](https://github.com/Suiticals/Suity-Bot/wiki/Golden-nymph-spirit)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824773030509150289.png width=25 height=25> [Golden nymph spirit](https://github.com/Suiticals/Suity-Bot/wiki/Golden-nymph-spirit)<br><br>

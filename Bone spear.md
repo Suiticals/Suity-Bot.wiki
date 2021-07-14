@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787000993287766047.png width=32 height=32> [Bone spear](https://github.com/Suiticals/Suity-Bot/wiki/Bone-spear)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787000993287766047.png width=25 height=25> [Bone spear](https://github.com/Suiticals/Suity-Bot/wiki/Bone-spear)<br><br>

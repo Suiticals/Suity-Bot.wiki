@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800230074695548939.png width=32 height=32> [Tuska's Wrath](https://github.com/Suiticals/Suity-Bot/wiki/Tuska's-Wrath)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800230074695548939.png width=25 height=25> [Tuska's Wrath](https://github.com/Suiticals/Suity-Bot/wiki/Tuska's-Wrath)<br><br>

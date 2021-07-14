@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/663136988521693233.png width=32 height=32> [Grimy cadantine](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-cadantine)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663136988521693233.png width=25 height=25> [Grimy cadantine](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-cadantine)<br><br>

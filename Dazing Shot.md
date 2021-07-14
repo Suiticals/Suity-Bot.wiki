@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368286294027.png width=32 height=32> [Dazing Shot](https://github.com/Suiticals/Suity-Bot/wiki/Dazing-Shot)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368286294027.png width=25 height=25> [Dazing Shot](https://github.com/Suiticals/Suity-Bot/wiki/Dazing-Shot)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824710829190414357.png width=32 height=32> [Sandy hand](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-hand)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710829190414357.png width=25 height=25> [Sandy hand](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-hand)<br><br>

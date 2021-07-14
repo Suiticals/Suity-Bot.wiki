@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563392573447.png width=32 height=32> [Dagannoth scale](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-scale)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563392573447.png width=25 height=25> [Dagannoth scale](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-scale)<br><br>

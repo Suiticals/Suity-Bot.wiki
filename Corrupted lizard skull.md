@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/860931755971969034.png width=32 height=32> [Corrupted lizard skull](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-lizard-skull)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931755971969034.png width=25 height=25> [Corrupted lizard skull](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-lizard-skull)<br><br>

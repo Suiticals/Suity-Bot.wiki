@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786985712741253130.png width=32 height=32> [Zygomite fruit](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-fruit)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712741253130.png width=25 height=25> [Zygomite fruit](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-fruit)<br><br>

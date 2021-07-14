@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712614820322607104.png width=32 height=32> [Rolling pin](https://github.com/Suiticals/Suity-Bot/wiki/Rolling-pin)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712614820322607104.png width=25 height=25> [Rolling pin](https://github.com/Suiticals/Suity-Bot/wiki/Rolling-pin)<br><br>

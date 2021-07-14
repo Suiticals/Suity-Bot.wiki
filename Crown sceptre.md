@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786711165526867999.png width=32 height=32> [Crown sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Crown-sceptre)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165526867999.png width=25 height=25> [Crown sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Crown-sceptre)<br><br>

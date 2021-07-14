@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=32 height=32> [Pirate loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-loot-bag)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=25 height=25> [Pirate loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-loot-bag)<br><br>

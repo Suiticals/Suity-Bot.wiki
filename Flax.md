@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=32 height=32> [Flax](https://github.com/Suiticals/Suity-Bot/wiki/Flax)<br><br>
+<img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=25 height=25> [Flax](https://github.com/Suiticals/Suity-Bot/wiki/Flax)<br><br>

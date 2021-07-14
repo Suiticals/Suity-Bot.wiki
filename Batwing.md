@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/666408806103777281.png width=32 height=32> [Batwing](https://github.com/Suiticals/Suity-Bot/wiki/Batwing)<br><br>
+<img src=https://cdn.discordapp.com/emojis/666408806103777281.png width=25 height=25> [Batwing](https://github.com/Suiticals/Suity-Bot/wiki/Batwing)<br><br>

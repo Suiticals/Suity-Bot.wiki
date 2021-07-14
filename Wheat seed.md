@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/663809220193419265.png width=32 height=32> [Wheat seed](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663809220193419265.png width=25 height=25> [Wheat seed](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-seed)<br><br>

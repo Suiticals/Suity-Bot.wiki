@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468014081212436.png width=32 height=32> [Gown of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Gown-of-subjugation)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014081212436.png width=25 height=25> [Gown of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Gown-of-subjugation)<br><br>

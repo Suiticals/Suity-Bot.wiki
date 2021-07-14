@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/663810573175357460.png width=32 height=32> [Strawberry](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663810573175357460.png width=25 height=25> [Strawberry](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry)<br><br>

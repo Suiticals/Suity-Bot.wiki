@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=32 height=32> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries)<br><br>
+<img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=25 height=25> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries)<br><br>

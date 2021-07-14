@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805468014300233758.png width=32 height=32> [Zamorak hilt](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak-hilt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014300233758.png width=25 height=25> [Zamorak hilt](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak-hilt)<br><br>
