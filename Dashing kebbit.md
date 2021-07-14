@@ -1,1 +1,1 @@
-<:i2:678358512392470539> **Dashing kebbit**
+![Dashing kebbit](https://cdn.discordapp.com/emojis/2678358512392470539.png) Dashing kebbit

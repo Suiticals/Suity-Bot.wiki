@@ -1,1 +1,1 @@
-<:a9:786707088701259826> **HAM Hideout Heist**
+![HAM Hideout Heist](https://cdn.discordapp.com/emojis/9786707088701259826.png) HAM Hideout Heist

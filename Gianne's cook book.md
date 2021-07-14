@@ -1,1 +1,1 @@
-<:a2:787682804447707156> **Gianne's cook book**
+![Gianne's cook book](https://cdn.discordapp.com/emojis/2787682804447707156.png) Gianne's cook book

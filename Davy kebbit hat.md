@@ -1,1 +1,1 @@
-<:m2:679122306043346974> **Davy kebbit hat**
+![Davy kebbit hat](https://cdn.discordapp.com/emojis/2679122306043346974.png) Davy kebbit hat

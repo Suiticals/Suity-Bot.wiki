@@ -1,1 +1,1 @@
-<:b2:676236765417308208> **Redberry bush**
+![Redberry bush](https://cdn.discordapp.com/emojis/2676236765417308208.png) Redberry bush

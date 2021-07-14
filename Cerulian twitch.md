@@ -1,1 +1,1 @@
-<:x1:678356552104673300> **Cerulian twitch**
+![Cerulian twitch](https://cdn.discordapp.com/emojis/1678356552104673300.png) Cerulian twitch

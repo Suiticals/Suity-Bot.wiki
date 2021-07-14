@@ -1,1 +1,1 @@
-<:50:802910118810353664> **Metallic parts**
+![Metallic parts](https://cdn.discordapp.com/emojis/50802910118810353664.png) Metallic parts

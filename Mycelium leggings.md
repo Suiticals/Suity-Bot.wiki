@@ -1,1 +1,1 @@
-<:y1:666407129896321056> **Mycelium leggings**
+![Mycelium leggings](https://cdn.discordapp.com/emojis/1666407129896321056.png) Mycelium leggings

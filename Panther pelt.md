@@ -1,1 +1,1 @@
-<:t1:679067083891277826> **Panther pelt**
+![Panther pelt](https://cdn.discordapp.com/emojis/1679067083891277826.png) Panther pelt

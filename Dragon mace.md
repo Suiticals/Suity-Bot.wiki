@@ -1,1 +1,1 @@
-<:22:857741246737809446> **Dragon mace**
+![Dragon mace](https://cdn.discordapp.com/emojis/22857741246737809446.png) Dragon mace

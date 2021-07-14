@@ -1,1 +1,1 @@
-<:r_:582634804651229196> **Bricks**
+![Bricks](https://cdn.discordapp.com/emojis/582634804651229196.png) Bricks

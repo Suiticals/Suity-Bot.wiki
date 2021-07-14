@@ -1,1 +1,1 @@
-<:ot:665782065270095872> **Oak tree**
+![Oak tree](https://cdn.discordapp.com/emojis/665782065270095872.png) Oak tree

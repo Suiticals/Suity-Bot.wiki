@@ -1,1 +1,1 @@
-<:48:802914619974352927> **Avernic components**
+![Avernic components](https://cdn.discordapp.com/emojis/48802914619974352927.png) Avernic components

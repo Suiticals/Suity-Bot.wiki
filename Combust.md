@@ -1,1 +1,1 @@
-<:13:800146368042631198> **Combust**
+![Combust](https://cdn.discordapp.com/emojis/13800146368042631198.png) Combust

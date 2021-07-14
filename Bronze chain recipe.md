@@ -1,1 +1,1 @@
-<:16:787000993505214474> **Bronze chain recipe**
+![Bronze chain recipe](https://cdn.discordapp.com/emojis/16787000993505214474.png) Bronze chain recipe

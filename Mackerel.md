@@ -1,1 +1,1 @@
-<:cm:663805590711304243> **Mackerel**
+![Mackerel](https://cdn.discordapp.com/emojis/663805590711304243.png) Mackerel

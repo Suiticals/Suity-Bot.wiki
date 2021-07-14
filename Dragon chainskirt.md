@@ -1,1 +1,1 @@
-<:a1:787447942553272372> **Dragon chainskirt**
+![Dragon chainskirt](https://cdn.discordapp.com/emojis/1787447942553272372.png) Dragon chainskirt

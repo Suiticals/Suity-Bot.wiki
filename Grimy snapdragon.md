@@ -1,1 +1,1 @@
-<:sn:663136755305938954> **Grimy snapdragon**
+![Grimy snapdragon](https://cdn.discordapp.com/emojis/663136755305938954.png) Grimy snapdragon

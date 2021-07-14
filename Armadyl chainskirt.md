@@ -1,1 +1,1 @@
-<:20:805468013972291594> **Armadyl chainskirt**
+![Armadyl chainskirt](https://cdn.discordapp.com/emojis/20805468013972291594.png) Armadyl chainskirt

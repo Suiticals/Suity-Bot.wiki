@@ -1,1 +1,1 @@
-<:d2:663803388957294638> **Desert sole**
+![Desert sole](https://cdn.discordapp.com/emojis/2663803388957294638.png) Desert sole

@@ -1,1 +1,1 @@
-<:26:805449563359543347> **Skeletal helm**
+![Skeletal helm](https://cdn.discordapp.com/emojis/26805449563359543347.png) Skeletal helm

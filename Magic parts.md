@@ -1,1 +1,1 @@
-<:31:802910118701170698> **Magic parts**
+![Magic parts](https://cdn.discordapp.com/emojis/31802910118701170698.png) Magic parts

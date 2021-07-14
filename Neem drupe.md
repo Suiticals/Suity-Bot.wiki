@@ -1,1 +1,1 @@
-<:36:786985712808362045> **Neem drupe**
+![Neem drupe](https://cdn.discordapp.com/emojis/36786985712808362045.png) Neem drupe

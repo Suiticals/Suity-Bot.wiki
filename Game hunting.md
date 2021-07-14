@@ -1,1 +1,1 @@
-<:13:824710828522995733> **Game hunting**
+![Game hunting](https://cdn.discordapp.com/emojis/13824710828522995733.png) Game hunting

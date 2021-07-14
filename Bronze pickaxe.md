@@ -1,1 +1,1 @@
-<:13:824750617754075186> **Bronze pickaxe**
+![Bronze pickaxe](https://cdn.discordapp.com/emojis/13824750617754075186.png) Bronze pickaxe

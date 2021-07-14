@@ -1,1 +1,1 @@
-<:32:787071991151722526>  **Chocolate bomb gnomebowl**
+![Chocolate bomb gnomebowl](https://cdn.discordapp.com/emojis/32787071991151722526.png) Chocolate bomb gnomebowl

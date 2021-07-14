@@ -1,1 +1,1 @@
-<:c1:674023927630135307> **Willow arrow shaft**
+![Willow arrow shaft](https://cdn.discordapp.com/emojis/1674023927630135307.png) Willow arrow shaft

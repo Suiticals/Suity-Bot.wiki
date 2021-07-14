@@ -1,1 +1,1 @@
-<:50:787681337645465630> **Lime seed**
+![Lime seed](https://cdn.discordapp.com/emojis/50787681337645465630.png) Lime seed

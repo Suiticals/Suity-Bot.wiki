@@ -1,1 +1,1 @@
-<:a5:786975773164044298> **Baby magical zygomite**
+![Baby magical zygomite](https://cdn.discordapp.com/emojis/5786975773164044298.png) Baby magical zygomite

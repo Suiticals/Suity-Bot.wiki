@@ -1,1 +1,1 @@
-<:ip:665309763768156180> **Iron platebody**
+![Iron platebody](https://cdn.discordapp.com/emojis/665309763768156180.png) Iron platebody

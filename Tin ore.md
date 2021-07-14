@@ -1,1 +1,1 @@
-<:h_:582634804525400092> **Tin ore**
+![Tin ore](https://cdn.discordapp.com/emojis/582634804525400092.png) Tin ore

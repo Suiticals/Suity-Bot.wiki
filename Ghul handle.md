@@ -1,1 +1,1 @@
-<:19:855097266557550612> **Ghul handle**
+![Ghul handle](https://cdn.discordapp.com/emojis/19855097266557550612.png) Ghul handle

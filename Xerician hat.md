@@ -1,1 +1,1 @@
-<:a2:679135919521005581> **Xerician hat**
+![Xerician hat](https://cdn.discordapp.com/emojis/2679135919521005581.png) Xerician hat

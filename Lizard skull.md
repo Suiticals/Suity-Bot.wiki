@@ -1,1 +1,1 @@
-<:17:786985712620273676> **Lizard skull**
+![Lizard skull](https://cdn.discordapp.com/emojis/17786985712620273676.png) Lizard skull

@@ -1,1 +1,1 @@
-<:19:860931755791482941> **Ultimate strength**
+![Ultimate strength](https://cdn.discordapp.com/emojis/19860931755791482941.png) Ultimate strength

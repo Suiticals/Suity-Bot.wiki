@@ -1,1 +1,1 @@
-<:a4:802914620405973022> **Healthy components**
+![Healthy components](https://cdn.discordapp.com/emojis/4802914620405973022.png) Healthy components

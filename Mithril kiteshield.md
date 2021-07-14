@@ -1,1 +1,1 @@
-<:mt:665311790321893407> **Mithril kiteshield**
+![Mithril kiteshield](https://cdn.discordapp.com/emojis/665311790321893407.png) Mithril kiteshield

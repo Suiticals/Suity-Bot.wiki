@@ -1,1 +1,1 @@
-<:w1:679067237893537805> **Kebbit spike**
+![Kebbit spike](https://cdn.discordapp.com/emojis/1679067237893537805.png) Kebbit spike

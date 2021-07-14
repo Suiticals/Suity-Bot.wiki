@@ -1,1 +1,1 @@
-<:21:786971837585817640> **Lizard chicken**
+![Lizard chicken](https://cdn.discordapp.com/emojis/21786971837585817640.png) Lizard chicken

@@ -1,1 +1,1 @@
-<:15:855130952614412298> **Black mushroom spore**
+![Black mushroom spore](https://cdn.discordapp.com/emojis/15855130952614412298.png) Black mushroom spore

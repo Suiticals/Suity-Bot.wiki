@@ -1,1 +1,1 @@
-<:13:860931755850203136> **Prosperity**
+![Prosperity](https://cdn.discordapp.com/emojis/13860931755850203136.png) Prosperity

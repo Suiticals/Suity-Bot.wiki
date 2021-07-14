@@ -1,1 +1,1 @@
-<:z1:666898764543295525> **Studded leather coif**
+![Studded leather coif](https://cdn.discordapp.com/emojis/1666898764543295525.png) Studded leather coif

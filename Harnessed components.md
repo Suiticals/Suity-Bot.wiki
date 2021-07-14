@@ -1,1 +1,1 @@
-<:44:802914619902394410> **Harnessed components**
+![Harnessed components](https://cdn.discordapp.com/emojis/44802914619902394410.png) Harnessed components

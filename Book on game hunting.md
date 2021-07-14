@@ -1,1 +1,1 @@
-<:a2:787682804447707156> **Book on game hunting**
+![Book on game hunting](https://cdn.discordapp.com/emojis/2787682804447707156.png) Book on game hunting

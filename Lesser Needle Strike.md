@@ -1,1 +1,1 @@
-<:25:800146368253001745> **Lesser Needle Strike**
+![Lesser Needle Strike](https://cdn.discordapp.com/emojis/25800146368253001745.png) Lesser Needle Strike

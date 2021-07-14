@@ -1,1 +1,1 @@
-<:18:786971837410050061> **Golden sheep**
+![Golden sheep](https://cdn.discordapp.com/emojis/18786971837410050061.png) Golden sheep

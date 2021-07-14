@@ -1,1 +1,1 @@
-<:a5:800146368156532748> **Lesser Combust**
+![Lesser Combust](https://cdn.discordapp.com/emojis/5800146368156532748.png) Lesser Combust

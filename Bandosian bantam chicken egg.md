@@ -1,1 +1,1 @@
-<:25:786971837723836455> **Bandosian bantam chicken egg**
+![Bandosian bantam chicken egg](https://cdn.discordapp.com/emojis/25786971837723836455.png) Bandosian bantam chicken egg

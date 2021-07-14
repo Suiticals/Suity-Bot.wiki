@@ -1,1 +1,1 @@
-<:43:860931755804065833> **Stethoscope**
+![Stethoscope](https://cdn.discordapp.com/emojis/43860931755804065833.png) Stethoscope

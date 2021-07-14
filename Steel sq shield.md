@@ -1,1 +1,1 @@
-<:sq:665311037221765146> **Steel sq shield**
+![Steel sq shield](https://cdn.discordapp.com/emojis/665311037221765146.png) Steel sq shield

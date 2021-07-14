@@ -1,1 +1,1 @@
-<:18:787694450653790239> **Super magic potion**
+![Super magic potion](https://cdn.discordapp.com/emojis/18787694450653790239.png) Super magic potion

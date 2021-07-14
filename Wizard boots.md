@@ -1,1 +1,1 @@
-<:r2:679130836737589259> **Wizard boots**
+![Wizard boots](https://cdn.discordapp.com/emojis/2679130836737589259.png) Wizard boots

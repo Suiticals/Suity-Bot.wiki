@@ -1,1 +1,1 @@
-<:f2:678339453458055171> **Bronze chain boots**
+![Bronze chain boots](https://cdn.discordapp.com/emojis/2678339453458055171.png) Bronze chain boots

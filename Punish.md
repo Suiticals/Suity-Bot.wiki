@@ -1,1 +1,1 @@
-<:40:800136915055542302> **Punish**
+![Punish](https://cdn.discordapp.com/emojis/40800136915055542302.png) Punish

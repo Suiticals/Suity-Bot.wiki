@@ -1,1 +1,1 @@
-<:23:786713093924585513> **Otto's ancient cavern book**
+![Otto's ancient cavern book](https://cdn.discordapp.com/emojis/23786713093924585513.png) Otto's ancient cavern book

@@ -1,1 +1,1 @@
-<:19:787694886979502080> **Farming potion**
+![Farming potion](https://cdn.discordapp.com/emojis/19787694886979502080.png) Farming potion

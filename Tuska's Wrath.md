@@ -1,1 +1,1 @@
-<:22:800230074695548939> **Tuska's Wrath**
+![Tuska's Wrath](https://cdn.discordapp.com/emojis/22800230074695548939.png) Tuska's Wrath

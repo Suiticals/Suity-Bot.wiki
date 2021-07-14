@@ -1,1 +1,1 @@
-<:ro:663139060012810241> **Onion**
+![Onion](https://cdn.discordapp.com/emojis/663139060012810241.png) Onion

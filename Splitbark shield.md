@@ -1,1 +1,1 @@
-<:29:789949945624526849> **Splitbark shield**
+![Splitbark shield](https://cdn.discordapp.com/emojis/29789949945624526849.png) Splitbark shield

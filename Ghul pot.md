@@ -1,1 +1,1 @@
-<:20:855097266003509281> **Ghul pot**
+![Ghul pot](https://cdn.discordapp.com/emojis/20855097266003509281.png) Ghul pot

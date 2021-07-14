@@ -1,1 +1,1 @@
-<:l2:679137115904409601> **Grifolic visor**
+![Grifolic visor](https://cdn.discordapp.com/emojis/2679137115904409601.png) Grifolic visor

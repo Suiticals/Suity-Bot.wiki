@@ -1,1 +1,1 @@
-<:20:786971837560782879> **Winterwold sheep**
+![Winterwold sheep](https://cdn.discordapp.com/emojis/20786971837560782879.png) Winterwold sheep

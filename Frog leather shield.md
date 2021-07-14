@@ -1,1 +1,1 @@
- **Frog leather shield**
+![Frog leather shield](https://cdn.discordapp.com/emojis/.png) Frog leather shield

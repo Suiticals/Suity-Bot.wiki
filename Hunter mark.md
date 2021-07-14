@@ -1,1 +1,1 @@
-<:34:860931755817435197> **Hunter mark**
+![Hunter mark](https://cdn.discordapp.com/emojis/34860931755817435197.png) Hunter mark

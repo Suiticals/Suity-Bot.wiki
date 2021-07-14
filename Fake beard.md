@@ -1,1 +1,1 @@
-<:w2:712444691131662336> **Fake beard**
+![Fake beard](https://cdn.discordapp.com/emojis/2712444691131662336.png) Fake beard

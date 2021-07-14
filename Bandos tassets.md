@@ -1,1 +1,1 @@
-<:24:805468014010826772> **Bandos tassets**
+![Bandos tassets](https://cdn.discordapp.com/emojis/24805468014010826772.png) Bandos tassets

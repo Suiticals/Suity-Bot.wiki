@@ -1,1 +1,1 @@
-<:10:789946836039237662> **Grifolic wand**
+![Grifolic wand](https://cdn.discordapp.com/emojis/10789946836039237662.png) Grifolic wand

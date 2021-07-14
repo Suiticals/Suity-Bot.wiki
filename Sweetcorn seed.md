@@ -1,1 +1,1 @@
-<:ss:663139150911897615> **Sweetcorn seed**
+![Sweetcorn seed](https://cdn.discordapp.com/emojis/663139150911897615.png) Sweetcorn seed

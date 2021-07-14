@@ -1,1 +1,1 @@
-<:30:789981238256467969> **Dark wizard hat**
+![Dark wizard hat](https://cdn.discordapp.com/emojis/30789981238256467969.png) Dark wizard hat

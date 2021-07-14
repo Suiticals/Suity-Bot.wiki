@@ -1,1 +1,1 @@
-<:18:800230074888093706> **Regenerate**
+![Regenerate](https://cdn.discordapp.com/emojis/18800230074888093706.png) Regenerate

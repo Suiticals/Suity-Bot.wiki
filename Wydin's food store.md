@@ -1,1 +1,1 @@
-<:a2:712439126003023882> **Wydin's food store**
+![Wydin's food store](https://cdn.discordapp.com/emojis/2712439126003023882.png) Wydin's food store

@@ -1,1 +1,1 @@
-<:y1:712616825967345676> **Squad sigil**
+![Squad sigil](https://cdn.discordapp.com/emojis/1712616825967345676.png) Squad sigil

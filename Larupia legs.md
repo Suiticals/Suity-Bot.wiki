@@ -1,1 +1,1 @@
-<:16:824710823099760721> **Larupia legs**
+![Larupia legs](https://cdn.discordapp.com/emojis/16824710823099760721.png) Larupia legs

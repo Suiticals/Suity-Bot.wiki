@@ -1,1 +1,1 @@
-<:27:787699156511752273> **Crafting potion**
+![Crafting potion](https://cdn.discordapp.com/emojis/27787699156511752273.png) Crafting potion

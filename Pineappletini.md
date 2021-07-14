@@ -1,1 +1,1 @@
-<:47:857741246994186250> **Pineappletini**
+![Pineappletini](https://cdn.discordapp.com/emojis/47857741246994186250.png) Pineappletini

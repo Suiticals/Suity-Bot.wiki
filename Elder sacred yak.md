@@ -1,1 +1,1 @@
-<:a2:786975773047128115> **Elder sacred yak**
+![Elder sacred yak](https://cdn.discordapp.com/emojis/2786975773047128115.png) Elder sacred yak

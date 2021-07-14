@@ -1,1 +1,1 @@
-<:g1:678347502587478097> **Yak hide body**
+![Yak hide body](https://cdn.discordapp.com/emojis/1678347502587478097.png) Yak hide body

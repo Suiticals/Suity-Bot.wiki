@@ -1,1 +1,1 @@
-<:48:787447300535615528> **Dragon gloves**
+![Dragon gloves](https://cdn.discordapp.com/emojis/48787447300535615528.png) Dragon gloves

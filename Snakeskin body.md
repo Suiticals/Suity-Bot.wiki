@@ -1,1 +1,1 @@
-<:p2:666901323584897024> **Snakeskin body**
+![Snakeskin body](https://cdn.discordapp.com/emojis/2666901323584897024.png) Snakeskin body

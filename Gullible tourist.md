@@ -1,1 +1,1 @@
- **Gullible tourist**
+![Gullible tourist](https://cdn.discordapp.com/emojis/.png) Gullible tourist

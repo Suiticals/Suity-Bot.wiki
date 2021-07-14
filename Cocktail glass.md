@@ -1,1 +1,1 @@
-<:50:786959340992331817> **Cocktail glass**
+![Cocktail glass](https://cdn.discordapp.com/emojis/50786959340992331817.png) Cocktail glass

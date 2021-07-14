@@ -1,1 +1,1 @@
-<:10:789925293434601503> **Dragon ward**
+![Dragon ward](https://cdn.discordapp.com/emojis/10789925293434601503.png) Dragon ward

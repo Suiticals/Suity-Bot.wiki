@@ -1,1 +1,1 @@
-<:31:860931755976818718> **Dexterity chronicle**
+![Dexterity chronicle](https://cdn.discordapp.com/emojis/31860931755976818718.png) Dexterity chronicle

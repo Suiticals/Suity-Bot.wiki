@@ -1,1 +1,1 @@
-<:19:857741247014764554> **Adamant mace**
+![Adamant mace](https://cdn.discordapp.com/emojis/19857741247014764554.png) Adamant mace

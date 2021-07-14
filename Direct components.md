@@ -1,1 +1,1 @@
-<:17:802914620204515368> **Direct components**
+![Direct components](https://cdn.discordapp.com/emojis/17802914620204515368.png) Direct components

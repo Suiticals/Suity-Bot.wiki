@@ -1,1 +1,1 @@
-<:30:860931755834081291> **Wisdom relic of Scabaras**
+![Wisdom relic of Scabaras](https://cdn.discordapp.com/emojis/30860931755834081291.png) Wisdom relic of Scabaras

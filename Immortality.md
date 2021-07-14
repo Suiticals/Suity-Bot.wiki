@@ -1,1 +1,1 @@
-<:a8:800230030562820107> **Immortality**
+![Immortality](https://cdn.discordapp.com/emojis/8800230030562820107.png) Immortality

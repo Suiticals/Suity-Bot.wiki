@@ -1,1 +1,1 @@
-<:42:787677172155547658> **Winter sq'irk seed**
+![Winter sq'irk seed](https://cdn.discordapp.com/emojis/42787677172155547658.png) Winter sq'irk seed

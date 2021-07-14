@@ -1,1 +1,1 @@
-<:11:857741246546313286> **Crimson marble statuette**
+![Crimson marble statuette](https://cdn.discordapp.com/emojis/11857741246546313286.png) Crimson marble statuette

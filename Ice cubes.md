@@ -1,1 +1,1 @@
-<:40:786985713018470450> **Ice cubes**
+![Ice cubes](https://cdn.discordapp.com/emojis/40786985713018470450.png) Ice cubes

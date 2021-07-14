@@ -1,1 +1,1 @@
-<:50:786991804640919612> **Granite**
+![Granite](https://cdn.discordapp.com/emojis/50786991804640919612.png) Granite

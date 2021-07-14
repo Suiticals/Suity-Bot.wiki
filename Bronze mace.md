@@ -1,1 +1,1 @@
-<:15:857741247002574878> **Bronze mace**
+![Bronze mace](https://cdn.discordapp.com/emojis/15857741247002574878.png) Bronze mace

@@ -1,1 +1,1 @@
-<:a3:786706363816476672> **Mystical mirror**
+![Mystical mirror](https://cdn.discordapp.com/emojis/3786706363816476672.png) Mystical mirror

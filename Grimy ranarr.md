@@ -1,1 +1,1 @@
-<:ra:663135962636877844> **Grimy ranarr**
+![Grimy ranarr](https://cdn.discordapp.com/emojis/663135962636877844.png) Grimy ranarr

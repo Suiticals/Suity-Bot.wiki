@@ -1,1 +1,1 @@
-<:10:797290614902226944> **Slice**
+![Slice](https://cdn.discordapp.com/emojis/10797290614902226944.png) Slice

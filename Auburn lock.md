@@ -1,1 +1,1 @@
-<:46:805449563703738368> **Auburn lock**
+![Auburn lock](https://cdn.discordapp.com/emojis/46805449563703738368.png) Auburn lock

@@ -1,1 +1,1 @@
-<:2c:663808788813447225> **Crayfish**
+![Crayfish](https://cdn.discordapp.com/emojis/2663808788813447225.png) Crayfish

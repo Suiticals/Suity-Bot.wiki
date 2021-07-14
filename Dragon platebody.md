@@ -1,1 +1,1 @@
-<:a5:855130952560803841> **Dragon platebody**
+![Dragon platebody](https://cdn.discordapp.com/emojis/5855130952560803841.png) Dragon platebody

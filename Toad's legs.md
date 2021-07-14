@@ -1,1 +1,1 @@
-<:16:786711165506027550> **Toad's legs**
+![Toad's legs](https://cdn.discordapp.com/emojis/16786711165506027550.png) Toad's legs

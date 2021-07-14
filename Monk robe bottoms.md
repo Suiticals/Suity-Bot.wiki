@@ -1,1 +1,1 @@
-<:a5:860937885133701151> **Monk robe bottoms**
+![Monk robe bottoms](https://cdn.discordapp.com/emojis/5860937885133701151.png) Monk robe bottoms

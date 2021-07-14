@@ -1,1 +1,1 @@
-<:dw:663137369813286962> **Dwarf weed plant**
+![Dwarf weed plant](https://cdn.discordapp.com/emojis/663137369813286962.png) Dwarf weed plant

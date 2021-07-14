@@ -1,1 +1,1 @@
-<:25:805449563674378280> **Spined boots**
+![Spined boots](https://cdn.discordapp.com/emojis/25805449563674378280.png) Spined boots

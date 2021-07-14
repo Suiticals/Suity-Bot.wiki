@@ -1,1 +1,1 @@
-<:27:857741246725226566> **Proselyte sallet**
+![Proselyte sallet](https://cdn.discordapp.com/emojis/27857741246725226566.png) Proselyte sallet

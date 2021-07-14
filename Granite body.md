@@ -1,1 +1,1 @@
-<:48:786991804590850058> **Granite body**
+![Granite body](https://cdn.discordapp.com/emojis/48786991804590850058.png) Granite body

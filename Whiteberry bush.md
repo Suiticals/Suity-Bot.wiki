@@ -1,1 +1,1 @@
-<:wb:665782670890106880> **Whiteberry bush**
+![Whiteberry bush](https://cdn.discordapp.com/emojis/665782670890106880.png) Whiteberry bush

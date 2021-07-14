@@ -1,1 +1,1 @@
-<:35:802910118647169114> **Head parts**
+![Head parts](https://cdn.discordapp.com/emojis/35802910118647169114.png) Head parts

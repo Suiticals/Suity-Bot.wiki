@@ -1,1 +1,1 @@
-<:14:789947598978154556> **Mystic wand**
+![Mystic wand](https://cdn.discordapp.com/emojis/14789947598978154556.png) Mystic wand

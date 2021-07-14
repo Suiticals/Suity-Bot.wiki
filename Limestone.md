@@ -1,1 +1,1 @@
-<:d1:674023948912033820> **Limestone**
+![Limestone](https://cdn.discordapp.com/emojis/1674023948912033820.png) Limestone

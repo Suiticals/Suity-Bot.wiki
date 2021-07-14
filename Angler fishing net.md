@@ -1,1 +1,1 @@
-<:40:824710823628243044> **Angler fishing net**
+![Angler fishing net](https://cdn.discordapp.com/emojis/40824710823628243044.png) Angler fishing net

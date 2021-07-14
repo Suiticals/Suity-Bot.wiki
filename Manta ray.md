@@ -1,1 +1,1 @@
-<:30:824710829039157309> **Manta ray**
+![Manta ray](https://cdn.discordapp.com/emojis/30824710829039157309.png) Manta ray

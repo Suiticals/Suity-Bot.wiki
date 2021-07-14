@@ -1,1 +1,1 @@
-<:sd:661749391065088030> **Avantoe seed**
+![Avantoe seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Avantoe seed

@@ -1,1 +1,1 @@
-<:b2:666407221248393256> **Imphide gloves**
+![Imphide gloves](https://cdn.discordapp.com/emojis/2666407221248393256.png) Imphide gloves

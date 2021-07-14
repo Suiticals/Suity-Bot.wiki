@@ -1,1 +1,1 @@
-<:q1:712614738663571526> **Karamjan rum**
+![Karamjan rum](https://cdn.discordapp.com/emojis/1712614738663571526.png) Karamjan rum

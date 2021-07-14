@@ -1,1 +1,1 @@
-<:45:855135585627013150> **Merchant district reputation**
+![Merchant district reputation](https://cdn.discordapp.com/emojis/45855135585627013150.png) Merchant district reputation

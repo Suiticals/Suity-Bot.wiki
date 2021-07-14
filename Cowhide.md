@@ -1,1 +1,1 @@
-<:ch:661749038844084234> **Cowhide**
+![Cowhide](https://cdn.discordapp.com/emojis/661749038844084234.png) Cowhide

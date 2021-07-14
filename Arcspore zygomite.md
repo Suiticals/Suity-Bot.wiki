@@ -1,1 +1,1 @@
-<:a3:786975773059711047> **Arcspore zygomite**
+![Arcspore zygomite](https://cdn.discordapp.com/emojis/3786975773059711047.png) Arcspore zygomite

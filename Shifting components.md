@@ -1,1 +1,1 @@
-<:43:802914619970420757> **Shifting components**
+![Shifting components](https://cdn.discordapp.com/emojis/43802914619970420757.png) Shifting components

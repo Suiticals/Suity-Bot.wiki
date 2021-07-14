@@ -1,1 +1,1 @@
-<:39:800136914710560779> **Stomp**
+![Stomp](https://cdn.discordapp.com/emojis/39800136914710560779.png) Stomp

@@ -1,1 +1,1 @@
-<:k2:712441559983063051> **Gnome**
+![Gnome](https://cdn.discordapp.com/emojis/2712441559983063051.png) Gnome

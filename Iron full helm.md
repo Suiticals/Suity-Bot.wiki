@@ -1,1 +1,1 @@
-<:if:665309713365336094> **Iron full helm**
+![Iron full helm](https://cdn.discordapp.com/emojis/665309713365336094.png) Iron full helm

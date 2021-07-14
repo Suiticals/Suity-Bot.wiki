@@ -1,1 +1,1 @@
-<:38:802910118625673217> **Organic parts**
+![Organic parts](https://cdn.discordapp.com/emojis/38802910118625673217.png) Organic parts

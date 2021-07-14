@@ -1,1 +1,1 @@
-<:sd:661749391065088030> **Torstol seed**
+![Torstol seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Torstol seed

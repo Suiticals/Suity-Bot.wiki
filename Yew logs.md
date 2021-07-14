@@ -1,1 +1,1 @@
-<:yl:660628986199539722> **Yew logs**
+![Yew logs](https://cdn.discordapp.com/emojis/660628986199539722.png) Yew logs

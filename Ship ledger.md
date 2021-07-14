@@ -1,1 +1,1 @@
-<:p1:712614710364864534> **Ship ledger**
+![Ship ledger](https://cdn.discordapp.com/emojis/1712614710364864534.png) Ship ledger

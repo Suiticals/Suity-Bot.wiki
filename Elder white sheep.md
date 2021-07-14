@@ -1,1 +1,1 @@
-<:22:786971837623566386> **Elder white sheep**
+![Elder white sheep](https://cdn.discordapp.com/emojis/22786971837623566386.png) Elder white sheep

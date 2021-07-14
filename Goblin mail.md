@@ -1,1 +1,1 @@
-<:gm:661749102853357589> **Goblin mail**
+![Goblin mail](https://cdn.discordapp.com/emojis/661749102853357589.png) Goblin mail

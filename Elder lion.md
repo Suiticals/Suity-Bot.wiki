@@ -1,1 +1,1 @@
-<:37:857741246935465994> **Elder lion**
+![Elder lion](https://cdn.discordapp.com/emojis/37857741246935465994.png) Elder lion

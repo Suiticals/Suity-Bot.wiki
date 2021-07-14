@@ -1,1 +1,1 @@
-<:43:805449563673985034> **Saradomin's murmur**
+![Saradomin's murmur](https://cdn.discordapp.com/emojis/43805449563673985034.png) Saradomin's murmur

@@ -1,1 +1,1 @@
-<:k1:666404628765737000> **Nature rune **
+![Nature rune ](https://cdn.discordapp.com/emojis/1666404628765737000.png) Nature rune 

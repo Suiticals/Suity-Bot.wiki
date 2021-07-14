@@ -1,1 +1,1 @@
-<:36:786703772214099970> **Pirate loot bag**
+![Pirate loot bag](https://cdn.discordapp.com/emojis/36786703772214099970.png) Pirate loot bag

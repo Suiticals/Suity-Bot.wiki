@@ -1,1 +1,1 @@
-<:38:857741246943592448> **Jaguar cub**
+![Jaguar cub](https://cdn.discordapp.com/emojis/38857741246943592448.png) Jaguar cub

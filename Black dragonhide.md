@@ -1,1 +1,1 @@
-<:29:786959340555993101> **Black dragonhide**
+![Black dragonhide](https://cdn.discordapp.com/emojis/29786959340555993101.png) Black dragonhide

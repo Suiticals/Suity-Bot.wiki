@@ -1,1 +1,1 @@
- **Sailing potion**
+![Sailing potion](https://cdn.discordapp.com/emojis/.png) Sailing potion

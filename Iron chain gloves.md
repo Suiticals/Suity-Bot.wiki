@@ -1,1 +1,1 @@
-<:k2:678339726750646282> **Iron chain gloves**
+![Iron chain gloves](https://cdn.discordapp.com/emojis/2678339726750646282.png) Iron chain gloves

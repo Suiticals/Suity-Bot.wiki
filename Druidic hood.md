@@ -1,1 +1,1 @@
-<:13:860937884100984842> **Druidic hood**
+![Druidic hood](https://cdn.discordapp.com/emojis/13860937884100984842.png) Druidic hood

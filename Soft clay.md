@@ -1,1 +1,1 @@
-<:sc:663809086453841953> **Soft clay**
+![Soft clay](https://cdn.discordapp.com/emojis/663809086453841953.png) Soft clay

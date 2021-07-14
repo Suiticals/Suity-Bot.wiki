@@ -1,1 +1,1 @@
-<:36:787101533607034901> **Copper gauntlets**
+![Copper gauntlets](https://cdn.discordapp.com/emojis/36787101533607034901.png) Copper gauntlets

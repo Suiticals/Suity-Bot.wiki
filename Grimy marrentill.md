@@ -1,1 +1,1 @@
-<:ma:663135648076529668> **Grimy marrentill**
+![Grimy marrentill](https://cdn.discordapp.com/emojis/663135648076529668.png) Grimy marrentill

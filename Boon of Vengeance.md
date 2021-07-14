@@ -1,1 +1,1 @@
-<:33:860931756001329153> **Boon of Vengeance**
+![Boon of Vengeance](https://cdn.discordapp.com/emojis/33860931756001329153.png) Boon of Vengeance

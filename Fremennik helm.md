@@ -1,1 +1,1 @@
-<:39:805449563745943592> **Fremennik helm**
+![Fremennik helm](https://cdn.discordapp.com/emojis/39805449563745943592.png) Fremennik helm

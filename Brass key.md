@@ -1,1 +1,1 @@
-<:22:786711165715087390> **Brass key**
+![Brass key](https://cdn.discordapp.com/emojis/22786711165715087390.png) Brass key

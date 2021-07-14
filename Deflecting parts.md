@@ -1,1 +1,1 @@
-<:48:802910118701563945> **Deflecting parts**
+![Deflecting parts](https://cdn.discordapp.com/emojis/48802910118701563945.png) Deflecting parts

@@ -1,1 +1,1 @@
-<:a5:787000993287766047> **Bone spear**
+![Bone spear](https://cdn.discordapp.com/emojis/5787000993287766047.png) Bone spear

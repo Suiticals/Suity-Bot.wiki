@@ -1,1 +1,1 @@
-<:33:800146368286294027> **Dazing Shot**
+![Dazing Shot](https://cdn.discordapp.com/emojis/33800146368286294027.png) Dazing Shot

@@ -1,1 +1,1 @@
-<:to:663137524591624254> **Torstol plant**
+![Torstol plant](https://cdn.discordapp.com/emojis/663137524591624254.png) Torstol plant

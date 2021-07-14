@@ -1,1 +1,1 @@
-<:hs:673880755792904192> **HAM shirt**
+![HAM shirt](https://cdn.discordapp.com/emojis/673880755792904192.png) HAM shirt

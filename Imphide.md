@@ -1,1 +1,1 @@
-<:d2:666407332036476951> **Imphide**
+![Imphide](https://cdn.discordapp.com/emojis/2666407332036476951.png) Imphide

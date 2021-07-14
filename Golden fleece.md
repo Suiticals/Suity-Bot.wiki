@@ -1,1 +1,1 @@
-<:20:786985712671129660> **Golden fleece**
+![Golden fleece](https://cdn.discordapp.com/emojis/20786985712671129660.png) Golden fleece

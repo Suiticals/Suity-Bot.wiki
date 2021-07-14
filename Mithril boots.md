@@ -1,1 +1,1 @@
-<:mb:665311805987618837> **Mithril boots**
+![Mithril boots](https://cdn.discordapp.com/emojis/665311805987618837.png) Mithril boots

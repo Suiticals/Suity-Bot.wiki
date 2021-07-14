@@ -1,1 +1,1 @@
-<:a6:786963136515276820> **Curry tree**
+![Curry tree](https://cdn.discordapp.com/emojis/6786963136515276820.png) Curry tree

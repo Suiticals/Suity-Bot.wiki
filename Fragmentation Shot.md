@@ -1,1 +1,1 @@
-<:38:800146368542539866> **Fragmentation Shot**
+![Fragmentation Shot](https://cdn.discordapp.com/emojis/38800146368542539866.png) Fragmentation Shot

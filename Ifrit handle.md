@@ -1,1 +1,1 @@
-<:23:855097266225283073> **Ifrit handle**
+![Ifrit handle](https://cdn.discordapp.com/emojis/23855097266225283073.png) Ifrit handle

@@ -1,1 +1,1 @@
-<:ms:665311826434719775> **Mithril scimitar**
+![Mithril scimitar](https://cdn.discordapp.com/emojis/665311826434719775.png) Mithril scimitar

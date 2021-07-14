@@ -1,1 +1,1 @@
-<:39:802914620334538762> **Rumbling components**
+![Rumbling components](https://cdn.discordapp.com/emojis/39802914620334538762.png) Rumbling components

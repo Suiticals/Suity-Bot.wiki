@@ -1,1 +1,1 @@
-<:a9:787000993300086804> **Royal dragonhide vambraces**
+![Royal dragonhide vambraces](https://cdn.discordapp.com/emojis/9787000993300086804.png) Royal dragonhide vambraces

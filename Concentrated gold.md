@@ -1,1 +1,1 @@
-<:k2:708473343816368129> **Concentrated gold**
+![Concentrated gold](https://cdn.discordapp.com/emojis/2708473343816368129.png) Concentrated gold

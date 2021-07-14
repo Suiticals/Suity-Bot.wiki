@@ -1,1 +1,1 @@
-<:25:786971837723836455> **White chicken egg**
+![White chicken egg](https://cdn.discordapp.com/emojis/25786971837723836455.png) White chicken egg

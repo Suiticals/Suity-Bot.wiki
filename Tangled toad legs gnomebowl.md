@@ -1,1 +1,1 @@
-<:33:787071991177412668> **Tangled toad legs gnomebowl**
+![Tangled toad legs gnomebowl](https://cdn.discordapp.com/emojis/33787071991177412668.png) Tangled toad legs gnomebowl

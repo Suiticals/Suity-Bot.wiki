@@ -1,1 +1,1 @@
-<:s2:666901405000400916> **Snakeskin boots**
+![Snakeskin boots](https://cdn.discordapp.com/emojis/2666901405000400916.png) Snakeskin boots

@@ -1,1 +1,1 @@
-<:40:789940140848054292> **Batwing wand**
+![Batwing wand](https://cdn.discordapp.com/emojis/40789940140848054292.png) Batwing wand

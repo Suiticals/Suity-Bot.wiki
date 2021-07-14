@@ -1,1 +1,1 @@
-<:49:787679133161357322> **Rusty gembox**
+![Rusty gembox](https://cdn.discordapp.com/emojis/49787679133161357322.png) Rusty gembox

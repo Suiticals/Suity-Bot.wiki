@@ -1,1 +1,1 @@
-<:30:860931755834081291> **Pantheon relic**
+![Pantheon relic](https://cdn.discordapp.com/emojis/30860931755834081291.png) Pantheon relic

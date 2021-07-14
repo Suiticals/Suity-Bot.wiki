@@ -1,1 +1,1 @@
-<:cw:663803151081668638> **Swordfish**
+![Swordfish](https://cdn.discordapp.com/emojis/663803151081668638.png) Swordfish

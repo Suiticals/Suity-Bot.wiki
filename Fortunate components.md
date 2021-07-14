@@ -1,1 +1,1 @@
-<:a4:802916994345074718> **Fortunate components**
+![Fortunate components](https://cdn.discordapp.com/emojis/4802916994345074718.png) Fortunate components

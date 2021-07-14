@@ -1,1 +1,1 @@
-<:50:789986449759797249> **Earth wave**
+![Earth wave](https://cdn.discordapp.com/emojis/50789986449759797249.png) Earth wave

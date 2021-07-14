@@ -1,1 +1,1 @@
-<:19:800146368094011403> **Metamorphosis**
+![Metamorphosis](https://cdn.discordapp.com/emojis/19800146368094011403.png) Metamorphosis

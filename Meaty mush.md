@@ -1,1 +1,1 @@
-<:38:786971910222118944> **Meaty mush**
+![Meaty mush](https://cdn.discordapp.com/emojis/38786971910222118944.png) Meaty mush

@@ -1,1 +1,1 @@
-<:39:786985712956342303> **Winterwold wool**
+![Winterwold wool](https://cdn.discordapp.com/emojis/39786985712956342303.png) Winterwold wool

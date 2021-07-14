@@ -1,1 +1,1 @@
-<:s3:663805719035904010> **Raw sardine**
+![Raw sardine](https://cdn.discordapp.com/emojis/3663805719035904010.png) Raw sardine

@@ -1,1 +1,1 @@
-<:f1:666892677887033364> **Magic shortbow**
+![Magic shortbow](https://cdn.discordapp.com/emojis/1666892677887033364.png) Magic shortbow

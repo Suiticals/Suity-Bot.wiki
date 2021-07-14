@@ -1,1 +1,1 @@
-<:bf:673880716379029504> **Oak fire**
+![Oak fire](https://cdn.discordapp.com/emojis/673880716379029504.png) Oak fire

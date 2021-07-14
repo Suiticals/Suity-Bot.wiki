@@ -1,1 +1,1 @@
-<:39:800146368433618975> **Escape**
+![Escape](https://cdn.discordapp.com/emojis/39800146368433618975.png) Escape

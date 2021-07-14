@@ -1,1 +1,1 @@
-<:g2:679122096172826674> **Jungle camo legs**
+![Jungle camo legs](https://cdn.discordapp.com/emojis/2679122096172826674.png) Jungle camo legs

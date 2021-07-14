@@ -1,1 +1,1 @@
-<:10:860937883631878215> **Reverence robe top**
+![Reverence robe top](https://cdn.discordapp.com/emojis/10860937883631878215.png) Reverence robe top

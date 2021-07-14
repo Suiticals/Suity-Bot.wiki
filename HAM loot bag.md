@@ -1,1 +1,1 @@
-<:50:786703772806021120> **HAM loot bag**
+![HAM loot bag](https://cdn.discordapp.com/emojis/50786703772806021120.png) HAM loot bag

@@ -1,1 +1,1 @@
-<:31:855097266511020032> **Sila spout**
+![Sila spout](https://cdn.discordapp.com/emojis/31855097266511020032.png) Sila spout

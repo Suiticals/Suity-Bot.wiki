@@ -1,1 +1,1 @@
-<:w1:666898302075404291> **Hard leather vambraces**
+![Hard leather vambraces](https://cdn.discordapp.com/emojis/1666898302075404291.png) Hard leather vambraces

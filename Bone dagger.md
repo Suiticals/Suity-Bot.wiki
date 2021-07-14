@@ -1,1 +1,1 @@
-<:12:787000993350680654> **Bone dagger**
+![Bone dagger](https://cdn.discordapp.com/emojis/12787000993350680654.png) Bone dagger

@@ -1,1 +1,1 @@
-<:a3:800230030520221717> **Asphyxiate**
+![Asphyxiate](https://cdn.discordapp.com/emojis/3800230030520221717.png) Asphyxiate

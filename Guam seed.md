@@ -1,1 +1,1 @@
-<:sd:661749391065088030> **Guam seed**
+![Guam seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Guam seed

@@ -1,1 +1,1 @@
-<:11:786975825140383754> **Black dragon egg**
+![Black dragon egg](https://cdn.discordapp.com/emojis/11786975825140383754.png) Black dragon egg

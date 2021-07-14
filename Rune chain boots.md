@@ -1,1 +1,1 @@
-<:c1:678344619859378207> **Rune chain boots**
+![Rune chain boots](https://cdn.discordapp.com/emojis/1678344619859378207.png) Rune chain boots

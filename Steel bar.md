@@ -1,1 +1,1 @@
-<:l_:582634804462485507> **Steel bar**
+![Steel bar](https://cdn.discordapp.com/emojis/582634804462485507.png) Steel bar

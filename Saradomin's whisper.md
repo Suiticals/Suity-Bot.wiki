@@ -1,1 +1,1 @@
-<:44:805449563527315467> **Saradomin's whisper**
+![Saradomin's whisper](https://cdn.discordapp.com/emojis/44805449563527315467.png) Saradomin's whisper

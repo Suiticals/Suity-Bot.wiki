@@ -1,1 +1,1 @@
-<:13:787451151381299261> **White chain helm**
+![White chain helm](https://cdn.discordapp.com/emojis/13787451151381299261.png) White chain helm

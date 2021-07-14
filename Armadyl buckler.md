@@ -1,1 +1,1 @@
-<:22:805468014019477514> **Armadyl buckler**
+![Armadyl buckler](https://cdn.discordapp.com/emojis/22805468014019477514.png) Armadyl buckler

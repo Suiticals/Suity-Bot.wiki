@@ -1,1 +1,1 @@
-<:a3:857741246885920809> **Canopic jar**
+![Canopic jar](https://cdn.discordapp.com/emojis/3857741246885920809.png) Canopic jar

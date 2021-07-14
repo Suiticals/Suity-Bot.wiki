@@ -1,1 +1,1 @@
-<:ml:665311738232569876> **Mithril platelegs**
+![Mithril platelegs](https://cdn.discordapp.com/emojis/665311738232569876.png) Mithril platelegs

@@ -1,1 +1,1 @@
-<:24:860931755983634472> **Overcharge**
+![Overcharge](https://cdn.discordapp.com/emojis/24860931755983634472.png) Overcharge

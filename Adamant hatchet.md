@@ -1,1 +1,1 @@
-<:43:836345678900756480> **Adamant hatchet**
+![Adamant hatchet](https://cdn.discordapp.com/emojis/43836345678900756480.png) Adamant hatchet

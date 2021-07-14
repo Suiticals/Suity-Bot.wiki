@@ -1,1 +1,1 @@
-<:21:805468014132723712> **Armadyl boots**
+![Armadyl boots](https://cdn.discordapp.com/emojis/21805468014132723712.png) Armadyl boots

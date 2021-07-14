@@ -1,1 +1,1 @@
-<:45:808814341793120336> **Belladonna seed**
+![Belladonna seed](https://cdn.discordapp.com/emojis/45808814341793120336.png) Belladonna seed

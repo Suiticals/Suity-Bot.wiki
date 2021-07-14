@@ -1,1 +1,1 @@
-<:45:789940140813844520> **Apprentice book**
+![Apprentice book](https://cdn.discordapp.com/emojis/45789940140813844520.png) Apprentice book

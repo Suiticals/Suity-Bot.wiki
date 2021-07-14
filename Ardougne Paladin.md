@@ -1,1 +1,1 @@
-<:q2:712443159665180792> **Ardougne Paladin**
+![Ardougne Paladin](https://cdn.discordapp.com/emojis/2712443159665180792.png) Ardougne Paladin

@@ -1,1 +1,1 @@
-<:25:805468013762838591> **Bandos chestplate**
+![Bandos chestplate](https://cdn.discordapp.com/emojis/25805468013762838591.png) Bandos chestplate

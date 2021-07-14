@@ -1,1 +1,1 @@
-<:41:824710827562238022> **Golden mining gloves**
+![Golden mining gloves](https://cdn.discordapp.com/emojis/41824710827562238022.png) Golden mining gloves

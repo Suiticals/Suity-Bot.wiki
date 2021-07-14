@@ -1,1 +1,1 @@
-<:42:802914620217884712> **Culinary components**
+![Culinary components](https://cdn.discordapp.com/emojis/42802914620217884712.png) Culinary components

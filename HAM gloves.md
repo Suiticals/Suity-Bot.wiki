@@ -1,1 +1,1 @@
-<:hg:673880790253305887> **HAM gloves**
+![HAM gloves](https://cdn.discordapp.com/emojis/673880790253305887.png) HAM gloves

@@ -1,1 +1,1 @@
-<:a6:857741247028527124> **Black ibis body**
+![Black ibis body](https://cdn.discordapp.com/emojis/6857741247028527124.png) Black ibis body

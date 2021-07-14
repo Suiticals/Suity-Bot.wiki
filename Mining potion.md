@@ -1,1 +1,1 @@
-<:36:787704949462007849> **Mining potion**
+![Mining potion](https://cdn.discordapp.com/emojis/36787704949462007849.png) Mining potion

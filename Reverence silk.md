@@ -1,1 +1,1 @@
-<:17:860937884534308885> **Reverence silk**
+![Reverence silk](https://cdn.discordapp.com/emojis/17860937884534308885.png) Reverence silk

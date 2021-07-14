@@ -1,1 +1,1 @@
-<:22:789948149170569237> **Dusk mystic robe**
+![Dusk mystic robe](https://cdn.discordapp.com/emojis/22789948149170569237.png) Dusk mystic robe

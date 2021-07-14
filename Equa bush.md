@@ -1,1 +1,1 @@
-<:a1:786963137365934110> **Equa bush**
+![Equa bush](https://cdn.discordapp.com/emojis/1786963137365934110.png) Equa bush

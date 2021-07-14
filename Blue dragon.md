@@ -1,1 +1,1 @@
-<:42:786971910536691712> **Blue dragon**
+![Blue dragon](https://cdn.discordapp.com/emojis/42786971910536691712.png) Blue dragon

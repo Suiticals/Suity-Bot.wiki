@@ -1,1 +1,1 @@
-<:sl:666413758809243681> **Splitbark legs**
+![Splitbark legs](https://cdn.discordapp.com/emojis/666413758809243681.png) Splitbark legs

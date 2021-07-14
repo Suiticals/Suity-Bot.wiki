@@ -1,1 +1,1 @@
-<:rl:665787452354592818> **Rune platelegs**
+![Rune platelegs](https://cdn.discordapp.com/emojis/665787452354592818.png) Rune platelegs

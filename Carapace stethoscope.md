@@ -1,1 +1,1 @@
-<:43:860931755804065833> **Carapace stethoscope**
+![Carapace stethoscope](https://cdn.discordapp.com/emojis/43860931755804065833.png) Carapace stethoscope

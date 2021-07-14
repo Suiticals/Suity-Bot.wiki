@@ -1,1 +1,1 @@
-<:39:786959340702531604> **Roe**
+![Roe](https://cdn.discordapp.com/emojis/39786959340702531604.png) Roe

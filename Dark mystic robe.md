@@ -1,1 +1,1 @@
-<:h2:679137017799507980> **Dark mystic robe**
+![Dark mystic robe](https://cdn.discordapp.com/emojis/2679137017799507980.png) Dark mystic robe

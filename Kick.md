@@ -1,1 +1,1 @@
-<:12:797290614911533106> **Kick**
+![Kick](https://cdn.discordapp.com/emojis/12797290614911533106.png) Kick

@@ -1,1 +1,1 @@
-<:40:857741246176165929> **Panther cub**
+![Panther cub](https://cdn.discordapp.com/emojis/40857741246176165929.png) Panther cub

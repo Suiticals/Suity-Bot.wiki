@@ -1,1 +1,1 @@
-<:a8:855130952455946306> **Plover feather**
+![Plover feather](https://cdn.discordapp.com/emojis/8855130952455946306.png) Plover feather

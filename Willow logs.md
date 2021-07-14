@@ -1,1 +1,1 @@
-<:wl:660629008228286496> **Willow logs**
+![Willow logs](https://cdn.discordapp.com/emojis/660629008228286496.png) Willow logs

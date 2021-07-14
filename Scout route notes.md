@@ -1,1 +1,1 @@
-<:n1:712614575916449904> **Scout route notes**
+![Scout route notes](https://cdn.discordapp.com/emojis/1712614575916449904.png) Scout route notes

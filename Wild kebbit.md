@@ -1,1 +1,1 @@
-<:d2:678358305889845266> **Wild kebbit**
+![Wild kebbit](https://cdn.discordapp.com/emojis/2678358305889845266.png) Wild kebbit

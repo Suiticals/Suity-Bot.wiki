@@ -1,1 +1,1 @@
-<:16:789948149430353950> **Light mystic hat**
+![Light mystic hat](https://cdn.discordapp.com/emojis/16789948149430353950.png) Light mystic hat

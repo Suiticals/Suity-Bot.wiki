@@ -1,1 +1,1 @@
-<:20:787002106577682452> **Granite gloves**
+![Granite gloves](https://cdn.discordapp.com/emojis/20787002106577682452.png) Granite gloves

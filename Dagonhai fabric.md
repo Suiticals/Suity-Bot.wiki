@@ -1,1 +1,1 @@
-<:17:789927086822654014> **Dagonhai fabric**
+![Dagonhai fabric](https://cdn.discordapp.com/emojis/17789927086822654014.png) Dagonhai fabric

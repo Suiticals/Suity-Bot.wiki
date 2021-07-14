@@ -1,1 +1,1 @@
-<:26:800230075165179926> **Sacrifice**
+![Sacrifice](https://cdn.discordapp.com/emojis/26800230075165179926.png) Sacrifice

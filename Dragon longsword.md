@@ -1,1 +1,1 @@
-<:22:860937885469376512> **Dragon longsword**
+![Dragon longsword](https://cdn.discordapp.com/emojis/22860937885469376512.png) Dragon longsword

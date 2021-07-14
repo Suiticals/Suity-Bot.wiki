@@ -1,1 +1,1 @@
-<:43:789940140519981057> **Xerician book**
+![Xerician book](https://cdn.discordapp.com/emojis/43789940140519981057.png) Xerician book

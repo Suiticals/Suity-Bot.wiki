@@ -1,1 +1,1 @@
-<:d2:712440255609045002> **Ardougne Hero**
+![Ardougne Hero](https://cdn.discordapp.com/emojis/2712440255609045002.png) Ardougne Hero

@@ -1,1 +1,1 @@
-<:43:802910118441648199> **Blade parts**
+![Blade parts](https://cdn.discordapp.com/emojis/43802910118441648199.png) Blade parts

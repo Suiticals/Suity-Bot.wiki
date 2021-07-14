@@ -1,1 +1,1 @@
-<:35:786985712805347388> **Rabbit teeth**
+![Rabbit teeth](https://cdn.discordapp.com/emojis/35786985712805347388.png) Rabbit teeth

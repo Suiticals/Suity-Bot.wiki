@@ -1,1 +1,1 @@
-<:t1:679134300884566016> **Spiked green dragonhide vambraces**
+![Spiked green dragonhide vambraces](https://cdn.discordapp.com/emojis/1679134300884566016.png) Spiked green dragonhide vambraces

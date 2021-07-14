@@ -1,1 +1,1 @@
-<:41:802914620188786708> **Third age components**
+![Third age components](https://cdn.discordapp.com/emojis/41802914620188786708.png) Third age components

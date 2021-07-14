@@ -1,1 +1,1 @@
-<:14:805449563577909268> **Warrior helm**
+![Warrior helm](https://cdn.discordapp.com/emojis/14805449563577909268.png) Warrior helm

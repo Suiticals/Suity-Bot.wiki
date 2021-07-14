@@ -1,1 +1,1 @@
-<:44:789985704980512778> **Air blast**
+![Air blast](https://cdn.discordapp.com/emojis/44789985704980512778.png) Air blast

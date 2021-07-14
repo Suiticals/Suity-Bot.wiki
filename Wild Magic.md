@@ -1,1 +1,1 @@
-<:18:800146368092962826> **Wild Magic**
+![Wild Magic](https://cdn.discordapp.com/emojis/18800146368092962826.png) Wild Magic

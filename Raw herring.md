@@ -1,1 +1,1 @@
-<:rh:663805614404665377> **Raw herring**
+![Raw herring](https://cdn.discordapp.com/emojis/663805614404665377.png) Raw herring

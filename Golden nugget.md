@@ -1,1 +1,1 @@
-<:11:824750617741623347> **Golden nugget**
+![Golden nugget](https://cdn.discordapp.com/emojis/11824750617741623347.png) Golden nugget

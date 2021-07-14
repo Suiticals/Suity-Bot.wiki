@@ -1,1 +1,1 @@
-<:23:805449563636760606> **Spined chaps**
+![Spined chaps](https://cdn.discordapp.com/emojis/23805449563636760606.png) Spined chaps

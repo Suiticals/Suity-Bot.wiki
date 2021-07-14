@@ -1,1 +1,1 @@
-<:b_:582634804382793749> **Oak logs**
+![Oak logs](https://cdn.discordapp.com/emojis/582634804382793749.png) Oak logs

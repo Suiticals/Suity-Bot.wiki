@@ -1,1 +1,1 @@
-<:26:800136918318710824> **Slaughter**
+![Slaughter](https://cdn.discordapp.com/emojis/26800136918318710824.png) Slaughter

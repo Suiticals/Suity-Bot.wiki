@@ -1,1 +1,1 @@
-<:f2:707368024537169950> **Gold bar**
+![Gold bar](https://cdn.discordapp.com/emojis/2707368024537169950.png) Gold bar

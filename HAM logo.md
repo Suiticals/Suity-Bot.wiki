@@ -1,1 +1,1 @@
-<:hl:673880822817882133> **HAM logo**
+![HAM logo](https://cdn.discordapp.com/emojis/673880822817882133.png) HAM logo

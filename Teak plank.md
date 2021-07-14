@@ -1,1 +1,1 @@
-<:p2:708862886851772436> **Teak plank**
+![Teak plank](https://cdn.discordapp.com/emojis/2708862886851772436.png) Teak plank

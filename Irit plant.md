@@ -1,1 +1,1 @@
-<:ir:663136225464549377> **Irit plant**
+![Irit plant](https://cdn.discordapp.com/emojis/663136225464549377.png) Irit plant

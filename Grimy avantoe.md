@@ -1,1 +1,1 @@
-<:av:663136420822515755> **Grimy avantoe**
+![Grimy avantoe](https://cdn.discordapp.com/emojis/663136420822515755.png) Grimy avantoe

@@ -1,1 +1,1 @@
-<:33:824710827650318367> **Sea turtle bait**
+![Sea turtle bait](https://cdn.discordapp.com/emojis/33824710827650318367.png) Sea turtle bait

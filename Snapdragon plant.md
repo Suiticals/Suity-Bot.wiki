@@ -1,1 +1,1 @@
-<:sn:663136755305938954> **Snapdragon plant**
+![Snapdragon plant](https://cdn.discordapp.com/emojis/663136755305938954.png) Snapdragon plant

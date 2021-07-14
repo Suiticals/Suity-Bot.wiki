@@ -1,1 +1,1 @@
-<:13:852661378542993429> **Silver cog stock**
+![Silver cog stock](https://cdn.discordapp.com/emojis/13852661378542993429.png) Silver cog stock

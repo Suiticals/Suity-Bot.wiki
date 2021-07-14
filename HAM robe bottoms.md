@@ -1,1 +1,1 @@
-<:hr:673880770850455552> **HAM robe bottoms**
+![HAM robe bottoms](https://cdn.discordapp.com/emojis/673880770850455552.png) HAM robe bottoms

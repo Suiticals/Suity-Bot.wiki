@@ -1,1 +1,1 @@
-<:a9:786707088701259826> **Wizard's guild heist**
+![Wizard's guild heist](https://cdn.discordapp.com/emojis/9786707088701259826.png) Wizard's guild heist

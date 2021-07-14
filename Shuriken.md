@@ -1,1 +1,1 @@
-<:48:857741247052382228> **Shuriken**
+![Shuriken](https://cdn.discordapp.com/emojis/48857741247052382228.png) Shuriken

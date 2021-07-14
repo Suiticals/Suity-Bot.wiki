@@ -1,1 +1,1 @@
-<:31:860931755976818718> **Velocity chronicle**
+![Velocity chronicle](https://cdn.discordapp.com/emojis/31860931755976818718.png) Velocity chronicle

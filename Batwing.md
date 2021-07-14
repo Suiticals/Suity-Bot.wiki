@@ -1,1 +1,1 @@
-<:l2:666408806103777281> **Batwing**
+![Batwing](https://cdn.discordapp.com/emojis/2666408806103777281.png) Batwing

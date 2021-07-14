@@ -1,1 +1,1 @@
-<:21:805449563657469962> **Spined helm**
+![Spined helm](https://cdn.discordapp.com/emojis/21805449563657469962.png) Spined helm

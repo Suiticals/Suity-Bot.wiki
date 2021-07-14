@@ -1,1 +1,1 @@
-<:w2:666902640302751760> **Blue dragonhide coif**
+![Blue dragonhide coif](https://cdn.discordapp.com/emojis/2666902640302751760.png) Blue dragonhide coif

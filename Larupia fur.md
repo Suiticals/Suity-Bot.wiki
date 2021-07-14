@@ -1,1 +1,1 @@
-<:17:824710828569657375> **Larupia fur**
+![Larupia fur](https://cdn.discordapp.com/emojis/17824710828569657375.png) Larupia fur

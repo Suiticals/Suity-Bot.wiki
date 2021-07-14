@@ -1,1 +1,1 @@
-<:mf:665311693147996161> **Mithril full helm**
+![Mithril full helm](https://cdn.discordapp.com/emojis/665311693147996161.png) Mithril full helm

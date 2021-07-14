@@ -1,1 +1,1 @@
-<:a3:838517995907186729> **Cavefish**
+![Cavefish](https://cdn.discordapp.com/emojis/3838517995907186729.png) Cavefish

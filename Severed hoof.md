@@ -1,1 +1,1 @@
-<:47:805449563829043201> **Severed hoof**
+![Severed hoof](https://cdn.discordapp.com/emojis/47805449563829043201.png) Severed hoof

@@ -1,1 +1,1 @@
-<:a1:805468014148452363> **Seercull**
+![Seercull](https://cdn.discordapp.com/emojis/1805468014148452363.png) Seercull

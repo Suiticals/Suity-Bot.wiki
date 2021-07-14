@@ -1,1 +1,1 @@
-<:46:824710827780603966> **Dragonfire shield**
+![Dragonfire shield](https://cdn.discordapp.com/emojis/46824710827780603966.png) Dragonfire shield

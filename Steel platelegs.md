@@ -1,1 +1,1 @@
-<:sl:665310969618104356> **Steel platelegs**
+![Steel platelegs](https://cdn.discordapp.com/emojis/665310969618104356.png) Steel platelegs

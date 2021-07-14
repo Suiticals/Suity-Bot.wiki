@@ -1,1 +1,1 @@
-<:rt:663805217338556428> **Raw tuna**
+![Raw tuna](https://cdn.discordapp.com/emojis/663805217338556428.png) Raw tuna

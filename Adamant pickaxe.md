@@ -1,1 +1,1 @@
-<:17:824750617812533318> **Adamant pickaxe**
+![Adamant pickaxe](https://cdn.discordapp.com/emojis/17824750617812533318.png) Adamant pickaxe

@@ -1,1 +1,1 @@
-<:44:855135585596604467> **Imperial district reputation**
+![Imperial district reputation](https://cdn.discordapp.com/emojis/44855135585596604467.png) Imperial district reputation

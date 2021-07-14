@@ -1,1 +1,1 @@
-<:22:787453825576992771> **Adamant chain helm**
+![Adamant chain helm](https://cdn.discordapp.com/emojis/22787453825576992771.png) Adamant chain helm

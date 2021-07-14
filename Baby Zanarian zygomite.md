@@ -1,1 +1,1 @@
-<:a4:786975773104799764> **Baby Zanarian zygomite**
+![Baby Zanarian zygomite](https://cdn.discordapp.com/emojis/4786975773104799764.png) Baby Zanarian zygomite

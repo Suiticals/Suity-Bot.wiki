@@ -1,1 +1,1 @@
-<:h1:674024015471575059> **Leather**
+![Leather](https://cdn.discordapp.com/emojis/1674024015471575059.png) Leather

@@ -1,1 +1,1 @@
-<:48:800136914653020191> **Pulverise**
+![Pulverise](https://cdn.discordapp.com/emojis/48800136914653020191.png) Pulverise

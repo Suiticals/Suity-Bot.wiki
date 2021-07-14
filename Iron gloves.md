@@ -1,1 +1,1 @@
-<:ig:665793045026832384> **Iron gloves**
+![Iron gloves](https://cdn.discordapp.com/emojis/665793045026832384.png) Iron gloves

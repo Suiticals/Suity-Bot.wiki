@@ -1,1 +1,1 @@
-<:44:860931755682037761> **Cedar oil**
+![Cedar oil](https://cdn.discordapp.com/emojis/44860931755682037761.png) Cedar oil

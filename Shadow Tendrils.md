@@ -1,1 +1,1 @@
-<:47:800146368273842217> **Shadow Tendrils**
+![Shadow Tendrils](https://cdn.discordapp.com/emojis/47800146368273842217.png) Shadow Tendrils

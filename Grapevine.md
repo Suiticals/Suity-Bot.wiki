@@ -1,1 +1,1 @@
-<:l1:712614514671091713> **Grapevine**
+![Grapevine](https://cdn.discordapp.com/emojis/1712614514671091713.png) Grapevine

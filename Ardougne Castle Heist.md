@@ -1,1 +1,1 @@
-<:a9:786707088701259826> **Ardougne Castle Heist**
+![Ardougne Castle Heist](https://cdn.discordapp.com/emojis/9786707088701259826.png) Ardougne Castle Heist

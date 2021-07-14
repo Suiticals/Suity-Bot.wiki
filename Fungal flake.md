@@ -1,1 +1,1 @@
-<:a8:789924171663540254> **Fungal flake**
+![Fungal flake](https://cdn.discordapp.com/emojis/8789924171663540254.png) Fungal flake

@@ -1,1 +1,1 @@
-<:22:787695173861638204> **Super defence potion**
+![Super defence potion](https://cdn.discordapp.com/emojis/22787695173861638204.png) Super defence potion

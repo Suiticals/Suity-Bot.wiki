@@ -1,1 +1,1 @@
-<:18:860931755863048232> **Steel skin**
+![Steel skin](https://cdn.discordapp.com/emojis/18860931755863048232.png) Steel skin

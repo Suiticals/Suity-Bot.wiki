@@ -1,1 +1,1 @@
-<:cj:661749118732992513> **Jade**
+![Jade](https://cdn.discordapp.com/emojis/661749118732992513.png) Jade

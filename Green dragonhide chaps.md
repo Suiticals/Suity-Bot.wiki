@@ -1,1 +1,1 @@
-<:g2:666906581182709760> **Green dragonhide chaps**
+![Green dragonhide chaps](https://cdn.discordapp.com/emojis/2666906581182709760.png) Green dragonhide chaps

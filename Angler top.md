@@ -1,1 +1,1 @@
-<:36:824710823594295316> **Angler top**
+![Angler top](https://cdn.discordapp.com/emojis/36824710823594295316.png) Angler top

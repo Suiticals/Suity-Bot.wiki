@@ -1,1 +1,1 @@
-<:38:805449563887501312> **Fremennik blade**
+![Fremennik blade](https://cdn.discordapp.com/emojis/38805449563887501312.png) Fremennik blade

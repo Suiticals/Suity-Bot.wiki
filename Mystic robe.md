@@ -1,1 +1,1 @@
-<:mt:666413863478100021> **Mystic robe**
+![Mystic robe](https://cdn.discordapp.com/emojis/666413863478100021.png) Mystic robe

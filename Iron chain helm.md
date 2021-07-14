@@ -1,1 +1,1 @@
-<:19:787453825715666945> **Iron chain helm**
+![Iron chain helm](https://cdn.discordapp.com/emojis/19787453825715666945.png) Iron chain helm

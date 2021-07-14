@@ -1,1 +1,1 @@
-<:19:802914620041592912> **Light components**
+![Light components](https://cdn.discordapp.com/emojis/19802914620041592912.png) Light components

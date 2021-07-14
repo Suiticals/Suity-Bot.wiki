@@ -1,1 +1,1 @@
-<:46:786991804553494589> **Granite shield**
+![Granite shield](https://cdn.discordapp.com/emojis/46786991804553494589.png) Granite shield

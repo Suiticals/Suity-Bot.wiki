@@ -1,1 +1,1 @@
-<:t2:666409097746186280> **Batwing torso**
+![Batwing torso](https://cdn.discordapp.com/emojis/2666409097746186280.png) Batwing torso

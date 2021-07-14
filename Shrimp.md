@@ -1,1 +1,1 @@
-<:cs:660626011402272778> **Shrimp**
+![Shrimp](https://cdn.discordapp.com/emojis/660626011402272778.png) Shrimp

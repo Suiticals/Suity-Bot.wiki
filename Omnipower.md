@@ -1,1 +1,1 @@
-<:a6:800146368495747094> **Omnipower**
+![Omnipower](https://cdn.discordapp.com/emojis/6800146368495747094.png) Omnipower

@@ -1,1 +1,1 @@
-<:j2:678358548761280545> **Polar kebbit**
+![Polar kebbit](https://cdn.discordapp.com/emojis/2678358548761280545.png) Polar kebbit

@@ -1,1 +1,1 @@
-<:q2:666901354077487104> **Snakeskin vambraces**
+![Snakeskin vambraces](https://cdn.discordapp.com/emojis/2666901354077487104.png) Snakeskin vambraces

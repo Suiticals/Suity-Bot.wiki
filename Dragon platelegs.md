@@ -1,1 +1,1 @@
-<:a3:787447942407520317> **Dragon platelegs**
+![Dragon platelegs](https://cdn.discordapp.com/emojis/3787447942407520317.png) Dragon platelegs

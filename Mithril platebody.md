@@ -1,1 +1,1 @@
-<:mp:665311724504743956> **Mithril platebody**
+![Mithril platebody](https://cdn.discordapp.com/emojis/665311724504743956.png) Mithril platebody

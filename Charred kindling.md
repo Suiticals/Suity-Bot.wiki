@@ -1,1 +1,1 @@
-<:38:836345678447771720> **Charred kindling**
+![Charred kindling](https://cdn.discordapp.com/emojis/38836345678447771720.png) Charred kindling

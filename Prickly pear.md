@@ -1,1 +1,1 @@
-<:14:855130952569454653> **Prickly pear**
+![Prickly pear](https://cdn.discordapp.com/emojis/14855130952569454653.png) Prickly pear

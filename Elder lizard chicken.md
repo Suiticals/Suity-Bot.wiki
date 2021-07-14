@@ -1,1 +1,1 @@
-<:21:786971837585817640> **Elder lizard chicken**
+![Elder lizard chicken](https://cdn.discordapp.com/emojis/21786971837585817640.png) Elder lizard chicken

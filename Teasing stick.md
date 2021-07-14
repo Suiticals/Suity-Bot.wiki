@@ -1,1 +1,1 @@
-<:13:824710828522995733> **Teasing stick**
+![Teasing stick](https://cdn.discordapp.com/emojis/13824710828522995733.png) Teasing stick

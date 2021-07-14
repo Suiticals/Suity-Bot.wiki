@@ -1,1 +1,1 @@
-<:39:789983462634815528> **Fire strike**
+![Fire strike](https://cdn.discordapp.com/emojis/39789983462634815528.png) Fire strike

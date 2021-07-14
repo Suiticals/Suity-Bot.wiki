@@ -1,1 +1,1 @@
-<:m1:665791170231664690> **Marigold plant**
+![Marigold plant](https://cdn.discordapp.com/emojis/1665791170231664690.png) Marigold plant

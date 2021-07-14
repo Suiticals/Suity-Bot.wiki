@@ -1,1 +1,1 @@
-<:a4:679745784484200503> **Elder chaos druid gloves**
+![Elder chaos druid gloves](https://cdn.discordapp.com/emojis/4679745784484200503.png) Elder chaos druid gloves

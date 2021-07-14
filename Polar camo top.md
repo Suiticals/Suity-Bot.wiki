@@ -1,1 +1,1 @@
-<:p2:680942294458826770> **Polar camo top**
+![Polar camo top](https://cdn.discordapp.com/emojis/2680942294458826770.png) Polar camo top

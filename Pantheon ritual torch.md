@@ -1,1 +1,1 @@
-<:32:857741246901256193> **Pantheon ritual torch**
+![Pantheon ritual torch](https://cdn.discordapp.com/emojis/32857741246901256193.png) Pantheon ritual torch

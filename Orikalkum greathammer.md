@@ -1,1 +1,1 @@
-<:10:824750617758793778> **Orikalkum greathammer**
+![Orikalkum greathammer](https://cdn.discordapp.com/emojis/10824750617758793778.png) Orikalkum greathammer

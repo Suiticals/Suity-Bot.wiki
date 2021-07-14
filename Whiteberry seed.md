@@ -1,1 +1,1 @@
-<:w1:665792979687964675> **Whiteberry seed**
+![Whiteberry seed](https://cdn.discordapp.com/emojis/1665792979687964675.png) Whiteberry seed

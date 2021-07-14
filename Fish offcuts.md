@@ -1,1 +1,1 @@
-<:45:786959340778684466> **Fish offcuts**
+![Fish offcuts](https://cdn.discordapp.com/emojis/45786959340778684466.png) Fish offcuts

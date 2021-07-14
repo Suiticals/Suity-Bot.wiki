@@ -1,1 +1,1 @@
-<:37:787706739679297586> **Super cooking potion**
+![Super cooking potion](https://cdn.discordapp.com/emojis/37787706739679297586.png) Super cooking potion

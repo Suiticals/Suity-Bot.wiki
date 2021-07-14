@@ -1,1 +1,1 @@
-<:sn:663139293941989447> **Equa leaf seed**
+![Equa leaf seed](https://cdn.discordapp.com/emojis/663139293941989447.png) Equa leaf seed

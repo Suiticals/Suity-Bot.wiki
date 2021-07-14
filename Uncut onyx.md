@@ -1,1 +1,1 @@
-<:uo:661749485940113438> **Uncut onyx**
+![Uncut onyx](https://cdn.discordapp.com/emojis/661749485940113438.png) Uncut onyx

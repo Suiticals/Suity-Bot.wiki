@@ -1,1 +1,1 @@
-<:fc:666413815344267269> **Fine cloth**
+![Fine cloth](https://cdn.discordapp.com/emojis/666413815344267269.png) Fine cloth

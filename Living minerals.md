@@ -1,1 +1,1 @@
-<:a1:838517995700617238> **Living minerals**
+![Living minerals](https://cdn.discordapp.com/emojis/1838517995700617238.png) Living minerals

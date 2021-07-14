@@ -1,1 +1,1 @@
-<:31:805449563670446130> **Dagannoth egg**
+![Dagannoth egg](https://cdn.discordapp.com/emojis/31805449563670446130.png) Dagannoth egg

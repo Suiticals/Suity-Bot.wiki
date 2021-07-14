@@ -1,1 +1,1 @@
-<:ms:665782303099715600> **Maple seed**
+![Maple seed](https://cdn.discordapp.com/emojis/665782303099715600.png) Maple seed

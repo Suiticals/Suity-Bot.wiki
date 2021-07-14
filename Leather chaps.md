@@ -1,1 +1,1 @@
-<:s1:666898100711063573> **Leather chaps**
+![Leather chaps](https://cdn.discordapp.com/emojis/1666898100711063573.png) Leather chaps

@@ -1,1 +1,1 @@
-<:33:855130952492908635> **Linen**
+![Linen](https://cdn.discordapp.com/emojis/33855130952492908635.png) Linen

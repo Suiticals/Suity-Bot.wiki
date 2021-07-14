@@ -1,1 +1,1 @@
-<:x1:679135674833829898> **Spiked blue dragonhide legs**
+![Spiked blue dragonhide legs](https://cdn.discordapp.com/emojis/1679135674833829898.png) Spiked blue dragonhide legs

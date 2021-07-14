@@ -1,1 +1,1 @@
-<:a9:786707088701259826> **Port Sarim Pirate Ship Heist**
+![Port Sarim Pirate Ship Heist](https://cdn.discordapp.com/emojis/9786707088701259826.png) Port Sarim Pirate Ship Heist

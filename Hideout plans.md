@@ -1,1 +1,1 @@
-<:v2:712444649800859708> **Hideout plans**
+![Hideout plans](https://cdn.discordapp.com/emojis/2712444649800859708.png) Hideout plans

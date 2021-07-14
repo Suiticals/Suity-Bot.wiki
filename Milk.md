@@ -1,1 +1,1 @@
-<:23:786985712707698718> **Milk**
+![Milk](https://cdn.discordapp.com/emojis/23786985712707698718.png) Milk

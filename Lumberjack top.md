@@ -1,1 +1,1 @@
-<:47:836357580540084274> **Lumberjack top**
+![Lumberjack top](https://cdn.discordapp.com/emojis/47836357580540084274.png) Lumberjack top

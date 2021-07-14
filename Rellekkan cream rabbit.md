@@ -1,1 +1,1 @@
-<:31:786971837850583073> **Rellekkan cream rabbit**
+![Rellekkan cream rabbit](https://cdn.discordapp.com/emojis/31786971837850583073.png) Rellekkan cream rabbit

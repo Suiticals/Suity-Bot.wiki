@@ -1,1 +1,1 @@
-<:14:802914620116959242> **Strong components**
+![Strong components](https://cdn.discordapp.com/emojis/14802914620116959242.png) Strong components

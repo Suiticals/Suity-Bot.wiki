@@ -1,1 +1,1 @@
-<:cr:661749236265779210> **Ruby**
+![Ruby](https://cdn.discordapp.com/emojis/661749236265779210.png) Ruby

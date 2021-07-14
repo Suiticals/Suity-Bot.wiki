@@ -1,1 +1,1 @@
-<:d1:709166200516509696> **Glass**
+![Glass](https://cdn.discordapp.com/emojis/1709166200516509696.png) Glass

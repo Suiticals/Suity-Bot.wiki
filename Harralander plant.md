@@ -1,1 +1,1 @@
-<:ha:663135789424574507> **Harralander plant**
+![Harralander plant](https://cdn.discordapp.com/emojis/663135789424574507.png) Harralander plant

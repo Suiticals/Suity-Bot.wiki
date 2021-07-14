@@ -1,1 +1,1 @@
-<:34:787704206927986688> **Super construction potion**
+![Super construction potion](https://cdn.discordapp.com/emojis/34787704206927986688.png) Super construction potion

@@ -1,1 +1,1 @@
-<:d1:665791335080394758> **Dwellberry seed**
+![Dwellberry seed](https://cdn.discordapp.com/emojis/1665791335080394758.png) Dwellberry seed

@@ -1,1 +1,1 @@
-<:a6:824750617821708320> **Orikalkum boots**
+![Orikalkum boots](https://cdn.discordapp.com/emojis/6824750617821708320.png) Orikalkum boots

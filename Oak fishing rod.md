@@ -1,1 +1,1 @@
-<:20:824750617809256468> **Oak fishing rod**
+![Oak fishing rod](https://cdn.discordapp.com/emojis/20824750617809256468.png) Oak fishing rod

@@ -1,1 +1,1 @@
-<:50:808814341906366464> **Wizard's guild safe codes**
+![Wizard's guild safe codes](https://cdn.discordapp.com/emojis/50808814341906366464.png) Wizard's guild safe codes

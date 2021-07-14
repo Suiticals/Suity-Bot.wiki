@@ -1,1 +1,1 @@
-<:a5:805468014098120725> **Saradomin hilt**
+![Saradomin hilt](https://cdn.discordapp.com/emojis/5805468014098120725.png) Saradomin hilt

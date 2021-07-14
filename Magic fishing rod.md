@@ -1,1 +1,1 @@
-<:20:824750617809256468> **Magic fishing rod**
+![Magic fishing rod](https://cdn.discordapp.com/emojis/20824750617809256468.png) Magic fishing rod

@@ -1,1 +1,1 @@
-<:47:808814341704122440> **Skavid caves**
+![Skavid caves](https://cdn.discordapp.com/emojis/47808814341704122440.png) Skavid caves

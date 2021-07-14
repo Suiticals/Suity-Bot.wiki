@@ -1,1 +1,1 @@
-<:26:786985712741253130> **Zygomite fruit**
+![Zygomite fruit](https://cdn.discordapp.com/emojis/26786985712741253130.png) Zygomite fruit

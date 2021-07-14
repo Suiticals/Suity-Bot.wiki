@@ -1,1 +1,1 @@
-<:16:787000993505214474> **Mithril chain recipe**
+![Mithril chain recipe](https://cdn.discordapp.com/emojis/16787000993505214474.png) Mithril chain recipe

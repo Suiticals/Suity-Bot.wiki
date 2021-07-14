@@ -1,1 +1,1 @@
-<:45:824710829961510943> **Golden mining helmet**
+![Golden mining helmet](https://cdn.discordapp.com/emojis/45824710829961510943.png) Golden mining helmet

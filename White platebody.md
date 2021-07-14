@@ -1,1 +1,1 @@
-<:a8:787449977294553158> **White platebody**
+![White platebody](https://cdn.discordapp.com/emojis/8787449977294553158.png) White platebody

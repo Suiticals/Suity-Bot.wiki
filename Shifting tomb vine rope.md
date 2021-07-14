@@ -1,1 +1,1 @@
-<:14:857741246767431690> **Shifting tomb vine rope**
+![Shifting tomb vine rope](https://cdn.discordapp.com/emojis/14857741246767431690.png) Shifting tomb vine rope

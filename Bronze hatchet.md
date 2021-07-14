@@ -1,1 +1,1 @@
-<:39:836345678845313065> **Bronze hatchet**
+![Bronze hatchet](https://cdn.discordapp.com/emojis/39836345678845313065.png) Bronze hatchet

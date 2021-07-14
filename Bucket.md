@@ -1,1 +1,1 @@
-<:bu:663809066296016909> **Bucket**
+![Bucket](https://cdn.discordapp.com/emojis/663809066296016909.png) Bucket

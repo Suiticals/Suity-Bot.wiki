@@ -1,1 +1,1 @@
-<:g2:678358423171235860> **Spotted kebbit**
+![Spotted kebbit](https://cdn.discordapp.com/emojis/2678358423171235860.png) Spotted kebbit

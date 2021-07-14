@@ -1,1 +1,1 @@
-<:26:786959340359516231> **Curry seed**
+![Curry seed](https://cdn.discordapp.com/emojis/26786959340359516231.png) Curry seed

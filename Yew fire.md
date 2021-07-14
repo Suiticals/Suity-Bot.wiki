@@ -1,1 +1,1 @@
-<:bf:673880716379029504> **Yew fire**
+![Yew fire](https://cdn.discordapp.com/emojis/673880716379029504.png) Yew fire

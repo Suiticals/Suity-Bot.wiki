@@ -1,1 +1,1 @@
-<:27:800136914669010966> **Overpower**
+![Overpower](https://cdn.discordapp.com/emojis/27800136914669010966.png) Overpower

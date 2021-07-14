@@ -1,1 +1,1 @@
-<:40:786959340707905546> **Pineapple punch**
+![Pineapple punch](https://cdn.discordapp.com/emojis/40786959340707905546.png) Pineapple punch

@@ -1,1 +1,1 @@
-<:17:787694450796789760> **Magic potion**
+![Magic potion](https://cdn.discordapp.com/emojis/17787694450796789760.png) Magic potion

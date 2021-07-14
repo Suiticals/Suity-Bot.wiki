@@ -1,1 +1,1 @@
-<:z1:678356623810625551> **Golden warbler**
+![Golden warbler](https://cdn.discordapp.com/emojis/1678356623810625551.png) Golden warbler

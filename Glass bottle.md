@@ -1,1 +1,1 @@
-<:48:808814341825626142> **Glass bottle**
+![Glass bottle](https://cdn.discordapp.com/emojis/48808814341825626142.png) Glass bottle

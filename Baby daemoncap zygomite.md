@@ -1,1 +1,1 @@
-<:47:786971910679429150> **Baby daemoncap zygomite**
+![Baby daemoncap zygomite](https://cdn.discordapp.com/emojis/47786971910679429150.png) Baby daemoncap zygomite

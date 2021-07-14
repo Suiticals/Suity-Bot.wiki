@@ -1,1 +1,1 @@
-<:31:860931755976818718> **Archmage chronicle**
+![Archmage chronicle](https://cdn.discordapp.com/emojis/31860931755976818718.png) Archmage chronicle

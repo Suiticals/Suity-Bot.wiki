@@ -1,1 +1,1 @@
-<:j1:666404571211497494> **Chaos rune**
+![Chaos rune](https://cdn.discordapp.com/emojis/1666404571211497494.png) Chaos rune

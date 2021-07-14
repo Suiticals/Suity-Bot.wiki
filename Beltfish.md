@@ -1,1 +1,1 @@
-<:b2:663803441285693450> **Beltfish**
+![Beltfish](https://cdn.discordapp.com/emojis/2663803441285693450.png) Beltfish

@@ -1,1 +1,1 @@
-<:22:786985712691838976> **Strawberry milk**
+![Strawberry milk](https://cdn.discordapp.com/emojis/22786985712691838976.png) Strawberry milk

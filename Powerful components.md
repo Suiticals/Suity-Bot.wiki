@@ -1,1 +1,1 @@
-<:a3:802914620402040832> **Powerful components**
+![Powerful components](https://cdn.discordapp.com/emojis/3802914620402040832.png) Powerful components

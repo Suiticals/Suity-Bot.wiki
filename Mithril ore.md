@@ -1,1 +1,1 @@
-<:mo:661025097082994709> **Mithril ore**
+![Mithril ore](https://cdn.discordapp.com/emojis/661025097082994709.png) Mithril ore

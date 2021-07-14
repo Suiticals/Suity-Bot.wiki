@@ -1,1 +1,1 @@
-<:q1:679134183221886979> **Spiked green dragonhide coif**
+![Spiked green dragonhide coif](https://cdn.discordapp.com/emojis/1679134183221886979.png) Spiked green dragonhide coif

@@ -1,1 +1,1 @@
-<:12:786963136291930203> **Papaya**
+![Papaya](https://cdn.discordapp.com/emojis/12786963136291930203.png) Papaya

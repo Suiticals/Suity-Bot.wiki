@@ -1,1 +1,1 @@
-<:25:824710828904153108> **Kyatt legs**
+![Kyatt legs](https://cdn.discordapp.com/emojis/25824710828904153108.png) Kyatt legs

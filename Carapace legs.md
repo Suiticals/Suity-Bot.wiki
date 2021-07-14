@@ -1,1 +1,1 @@
-<:k2:666901069028392980> **Carapace legs**
+![Carapace legs](https://cdn.discordapp.com/emojis/2666901069028392980.png) Carapace legs

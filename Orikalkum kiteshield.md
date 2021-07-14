@@ -1,1 +1,1 @@
-<:a7:824750617939148810> **Orikalkum kiteshield**
+![Orikalkum kiteshield](https://cdn.discordapp.com/emojis/7824750617939148810.png) Orikalkum kiteshield

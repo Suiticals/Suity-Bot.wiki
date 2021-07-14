@@ -1,1 +1,1 @@
-<:d2:712618004432814117> **Machete**
+![Machete](https://cdn.discordapp.com/emojis/2712618004432814117.png) Machete

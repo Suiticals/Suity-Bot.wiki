@@ -1,1 +1,1 @@
-<:x1:666898348640567304> **Hard leather chaps**
+![Hard leather chaps](https://cdn.discordapp.com/emojis/1666898348640567304.png) Hard leather chaps

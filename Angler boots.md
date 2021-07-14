@@ -1,1 +1,1 @@
-<:38:824710821757190236> **Angler boots**
+![Angler boots](https://cdn.discordapp.com/emojis/38824710821757190236.png) Angler boots

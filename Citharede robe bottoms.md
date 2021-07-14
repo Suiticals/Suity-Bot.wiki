@@ -1,1 +1,1 @@
-<:a7:860937885859315782> **Citharede robe bottoms**
+![Citharede robe bottoms](https://cdn.discordapp.com/emojis/7860937885859315782.png) Citharede robe bottoms

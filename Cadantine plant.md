@@ -1,1 +1,1 @@
-<:ca:663136988521693233> **Cadantine plant**
+![Cadantine plant](https://cdn.discordapp.com/emojis/663136988521693233.png) Cadantine plant

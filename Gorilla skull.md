@@ -1,1 +1,1 @@
-<:36:860931756266094612> **Gorilla skull**
+![Gorilla skull](https://cdn.discordapp.com/emojis/36860931756266094612.png) Gorilla skull

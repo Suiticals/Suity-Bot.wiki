@@ -1,1 +1,1 @@
-<:u2:666902513387175956> **Flax plant**
+![Flax plant](https://cdn.discordapp.com/emojis/2666902513387175956.png) Flax plant

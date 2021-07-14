@@ -1,1 +1,1 @@
-<:16:824750617813581834> **Mithril pickaxe**
+![Mithril pickaxe](https://cdn.discordapp.com/emojis/16824750617813581834.png) Mithril pickaxe

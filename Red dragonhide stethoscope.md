@@ -1,1 +1,1 @@
-<:43:860931755804065833> **Red dragonhide stethoscope**
+![Red dragonhide stethoscope](https://cdn.discordapp.com/emojis/43860931755804065833.png) Red dragonhide stethoscope

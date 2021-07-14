@@ -1,1 +1,1 @@
-<:a5:808817057843642368> **Library card**
+![Library card](https://cdn.discordapp.com/emojis/5808817057843642368.png) Library card

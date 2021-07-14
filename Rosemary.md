@@ -1,1 +1,1 @@
-<:rr:665782410293542966> **Rosemary**
+![Rosemary](https://cdn.discordapp.com/emojis/665782410293542966.png) Rosemary

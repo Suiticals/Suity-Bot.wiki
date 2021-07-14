@@ -1,1 +1,1 @@
-<:a1:787000992990232617> **Tortoise shell**
+![Tortoise shell](https://cdn.discordapp.com/emojis/1787000992990232617.png) Tortoise shell

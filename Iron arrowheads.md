@@ -1,1 +1,1 @@
-<:k1:674024686056767488> **Iron arrowheads**
+![Iron arrowheads](https://cdn.discordapp.com/emojis/1674024686056767488.png) Iron arrowheads

@@ -1,1 +1,1 @@
-<:44:836345678673346592> **Rune hatchet**
+![Rune hatchet](https://cdn.discordapp.com/emojis/44836345678673346592.png) Rune hatchet

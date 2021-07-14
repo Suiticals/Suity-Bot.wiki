@@ -1,1 +1,1 @@
-<:bd:663808762120896526> **Dough**
+![Dough](https://cdn.discordapp.com/emojis/663808762120896526.png) Dough

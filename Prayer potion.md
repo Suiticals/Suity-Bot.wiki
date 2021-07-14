@@ -1,1 +1,1 @@
- **Prayer potion**
+![Prayer potion](https://cdn.discordapp.com/emojis/.png) Prayer potion

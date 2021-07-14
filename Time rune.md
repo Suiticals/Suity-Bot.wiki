@@ -1,1 +1,1 @@
-<:20:789929463102046208> **Time rune**
+![Time rune](https://cdn.discordapp.com/emojis/20789929463102046208.png) Time rune

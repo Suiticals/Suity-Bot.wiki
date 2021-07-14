@@ -1,1 +1,1 @@
-<:wl:660629008228286496> **Cedarwood tree**
+![Cedarwood tree](https://cdn.discordapp.com/emojis/660629008228286496.png) Cedarwood tree

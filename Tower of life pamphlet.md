@@ -1,1 +1,1 @@
-<:29:825808057598083104> **Tower of life pamphlet**
+![Tower of life pamphlet](https://cdn.discordapp.com/emojis/29825808057598083104.png) Tower of life pamphlet

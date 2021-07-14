@@ -1,1 +1,1 @@
-<:10:787000993313194061> **Bone bolt**
+![Bone bolt](https://cdn.discordapp.com/emojis/10787000993313194061.png) Bone bolt

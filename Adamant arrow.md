@@ -1,1 +1,1 @@
-<:k1:666892782581055490> **Adamant arrow**
+![Adamant arrow](https://cdn.discordapp.com/emojis/1666892782581055490.png) Adamant arrow

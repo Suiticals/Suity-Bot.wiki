@@ -1,1 +1,1 @@
-<:f2:666900518345637908> **Frog leather chaps**
+![Frog leather chaps](https://cdn.discordapp.com/emojis/2666900518345637908.png) Frog leather chaps

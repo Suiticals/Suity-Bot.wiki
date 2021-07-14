@@ -1,1 +1,1 @@
-<:iq:665309839223685138> **Iron sq shield**
+![Iron sq shield](https://cdn.discordapp.com/emojis/665309839223685138.png) Iron sq shield

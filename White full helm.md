@@ -1,1 +1,1 @@
-<:a7:787449977248415775> **White full helm**
+![White full helm](https://cdn.discordapp.com/emojis/7787449977248415775.png) White full helm

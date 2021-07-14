@@ -1,1 +1,1 @@
-<:b1:663803402937171970> **Raw beltfish**
+![Raw beltfish](https://cdn.discordapp.com/emojis/1663803402937171970.png) Raw beltfish

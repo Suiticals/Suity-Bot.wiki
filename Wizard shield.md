@@ -1,1 +1,1 @@
-<:50:789940140831277077> **Wizard shield**
+![Wizard shield](https://cdn.discordapp.com/emojis/50789940140831277077.png) Wizard shield

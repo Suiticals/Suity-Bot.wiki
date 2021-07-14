@@ -1,1 +1,1 @@
-<:27:787457795053191168> **Black dragonhide shield**
+![Black dragonhide shield](https://cdn.discordapp.com/emojis/27787457795053191168.png) Black dragonhide shield

@@ -1,1 +1,1 @@
- **Yak hide shield**
+![Yak hide shield](https://cdn.discordapp.com/emojis/.png) Yak hide shield

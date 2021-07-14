@@ -1,1 +1,1 @@
-<:i2:712440414136959006> **Palace gossip**
+![Palace gossip](https://cdn.discordapp.com/emojis/2712440414136959006.png) Palace gossip

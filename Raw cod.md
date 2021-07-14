@@ -1,1 +1,1 @@
-<:rc:663813941570306079> **Raw cod**
+![Raw cod](https://cdn.discordapp.com/emojis/663813941570306079.png) Raw cod

@@ -1,1 +1,1 @@
-<:ib:665309880168742925> **Iron boots**
+![Iron boots](https://cdn.discordapp.com/emojis/665309880168742925.png) Iron boots

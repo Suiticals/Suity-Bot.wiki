@@ -1,1 +1,1 @@
-<:18:824710823687356527> **Graahk headdress**
+![Graahk headdress](https://cdn.discordapp.com/emojis/18824710823687356527.png) Graahk headdress

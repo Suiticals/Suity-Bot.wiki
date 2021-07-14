@@ -1,1 +1,1 @@
-<:a4:786963136552239104> **Lime**
+![Lime](https://cdn.discordapp.com/emojis/4786963136552239104.png) Lime

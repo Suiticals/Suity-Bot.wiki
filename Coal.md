@@ -1,1 +1,1 @@
-<:i_:582634804609024008> **Coal**
+![Coal](https://cdn.discordapp.com/emojis/582634804609024008.png) Coal

@@ -1,1 +1,1 @@
-<:u1:712437805451706428> **Kebab seller**
+![Kebab seller](https://cdn.discordapp.com/emojis/1712437805451706428.png) Kebab seller

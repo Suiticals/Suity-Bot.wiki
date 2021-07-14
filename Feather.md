@@ -1,1 +1,1 @@
-<:fe:661749408236306447> **Feather**
+![Feather](https://cdn.discordapp.com/emojis/661749408236306447.png) Feather

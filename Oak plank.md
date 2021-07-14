@@ -1,1 +1,1 @@
-<:o3:708862862466088993> **Oak plank**
+![Oak plank](https://cdn.discordapp.com/emojis/3708862862466088993.png) Oak plank

@@ -1,1 +1,1 @@
-<:it:665309863835992095> **Iron kiteshield**
+![Iron kiteshield](https://cdn.discordapp.com/emojis/665309863835992095.png) Iron kiteshield

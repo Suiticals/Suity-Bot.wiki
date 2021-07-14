@@ -1,1 +1,1 @@
-<:ud:661749280691716145> **Uncut diamond**
+![Uncut diamond](https://cdn.discordapp.com/emojis/661749280691716145.png) Uncut diamond

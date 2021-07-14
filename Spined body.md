@@ -1,1 +1,1 @@
-<:22:805449563686174740> **Spined body**
+![Spined body](https://cdn.discordapp.com/emojis/22805449563686174740.png) Spined body

@@ -1,1 +1,1 @@
-<:46:855097266648907776> **Grand menaphite gift offering**
+![Grand menaphite gift offering](https://cdn.discordapp.com/emojis/46855097266648907776.png) Grand menaphite gift offering

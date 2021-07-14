@@ -1,1 +1,1 @@
-<:10:860931755926093864> **Improved reflexes**
+![Improved reflexes](https://cdn.discordapp.com/emojis/10860931755926093864.png) Improved reflexes

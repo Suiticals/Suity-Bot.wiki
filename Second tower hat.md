@@ -1,1 +1,1 @@
-<:a2:789943860221706260> **Second tower hat**
+![Second tower hat](https://cdn.discordapp.com/emojis/2789943860221706260.png) Second tower hat

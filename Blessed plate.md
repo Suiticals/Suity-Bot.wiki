@@ -1,1 +1,1 @@
-<:31:857741246624563240> **Blessed plate**
+![Blessed plate](https://cdn.discordapp.com/emojis/31857741246624563240.png) Blessed plate

@@ -1,1 +1,1 @@
-<:cb:663803052800606236> **Bass**
+![Bass](https://cdn.discordapp.com/emojis/663803052800606236.png) Bass

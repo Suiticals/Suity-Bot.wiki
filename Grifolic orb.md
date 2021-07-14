@@ -1,1 +1,1 @@
-<:11:789946836760526878> **Grifolic orb**
+![Grifolic orb](https://cdn.discordapp.com/emojis/11789946836760526878.png) Grifolic orb

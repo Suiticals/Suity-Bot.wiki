@@ -1,1 +1,1 @@
-<:47:789921098434084875> **Warlock robe top**
+![Warlock robe top](https://cdn.discordapp.com/emojis/47789921098434084875.png) Warlock robe top

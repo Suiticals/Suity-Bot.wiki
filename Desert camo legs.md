@@ -1,1 +1,1 @@
-<:s2:680942370119745565> **Desert camo legs**
+![Desert camo legs](https://cdn.discordapp.com/emojis/2680942370119745565.png) Desert camo legs

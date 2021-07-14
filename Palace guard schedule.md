@@ -1,1 +1,1 @@
-<:e1:712612032322600981> **Palace guard schedule**
+![Palace guard schedule](https://cdn.discordapp.com/emojis/1712612032322600981.png) Palace guard schedule

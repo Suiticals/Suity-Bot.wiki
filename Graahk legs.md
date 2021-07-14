@@ -1,1 +1,1 @@
-<:21:824710828296634428> **Graahk legs**
+![Graahk legs](https://cdn.discordapp.com/emojis/21824710828296634428.png) Graahk legs

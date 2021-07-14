@@ -1,1 +1,1 @@
-<:11:800146367661080588> **Concentrated Blast**
+![Concentrated Blast](https://cdn.discordapp.com/emojis/11800146367661080588.png) Concentrated Blast

@@ -1,1 +1,1 @@
-<:25:786959340333957131> **Orange seed**
+![Orange seed](https://cdn.discordapp.com/emojis/25786959340333957131.png) Orange seed

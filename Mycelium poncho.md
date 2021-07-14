@@ -1,1 +1,1 @@
-<:x1:666407105527283723> **Mycelium poncho**
+![Mycelium poncho](https://cdn.discordapp.com/emojis/1666407105527283723.png) Mycelium poncho

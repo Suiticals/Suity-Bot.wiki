@@ -1,1 +1,1 @@
-<:j1:712612239462367233> **Fish n chips**
+![Fish n chips](https://cdn.discordapp.com/emojis/1712612239462367233.png) Fish n chips

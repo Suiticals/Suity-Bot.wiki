@@ -1,1 +1,1 @@
-<:x2:666902654768644108> **Blue dragonhide body**
+![Blue dragonhide body](https://cdn.discordapp.com/emojis/2666902654768644108.png) Blue dragonhide body

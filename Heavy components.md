@@ -1,1 +1,1 @@
-<:22:802914620196913153> **Heavy components**
+![Heavy components](https://cdn.discordapp.com/emojis/22802914620196913153.png) Heavy components

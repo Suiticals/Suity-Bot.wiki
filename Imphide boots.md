@@ -1,1 +1,1 @@
-<:c2:666407312239362048> **Imphide boots**
+![Imphide boots](https://cdn.discordapp.com/emojis/2666407312239362048.png) Imphide boots

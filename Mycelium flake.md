@@ -1,1 +1,1 @@
-<:a7:789924171358535720> **Mycelium flake**
+![Mycelium flake](https://cdn.discordapp.com/emojis/7789924171358535720.png) Mycelium flake

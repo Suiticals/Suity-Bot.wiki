@@ -1,1 +1,1 @@
-<:mb:660625926903693362> **Mithril bar**
+![Mithril bar](https://cdn.discordapp.com/emojis/660625926903693362.png) Mithril bar

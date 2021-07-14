@@ -1,1 +1,1 @@
-<:t2:678343769887735869> **Adamant chainbody**
+![Adamant chainbody](https://cdn.discordapp.com/emojis/2678343769887735869.png) Adamant chainbody

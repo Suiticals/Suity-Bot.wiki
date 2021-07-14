@@ -1,1 +1,1 @@
-<:28:805468014186725472> **Bandos warshield**
+![Bandos warshield](https://cdn.discordapp.com/emojis/28805468014186725472.png) Bandos warshield

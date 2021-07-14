@@ -1,1 +1,1 @@
-<:21:802914620053913620> **Sharp components**
+![Sharp components](https://cdn.discordapp.com/emojis/21802914620053913620.png) Sharp components

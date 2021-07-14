@@ -1,1 +1,1 @@
-<:47:808814341704122440> **Skavid map**
+![Skavid map](https://cdn.discordapp.com/emojis/47808814341704122440.png) Skavid map

@@ -1,1 +1,1 @@
-<:14:857741246767431690> **Shifting tomb anti-curse potion**
+![Shifting tomb anti-curse potion](https://cdn.discordapp.com/emojis/14857741246767431690.png) Shifting tomb anti-curse potion

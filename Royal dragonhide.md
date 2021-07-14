@@ -1,1 +1,1 @@
-<:a7:786975825000923177> **Royal dragonhide**
+![Royal dragonhide](https://cdn.discordapp.com/emojis/7786975825000923177.png) Royal dragonhide

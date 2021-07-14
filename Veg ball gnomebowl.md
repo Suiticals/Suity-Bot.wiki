@@ -1,1 +1,1 @@
-<:34:787071991777067008> **Veg ball gnomebowl**
+![Veg ball gnomebowl](https://cdn.discordapp.com/emojis/34787071991777067008.png) Veg ball gnomebowl

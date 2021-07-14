@@ -1,1 +1,1 @@
-<:i2:712618141913710713> **Hideout key**
+![Hideout key](https://cdn.discordapp.com/emojis/2712618141913710713.png) Hideout key

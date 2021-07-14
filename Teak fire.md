@@ -1,1 +1,1 @@
-<:bf:673880716379029504> **Teak fire**
+![Teak fire](https://cdn.discordapp.com/emojis/673880716379029504.png) Teak fire

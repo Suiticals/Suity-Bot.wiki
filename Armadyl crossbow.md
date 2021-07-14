@@ -1,1 +1,1 @@
-<:13:805468013964689450> **Armadyl crossbow**
+![Armadyl crossbow](https://cdn.discordapp.com/emojis/13805468013964689450.png) Armadyl crossbow

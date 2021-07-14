@@ -1,1 +1,1 @@
-<:j2:666408753066672159> **Spider silk skirt**
+![Spider silk skirt](https://cdn.discordapp.com/emojis/2666408753066672159.png) Spider silk skirt

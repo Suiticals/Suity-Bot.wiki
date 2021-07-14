@@ -1,1 +1,1 @@
-<:h2:712440393379348481> **Cook's guild**
+![Cook's guild](https://cdn.discordapp.com/emojis/2712440393379348481.png) Cook's guild

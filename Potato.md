@@ -1,1 +1,1 @@
-<:rp:663138988059787306> **Potato**
+![Potato](https://cdn.discordapp.com/emojis/663138988059787306.png) Potato

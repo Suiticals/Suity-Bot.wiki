@@ -1,1 +1,1 @@
-<:c1:674023927630135307> **Arrow shaft**
+![Arrow shaft](https://cdn.discordapp.com/emojis/1674023927630135307.png) Arrow shaft

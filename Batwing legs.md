@@ -1,1 +1,1 @@
-<:s2:666409082181124118> **Batwing legs**
+![Batwing legs](https://cdn.discordapp.com/emojis/2666409082181124118.png) Batwing legs

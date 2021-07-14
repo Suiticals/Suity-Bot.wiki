@@ -1,1 +1,1 @@
-<:42:836345678866284564> **Mithril hatchet**
+![Mithril hatchet](https://cdn.discordapp.com/emojis/42836345678866284564.png) Mithril hatchet

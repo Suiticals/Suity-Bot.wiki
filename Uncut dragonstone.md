@@ -1,1 +1,1 @@
-<:u6:661749425260986406> **Uncut dragonstone**
+![Uncut dragonstone](https://cdn.discordapp.com/emojis/6661749425260986406.png) Uncut dragonstone

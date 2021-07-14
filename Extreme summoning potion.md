@@ -1,1 +1,1 @@
-<:a9:860937885845946388> **Extreme summoning potion**
+![Extreme summoning potion](https://cdn.discordapp.com/emojis/9860937885845946388.png) Extreme summoning potion

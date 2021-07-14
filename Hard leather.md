@@ -1,1 +1,1 @@
-<:i1:674024028935028751> **Hard leather**
+![Hard leather](https://cdn.discordapp.com/emojis/1674024028935028751.png) Hard leather

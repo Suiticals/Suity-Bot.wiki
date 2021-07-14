@@ -1,1 +1,1 @@
-<:49:824710827713626112> **Orichalcite ore**
+![Orichalcite ore](https://cdn.discordapp.com/emojis/49824710827713626112.png) Orichalcite ore

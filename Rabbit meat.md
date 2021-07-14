@@ -1,1 +1,1 @@
-<:28:825799879086571611> **Rabbit meat**
+![Rabbit meat](https://cdn.discordapp.com/emojis/28825799879086571611.png) Rabbit meat

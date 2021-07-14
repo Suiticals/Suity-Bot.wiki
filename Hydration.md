@@ -1,1 +1,1 @@
-<:21:860937885112991764> **Hydration**
+![Hydration](https://cdn.discordapp.com/emojis/21860937885112991764.png) Hydration

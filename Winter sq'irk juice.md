@@ -1,1 +1,1 @@
-<:47:786703772574810132> **Winter sq'irk juice**
+![Winter sq'irk juice](https://cdn.discordapp.com/emojis/47786703772574810132.png) Winter sq'irk juice

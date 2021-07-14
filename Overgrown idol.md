@@ -1,1 +1,1 @@
-<:36:836345678719483935> **Overgrown idol**
+![Overgrown idol](https://cdn.discordapp.com/emojis/36836345678719483935.png) Overgrown idol

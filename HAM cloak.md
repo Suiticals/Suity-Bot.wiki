@@ -1,1 +1,1 @@
-<:hc:673880814194262026> **HAM cloak**
+![HAM cloak](https://cdn.discordapp.com/emojis/673880814194262026.png) HAM cloak

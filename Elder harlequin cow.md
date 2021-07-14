@@ -1,1 +1,1 @@
-<:26:786971837741006858> **Elder harlequin cow**
+![Elder harlequin cow](https://cdn.discordapp.com/emojis/26786971837741006858.png) Elder harlequin cow

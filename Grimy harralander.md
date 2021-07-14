@@ -1,1 +1,1 @@
-<:ha:663135789424574507> **Grimy harralander**
+![Grimy harralander](https://cdn.discordapp.com/emojis/663135789424574507.png) Grimy harralander

@@ -1,1 +1,1 @@
-<:f1:674023979497029645> **Green dragonhide**
+![Green dragonhide](https://cdn.discordapp.com/emojis/1674023979497029645.png) Green dragonhide

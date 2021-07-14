@@ -1,1 +1,1 @@
- **Frog skin**
+![Frog skin](https://cdn.discordapp.com/emojis/.png) Frog skin

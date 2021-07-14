@@ -1,1 +1,1 @@
-<:13:789924171365875732> **Dawn cloth**
+![Dawn cloth](https://cdn.discordapp.com/emojis/13789924171365875732.png) Dawn cloth

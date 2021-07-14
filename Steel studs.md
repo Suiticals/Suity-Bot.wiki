@@ -1,1 +1,1 @@
-<:h2:666900968247525376> **Steel studs**
+![Steel studs](https://cdn.discordapp.com/emojis/2666900968247525376.png) Steel studs

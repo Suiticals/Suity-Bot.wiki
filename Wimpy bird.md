@@ -1,1 +1,1 @@
-<:b2:678356680567816251> **Wimpy bird**
+![Wimpy bird](https://cdn.discordapp.com/emojis/2678356680567816251.png) Wimpy bird

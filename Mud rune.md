@@ -1,1 +1,1 @@
-<:t1:666405151162105883> **Mud rune**
+![Mud rune](https://cdn.discordapp.com/emojis/1666405151162105883.png) Mud rune

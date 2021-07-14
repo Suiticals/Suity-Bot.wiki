@@ -1,1 +1,1 @@
-<:46:802914620553166908> **Ascended components**
+![Ascended components](https://cdn.discordapp.com/emojis/46802914620553166908.png) Ascended components

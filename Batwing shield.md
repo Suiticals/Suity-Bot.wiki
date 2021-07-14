@@ -1,1 +1,1 @@
-<:39:789940140789071882> **Batwing shield**
+![Batwing shield](https://cdn.discordapp.com/emojis/39789940140789071882.png) Batwing shield

@@ -1,1 +1,1 @@
-<:a3:802916994068381760> **Clockwork components**
+![Clockwork components](https://cdn.discordapp.com/emojis/3802916994068381760.png) Clockwork components

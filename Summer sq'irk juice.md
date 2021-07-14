@@ -1,1 +1,1 @@
-<:37:786703772277538867> **Summer sq'irk juice**
+![Summer sq'irk juice](https://cdn.discordapp.com/emojis/37786703772277538867.png) Summer sq'irk juice

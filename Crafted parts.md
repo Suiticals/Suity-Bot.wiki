@@ -1,1 +1,1 @@
-<:39:802910118735249438> **Crafted parts**
+![Crafted parts](https://cdn.discordapp.com/emojis/39802910118735249438.png) Crafted parts

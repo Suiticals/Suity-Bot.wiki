@@ -1,1 +1,1 @@
-<:b1:678344600150081536> **Rune chainskirt**
+![Rune chainskirt](https://cdn.discordapp.com/emojis/1678344600150081536.png) Rune chainskirt

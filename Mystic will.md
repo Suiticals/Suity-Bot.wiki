@@ -1,1 +1,1 @@
-<:a6:860931756031213568> **Mystic will**
+![Mystic will](https://cdn.discordapp.com/emojis/6860931756031213568.png) Mystic will

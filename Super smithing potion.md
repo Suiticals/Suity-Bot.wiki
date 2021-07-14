@@ -1,1 +1,1 @@
-<:24:787695773289807904> **Super smithing potion**
+![Super smithing potion](https://cdn.discordapp.com/emojis/24787695773289807904.png) Super smithing potion

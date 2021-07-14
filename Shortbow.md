@@ -1,1 +1,1 @@
-<:a1:666892530578882560> **Shortbow**
+![Shortbow](https://cdn.discordapp.com/emojis/1666892530578882560.png) Shortbow

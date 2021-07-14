@@ -1,1 +1,1 @@
-<:34:786971838054924310> **Elder Varrockian red chicken**
+![Elder Varrockian red chicken](https://cdn.discordapp.com/emojis/34786971838054924310.png) Elder Varrockian red chicken

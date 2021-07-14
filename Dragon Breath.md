@@ -1,1 +1,1 @@
-<:a8:800146368671776808> **Dragon Breath**
+![Dragon Breath](https://cdn.discordapp.com/emojis/8800146368671776808.png) Dragon Breath

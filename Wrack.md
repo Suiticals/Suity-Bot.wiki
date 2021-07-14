@@ -1,1 +1,1 @@
-<:50:800136914866929704> **Wrack**
+![Wrack](https://cdn.discordapp.com/emojis/50800136914866929704.png) Wrack

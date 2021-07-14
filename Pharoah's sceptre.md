@@ -1,1 +1,1 @@
-<:36:855134874751205417> **Pharoah's sceptre**
+![Pharoah's sceptre](https://cdn.discordapp.com/emojis/36855134874751205417.png) Pharoah's sceptre

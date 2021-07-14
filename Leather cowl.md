@@ -1,1 +1,1 @@
-<:p1:666895762373869568> **Leather cowl**
+![Leather cowl](https://cdn.discordapp.com/emojis/1666895762373869568.png) Leather cowl

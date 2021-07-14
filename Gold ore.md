@@ -1,1 +1,1 @@
-<:k2:708473343816368129> **Gold ore**
+![Gold ore](https://cdn.discordapp.com/emojis/2708473343816368129.png) Gold ore

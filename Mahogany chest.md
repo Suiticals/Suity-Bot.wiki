@@ -1,1 +1,1 @@
-<:l2:712441597937057802> **Mahogany chest**
+![Mahogany chest](https://cdn.discordapp.com/emojis/2712441597937057802.png) Mahogany chest

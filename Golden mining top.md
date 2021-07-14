@@ -1,1 +1,1 @@
-<:43:824710823598751784> **Golden mining top**
+![Golden mining top](https://cdn.discordapp.com/emojis/43824710823598751784.png) Golden mining top

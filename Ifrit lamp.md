@@ -1,1 +1,1 @@
-<:22:855097266503286844> **Ifrit lamp**
+![Ifrit lamp](https://cdn.discordapp.com/emojis/22855097266503286844.png) Ifrit lamp

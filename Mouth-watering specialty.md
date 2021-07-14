@@ -1,1 +1,1 @@
-<:a7:808817057884930058> **Mouth-watering specialty**
+![Mouth-watering specialty](https://cdn.discordapp.com/emojis/7808817057884930058.png) Mouth-watering specialty

@@ -1,1 +1,1 @@
-<:31:860931755976818718> **Tangled chronicle**
+![Tangled chronicle](https://cdn.discordapp.com/emojis/31860931755976818718.png) Tangled chronicle

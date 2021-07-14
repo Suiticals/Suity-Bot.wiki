@@ -1,1 +1,1 @@
-<:38:800136914769543179> **Lesser Dismember**
+![Lesser Dismember](https://cdn.discordapp.com/emojis/38800136914769543179.png) Lesser Dismember

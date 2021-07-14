@@ -1,1 +1,1 @@
-<:28:805449563708063744> **Skeletal bottoms**
+![Skeletal bottoms](https://cdn.discordapp.com/emojis/28805449563708063744.png) Skeletal bottoms

@@ -1,1 +1,1 @@
-<:n2:678358707746242560> **Diseased kebbit**
+![Diseased kebbit](https://cdn.discordapp.com/emojis/2678358707746242560.png) Diseased kebbit

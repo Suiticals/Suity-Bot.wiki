@@ -1,1 +1,1 @@
-<:e2:712440290538946631> **Ship yard**
+![Ship yard](https://cdn.discordapp.com/emojis/2712440290538946631.png) Ship yard

@@ -1,1 +1,1 @@
-<:36:857741246797709314> **Corruption**
+![Corruption](https://cdn.discordapp.com/emojis/36857741246797709314.png) Corruption

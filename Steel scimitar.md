@@ -1,1 +1,1 @@
-<:ss:665311104171376642> **Steel scimitar**
+![Steel scimitar](https://cdn.discordapp.com/emojis/665311104171376642.png) Steel scimitar

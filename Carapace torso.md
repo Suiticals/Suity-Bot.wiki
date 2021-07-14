@@ -1,1 +1,1 @@
-<:j2:666901040750395394> **Carapace torso**
+![Carapace torso](https://cdn.discordapp.com/emojis/2666901040750395394.png) Carapace torso

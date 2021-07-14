@@ -1,1 +1,1 @@
-<:26:800146368194674688> **Piercing Shot**
+![Piercing Shot](https://cdn.discordapp.com/emojis/26800146368194674688.png) Piercing Shot

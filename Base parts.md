@@ -1,1 +1,1 @@
-<:49:802910118756089916> **Base parts**
+![Base parts](https://cdn.discordapp.com/emojis/49802910118756089916.png) Base parts

@@ -1,1 +1,1 @@
-<:11:805468014036123668> **Zamorak godsword**
+![Zamorak godsword](https://cdn.discordapp.com/emojis/11805468014036123668.png) Zamorak godsword

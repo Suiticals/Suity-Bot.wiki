@@ -1,1 +1,1 @@
-<:48:805449563678441514> **Ourg bones**
+![Ourg bones](https://cdn.discordapp.com/emojis/48805449563678441514.png) Ourg bones

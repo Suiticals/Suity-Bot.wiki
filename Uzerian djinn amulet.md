@@ -1,1 +1,1 @@
-<:33:857741246889721867> **Uzerian djinn amulet**
+![Uzerian djinn amulet](https://cdn.discordapp.com/emojis/33857741246889721867.png) Uzerian djinn amulet

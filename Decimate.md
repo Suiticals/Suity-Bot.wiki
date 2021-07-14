@@ -1,1 +1,1 @@
-<:47:800136915029459024> **Decimate**
+![Decimate](https://cdn.discordapp.com/emojis/47800136915029459024.png) Decimate

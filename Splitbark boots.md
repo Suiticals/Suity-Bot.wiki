@@ -1,1 +1,1 @@
-<:sb:666413789599498265> **Splitbark boots**
+![Splitbark boots](https://cdn.discordapp.com/emojis/666413789599498265.png) Splitbark boots

@@ -1,1 +1,1 @@
-<:ce:661749086957076482> **Emerald**
+![Emerald](https://cdn.discordapp.com/emojis/661749086957076482.png) Emerald

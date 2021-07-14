@@ -1,1 +1,1 @@
-<:cc:663813965138231300> **Cod**
+![Cod](https://cdn.discordapp.com/emojis/663813965138231300.png) Cod

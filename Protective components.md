@@ -1,1 +1,1 @@
-<:20:802914620103720980> **Protective components**
+![Protective components](https://cdn.discordapp.com/emojis/20802914620103720980.png) Protective components

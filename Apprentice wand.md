@@ -1,1 +1,1 @@
-<:44:789940140809912351> **Apprentice wand**
+![Apprentice wand](https://cdn.discordapp.com/emojis/44789940140809912351.png) Apprentice wand

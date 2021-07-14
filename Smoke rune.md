@@ -1,1 +1,1 @@
-<:u1:666405178202652713> **Smoke rune**
+![Smoke rune](https://cdn.discordapp.com/emojis/1666405178202652713.png) Smoke rune

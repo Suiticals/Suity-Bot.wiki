@@ -1,1 +1,1 @@
-<:47:787679133232660550> **Rusty seedbox**
+![Rusty seedbox](https://cdn.discordapp.com/emojis/47787679133232660550.png) Rusty seedbox

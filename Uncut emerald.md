@@ -1,1 +1,1 @@
-<:ue:661749442579529730> **Uncut emerald**
+![Uncut emerald](https://cdn.discordapp.com/emojis/661749442579529730.png) Uncut emerald

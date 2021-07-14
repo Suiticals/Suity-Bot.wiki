@@ -1,1 +1,1 @@
-<:n2:666901192466759682> **Carapace**
+![Carapace](https://cdn.discordapp.com/emojis/2666901192466759682.png) Carapace

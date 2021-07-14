@@ -1,1 +1,1 @@
-<:m2:663803262138318872> **Monkfish**
+![Monkfish](https://cdn.discordapp.com/emojis/2663803262138318872.png) Monkfish

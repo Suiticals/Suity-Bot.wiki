@@ -1,1 +1,1 @@
-<:kw:663136642227503154> **Kwuarm plant**
+![Kwuarm plant](https://cdn.discordapp.com/emojis/663136642227503154.png) Kwuarm plant

@@ -1,1 +1,1 @@
-<:40:800146368365985802> **Rapid Fire**
+![Rapid Fire](https://cdn.discordapp.com/emojis/40800146368365985802.png) Rapid Fire

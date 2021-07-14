@@ -1,1 +1,1 @@
-<:q1:666404999357792274> **Dust rune**
+![Dust rune](https://cdn.discordapp.com/emojis/1666404999357792274.png) Dust rune

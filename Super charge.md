@@ -1,1 +1,1 @@
-<:17:860931755846664192> **Super charge**
+![Super charge](https://cdn.discordapp.com/emojis/17860931755846664192.png) Super charge

@@ -1,1 +1,1 @@
-<:n1:678347743642648616> **Carapace shield**
+![Carapace shield](https://cdn.discordapp.com/emojis/1678347743642648616.png) Carapace shield

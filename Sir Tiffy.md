@@ -1,1 +1,1 @@
-<:f2:712440341256470560> **Sir Tiffy**
+![Sir Tiffy](https://cdn.discordapp.com/emojis/2712440341256470560.png) Sir Tiffy

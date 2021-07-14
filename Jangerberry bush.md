@@ -1,1 +1,1 @@
-<:jb:665782644352745483> **Jangerberry bush**
+![Jangerberry bush](https://cdn.discordapp.com/emojis/665782644352745483.png) Jangerberry bush

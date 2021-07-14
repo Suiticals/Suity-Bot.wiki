@@ -1,1 +1,1 @@
-<:a9:786707088701259826> **Karamja Skull Temple Heist**
+![Karamja Skull Temple Heist](https://cdn.discordapp.com/emojis/9786707088701259826.png) Karamja Skull Temple Heist

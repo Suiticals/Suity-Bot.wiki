@@ -1,1 +1,1 @@
-<:s1:663810573175357460> **Strawberry**
+![Strawberry](https://cdn.discordapp.com/emojis/1663810573175357460.png) Strawberry

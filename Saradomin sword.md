@@ -1,1 +1,1 @@
-<:14:805468014354628628> **Saradomin sword**
+![Saradomin sword](https://cdn.discordapp.com/emojis/14805468014354628628.png) Saradomin sword

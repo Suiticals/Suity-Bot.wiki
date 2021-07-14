@@ -1,1 +1,1 @@
-<:a5:789943860209909780> **First tower skirt**
+![First tower skirt](https://cdn.discordapp.com/emojis/5789943860209909780.png) First tower skirt

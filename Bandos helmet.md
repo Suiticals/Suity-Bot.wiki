@@ -1,1 +1,1 @@
-<:23:805468014039793664> **Bandos helmet**
+![Bandos helmet](https://cdn.discordapp.com/emojis/23805468014039793664.png) Bandos helmet

@@ -1,1 +1,1 @@
-<:a2:802914620314615838> **Refined components**
+![Refined components](https://cdn.discordapp.com/emojis/2802914620314615838.png) Refined components

@@ -1,1 +1,1 @@
-<:28:860931755917967380> **Rapid renewal**
+![Rapid renewal](https://cdn.discordapp.com/emojis/28860931755917967380.png) Rapid renewal

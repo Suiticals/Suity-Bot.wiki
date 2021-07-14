@@ -1,1 +1,1 @@
-<:j_:582634804575600640> **Bronze bar**
+![Bronze bar](https://cdn.discordapp.com/emojis/582634804575600640.png) Bronze bar

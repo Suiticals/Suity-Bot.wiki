@@ -1,1 +1,1 @@
-<:16:787000993505214474> **Adamant chain recipe**
+![Adamant chain recipe](https://cdn.discordapp.com/emojis/16787000993505214474.png) Adamant chain recipe

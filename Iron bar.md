@@ -1,1 +1,1 @@
-<:k_:582634804256702530> **Iron bar**
+![Iron bar](https://cdn.discordapp.com/emojis/582634804256702530.png) Iron bar

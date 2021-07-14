@@ -1,1 +1,1 @@
-<:a3:680522608080584729> **Slayer points**
+![Slayer points](https://cdn.discordapp.com/emojis/3680522608080584729.png) Slayer points

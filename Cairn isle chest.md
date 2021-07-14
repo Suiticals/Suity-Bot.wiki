@@ -1,1 +1,1 @@
-<:t2:712443271338786818> **Cairn isle chest**
+![Cairn isle chest](https://cdn.discordapp.com/emojis/2712443271338786818.png) Cairn isle chest

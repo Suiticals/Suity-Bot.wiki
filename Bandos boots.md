@@ -1,1 +1,1 @@
-<:27:805468014089863248> **Bandos boots**
+![Bandos boots](https://cdn.discordapp.com/emojis/27805468014089863248.png) Bandos boots

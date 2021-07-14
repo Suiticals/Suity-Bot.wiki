@@ -1,1 +1,1 @@
-<:a3:824750617813581835> **Orikalkum platebody**
+![Orikalkum platebody](https://cdn.discordapp.com/emojis/3824750617813581835.png) Orikalkum platebody

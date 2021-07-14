@@ -1,1 +1,1 @@
-<:31:789981238345072691> **Dark wizard robe**
+![Dark wizard robe](https://cdn.discordapp.com/emojis/31789981238345072691.png) Dark wizard robe

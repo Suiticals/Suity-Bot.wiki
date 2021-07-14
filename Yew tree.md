@@ -1,1 +1,1 @@
-<:yt:665782136359354378> **Yew tree**
+![Yew tree](https://cdn.discordapp.com/emojis/665782136359354378.png) Yew tree

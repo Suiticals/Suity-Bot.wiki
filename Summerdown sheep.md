@@ -1,1 +1,1 @@
-<:19:786971837505732629> **Summerdown sheep**
+![Summerdown sheep](https://cdn.discordapp.com/emojis/19786971837505732629.png) Summerdown sheep

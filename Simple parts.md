@@ -1,1 +1,1 @@
-<:30:802910118512820265> **Simple parts**
+![Simple parts](https://cdn.discordapp.com/emojis/30802910118512820265.png) Simple parts

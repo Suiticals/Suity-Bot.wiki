@@ -1,1 +1,1 @@
-<:a2:678356664935514124> **Tropical wagtail**
+![Tropical wagtail](https://cdn.discordapp.com/emojis/2678356664935514124.png) Tropical wagtail

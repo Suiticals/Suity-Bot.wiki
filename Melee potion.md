@@ -1,1 +1,1 @@
-<:41:787708298928586802> **Melee potion**
+![Melee potion](https://cdn.discordapp.com/emojis/41787708298928586802.png) Melee potion

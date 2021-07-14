@@ -1,1 +1,1 @@
-<:46:786971910679429130> **Seedy mush**
+![Seedy mush](https://cdn.discordapp.com/emojis/46786971910679429130.png) Seedy mush

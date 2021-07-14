@@ -1,1 +1,1 @@
-<:a7:855130952707604481> **Plover bird**
+![Plover bird](https://cdn.discordapp.com/emojis/7855130952707604481.png) Plover bird

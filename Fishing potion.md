@@ -1,1 +1,1 @@
-<:a7:787689698126069810> **Fishing potion**
+![Fishing potion](https://cdn.discordapp.com/emojis/7787689698126069810.png) Fishing potion

@@ -1,1 +1,1 @@
-<:24:800230075005534218> **Onslaught**
+![Onslaught](https://cdn.discordapp.com/emojis/24800230075005534218.png) Onslaught

@@ -1,1 +1,1 @@
-<:49:787447300502192178> **Dragon med helm**
+![Dragon med helm](https://cdn.discordapp.com/emojis/49787447300502192178.png) Dragon med helm

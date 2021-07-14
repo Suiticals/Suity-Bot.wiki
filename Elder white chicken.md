@@ -1,1 +1,1 @@
-<:33:786971838046797834> **Elder white chicken**
+![Elder white chicken](https://cdn.discordapp.com/emojis/33786971838046797834.png) Elder white chicken

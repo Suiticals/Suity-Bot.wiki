@@ -1,1 +1,1 @@
-<:46:857741246692065321> **Purple rain**
+![Purple rain](https://cdn.discordapp.com/emojis/46857741246692065321.png) Purple rain

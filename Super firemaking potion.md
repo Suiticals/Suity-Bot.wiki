@@ -1,1 +1,1 @@
-<:a6:787689029617451029> **Super firemaking potion**
+![Super firemaking potion](https://cdn.discordapp.com/emojis/6787689029617451029.png) Super firemaking potion

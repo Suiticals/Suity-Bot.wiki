@@ -1,1 +1,1 @@
-<:42:786703772536799242> **Autumn sq'irk tree**
+![Autumn sq'irk tree](https://cdn.discordapp.com/emojis/42786703772536799242.png) Autumn sq'irk tree

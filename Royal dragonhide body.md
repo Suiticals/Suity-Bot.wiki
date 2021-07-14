@@ -1,1 +1,1 @@
-<:11:787000993338359849> **Royal dragonhide body**
+![Royal dragonhide body](https://cdn.discordapp.com/emojis/11787000993338359849.png) Royal dragonhide body

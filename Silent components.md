@@ -1,1 +1,1 @@
-<:37:802914620163620895> **Silent components**
+![Silent components](https://cdn.discordapp.com/emojis/37802914620163620895.png) Silent components

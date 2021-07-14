@@ -1,1 +1,1 @@
-<:29:802914620267560990> **Corporeal components**
+![Corporeal components](https://cdn.discordapp.com/emojis/29802914620267560990.png) Corporeal components

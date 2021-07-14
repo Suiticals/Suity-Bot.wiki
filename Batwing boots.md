@@ -1,1 +1,1 @@
-<:q2:666408997741527070> **Batwing boots**
+![Batwing boots](https://cdn.discordapp.com/emojis/2666408997741527070.png) Batwing boots

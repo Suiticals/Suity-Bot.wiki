@@ -1,1 +1,1 @@
-<:41:860931755976294431> **Oryx pelt**
+![Oryx pelt](https://cdn.discordapp.com/emojis/41860931755976294431.png) Oryx pelt

@@ -1,1 +1,1 @@
-<:cs:663803302743375932> **Shark**
+![Shark](https://cdn.discordapp.com/emojis/663803302743375932.png) Shark

@@ -1,1 +1,1 @@
-<:34:800136914433867787> **Bladed Dive**
+![Bladed Dive](https://cdn.discordapp.com/emojis/34800136914433867787.png) Bladed Dive

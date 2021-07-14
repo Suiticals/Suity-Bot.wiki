@@ -1,1 +1,1 @@
-<:22:824710830079344691> **Kyatt hat**
+![Kyatt hat](https://cdn.discordapp.com/emojis/22824710830079344691.png) Kyatt hat

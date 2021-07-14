@@ -1,1 +1,1 @@
-<:29:860931755909185566> **Assassin contracts**
+![Assassin contracts](https://cdn.discordapp.com/emojis/29860931755909185566.png) Assassin contracts

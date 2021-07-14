@@ -1,1 +1,1 @@
-<:44:786971910650200104> **Gloomshroom zygomite**
+![Gloomshroom zygomite](https://cdn.discordapp.com/emojis/44786971910650200104.png) Gloomshroom zygomite

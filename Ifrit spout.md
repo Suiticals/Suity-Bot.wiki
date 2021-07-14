@@ -1,1 +1,1 @@
-<:25:855097266443124766> **Ifrit spout**
+![Ifrit spout](https://cdn.discordapp.com/emojis/25855097266443124766.png) Ifrit spout

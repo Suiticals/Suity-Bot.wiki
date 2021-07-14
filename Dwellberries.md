@@ -1,1 +1,1 @@
-<:db:665782582809460746> **Dwellberries**
+![Dwellberries](https://cdn.discordapp.com/emojis/665782582809460746.png) Dwellberries

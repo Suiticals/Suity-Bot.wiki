@@ -1,1 +1,1 @@
-<:35:802914619965833217> **Zaros components**
+![Zaros components](https://cdn.discordapp.com/emojis/35802914619965833217.png) Zaros components

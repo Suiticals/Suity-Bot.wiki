@@ -1,1 +1,1 @@
-<:cp:663813993344794672> **Pike**
+![Pike](https://cdn.discordapp.com/emojis/663813993344794672.png) Pike

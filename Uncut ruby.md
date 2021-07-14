@@ -1,1 +1,1 @@
-<:ur:661749354121396234> **Uncut ruby**
+![Uncut ruby](https://cdn.discordapp.com/emojis/661749354121396234.png) Uncut ruby

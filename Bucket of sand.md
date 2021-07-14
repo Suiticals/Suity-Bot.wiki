@@ -1,1 +1,1 @@
-<:s_:663135480803754009> **Bucket of sand**
+![Bucket of sand](https://cdn.discordapp.com/emojis/663135480803754009.png) Bucket of sand

@@ -1,1 +1,1 @@
-<:45:802914620435988480> **Oceanic components**
+![Oceanic components](https://cdn.discordapp.com/emojis/45802914620435988480.png) Oceanic components

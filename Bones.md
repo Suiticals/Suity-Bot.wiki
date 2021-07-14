@@ -1,1 +1,1 @@
-<:b_:660626058286202922> **Bones**
+![Bones](https://cdn.discordapp.com/emojis/660626058286202922.png) Bones

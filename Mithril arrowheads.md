@@ -1,1 +1,1 @@
-<:m1:674024746618322944> **Mithril arrowheads**
+![Mithril arrowheads](https://cdn.discordapp.com/emojis/1674024746618322944.png) Mithril arrowheads

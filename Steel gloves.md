@@ -1,1 +1,1 @@
-<:sg:665793065436315674> **Steel gloves**
+![Steel gloves](https://cdn.discordapp.com/emojis/665793065436315674.png) Steel gloves

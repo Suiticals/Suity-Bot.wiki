@@ -1,1 +1,1 @@
-<:f1:666404413048356880> **Earth rune**
+![Earth rune](https://cdn.discordapp.com/emojis/1666404413048356880.png) Earth rune

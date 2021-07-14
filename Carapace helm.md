@@ -1,1 +1,1 @@
-<:i2:666901021783490572> **Carapace helm**
+![Carapace helm](https://cdn.discordapp.com/emojis/2666901021783490572.png) Carapace helm

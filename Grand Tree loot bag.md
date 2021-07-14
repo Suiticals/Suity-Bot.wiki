@@ -1,1 +1,1 @@
-<:36:786703772214099970> **Grand Tree loot bag**
+![Grand Tree loot bag](https://cdn.discordapp.com/emojis/36786703772214099970.png) Grand Tree loot bag

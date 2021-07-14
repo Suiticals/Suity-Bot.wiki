@@ -1,1 +1,1 @@
-<:41:786959340711837706> **Caviar**
+![Caviar](https://cdn.discordapp.com/emojis/41786959340711837706.png) Caviar

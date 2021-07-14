@@ -1,1 +1,1 @@
-<:17:787000993506000916> **Royal dragonhide coif**
+![Royal dragonhide coif](https://cdn.discordapp.com/emojis/17787000993506000916.png) Royal dragonhide coif

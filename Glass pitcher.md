@@ -1,1 +1,1 @@
-<:15:787000993467990046> **Glass pitcher**
+![Glass pitcher](https://cdn.discordapp.com/emojis/15787000993467990046.png) Glass pitcher

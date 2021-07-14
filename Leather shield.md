@@ -1,1 +1,1 @@
-<:k1:678347666882560020> **Leather shield**
+![Leather shield](https://cdn.discordapp.com/emojis/1678347666882560020.png) Leather shield

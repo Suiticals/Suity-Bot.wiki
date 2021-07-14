@@ -1,1 +1,1 @@
-<:a6:805449537492746282> **Dagannoth bones**
+![Dagannoth bones](https://cdn.discordapp.com/emojis/6805449537492746282.png) Dagannoth bones

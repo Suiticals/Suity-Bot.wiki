@@ -1,1 +1,1 @@
-<:32:787465696858079304> **Blue dragonhide boots**
+![Blue dragonhide boots](https://cdn.discordapp.com/emojis/32787465696858079304.png) Blue dragonhide boots

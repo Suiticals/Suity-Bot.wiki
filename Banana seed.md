@@ -1,1 +1,1 @@
-<:33:786959340619563068> **Banana seed**
+![Banana seed](https://cdn.discordapp.com/emojis/33786959340619563068.png) Banana seed

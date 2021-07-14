@@ -1,1 +1,1 @@
-<:13:797290614751494155> **Backhand**
+![Backhand](https://cdn.discordapp.com/emojis/13797290614751494155.png) Backhand

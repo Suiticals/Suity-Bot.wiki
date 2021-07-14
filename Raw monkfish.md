@@ -1,1 +1,1 @@
-<:m1:663803237899436054> **Raw monkfish**
+![Raw monkfish](https://cdn.discordapp.com/emojis/1663803237899436054.png) Raw monkfish

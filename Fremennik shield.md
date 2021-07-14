@@ -1,1 +1,1 @@
-<:40:805449563728117760> **Fremennik shield**
+![Fremennik shield](https://cdn.discordapp.com/emojis/40805449563728117760.png) Fremennik shield

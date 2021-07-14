@@ -1,1 +1,1 @@
- **Fennec fox**
+![Fennec fox](https://cdn.discordapp.com/emojis/.png) Fennec fox

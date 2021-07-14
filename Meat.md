@@ -1,1 +1,1 @@
-<:cm:661749024914800689> **Meat**
+![Meat](https://cdn.discordapp.com/emojis/661749024914800689.png) Meat

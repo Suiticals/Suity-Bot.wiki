@@ -1,1 +1,1 @@
-<:31:786959340589678603> **Palm seed**
+![Palm seed](https://cdn.discordapp.com/emojis/31786959340589678603.png) Palm seed

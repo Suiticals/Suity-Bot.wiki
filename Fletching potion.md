@@ -1,1 +1,1 @@
-<:29:787700511431720980> **Fletching potion**
+![Fletching potion](https://cdn.discordapp.com/emojis/29787700511431720980.png) Fletching potion

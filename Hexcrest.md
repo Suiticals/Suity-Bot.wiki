@@ -1,1 +1,1 @@
-<:a7:787000993291436083> **Hexcrest**
+![Hexcrest](https://cdn.discordapp.com/emojis/7787000993291436083.png) Hexcrest

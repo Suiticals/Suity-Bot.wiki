@@ -1,1 +1,1 @@
-<:a9:789944334056816660> **Enchanted skirt**
+![Enchanted skirt](https://cdn.discordapp.com/emojis/9789944334056816660.png) Enchanted skirt

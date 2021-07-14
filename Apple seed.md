@@ -1,1 +1,1 @@
-<:30:786959340589547550> **Apple seed**
+![Apple seed](https://cdn.discordapp.com/emojis/30786959340589547550.png) Apple seed

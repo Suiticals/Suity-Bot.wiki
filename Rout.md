@@ -1,1 +1,1 @@
-<:37:800146368252477451> **Rout**
+![Rout](https://cdn.discordapp.com/emojis/37800146368252477451.png) Rout

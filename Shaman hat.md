@@ -1,1 +1,1 @@
-<:32:789940140759711804> **Shaman hat**
+![Shaman hat](https://cdn.discordapp.com/emojis/32789940140759711804.png) Shaman hat

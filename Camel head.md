@@ -1,1 +1,1 @@
-<:39:860931756114575390> **Camel head**
+![Camel head](https://cdn.discordapp.com/emojis/39860931756114575390.png) Camel head

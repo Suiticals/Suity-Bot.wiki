@@ -1,1 +1,1 @@
-<:k1:679134033333977098> **Darkness skirt**
+![Darkness skirt](https://cdn.discordapp.com/emojis/1679134033333977098.png) Darkness skirt

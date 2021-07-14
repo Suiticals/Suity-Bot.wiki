@@ -1,1 +1,1 @@
-<:sd:661749391065088030> **Lantadyme seed**
+![Lantadyme seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Lantadyme seed

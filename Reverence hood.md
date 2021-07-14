@@ -1,1 +1,1 @@
-<:11:860937883858370580> **Reverence hood**
+![Reverence hood](https://cdn.discordapp.com/emojis/11860937883858370580.png) Reverence hood

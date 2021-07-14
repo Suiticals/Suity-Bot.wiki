@@ -1,1 +1,1 @@
-<:l2:678339749722980355> **Steel chainbody**
+![Steel chainbody](https://cdn.discordapp.com/emojis/2678339749722980355.png) Steel chainbody

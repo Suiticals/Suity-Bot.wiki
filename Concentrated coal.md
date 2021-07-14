@@ -1,1 +1,1 @@
-<:i_:582634804609024008> **Concentrated coal**
+![Concentrated coal](https://cdn.discordapp.com/emojis/582634804609024008.png) Concentrated coal

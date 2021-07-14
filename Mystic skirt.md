@@ -1,1 +1,1 @@
-<:ml:666413881542836226> **Mystic skirt**
+![Mystic skirt](https://cdn.discordapp.com/emojis/666413881542836226.png) Mystic skirt

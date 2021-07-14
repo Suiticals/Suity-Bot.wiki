@@ -1,1 +1,1 @@
-<:43:855135585551384618> **Worker district reputation**
+![Worker district reputation](https://cdn.discordapp.com/emojis/43855135585551384618.png) Worker district reputation

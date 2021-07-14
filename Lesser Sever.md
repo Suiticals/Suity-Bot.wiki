@@ -1,1 +1,1 @@
-<:25:800136915289374760> **Lesser Sever**
+![Lesser Sever](https://cdn.discordapp.com/emojis/25800136915289374760.png) Lesser Sever

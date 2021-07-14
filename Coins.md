@@ -1,1 +1,1 @@
-<:gp:675488209249239061> **Coins**
+![Coins](https://cdn.discordapp.com/emojis/675488209249239061.png) Coins

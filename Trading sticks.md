@@ -1,1 +1,1 @@
-<:15:786711165501571083> **Trading sticks**
+![Trading sticks](https://cdn.discordapp.com/emojis/15786711165501571083.png) Trading sticks

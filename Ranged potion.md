@@ -1,1 +1,1 @@
-<:13:787691862974660638> **Ranged potion**
+![Ranged potion](https://cdn.discordapp.com/emojis/13787691862974660638.png) Ranged potion

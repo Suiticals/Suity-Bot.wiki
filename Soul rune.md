@@ -1,1 +1,1 @@
-<:p1:666404954113572895> **Soul rune**
+![Soul rune](https://cdn.discordapp.com/emojis/1666404954113572895.png) Soul rune

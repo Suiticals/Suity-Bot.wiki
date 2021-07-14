@@ -1,1 +1,1 @@
-<:a2:666906432645365760> **Blue dragonhide vambraces**
+![Blue dragonhide vambraces](https://cdn.discordapp.com/emojis/2666906432645365760.png) Blue dragonhide vambraces

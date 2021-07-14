@@ -1,1 +1,1 @@
-<:35:787071991156703262> **Fruity gnomebowl**
+![Fruity gnomebowl](https://cdn.discordapp.com/emojis/35787071991156703262.png) Fruity gnomebowl

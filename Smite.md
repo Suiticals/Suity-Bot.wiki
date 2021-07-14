@@ -1,1 +1,1 @@
-<:26:860931755606933545> **Smite**
+![Smite](https://cdn.discordapp.com/emojis/26860931755606933545.png) Smite

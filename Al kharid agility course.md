@@ -1,1 +1,1 @@
-<:mo:673880725631795230> **Al kharid agility course**
+![Al kharid agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) Al kharid agility course

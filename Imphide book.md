@@ -1,1 +1,1 @@
-<:29:789940140788678706> **Imphide book**
+![Imphide book](https://cdn.discordapp.com/emojis/29789940140788678706.png) Imphide book

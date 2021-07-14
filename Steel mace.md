@@ -1,1 +1,1 @@
-<:17:857741246994186280> **Steel mace**
+![Steel mace](https://cdn.discordapp.com/emojis/17857741246994186280.png) Steel mace

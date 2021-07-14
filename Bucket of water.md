@@ -1,1 +1,1 @@
-<:Bw:675901869884702733> **Bucket of water**
+![Bucket of water](https://cdn.discordapp.com/emojis/675901869884702733.png) Bucket of water

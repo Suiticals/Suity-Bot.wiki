@@ -1,1 +1,1 @@
-<:n1:666895676717793300> **Blue dragon leather**
+![Blue dragon leather](https://cdn.discordapp.com/emojis/1666895676717793300.png) Blue dragon leather

@@ -1,1 +1,1 @@
-<:12:852661378762145832> **Brown engine stock**
+![Brown engine stock](https://cdn.discordapp.com/emojis/12852661378762145832.png) Brown engine stock

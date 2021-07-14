@@ -1,1 +1,1 @@
-<:17:805449563673460756> **Rock-shell plate**
+![Rock-shell plate](https://cdn.discordapp.com/emojis/17805449563673460756.png) Rock-shell plate

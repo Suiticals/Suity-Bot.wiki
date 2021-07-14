@@ -1,1 +1,1 @@
-<:32:786985712775200788> **Yak tufts**
+![Yak tufts](https://cdn.discordapp.com/emojis/32786985712775200788.png) Yak tufts

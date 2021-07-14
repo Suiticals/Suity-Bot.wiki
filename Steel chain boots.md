@@ -1,1 +1,1 @@
-<:n2:678339800041783306> **Steel chain boots**
+![Steel chain boots](https://cdn.discordapp.com/emojis/2678339800041783306.png) Steel chain boots

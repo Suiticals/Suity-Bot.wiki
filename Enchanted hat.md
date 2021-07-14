@@ -1,1 +1,1 @@
-<:a7:789944333934788638> **Enchanted hat**
+![Enchanted hat](https://cdn.discordapp.com/emojis/7789944333934788638.png) Enchanted hat

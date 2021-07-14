@@ -1,1 +1,1 @@
-<:17:797619677353607188> **Broad arrow**
+![Broad arrow](https://cdn.discordapp.com/emojis/17797619677353607188.png) Broad arrow

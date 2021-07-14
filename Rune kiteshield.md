@@ -1,1 +1,1 @@
-<:rt:665787514774093844> **Rune kiteshield**
+![Rune kiteshield](https://cdn.discordapp.com/emojis/665787514774093844.png) Rune kiteshield

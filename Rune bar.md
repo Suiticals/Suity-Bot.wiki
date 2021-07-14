@@ -1,1 +1,1 @@
-<:rb:660625962328784908> **Rune bar**
+![Rune bar](https://cdn.discordapp.com/emojis/660625962328784908.png) Rune bar

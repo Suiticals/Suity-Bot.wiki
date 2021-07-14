@@ -1,1 +1,1 @@
-<:21:786711165597253685> **Crown jewels**
+![Crown jewels](https://cdn.discordapp.com/emojis/21786711165597253685.png) Crown jewels

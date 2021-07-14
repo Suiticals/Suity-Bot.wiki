@@ -1,1 +1,1 @@
-<:ag:665793134533279774> **Adamant gloves**
+![Adamant gloves](https://cdn.discordapp.com/emojis/665793134533279774.png) Adamant gloves

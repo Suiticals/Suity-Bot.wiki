@@ -1,1 +1,1 @@
-<:rs:663803282572967946> **Raw shark**
+![Raw shark](https://cdn.discordapp.com/emojis/663803282572967946.png) Raw shark

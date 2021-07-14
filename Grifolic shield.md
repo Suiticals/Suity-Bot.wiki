@@ -1,1 +1,1 @@
-<:12:789946836034387998> **Grifolic shield**
+![Grifolic shield](https://cdn.discordapp.com/emojis/12789946836034387998.png) Grifolic shield

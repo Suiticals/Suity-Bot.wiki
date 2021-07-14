@@ -1,1 +1,1 @@
-<:s4:663805698718564352> **Sardine**
+![Sardine](https://cdn.discordapp.com/emojis/4663805698718564352.png) Sardine

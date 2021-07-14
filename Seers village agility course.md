@@ -1,1 +1,1 @@
-<:mo:673880725631795230> **Seers village agility course**
+![Seers village agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) Seers village agility course

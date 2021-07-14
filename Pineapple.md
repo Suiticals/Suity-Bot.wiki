@@ -1,1 +1,1 @@
-<:10:786963136438730773> **Pineapple**
+![Pineapple](https://cdn.discordapp.com/emojis/10786963136438730773.png) Pineapple

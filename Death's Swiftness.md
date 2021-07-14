@@ -1,1 +1,1 @@
-<:49:800146368601653338> **Death's Swiftness**
+![Death's Swiftness](https://cdn.discordapp.com/emojis/49800146368601653338.png) Death's Swiftness

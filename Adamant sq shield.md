@@ -1,1 +1,1 @@
-<:aq:665787102872731648> **Adamant sq shield**
+![Adamant sq shield](https://cdn.discordapp.com/emojis/665787102872731648.png) Adamant sq shield

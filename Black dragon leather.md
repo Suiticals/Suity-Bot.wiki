@@ -1,1 +1,1 @@
-<:46:786959340795068426> **Black dragon leather**
+![Black dragon leather](https://cdn.discordapp.com/emojis/46786959340795068426.png) Black dragon leather

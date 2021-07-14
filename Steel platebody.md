@@ -1,1 +1,1 @@
-<:sp:665310945723154434> **Steel platebody**
+![Steel platebody](https://cdn.discordapp.com/emojis/665310945723154434.png) Steel platebody

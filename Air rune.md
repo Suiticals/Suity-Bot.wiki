@@ -1,1 +1,1 @@
-<:c1:666404301207502868> **Air rune**
+![Air rune](https://cdn.discordapp.com/emojis/1666404301207502868.png) Air rune

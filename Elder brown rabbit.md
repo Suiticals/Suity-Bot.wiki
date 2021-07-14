@@ -1,1 +1,1 @@
-<:28:786971837757653013> **Elder brown rabbit**
+![Elder brown rabbit](https://cdn.discordapp.com/emojis/28786971837757653013.png) Elder brown rabbit

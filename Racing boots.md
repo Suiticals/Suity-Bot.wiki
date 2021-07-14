@@ -1,1 +1,1 @@
-<:a8:786706363631403049> **Racing boots**
+![Racing boots](https://cdn.discordapp.com/emojis/8786706363631403049.png) Racing boots

@@ -1,1 +1,1 @@
-<:12:787450307092414473> **White platelegs**
+![White platelegs](https://cdn.discordapp.com/emojis/12787450307092414473.png) White platelegs

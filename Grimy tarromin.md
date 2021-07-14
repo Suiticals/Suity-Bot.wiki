@@ -1,1 +1,1 @@
-<:ta:663135714103263262> **Grimy tarromin**
+![Grimy tarromin](https://cdn.discordapp.com/emojis/663135714103263262.png) Grimy tarromin

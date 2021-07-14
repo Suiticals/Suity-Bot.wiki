@@ -1,1 +1,1 @@
-<:sd:661749391065088030> **Ranarr seed**
+![Ranarr seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Ranarr seed

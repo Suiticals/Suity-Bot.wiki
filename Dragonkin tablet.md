@@ -1,1 +1,1 @@
-<:14:786711165475881010> **Dragonkin tablet**
+![Dragonkin tablet](https://cdn.discordapp.com/emojis/14786711165475881010.png) Dragonkin tablet

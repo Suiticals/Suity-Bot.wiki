@@ -1,1 +1,1 @@
-<:38:855134874968391680> **Pyramid plunder**
+![Pyramid plunder](https://cdn.discordapp.com/emojis/38855134874968391680.png) Pyramid plunder

@@ -1,1 +1,1 @@
-<:49:789986450095472640> **Water wave**
+![Water wave](https://cdn.discordapp.com/emojis/49789986450095472640.png) Water wave

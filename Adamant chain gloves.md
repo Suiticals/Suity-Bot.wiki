@@ -1,1 +1,1 @@
-<:a5:679746044094971946> **Adamant chain gloves**
+![Adamant chain gloves](https://cdn.discordapp.com/emojis/5679746044094971946.png) Adamant chain gloves

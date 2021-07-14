@@ -1,1 +1,1 @@
-<:d_:582634804277805076> **Mahogany logs**
+![Mahogany logs](https://cdn.discordapp.com/emojis/582634804277805076.png) Mahogany logs

@@ -1,1 +1,1 @@
-<:a2:787682804447707156> **Book on fur dressing**
+![Book on fur dressing](https://cdn.discordapp.com/emojis/2787682804447707156.png) Book on fur dressing

@@ -1,1 +1,1 @@
-<:29:802910118781779968> **Junk**
+![Junk](https://cdn.discordapp.com/emojis/29802910118781779968.png) Junk

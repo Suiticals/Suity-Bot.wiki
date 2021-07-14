@@ -1,1 +1,1 @@
-<:p1:665793005357236224> **Poison ivy seed**
+![Poison ivy seed](https://cdn.discordapp.com/emojis/1665793005357236224.png) Poison ivy seed

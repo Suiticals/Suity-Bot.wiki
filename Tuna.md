@@ -1,1 +1,1 @@
-<:ct:663805249500348416> **Tuna**
+![Tuna](https://cdn.discordapp.com/emojis/663805249500348416.png) Tuna

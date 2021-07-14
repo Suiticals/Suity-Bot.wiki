@@ -1,1 +1,1 @@
-<:z1:679135730160631839> **Spiked blue dragonhide boots**
+![Spiked blue dragonhide boots](https://cdn.discordapp.com/emojis/1679135730160631839.png) Spiked blue dragonhide boots

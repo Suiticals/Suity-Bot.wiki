@@ -1,1 +1,1 @@
-<:j1:666892765061185546> **Mithril arrow**
+![Mithril arrow](https://cdn.discordapp.com/emojis/1666892765061185546.png) Mithril arrow

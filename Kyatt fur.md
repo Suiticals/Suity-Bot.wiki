@@ -1,1 +1,1 @@
-<:23:824710828061229096> **Kyatt fur**
+![Kyatt fur](https://cdn.discordapp.com/emojis/23824710828061229096.png) Kyatt fur

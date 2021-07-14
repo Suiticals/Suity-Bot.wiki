@@ -1,1 +1,1 @@
-<:a9:786707088701259826> **Draynor Manor Heist**
+![Draynor Manor Heist](https://cdn.discordapp.com/emojis/9786707088701259826.png) Draynor Manor Heist

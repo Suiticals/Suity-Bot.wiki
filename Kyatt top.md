@@ -1,1 +1,1 @@
-<:24:824710829944471652> **Kyatt top**
+![Kyatt top](https://cdn.discordapp.com/emojis/24824710829944471652.png) Kyatt top

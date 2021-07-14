@@ -1,1 +1,1 @@
-<:i2:712440414136959006> **Herald stall**
+![Herald stall](https://cdn.discordapp.com/emojis/2712440414136959006.png) Herald stall

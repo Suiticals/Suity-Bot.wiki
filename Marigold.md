@@ -1,1 +1,1 @@
-<:mm:665782381180878883> **Marigold**
+![Marigold](https://cdn.discordapp.com/emojis/665782381180878883.png) Marigold

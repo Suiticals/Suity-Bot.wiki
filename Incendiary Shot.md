@@ -1,1 +1,1 @@
-<:45:800146368562724884> **Incendiary Shot**
+![Incendiary Shot](https://cdn.discordapp.com/emojis/45800146368562724884.png) Incendiary Shot

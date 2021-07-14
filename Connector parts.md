@@ -1,1 +1,1 @@
-<:36:802910118639173682> **Connector parts**
+![Connector parts](https://cdn.discordapp.com/emojis/36802910118639173682.png) Connector parts

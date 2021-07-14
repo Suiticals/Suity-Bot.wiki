@@ -1,1 +1,1 @@
-<:z1:666407155477381163> **Imphide robe**
+![Imphide robe](https://cdn.discordapp.com/emojis/1666407155477381163.png) Imphide robe

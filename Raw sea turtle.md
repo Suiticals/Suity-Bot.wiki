@@ -1,1 +1,1 @@
-<:31:824710827730665473> **Raw sea turtle**
+![Raw sea turtle](https://cdn.discordapp.com/emojis/31824710827730665473.png) Raw sea turtle

@@ -1,1 +1,1 @@
-<:27:789940140776226896> **Imphide shield**
+![Imphide shield](https://cdn.discordapp.com/emojis/27789940140776226896.png) Imphide shield

@@ -1,1 +1,1 @@
-<:19:805449563636236288> **Rock-shell gloves**
+![Rock-shell gloves](https://cdn.discordapp.com/emojis/19805449563636236288.png) Rock-shell gloves

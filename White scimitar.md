@@ -1,1 +1,1 @@
-<:a6:787449977231507476> **White scimitar**
+![White scimitar](https://cdn.discordapp.com/emojis/6787449977231507476.png) White scimitar

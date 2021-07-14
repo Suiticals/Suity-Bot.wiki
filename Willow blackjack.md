@@ -1,1 +1,1 @@
-<:g1:712612156880977970> **Willow blackjack**
+![Willow blackjack](https://cdn.discordapp.com/emojis/1712612156880977970.png) Willow blackjack

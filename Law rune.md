@@ -1,1 +1,1 @@
-<:l1:666404670029430834> **Law rune**
+![Law rune](https://cdn.discordapp.com/emojis/1666404670029430834.png) Law rune

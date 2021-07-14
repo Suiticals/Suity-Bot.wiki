@@ -1,1 +1,1 @@
-<:33:789940140789203034> **Shaman robe**
+![Shaman robe](https://cdn.discordapp.com/emojis/33789940140789203034.png) Shaman robe

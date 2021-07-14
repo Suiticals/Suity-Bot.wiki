@@ -1,1 +1,1 @@
-<:i1:666892746279354389> **Steel arrow**
+![Steel arrow](https://cdn.discordapp.com/emojis/1666892746279354389.png) Steel arrow

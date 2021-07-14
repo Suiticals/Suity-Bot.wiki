@@ -1,1 +1,1 @@
-<:a5:857741246730076182> **Black ibis legs**
+![Black ibis legs](https://cdn.discordapp.com/emojis/5857741246730076182.png) Black ibis legs

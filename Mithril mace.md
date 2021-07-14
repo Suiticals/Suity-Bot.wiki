@@ -1,1 +1,1 @@
-<:18:857741246943461406> **Mithril mace**
+![Mithril mace](https://cdn.discordapp.com/emojis/18857741246943461406.png) Mithril mace

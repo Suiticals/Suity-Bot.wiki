@@ -1,1 +1,1 @@
-<:a1:802916994345074698> **Cywir components**
+![Cywir components](https://cdn.discordapp.com/emojis/1802916994345074698.png) Cywir components

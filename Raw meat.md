@@ -1,1 +1,1 @@
-<:rm:661749192162672652> **Raw meat**
+![Raw meat](https://cdn.discordapp.com/emojis/661749192162672652.png) Raw meat

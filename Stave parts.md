@@ -1,1 +1,1 @@
-<:33:802910118832242759> **Stave parts**
+![Stave parts](https://cdn.discordapp.com/emojis/33802910118832242759.png) Stave parts

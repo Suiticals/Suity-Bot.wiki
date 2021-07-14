@@ -1,1 +1,1 @@
-<:wt:665782084882923520> **Willow tree**
+![Willow tree](https://cdn.discordapp.com/emojis/665782084882923520.png) Willow tree

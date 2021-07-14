@@ -1,1 +1,1 @@
-<:o1:666895700659011614> **Bowstring**
+![Bowstring](https://cdn.discordapp.com/emojis/1666895700659011614.png) Bowstring

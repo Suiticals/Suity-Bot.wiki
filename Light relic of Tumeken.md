@@ -1,1 +1,1 @@
-<:30:860931755834081291> **Light relic of Tumeken**
+![Light relic of Tumeken](https://cdn.discordapp.com/emojis/30860931755834081291.png) Light relic of Tumeken

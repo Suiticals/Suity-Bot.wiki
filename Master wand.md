@@ -1,1 +1,1 @@
-<:48:789940140746997800> **Master wand**
+![Master wand](https://cdn.discordapp.com/emojis/48789940140746997800.png) Master wand

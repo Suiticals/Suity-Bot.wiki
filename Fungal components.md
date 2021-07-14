@@ -1,1 +1,1 @@
-<:27:802914620075409468> **Fungal components**
+![Fungal components](https://cdn.discordapp.com/emojis/27802914620075409468.png) Fungal components

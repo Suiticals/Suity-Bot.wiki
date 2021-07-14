@@ -1,1 +1,1 @@
-<:37:787101533656711169> **Bronze gauntlets**
+![Bronze gauntlets](https://cdn.discordapp.com/emojis/37787101533656711169.png) Bronze gauntlets

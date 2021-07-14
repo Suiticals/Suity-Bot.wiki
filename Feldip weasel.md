@@ -1,1 +1,1 @@
-<:l2:678358621389717516> **Feldip weasel**
+![Feldip weasel](https://cdn.discordapp.com/emojis/2678358621389717516.png) Feldip weasel

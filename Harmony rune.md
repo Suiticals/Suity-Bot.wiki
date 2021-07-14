@@ -1,1 +1,1 @@
-<:23:789932842771415080> **Harmony rune**
+![Harmony rune](https://cdn.discordapp.com/emojis/23789932842771415080.png) Harmony rune

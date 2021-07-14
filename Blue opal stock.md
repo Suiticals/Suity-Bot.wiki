@@ -1,1 +1,1 @@
-<:10:852661379164667953> **Blue opal stock**
+![Blue opal stock](https://cdn.discordapp.com/emojis/10852661379164667953.png) Blue opal stock

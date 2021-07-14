@@ -1,1 +1,1 @@
-<:g2:712618093977010196> **Dragonkin register**
+![Dragonkin register](https://cdn.discordapp.com/emojis/2712618093977010196.png) Dragonkin register

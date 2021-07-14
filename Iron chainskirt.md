@@ -1,1 +1,1 @@
-<:i2:678339511037591592> **Iron chainskirt**
+![Iron chainskirt](https://cdn.discordapp.com/emojis/2678339511037591592.png) Iron chainskirt

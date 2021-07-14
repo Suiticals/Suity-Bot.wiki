@@ -1,1 +1,1 @@
-<:40:836345678807957504> **Iron hatchet**
+![Iron hatchet](https://cdn.discordapp.com/emojis/40836345678807957504.png) Iron hatchet

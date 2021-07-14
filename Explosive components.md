@@ -1,1 +1,1 @@
-<:28:802914620292726824> **Explosive components**
+![Explosive components](https://cdn.discordapp.com/emojis/28802914620292726824.png) Explosive components

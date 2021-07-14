@@ -1,1 +1,1 @@
-<:il:665309780973322280> **Iron platelegs**
+![Iron platelegs](https://cdn.discordapp.com/emojis/665309780973322280.png) Iron platelegs

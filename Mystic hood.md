@@ -1,1 +1,1 @@
-<:mh:666413843609550848> **Mystic hood**
+![Mystic hood](https://cdn.discordapp.com/emojis/666413843609550848.png) Mystic hood

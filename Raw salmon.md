@@ -1,1 +1,1 @@
-<:s1:663805321420210206> **Raw salmon**
+![Raw salmon](https://cdn.discordapp.com/emojis/1663805321420210206.png) Raw salmon

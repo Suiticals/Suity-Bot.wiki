@@ -1,1 +1,1 @@
-<:36:786971910122242070> **Spirit yak**
+![Spirit yak](https://cdn.discordapp.com/emojis/36786971910122242070.png) Spirit yak

@@ -1,1 +1,1 @@
-<:j1:674024660274249772> **Bronze arrowheads**
+![Bronze arrowheads](https://cdn.discordapp.com/emojis/1674024660274249772.png) Bronze arrowheads

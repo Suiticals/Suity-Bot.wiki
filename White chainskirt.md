@@ -1,1 +1,1 @@
-<:15:787451151233974273> **White chainskirt**
+![White chainskirt](https://cdn.discordapp.com/emojis/15787451151233974273.png) White chainskirt

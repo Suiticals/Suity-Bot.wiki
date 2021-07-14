@@ -1,1 +1,1 @@
-<:19:786971837505732629> **Summerdown lamb**
+![Summerdown lamb](https://cdn.discordapp.com/emojis/19786971837505732629.png) Summerdown lamb

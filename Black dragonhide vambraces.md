@@ -1,1 +1,1 @@
-<:38:787470062843330590> **Black dragonhide vambraces**
+![Black dragonhide vambraces](https://cdn.discordapp.com/emojis/38787470062843330590.png) Black dragonhide vambraces

@@ -1,1 +1,1 @@
-<:a2:666407178906763274> **Imphide skirt**
+![Imphide skirt](https://cdn.discordapp.com/emojis/2666407178906763274.png) Imphide skirt

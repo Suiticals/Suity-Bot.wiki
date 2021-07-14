@@ -1,1 +1,1 @@
-<:12:824710828871122985> **Agility arena ticket**
+![Agility arena ticket](https://cdn.discordapp.com/emojis/12824710828871122985.png) Agility arena ticket

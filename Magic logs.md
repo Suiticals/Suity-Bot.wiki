@@ -1,1 +1,1 @@
-<:ml:660628966192971778> **Magic logs**
+![Magic logs](https://cdn.discordapp.com/emojis/660628966192971778.png) Magic logs

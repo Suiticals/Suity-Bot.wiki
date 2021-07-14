@@ -1,1 +1,1 @@
-<:a2:786975773047128115> **Sacred yak**
+![Sacred yak](https://cdn.discordapp.com/emojis/2786975773047128115.png) Sacred yak

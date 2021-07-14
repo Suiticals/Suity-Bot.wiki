@@ -1,1 +1,1 @@
-<:s1:678356390007537684> **Steel armour set**
+![Steel armour set](https://cdn.discordapp.com/emojis/1678356390007537684.png) Steel armour set

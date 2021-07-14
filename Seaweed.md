@@ -1,1 +1,1 @@
-<:se:663135529151365141> **Seaweed**
+![Seaweed](https://cdn.discordapp.com/emojis/663135529151365141.png) Seaweed

@@ -1,1 +1,1 @@
-<:41:802910118647169124> **Padded parts**
+![Padded parts](https://cdn.discordapp.com/emojis/41802910118647169124.png) Padded parts

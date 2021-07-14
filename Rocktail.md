@@ -1,1 +1,1 @@
-<:a5:838517995902205983> **Rocktail**
+![Rocktail](https://cdn.discordapp.com/emojis/5838517995902205983.png) Rocktail

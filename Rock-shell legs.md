@@ -1,1 +1,1 @@
-<:18:805449563653668914> **Rock-shell legs**
+![Rock-shell legs](https://cdn.discordapp.com/emojis/18805449563653668914.png) Rock-shell legs

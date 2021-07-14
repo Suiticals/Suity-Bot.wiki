@@ -1,1 +1,1 @@
-<:40:802910118681247794> **Plated parts**
+![Plated parts](https://cdn.discordapp.com/emojis/40802910118681247794.png) Plated parts

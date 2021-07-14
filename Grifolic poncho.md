@@ -1,1 +1,1 @@
-<:m2:679137131481923584> **Grifolic poncho**
+![Grifolic poncho](https://cdn.discordapp.com/emojis/2679137131481923584.png) Grifolic poncho

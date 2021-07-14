@@ -1,1 +1,1 @@
-<:37:789940140763512894> **Spider silk orb**
+![Spider silk orb](https://cdn.discordapp.com/emojis/37789940140763512894.png) Spider silk orb

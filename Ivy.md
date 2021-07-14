@@ -1,1 +1,1 @@
-<:10:786711165148856401> **Ivy**
+![Ivy](https://cdn.discordapp.com/emojis/10786711165148856401.png) Ivy

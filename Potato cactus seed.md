@@ -1,1 +1,1 @@
-<:10:855130952651898881> **Potato cactus seed**
+![Potato cactus seed](https://cdn.discordapp.com/emojis/10855130952651898881.png) Potato cactus seed

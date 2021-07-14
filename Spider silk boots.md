@@ -1,1 +1,1 @@
-<:f2:666407368245903367> **Spider silk boots**
+![Spider silk boots](https://cdn.discordapp.com/emojis/2666407368245903367.png) Spider silk boots

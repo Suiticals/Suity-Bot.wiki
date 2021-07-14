@@ -1,1 +1,1 @@
-<:ys:665782331100889093> **Yew seed**
+![Yew seed](https://cdn.discordapp.com/emojis/665782331100889093.png) Yew seed

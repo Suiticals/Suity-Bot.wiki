@@ -1,1 +1,1 @@
-<:ps:663137912245714959> **Potato seed**
+![Potato seed](https://cdn.discordapp.com/emojis/663137912245714959.png) Potato seed

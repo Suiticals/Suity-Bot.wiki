@@ -1,1 +1,1 @@
-<:24:855097266603163678> **Ifrit pot**
+![Ifrit pot](https://cdn.discordapp.com/emojis/24855097266603163678.png) Ifrit pot

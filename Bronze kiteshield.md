@@ -1,1 +1,1 @@
-<:a2:707365314190377071> **Bronze kiteshield**
+![Bronze kiteshield](https://cdn.discordapp.com/emojis/2707365314190377071.png) Bronze kiteshield

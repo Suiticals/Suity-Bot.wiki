@@ -1,1 +1,1 @@
-<:35:786971838181277716> **Jackalope**
+![Jackalope](https://cdn.discordapp.com/emojis/35786971838181277716.png) Jackalope

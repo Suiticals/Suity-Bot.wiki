@@ -1,1 +1,1 @@
-<:27:860931755833950289> **Chivalry**
+![Chivalry](https://cdn.discordapp.com/emojis/27860931755833950289.png) Chivalry

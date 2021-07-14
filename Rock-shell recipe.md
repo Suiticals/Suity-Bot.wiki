@@ -1,1 +1,1 @@
-<:37:805449563606483025> **Rock-shell recipe**
+![Rock-shell recipe](https://cdn.discordapp.com/emojis/37805449563606483025.png) Rock-shell recipe

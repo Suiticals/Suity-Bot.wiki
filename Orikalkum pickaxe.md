@@ -1,1 +1,1 @@
-<:a8:824750617914245210> **Orikalkum pickaxe**
+![Orikalkum pickaxe](https://cdn.discordapp.com/emojis/8824750617914245210.png) Orikalkum pickaxe

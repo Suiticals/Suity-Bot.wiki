@@ -1,1 +1,1 @@
-<:50:786971910697254922> **Fishy mush**
+![Fishy mush](https://cdn.discordapp.com/emojis/50786971910697254922.png) Fishy mush

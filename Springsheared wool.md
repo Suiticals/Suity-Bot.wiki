@@ -1,1 +1,1 @@
-<:13:786985712351838259> **Springsheared wool**
+![Springsheared wool](https://cdn.discordapp.com/emojis/13786985712351838259.png) Springsheared wool

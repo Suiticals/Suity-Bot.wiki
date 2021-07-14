@@ -1,1 +1,1 @@
-<:17:800230074979844136> **Natural Instinct**
+![Natural Instinct](https://cdn.discordapp.com/emojis/17800230074979844136.png) Natural Instinct

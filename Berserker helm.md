@@ -1,1 +1,1 @@
-<:13:805449563737554994> **Berserker helm**
+![Berserker helm](https://cdn.discordapp.com/emojis/13805449563737554994.png) Berserker helm

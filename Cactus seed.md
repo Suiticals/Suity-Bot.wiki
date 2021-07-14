@@ -1,1 +1,1 @@
-<:a9:855130952480587787> **Cactus seed**
+![Cactus seed](https://cdn.discordapp.com/emojis/9855130952480587787.png) Cactus seed

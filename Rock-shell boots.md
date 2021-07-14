@@ -1,1 +1,1 @@
-<:20:805449563703476224> **Rock-shell boots**
+![Rock-shell boots](https://cdn.discordapp.com/emojis/20805449563703476224.png) Rock-shell boots

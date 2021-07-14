@@ -1,1 +1,1 @@
-<:43:857741247015157791> **Robust sandstone**
+![Robust sandstone](https://cdn.discordapp.com/emojis/43857741247015157791.png) Robust sandstone

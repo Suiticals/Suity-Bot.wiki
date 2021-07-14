@@ -1,1 +1,1 @@
-<:11:805449563585642576> **Archer ring**
+![Archer ring](https://cdn.discordapp.com/emojis/11805449563585642576.png) Archer ring

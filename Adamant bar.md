@@ -1,1 +1,1 @@
-<:u1:707365135244591164> **Adamant bar**
+![Adamant bar](https://cdn.discordapp.com/emojis/1707365135244591164.png) Adamant bar

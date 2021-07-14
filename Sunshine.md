@@ -1,1 +1,1 @@
-<:23:800146368282361886> **Sunshine**
+![Sunshine](https://cdn.discordapp.com/emojis/23800146368282361886.png) Sunshine

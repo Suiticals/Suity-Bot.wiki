@@ -1,1 +1,1 @@
-<:28:786985712749641749> **Egg**
+![Egg](https://cdn.discordapp.com/emojis/28786985712749641749.png) Egg

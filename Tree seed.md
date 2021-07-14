@@ -1,1 +1,1 @@
-<:ts:665791134186078208> **Tree seed**
+![Tree seed](https://cdn.discordapp.com/emojis/665791134186078208.png) Tree seed

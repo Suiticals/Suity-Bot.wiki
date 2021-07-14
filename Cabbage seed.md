@@ -1,1 +1,1 @@
-<:cs:663139089771528213> **Cabbage seed**
+![Cabbage seed](https://cdn.discordapp.com/emojis/663139089771528213.png) Cabbage seed

@@ -1,1 +1,1 @@
-<:n2:679137144337334284> **Grifolic leggings**
+![Grifolic leggings](https://cdn.discordapp.com/emojis/2679137144337334284.png) Grifolic leggings

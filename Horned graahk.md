@@ -1,1 +1,1 @@
-<:18:824710823687356527> **Horned graahk**
+![Horned graahk](https://cdn.discordapp.com/emojis/18824710823687356527.png) Horned graahk

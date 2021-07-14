@@ -1,1 +1,1 @@
-<:a9:786707088701259826> **Varrock Library Heist**
+![Varrock Library Heist](https://cdn.discordapp.com/emojis/9786707088701259826.png) Varrock Library Heist

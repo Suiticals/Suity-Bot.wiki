@@ -1,1 +1,1 @@
-<:45:786959340749586472> **Keldagrim's best bread store**
+![Keldagrim's best bread store](https://cdn.discordapp.com/emojis/45786959340749586472.png) Keldagrim's best bread store

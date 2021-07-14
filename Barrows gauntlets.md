@@ -1,1 +1,1 @@
-<:45:787101533892116490> **Barrows gauntlets**
+![Barrows gauntlets](https://cdn.discordapp.com/emojis/45787101533892116490.png) Barrows gauntlets

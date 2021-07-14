@@ -1,1 +1,1 @@
-<:31:800136914698502144> **Barge**
+![Barge](https://cdn.discordapp.com/emojis/31800136914698502144.png) Barge

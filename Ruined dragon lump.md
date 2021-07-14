@@ -1,1 +1,1 @@
-<:a3:855130952950874182> **Ruined dragon lump**
+![Ruined dragon lump](https://cdn.discordapp.com/emojis/3855130952950874182.png) Ruined dragon lump

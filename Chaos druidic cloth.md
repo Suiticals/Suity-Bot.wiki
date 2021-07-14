@@ -1,1 +1,1 @@
-<:16:789927087371845682> **Chaos druidic cloth**
+![Chaos druidic cloth](https://cdn.discordapp.com/emojis/16789927087371845682.png) Chaos druidic cloth

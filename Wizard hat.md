@@ -1,1 +1,1 @@
-<:n2:679130628943380502> **Wizard hat**
+![Wizard hat](https://cdn.discordapp.com/emojis/2679130628943380502.png) Wizard hat

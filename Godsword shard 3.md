@@ -1,1 +1,1 @@
-<:a8:805468014090256395> **Godsword shard 3**
+![Godsword shard 3](https://cdn.discordapp.com/emojis/8805468014090256395.png) Godsword shard 3

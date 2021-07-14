@@ -1,1 +1,1 @@
-<:41:786703772525002792> **Summer sq'irk tree**
+![Summer sq'irk tree](https://cdn.discordapp.com/emojis/41786703772525002792.png) Summer sq'irk tree

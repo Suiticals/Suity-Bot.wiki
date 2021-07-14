@@ -1,1 +1,1 @@
-<:37:836345678820671554> **Kindling**
+![Kindling](https://cdn.discordapp.com/emojis/37836345678820671554.png) Kindling

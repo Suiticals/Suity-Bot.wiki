@@ -1,1 +1,1 @@
-<:48:787679133231743016> **Strong gembox**
+![Strong gembox](https://cdn.discordapp.com/emojis/48787679133231743016.png) Strong gembox

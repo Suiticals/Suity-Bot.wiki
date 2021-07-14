@@ -1,1 +1,1 @@
-<:41:805449563598094387> **Gud raider platebody**
+![Gud raider platebody](https://cdn.discordapp.com/emojis/41805449563598094387.png) Gud raider platebody

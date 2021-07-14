@@ -1,1 +1,1 @@
- **Assassination reroll token**
+![Assassination reroll token](https://cdn.discordapp.com/emojis/.png) Assassination reroll token

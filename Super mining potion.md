@@ -1,1 +1,1 @@
-<:35:787704949626765313> **Super mining potion**
+![Super mining potion](https://cdn.discordapp.com/emojis/35787704949626765313.png) Super mining potion

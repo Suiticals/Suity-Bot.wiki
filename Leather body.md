@@ -1,1 +1,1 @@
-<:q1:666895827788234768> **Leather body**
+![Leather body](https://cdn.discordapp.com/emojis/1666895827788234768.png) Leather body

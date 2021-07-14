@@ -1,1 +1,1 @@
-<:o1:674024793535807504> **Rune arrowheads**
+![Rune arrowheads](https://cdn.discordapp.com/emojis/1674024793535807504.png) Rune arrowheads

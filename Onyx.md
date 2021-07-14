@@ -1,1 +1,1 @@
-<:co:661749156658020401> **Onyx**
+![Onyx](https://cdn.discordapp.com/emojis/661749156658020401.png) Onyx

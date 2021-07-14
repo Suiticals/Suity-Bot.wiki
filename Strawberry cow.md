@@ -1,1 +1,1 @@
-<:30:786971837782687764> **Strawberry cow**
+![Strawberry cow](https://cdn.discordapp.com/emojis/30786971837782687764.png) Strawberry cow

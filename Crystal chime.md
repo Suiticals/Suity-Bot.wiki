@@ -1,1 +1,1 @@
-<:13:786711165266690139> **Crystal chime**
+![Crystal chime](https://cdn.discordapp.com/emojis/13786711165266690139.png) Crystal chime

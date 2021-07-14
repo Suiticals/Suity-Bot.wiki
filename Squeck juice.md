@@ -1,1 +1,1 @@
-<:48:855097266599755807> **Squeck juice**
+![Squeck juice](https://cdn.discordapp.com/emojis/48855097266599755807.png) Squeck juice

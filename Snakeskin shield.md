@@ -1,1 +1,1 @@
- **Snakeskin shield**
+![Snakeskin shield](https://cdn.discordapp.com/emojis/.png) Snakeskin shield

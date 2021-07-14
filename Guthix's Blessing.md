@@ -1,1 +1,1 @@
-<:27:800232732465692683> **Guthix's Blessing**
+![Guthix's Blessing](https://cdn.discordapp.com/emojis/27800232732465692683.png) Guthix's Blessing

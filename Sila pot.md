@@ -1,1 +1,1 @@
-<:33:855097266276663327> **Sila pot**
+![Sila pot](https://cdn.discordapp.com/emojis/33855097266276663327.png) Sila pot

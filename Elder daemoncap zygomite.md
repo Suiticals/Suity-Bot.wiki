@@ -1,1 +1,1 @@
-<:47:786971910679429150> **Elder daemoncap zygomite**
+![Elder daemoncap zygomite](https://cdn.discordapp.com/emojis/47786971910679429150.png) Elder daemoncap zygomite

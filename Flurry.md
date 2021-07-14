@@ -1,1 +1,1 @@
-<:14:797290614945349692> **Flurry**
+![Flurry](https://cdn.discordapp.com/emojis/14797290614945349692.png) Flurry

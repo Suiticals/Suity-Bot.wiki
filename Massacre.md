@@ -1,1 +1,1 @@
-<:35:800136914816204830> **Massacre**
+![Massacre](https://cdn.discordapp.com/emojis/35800136914816204830.png) Massacre

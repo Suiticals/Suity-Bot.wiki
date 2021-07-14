@@ -1,1 +1,1 @@
-<:f2:679136043865341993> **Dagonhai skirt**
+![Dagonhai skirt](https://cdn.discordapp.com/emojis/2679136043865341993.png) Dagonhai skirt

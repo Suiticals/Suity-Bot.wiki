@@ -1,1 +1,1 @@
-<:ut:661749546275045411> **Uncut red topaz**
+![Uncut red topaz](https://cdn.discordapp.com/emojis/661749546275045411.png) Uncut red topaz

@@ -1,1 +1,1 @@
-<:34:787470062478426113> **Red dragonhide chaps**
+![Red dragonhide chaps](https://cdn.discordapp.com/emojis/34787470062478426113.png) Red dragonhide chaps

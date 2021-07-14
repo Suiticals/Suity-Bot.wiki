@@ -1,1 +1,1 @@
-<:1c:663808814105231372> **Raw crayfish**
+![Raw crayfish](https://cdn.discordapp.com/emojis/1663808814105231372.png) Raw crayfish

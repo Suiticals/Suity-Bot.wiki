@@ -1,1 +1,1 @@
-<:a2:712616882187796491> **Knight's crest**
+![Knight's crest](https://cdn.discordapp.com/emojis/2712616882187796491.png) Knight's crest

@@ -1,1 +1,1 @@
-<:a3:789943860141752360> **First tower robe**
+![First tower robe](https://cdn.discordapp.com/emojis/3789943860141752360.png) First tower robe

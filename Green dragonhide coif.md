@@ -1,1 +1,1 @@
-<:d2:666906506431561728> **Green dragonhide coif**
+![Green dragonhide coif](https://cdn.discordapp.com/emojis/2666906506431561728.png) Green dragonhide coif

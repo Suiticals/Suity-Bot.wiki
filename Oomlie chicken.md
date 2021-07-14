@@ -1,1 +1,1 @@
-<:32:786971837883613184> **Oomlie chicken**
+![Oomlie chicken](https://cdn.discordapp.com/emojis/32786971837883613184.png) Oomlie chicken

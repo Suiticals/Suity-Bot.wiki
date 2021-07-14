@@ -1,1 +1,1 @@
-<:u2:666902513387175956> **Flax**
+![Flax](https://cdn.discordapp.com/emojis/2666902513387175956.png) Flax

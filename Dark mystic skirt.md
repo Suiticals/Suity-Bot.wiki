@@ -1,1 +1,1 @@
-<:i2:679137038196539402> **Dark mystic skirt**
+![Dark mystic skirt](https://cdn.discordapp.com/emojis/2679137038196539402.png) Dark mystic skirt

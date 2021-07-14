@@ -1,1 +1,1 @@
-<:q2:680942326306046062> **Polar camo legs**
+![Polar camo legs](https://cdn.discordapp.com/emojis/2680942326306046062.png) Polar camo legs

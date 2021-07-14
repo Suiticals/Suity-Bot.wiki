@@ -1,1 +1,1 @@
-<:r1:712614763980652564> **Orange**
+![Orange](https://cdn.discordapp.com/emojis/1712614763980652564.png) Orange

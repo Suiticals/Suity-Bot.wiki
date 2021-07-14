@@ -1,1 +1,1 @@
-<:38:857741246943592448> **Cheetah**
+![Cheetah](https://cdn.discordapp.com/emojis/38857741246943592448.png) Cheetah

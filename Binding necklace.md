@@ -1,1 +1,1 @@
-<:a3:789924171336515585> **Binding necklace**
+![Binding necklace](https://cdn.discordapp.com/emojis/3789924171336515585.png) Binding necklace

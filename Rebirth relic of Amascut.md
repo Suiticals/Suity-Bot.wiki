@@ -1,1 +1,1 @@
-<:30:860931755834081291> **Rebirth relic of Amascut**
+![Rebirth relic of Amascut](https://cdn.discordapp.com/emojis/30860931755834081291.png) Rebirth relic of Amascut

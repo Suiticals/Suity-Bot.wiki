@@ -1,1 +1,1 @@
-<:u2:678343786102784022> **Adamant chainskirt**
+![Adamant chainskirt](https://cdn.discordapp.com/emojis/2678343786102784022.png) Adamant chainskirt

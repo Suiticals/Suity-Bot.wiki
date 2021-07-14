@@ -1,1 +1,1 @@
-<:l2:679122277769412659> **Spottier cape**
+![Spottier cape](https://cdn.discordapp.com/emojis/2679122277769412659.png) Spottier cape

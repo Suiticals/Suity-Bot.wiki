@@ -1,1 +1,1 @@
-<:e2:712618029539655711> **Pirate hook**
+![Pirate hook](https://cdn.discordapp.com/emojis/2712618029539655711.png) Pirate hook

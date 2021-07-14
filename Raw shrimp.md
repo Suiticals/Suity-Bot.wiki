@@ -1,1 +1,1 @@
-<:rs:660625978665599006> **Raw shrimp**
+![Raw shrimp](https://cdn.discordapp.com/emojis/660625978665599006.png) Raw shrimp

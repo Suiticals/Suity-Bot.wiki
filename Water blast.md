@@ -1,1 +1,1 @@
-<:45:789985705043820564> **Water blast**
+![Water blast](https://cdn.discordapp.com/emojis/45789985705043820564.png) Water blast

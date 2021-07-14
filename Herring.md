@@ -1,1 +1,1 @@
-<:ch:663805555210453002> **Herring**
+![Herring](https://cdn.discordapp.com/emojis/663805555210453002.png) Herring

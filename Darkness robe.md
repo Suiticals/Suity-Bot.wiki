@@ -1,1 +1,1 @@
-<:j1:679134018083487766> **Darkness robe**
+![Darkness robe](https://cdn.discordapp.com/emojis/1679134018083487766.png) Darkness robe

@@ -1,1 +1,1 @@
-<:15:786985712473997313> **Vanilla milk**
+![Vanilla milk](https://cdn.discordapp.com/emojis/15786985712473997313.png) Vanilla milk

@@ -1,1 +1,1 @@
-<:j2:679137070962180115> **Dark mystic gloves**
+![Dark mystic gloves](https://cdn.discordapp.com/emojis/2679137070962180115.png) Dark mystic gloves

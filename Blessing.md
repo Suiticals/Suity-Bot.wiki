@@ -1,1 +1,1 @@
-<:26:860943041429635082> **Blessing**
+![Blessing](https://cdn.discordapp.com/emojis/26860943041429635082.png) Blessing

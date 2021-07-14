@@ -1,1 +1,1 @@
-<:a1:786975772799664159> **Fremennik yak**
+![Fremennik yak](https://cdn.discordapp.com/emojis/1786975772799664159.png) Fremennik yak

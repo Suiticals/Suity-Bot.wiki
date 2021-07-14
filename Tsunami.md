@@ -1,1 +1,1 @@
-<:22:800146368177242163> **Tsunami**
+![Tsunami](https://cdn.discordapp.com/emojis/22800146368177242163.png) Tsunami

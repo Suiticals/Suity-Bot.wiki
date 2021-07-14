@@ -1,1 +1,1 @@
-<:1s:663809012252540969> **Sandstone**
+![Sandstone](https://cdn.discordapp.com/emojis/1663809012252540969.png) Sandstone

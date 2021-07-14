@@ -1,1 +1,1 @@
-<:ra:663135962636877844> **Ranarr plant**
+![Ranarr plant](https://cdn.discordapp.com/emojis/663135962636877844.png) Ranarr plant

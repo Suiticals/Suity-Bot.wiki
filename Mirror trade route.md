@@ -1,1 +1,1 @@
-<:a7:786706363635728455> **Mirror trade route**
+![Mirror trade route](https://cdn.discordapp.com/emojis/7786706363635728455.png) Mirror trade route

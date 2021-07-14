@@ -1,1 +1,1 @@
-<:24:787457794731278399> **Green dragonhide shield**
+![Green dragonhide shield](https://cdn.discordapp.com/emojis/24787457794731278399.png) Green dragonhide shield

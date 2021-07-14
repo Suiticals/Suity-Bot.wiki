@@ -1,1 +1,1 @@
-<:37:824710822647300106> **Angler waders**
+![Angler waders](https://cdn.discordapp.com/emojis/37824710822647300106.png) Angler waders

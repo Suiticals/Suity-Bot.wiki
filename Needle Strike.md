@@ -1,1 +1,1 @@
-<:36:800146368483688448> **Needle Strike**
+![Needle Strike](https://cdn.discordapp.com/emojis/36800146368483688448.png) Needle Strike

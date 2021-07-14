@@ -1,1 +1,1 @@
-<:1m:663808837643665441> **Raw minnow**
+![Raw minnow](https://cdn.discordapp.com/emojis/1663808837643665441.png) Raw minnow

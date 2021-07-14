@@ -1,1 +1,1 @@
-<:n1:674024771234693126> **Adamant arrowheads**
+![Adamant arrowheads](https://cdn.discordapp.com/emojis/1674024771234693126.png) Adamant arrowheads

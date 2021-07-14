@@ -1,1 +1,1 @@
-<:21:786985712683057203> **Chicken leg**
+![Chicken leg](https://cdn.discordapp.com/emojis/21786985712683057203.png) Chicken leg

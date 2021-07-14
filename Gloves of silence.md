@@ -1,1 +1,1 @@
-<:k2:679122233494470676> **Gloves of silence**
+![Gloves of silence](https://cdn.discordapp.com/emojis/2679122233494470676.png) Gloves of silence

@@ -1,1 +1,1 @@
-<:uj:661749306889601069> **Uncut jade**
+![Uncut jade](https://cdn.discordapp.com/emojis/661749306889601069.png) Uncut jade

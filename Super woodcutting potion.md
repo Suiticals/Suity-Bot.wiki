@@ -1,1 +1,1 @@
-<:a9:787690193926619138> **Super woodcutting potion**
+![Super woodcutting potion](https://cdn.discordapp.com/emojis/9787690193926619138.png) Super woodcutting potion

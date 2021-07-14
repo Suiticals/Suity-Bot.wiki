@@ -1,1 +1,1 @@
-<:a2:786706363841118219> **Mirror**
+![Mirror](https://cdn.discordapp.com/emojis/2786706363841118219.png) Mirror

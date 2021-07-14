@@ -1,1 +1,1 @@
-<:a1:860937885350625330> **Corrupted chitin**
+![Corrupted chitin](https://cdn.discordapp.com/emojis/1860937885350625330.png) Corrupted chitin

@@ -1,1 +1,1 @@
-<:m2:666408861866917888> **Splitbark**
+![Splitbark](https://cdn.discordapp.com/emojis/2666408861866917888.png) Splitbark

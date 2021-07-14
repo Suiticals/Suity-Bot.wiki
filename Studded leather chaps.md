@@ -1,1 +1,1 @@
-<:c2:666898847439519747> **Studded leather chaps**
+![Studded leather chaps](https://cdn.discordapp.com/emojis/2666898847439519747.png) Studded leather chaps

@@ -1,1 +1,1 @@
-<:a8:802914620376481812> **Precious components**
+![Precious components](https://cdn.discordapp.com/emojis/8802914620376481812.png) Precious components

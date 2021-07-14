@@ -1,1 +1,1 @@
-<:c_:582634804558692393> **Teak logs**
+![Teak logs](https://cdn.discordapp.com/emojis/582634804558692393.png) Teak logs

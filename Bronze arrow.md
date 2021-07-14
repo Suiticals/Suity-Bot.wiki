@@ -1,1 +1,1 @@
-<:g1:666892695708499979> **Bronze arrow**
+![Bronze arrow](https://cdn.discordapp.com/emojis/1666892695708499979.png) Bronze arrow

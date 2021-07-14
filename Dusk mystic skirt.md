@@ -1,1 +1,1 @@
-<:23:789948149602582538> **Dusk mystic skirt**
+![Dusk mystic skirt](https://cdn.discordapp.com/emojis/23789948149602582538.png) Dusk mystic skirt

@@ -1,1 +1,1 @@
-<:12:786711165261578261> **Chewed bones**
+![Chewed bones](https://cdn.discordapp.com/emojis/12786711165261578261.png) Chewed bones

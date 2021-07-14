@@ -1,1 +1,1 @@
-<:35:800146368316178462> **Demoralise**
+![Demoralise](https://cdn.discordapp.com/emojis/35800146368316178462.png) Demoralise

@@ -1,1 +1,1 @@
-<:a1:808817057969078272> **Rusty pickaxe**
+![Rusty pickaxe](https://cdn.discordapp.com/emojis/1808817057969078272.png) Rusty pickaxe

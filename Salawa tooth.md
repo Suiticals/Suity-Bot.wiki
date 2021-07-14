@@ -1,1 +1,1 @@
-<:35:860931756001460294> **Salawa tooth**
+![Salawa tooth](https://cdn.discordapp.com/emojis/35860931756001460294.png) Salawa tooth

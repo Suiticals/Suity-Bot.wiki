@@ -1,1 +1,1 @@
-<:31:787071990749855775> **Gnome spice**
+![Gnome spice](https://cdn.discordapp.com/emojis/31787071990749855775.png) Gnome spice

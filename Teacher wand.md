@@ -1,1 +1,1 @@
-<:46:789940140759973918> **Teacher wand**
+![Teacher wand](https://cdn.discordapp.com/emojis/46789940140759973918.png) Teacher wand

@@ -1,1 +1,1 @@
-<:mo:673880725631795230> **Barbarian outpost agility course**
+![Barbarian outpost agility course](https://cdn.discordapp.com/emojis/673880725631795230.png) Barbarian outpost agility course

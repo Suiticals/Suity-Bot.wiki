@@ -1,1 +1,1 @@
-<:bg:665793026232287242> **Bronze gloves**
+![Bronze gloves](https://cdn.discordapp.com/emojis/665793026232287242.png) Bronze gloves

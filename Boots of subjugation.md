@@ -1,1 +1,1 @@
-<:33:805468014191312956> **Boots of subjugation**
+![Boots of subjugation](https://cdn.discordapp.com/emojis/33805468014191312956.png) Boots of subjugation

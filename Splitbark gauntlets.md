@@ -1,1 +1,1 @@
-<:w2:666409226935205898> **Splitbark gauntlets**
+![Splitbark gauntlets](https://cdn.discordapp.com/emojis/2666409226935205898.png) Splitbark gauntlets

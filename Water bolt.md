@@ -1,1 +1,1 @@
-<:41:789984727393763390> **Water bolt**
+![Water bolt](https://cdn.discordapp.com/emojis/41789984727393763390.png) Water bolt

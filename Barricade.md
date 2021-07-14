@@ -1,1 +1,1 @@
-<:16:800230074821246986> **Barricade**
+![Barricade](https://cdn.discordapp.com/emojis/16800230074821246986.png) Barricade

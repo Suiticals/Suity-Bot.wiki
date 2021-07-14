@@ -1,1 +1,1 @@
-<:ro:661025130964844555> **Runite ore**
+![Runite ore](https://cdn.discordapp.com/emojis/661025130964844555.png) Runite ore

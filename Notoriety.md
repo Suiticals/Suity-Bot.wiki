@@ -1,1 +1,1 @@
-<:o1:712437622378856478> **Notoriety**
+![Notoriety](https://cdn.discordapp.com/emojis/1712437622378856478.png) Notoriety

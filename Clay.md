@@ -1,1 +1,1 @@
-<:cy:663808774204817462> **Clay**
+![Clay](https://cdn.discordapp.com/emojis/663808774204817462.png) Clay

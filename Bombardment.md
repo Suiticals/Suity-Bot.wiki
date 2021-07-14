@@ -1,1 +1,1 @@
-<:43:800146368337281034> **Bombardment**
+![Bombardment](https://cdn.discordapp.com/emojis/43800146368337281034.png) Bombardment

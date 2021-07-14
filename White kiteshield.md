@@ -1,1 +1,1 @@
-<:a9:787449977215516672> **White kiteshield**
+![White kiteshield](https://cdn.discordapp.com/emojis/9787449977215516672.png) White kiteshield

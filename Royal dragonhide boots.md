@@ -1,1 +1,1 @@
-<:a8:787000993291567144> **Royal dragonhide boots**
+![Royal dragonhide boots](https://cdn.discordapp.com/emojis/8787000993291567144.png) Royal dragonhide boots

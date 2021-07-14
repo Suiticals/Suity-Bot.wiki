@@ -1,1 +1,1 @@
-<:a5:802914620426682368> **Stunning components**
+![Stunning components](https://cdn.discordapp.com/emojis/5802914620426682368.png) Stunning components

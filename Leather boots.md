@@ -1,1 +1,1 @@
-<:t1:666898138354679812> **Leather boots**
+![Leather boots](https://cdn.discordapp.com/emojis/1666898138354679812.png) Leather boots

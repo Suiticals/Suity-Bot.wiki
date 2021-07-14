@@ -1,1 +1,1 @@
-<:a4:786706363816083466> **Red hot sauce**
+![Red hot sauce](https://cdn.discordapp.com/emojis/4786706363816083466.png) Red hot sauce

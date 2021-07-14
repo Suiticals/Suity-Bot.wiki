@@ -1,1 +1,1 @@
-<:24:786971837653057577> **Vanilla calf**
+![Vanilla calf](https://cdn.discordapp.com/emojis/24786971837653057577.png) Vanilla calf

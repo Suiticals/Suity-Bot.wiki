@@ -1,1 +1,1 @@
-<:sd:661749391065088030> **Marrentill seed**
+![Marrentill seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Marrentill seed

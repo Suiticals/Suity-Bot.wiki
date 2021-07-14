@@ -1,1 +1,1 @@
-<:14:857741246767431690> **Shifting tomb reeds**
+![Shifting tomb reeds](https://cdn.discordapp.com/emojis/14857741246767431690.png) Shifting tomb reeds

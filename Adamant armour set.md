@@ -1,1 +1,1 @@
-<:u1:678356419338043408> **Adamant armour set**
+![Adamant armour set](https://cdn.discordapp.com/emojis/1678356419338043408.png) Adamant armour set

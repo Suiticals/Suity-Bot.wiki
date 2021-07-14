@@ -1,1 +1,1 @@
-<:ws:665782251618828334> **Willow seed**
+![Willow seed](https://cdn.discordapp.com/emojis/665782251618828334.png) Willow seed

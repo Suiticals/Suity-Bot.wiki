@@ -1,1 +1,1 @@
-<:a6:789943860096139345> **Second tower skirt**
+![Second tower skirt](https://cdn.discordapp.com/emojis/6789943860096139345.png) Second tower skirt

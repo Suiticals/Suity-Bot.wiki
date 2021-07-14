@@ -1,1 +1,1 @@
-<:a9:852661378719809566> **Purple pewter stock**
+![Purple pewter stock](https://cdn.discordapp.com/emojis/9852661378719809566.png) Purple pewter stock

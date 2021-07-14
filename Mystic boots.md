@@ -1,1 +1,1 @@
-<:mb:666413928431091735> **Mystic boots**
+![Mystic boots](https://cdn.discordapp.com/emojis/666413928431091735.png) Mystic boots

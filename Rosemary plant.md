@@ -1,1 +1,1 @@
-<:r1:665791192189108244> **Rosemary plant**
+![Rosemary plant](https://cdn.discordapp.com/emojis/1665791192189108244.png) Rosemary plant

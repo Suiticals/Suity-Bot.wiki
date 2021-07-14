@@ -1,1 +1,1 @@
-<:y1:679135714301968425> **Spiked blue dragonhide vambraces**
+![Spiked blue dragonhide vambraces](https://cdn.discordapp.com/emojis/1679135714301968425.png) Spiked blue dragonhide vambraces

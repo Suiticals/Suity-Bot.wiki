@@ -1,1 +1,1 @@
-<:a8:805449537853587486> **Berserker ring**
+![Berserker ring](https://cdn.discordapp.com/emojis/8805449537853587486.png) Berserker ring

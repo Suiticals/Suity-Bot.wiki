@@ -1,1 +1,1 @@
-<:a2:666898796415942656> **Studded leather body**
+![Studded leather body](https://cdn.discordapp.com/emojis/2666898796415942656.png) Studded leather body

@@ -1,1 +1,1 @@
-<:ca:660626044457320468> **Anchovies**
+![Anchovies](https://cdn.discordapp.com/emojis/660626044457320468.png) Anchovies

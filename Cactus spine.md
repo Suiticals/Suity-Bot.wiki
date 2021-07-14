@@ -1,1 +1,1 @@
-<:11:855130952635383828> **Cactus spine**
+![Cactus spine](https://cdn.discordapp.com/emojis/11855130952635383828.png) Cactus spine

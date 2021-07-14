@@ -1,1 +1,1 @@
-<:a4:824750617867845653> **Orikalkum platelegs**
+![Orikalkum platelegs](https://cdn.discordapp.com/emojis/4824750617867845653.png) Orikalkum platelegs

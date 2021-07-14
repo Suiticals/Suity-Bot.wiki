@@ -1,1 +1,1 @@
-<:46:800146368634159155> **Corruption Shot**
+![Corruption Shot](https://cdn.discordapp.com/emojis/46800146368634159155.png) Corruption Shot

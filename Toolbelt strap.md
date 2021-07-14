@@ -1,1 +1,1 @@
-<:23:824759358867898449> **Toolbelt strap**
+![Toolbelt strap](https://cdn.discordapp.com/emojis/23824759358867898449.png) Toolbelt strap

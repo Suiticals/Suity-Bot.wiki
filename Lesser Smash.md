@@ -1,1 +1,1 @@
-<:23:800136914681724938> **Lesser Smash**
+![Lesser Smash](https://cdn.discordapp.com/emojis/23800136914681724938.png) Lesser Smash

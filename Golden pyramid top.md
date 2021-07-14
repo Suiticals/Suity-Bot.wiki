@@ -1,1 +1,1 @@
-<:42:855097266352291851> **Golden pyramid top**
+![Golden pyramid top](https://cdn.discordapp.com/emojis/42855097266352291851.png) Golden pyramid top

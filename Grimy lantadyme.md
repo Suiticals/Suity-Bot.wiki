@@ -1,1 +1,1 @@
-<:la:663137275160297492> **Grimy lantadyme**
+![Grimy lantadyme](https://cdn.discordapp.com/emojis/663137275160297492.png) Grimy lantadyme

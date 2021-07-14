@@ -1,1 +1,1 @@
-<:50:855146634818879498> **Hydrated cacti seed**
+![Hydrated cacti seed](https://cdn.discordapp.com/emojis/50855146634818879498.png) Hydrated cacti seed

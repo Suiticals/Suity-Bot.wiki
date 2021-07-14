@@ -1,1 +1,1 @@
-<:38:787101533530488853> **Iron gauntlets**
+![Iron gauntlets](https://cdn.discordapp.com/emojis/38787101533530488853.png) Iron gauntlets

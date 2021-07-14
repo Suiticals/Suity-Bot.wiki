@@ -1,1 +1,1 @@
-<:36:789940140742541392> **Spider silk wand**
+![Spider silk wand](https://cdn.discordapp.com/emojis/36789940140742541392.png) Spider silk wand

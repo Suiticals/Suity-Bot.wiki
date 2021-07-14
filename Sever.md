@@ -1,1 +1,1 @@
-<:32:800136914404638761> **Sever**
+![Sever](https://cdn.discordapp.com/emojis/32800136914404638761.png) Sever

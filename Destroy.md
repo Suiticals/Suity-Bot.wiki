@@ -1,1 +1,1 @@
-<:43:800136914623135796> **Destroy**
+![Destroy](https://cdn.discordapp.com/emojis/43800136914623135796.png) Destroy

@@ -1,1 +1,1 @@
-<:23:786971837640343572> **Chocolate cow**
+![Chocolate cow](https://cdn.discordapp.com/emojis/23786971837640343572.png) Chocolate cow

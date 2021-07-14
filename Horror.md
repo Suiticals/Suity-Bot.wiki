@@ -1,1 +1,1 @@
-<:12:800146367641026611> **Horror**
+![Horror](https://cdn.discordapp.com/emojis/12800146367641026611.png) Horror

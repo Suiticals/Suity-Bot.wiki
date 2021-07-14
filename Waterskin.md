@@ -1,1 +1,1 @@
-<:c1:712611984977166378> **Waterskin**
+![Waterskin](https://cdn.discordapp.com/emojis/1712611984977166378.png) Waterskin

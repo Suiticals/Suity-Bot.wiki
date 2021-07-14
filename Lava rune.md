@@ -1,1 +1,1 @@
-<:r1:666405063677313041> **Lava rune**
+![Lava rune](https://cdn.discordapp.com/emojis/1666405063677313041.png) Lava rune

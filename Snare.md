@@ -1,1 +1,1 @@
-<:42:808814341654315100> **Snare**
+![Snare](https://cdn.discordapp.com/emojis/42808814341654315100.png) Snare

@@ -1,1 +1,1 @@
-<:44:800136914933252127> **Quake**
+![Quake](https://cdn.discordapp.com/emojis/44800136914933252127.png) Quake

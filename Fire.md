@@ -1,1 +1,1 @@
-<:bf:673880716379029504> **Fire**
+![Fire](https://cdn.discordapp.com/emojis/673880716379029504.png) Fire

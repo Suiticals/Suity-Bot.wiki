@@ -1,1 +1,1 @@
-<:15:802914619639201822> **Swift components**
+![Swift components](https://cdn.discordapp.com/emojis/15802914619639201822.png) Swift components

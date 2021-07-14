@@ -1,1 +1,1 @@
-<:i1:666404505713377281> **Cosmic rune**
+![Cosmic rune](https://cdn.discordapp.com/emojis/1666404505713377281.png) Cosmic rune

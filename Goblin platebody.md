@@ -1,1 +1,1 @@
-<:gp:661749002068557827> **Goblin platebody**
+![Goblin platebody](https://cdn.discordapp.com/emojis/661749002068557827.png) Goblin platebody

@@ -1,1 +1,1 @@
-<:31:800146368223248485> **Tight Bindings**
+![Tight Bindings](https://cdn.discordapp.com/emojis/31800146368223248485.png) Tight Bindings

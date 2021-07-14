@@ -1,1 +1,1 @@
-<:o3:678339816982708282> **Steel chain gloves**
+![Steel chain gloves](https://cdn.discordapp.com/emojis/3678339816982708282.png) Steel chain gloves

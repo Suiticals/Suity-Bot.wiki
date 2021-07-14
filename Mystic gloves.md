@@ -1,1 +1,1 @@
-<:my:666413905484185601> **Mystic gloves**
+![Mystic gloves](https://cdn.discordapp.com/emojis/666413905484185601.png) Mystic gloves

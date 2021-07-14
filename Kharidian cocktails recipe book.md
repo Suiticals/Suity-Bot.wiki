@@ -1,1 +1,1 @@
-<:32:860931756000280606> **Kharidian cocktails recipe book**
+![Kharidian cocktails recipe book](https://cdn.discordapp.com/emojis/32860931756000280606.png) Kharidian cocktails recipe book

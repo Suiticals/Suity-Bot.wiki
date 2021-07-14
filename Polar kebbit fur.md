@@ -1,1 +1,1 @@
-<:p1:679066971270283314> **Polar kebbit fur**
+![Polar kebbit fur](https://cdn.discordapp.com/emojis/1679066971270283314.png) Polar kebbit fur

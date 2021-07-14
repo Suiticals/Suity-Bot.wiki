@@ -1,1 +1,1 @@
-<:17:789948149178302475> **Light mystic robe**
+![Light mystic robe](https://cdn.discordapp.com/emojis/17789948149178302475.png) Light mystic robe

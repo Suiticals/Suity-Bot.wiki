@@ -1,1 +1,1 @@
-<:g1:666404439560683544> **Mind rune**
+![Mind rune](https://cdn.discordapp.com/emojis/1666404439560683544.png) Mind rune

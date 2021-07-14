@@ -1,1 +1,1 @@
-<:vi:663135442769805318> **Vial**
+![Vial](https://cdn.discordapp.com/emojis/663135442769805318.png) Vial

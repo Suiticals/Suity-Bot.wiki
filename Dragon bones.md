@@ -1,1 +1,1 @@
-<:d2:707366121904275457> **Dragon bones**
+![Dragon bones](https://cdn.discordapp.com/emojis/2707366121904275457.png) Dragon bones

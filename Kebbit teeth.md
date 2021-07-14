@@ -1,1 +1,1 @@
-<:y1:679067292616622178> **Kebbit teeth**
+![Kebbit teeth](https://cdn.discordapp.com/emojis/1679067292616622178.png) Kebbit teeth

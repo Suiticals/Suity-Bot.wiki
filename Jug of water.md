@@ -1,1 +1,1 @@
-<:wj:663809131844468738> **Jug of water**
+![Jug of water](https://cdn.discordapp.com/emojis/663809131844468738.png) Jug of water

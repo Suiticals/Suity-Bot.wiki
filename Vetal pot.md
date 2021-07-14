@@ -1,1 +1,1 @@
-<:35:855097266477334558> **Vetal pot**
+![Vetal pot](https://cdn.discordapp.com/emojis/35855097266477334558.png) Vetal pot

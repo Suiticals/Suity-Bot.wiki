@@ -1,1 +1,1 @@
-<:l1:679134063679766549> **Darkness gloves**
+![Darkness gloves](https://cdn.discordapp.com/emojis/1679134063679766549.png) Darkness gloves

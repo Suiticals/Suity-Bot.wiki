@@ -1,1 +1,1 @@
- **Reverence silk pack**
+![Reverence silk pack](https://cdn.discordapp.com/emojis/.png) Reverence silk pack

@@ -1,1 +1,1 @@
-<:a8:860931755838406668> **Rock skin**
+![Rock skin](https://cdn.discordapp.com/emojis/8860931755838406668.png) Rock skin

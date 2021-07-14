@@ -1,1 +1,1 @@
-<:c2:583006412666306560> **Iron ore**
+![Iron ore](https://cdn.discordapp.com/emojis/2583006412666306560.png) Iron ore

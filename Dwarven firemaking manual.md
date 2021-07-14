@@ -1,1 +1,1 @@
-<:26:825799878969524275> **Dwarven firemaking manual**
+![Dwarven firemaking manual](https://cdn.discordapp.com/emojis/26825799878969524275.png) Dwarven firemaking manual

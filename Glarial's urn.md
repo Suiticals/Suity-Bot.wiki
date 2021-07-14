@@ -1,1 +1,1 @@
-<:20:786711165559636028> **Glarial's urn**
+![Glarial's urn](https://cdn.discordapp.com/emojis/20786711165559636028.png) Glarial's urn

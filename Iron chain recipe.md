@@ -1,1 +1,1 @@
-<:16:787000993505214474> **Iron chain recipe**
+![Iron chain recipe](https://cdn.discordapp.com/emojis/16787000993505214474.png) Iron chain recipe

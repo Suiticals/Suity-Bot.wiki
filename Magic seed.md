@@ -1,1 +1,1 @@
-<:gs:665782351481012235> **Magic seed**
+![Magic seed](https://cdn.discordapp.com/emojis/665782351481012235.png) Magic seed

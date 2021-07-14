@@ -1,1 +1,1 @@
-<:b1:666406204481732614> **Occultist cloth (unused)**
+![Occultist cloth (unused)](https://cdn.discordapp.com/emojis/1666406204481732614.png) Occultist cloth (unused)

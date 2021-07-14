@@ -1,1 +1,1 @@
-<:30:805449563808333844> **Skeletal boots**
+![Skeletal boots](https://cdn.discordapp.com/emojis/30805449563808333844.png) Skeletal boots

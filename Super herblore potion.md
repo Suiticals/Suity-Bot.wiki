@@ -1,1 +1,1 @@
-<:26:787696466566447106> **Super herblore potion**
+![Super herblore potion](https://cdn.discordapp.com/emojis/26787696466566447106.png) Super herblore potion

@@ -1,1 +1,1 @@
-<:rg:665793147564982272> **Rune gloves**
+![Rune gloves](https://cdn.discordapp.com/emojis/665793147564982272.png) Rune gloves

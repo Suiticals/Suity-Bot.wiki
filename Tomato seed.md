@@ -1,1 +1,1 @@
-<:ts:663139199679201302> **Tomato seed**
+![Tomato seed](https://cdn.discordapp.com/emojis/663139199679201302.png) Tomato seed

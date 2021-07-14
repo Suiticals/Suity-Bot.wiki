@@ -1,1 +1,1 @@
-<:av:663136420822515755> **Avantoe plant**
+![Avantoe plant](https://cdn.discordapp.com/emojis/663136420822515755.png) Avantoe plant

@@ -1,1 +1,1 @@
-<:o1:679134122379182100> **Elder chaos druid robe**
+![Elder chaos druid robe](https://cdn.discordapp.com/emojis/1679134122379182100.png) Elder chaos druid robe

@@ -1,1 +1,1 @@
-<:40:855097266545491989> **Marble**
+![Marble](https://cdn.discordapp.com/emojis/40855097266545491989.png) Marble

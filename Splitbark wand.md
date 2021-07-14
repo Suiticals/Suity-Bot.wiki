@@ -1,1 +1,1 @@
-<:27:789949945562136586> **Splitbark wand**
+![Splitbark wand](https://cdn.discordapp.com/emojis/27789949945562136586.png) Splitbark wand

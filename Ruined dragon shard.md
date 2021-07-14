@@ -1,1 +1,1 @@
-<:a2:860937885523771462> **Ruined dragon shard**
+![Ruined dragon shard](https://cdn.discordapp.com/emojis/2860937885523771462.png) Ruined dragon shard

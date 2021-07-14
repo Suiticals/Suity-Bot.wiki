@@ -1,1 +1,1 @@
-<:10:786975825105911808> **Royal dragon egg**
+![Royal dragon egg](https://cdn.discordapp.com/emojis/10786975825105911808.png) Royal dragon egg

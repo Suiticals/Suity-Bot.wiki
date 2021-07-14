@@ -1,1 +1,1 @@
-<:24:787695773289807904> **Super crafting potion**
+![Super crafting potion](https://cdn.discordapp.com/emojis/24787695773289807904.png) Super crafting potion

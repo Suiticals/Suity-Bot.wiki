@@ -1,1 +1,1 @@
-<:ll:665782502975209474> **Limpwurt root**
+![Limpwurt root](https://cdn.discordapp.com/emojis/665782502975209474.png) Limpwurt root

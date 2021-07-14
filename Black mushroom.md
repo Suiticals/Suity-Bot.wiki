@@ -1,1 +1,1 @@
-<:16:855130952563687505> **Black mushroom**
+![Black mushroom](https://cdn.discordapp.com/emojis/16855130952563687505.png) Black mushroom

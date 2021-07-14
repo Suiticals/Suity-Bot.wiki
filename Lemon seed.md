@@ -1,1 +1,1 @@
-<:a1:787681514363027476> **Lemon seed**
+![Lemon seed](https://cdn.discordapp.com/emojis/1787681514363027476.png) Lemon seed

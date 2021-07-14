@@ -1,1 +1,1 @@
-<:30:789940140893929512> **Wizard wand**
+![Wizard wand](https://cdn.discordapp.com/emojis/30789940140893929512.png) Wizard wand

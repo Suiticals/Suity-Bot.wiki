@@ -1,1 +1,1 @@
-<:bb:660630415987703814> **Bronze boots**
+![Bronze boots](https://cdn.discordapp.com/emojis/660630415987703814.png) Bronze boots

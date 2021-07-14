@@ -1,1 +1,1 @@
-<:n2:708862830660681728> **Plank**
+![Plank](https://cdn.discordapp.com/emojis/2708862830660681728.png) Plank

@@ -1,1 +1,1 @@
-<:m2:712441626135625750> **Strongroom**
+![Strongroom](https://cdn.discordapp.com/emojis/2712441626135625750.png) Strongroom

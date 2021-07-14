@@ -1,1 +1,1 @@
-<:a6:789924171408474112> **Xerician fabric**
+![Xerician fabric](https://cdn.discordapp.com/emojis/6789924171408474112.png) Xerician fabric

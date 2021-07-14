@@ -1,1 +1,1 @@
-<:45:800136914942427156> **Cleave**
+![Cleave](https://cdn.discordapp.com/emojis/45800136914942427156.png) Cleave

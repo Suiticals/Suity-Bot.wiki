@@ -1,1 +1,1 @@
-<:w1:707365184900956230> **Bronze full helm**
+![Bronze full helm](https://cdn.discordapp.com/emojis/1707365184900956230.png) Bronze full helm

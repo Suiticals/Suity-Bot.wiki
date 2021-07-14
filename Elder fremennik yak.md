@@ -1,1 +1,1 @@
-<:a1:786975772799664159> **Elder fremennik yak**
+![Elder fremennik yak](https://cdn.discordapp.com/emojis/1786975772799664159.png) Elder fremennik yak

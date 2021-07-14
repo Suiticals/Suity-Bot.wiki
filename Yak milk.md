@@ -1,1 +1,1 @@
-<:18:786985712632332319> **Yak milk**
+![Yak milk](https://cdn.discordapp.com/emojis/18786985712632332319.png) Yak milk

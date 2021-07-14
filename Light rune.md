@@ -1,1 +1,1 @@
-<:18:789929462467657739> **Light rune**
+![Light rune](https://cdn.discordapp.com/emojis/18789929462467657739.png) Light rune

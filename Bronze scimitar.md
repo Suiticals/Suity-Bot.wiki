@@ -1,1 +1,1 @@
-<:bs:660630245543510050> **Bronze scimitar**
+![Bronze scimitar](https://cdn.discordapp.com/emojis/660630245543510050.png) Bronze scimitar

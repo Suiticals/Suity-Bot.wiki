@@ -1,1 +1,1 @@
-<:24:786985712708485170> **Mort myre fungus**
+![Mort myre fungus](https://cdn.discordapp.com/emojis/24786985712708485170.png) Mort myre fungus

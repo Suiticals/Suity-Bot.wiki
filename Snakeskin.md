@@ -1,1 +1,1 @@
-<:j1:678347628450152519> **Snakeskin**
+![Snakeskin](https://cdn.discordapp.com/emojis/1678347628450152519.png) Snakeskin

@@ -1,1 +1,1 @@
-<:u1:679067102950457365> **Cheetah pelt**
+![Cheetah pelt](https://cdn.discordapp.com/emojis/1679067102950457365.png) Cheetah pelt

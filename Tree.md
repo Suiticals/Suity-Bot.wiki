@@ -1,1 +1,1 @@
-<:tt:665782046458773544> **Tree**
+![Tree](https://cdn.discordapp.com/emojis/665782046458773544.png) Tree

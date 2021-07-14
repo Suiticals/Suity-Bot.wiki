@@ -1,1 +1,1 @@
-<:50:787447300011589654> **Dragon chainbody**
+![Dragon chainbody](https://cdn.discordapp.com/emojis/50787447300011589654.png) Dragon chainbody

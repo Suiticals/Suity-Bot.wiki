@@ -1,1 +1,1 @@
-<:s2:663805268165001236> **Salmon**
+![Salmon](https://cdn.discordapp.com/emojis/2663805268165001236.png) Salmon

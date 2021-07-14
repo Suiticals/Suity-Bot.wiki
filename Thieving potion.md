@@ -1,1 +1,1 @@
-<:11:787691332193878036> **Thieving potion**
+![Thieving potion](https://cdn.discordapp.com/emojis/11787691332193878036.png) Thieving potion

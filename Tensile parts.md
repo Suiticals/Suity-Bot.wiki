@@ -1,1 +1,1 @@
-<:34:802910118931857438> **Tensile parts**
+![Tensile parts](https://cdn.discordapp.com/emojis/34802910118931857438.png) Tensile parts

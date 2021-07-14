@@ -1,1 +1,1 @@
-<:h2:666408675476242432> **Spider silk hood**
+![Spider silk hood](https://cdn.discordapp.com/emojis/2666408675476242432.png) Spider silk hood

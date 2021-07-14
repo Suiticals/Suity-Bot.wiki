@@ -1,1 +1,1 @@
-<:30:800146368374243339> **Deadshot**
+![Deadshot](https://cdn.discordapp.com/emojis/30800146368374243339.png) Deadshot

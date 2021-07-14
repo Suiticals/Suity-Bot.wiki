@@ -1,1 +1,1 @@
-<:HU:557347287836131328> **Aleck's hunter emporium**
+![Aleck's hunter emporium](https://cdn.discordapp.com/emojis/557347287836131328.png) Aleck's hunter emporium

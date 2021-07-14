@@ -1,1 +1,1 @@
-<:a9:805449537913094154> **Warrior ring**
+![Warrior ring](https://cdn.discordapp.com/emojis/9805449537913094154.png) Warrior ring

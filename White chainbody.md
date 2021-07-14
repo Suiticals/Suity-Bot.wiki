@@ -1,1 +1,1 @@
-<:14:787451151548153876> **White chainbody**
+![White chainbody](https://cdn.discordapp.com/emojis/14787451151548153876.png) White chainbody

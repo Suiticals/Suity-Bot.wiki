@@ -1,1 +1,1 @@
-<:23:787003258441957477> **Granny potterington's will**
+![Granny potterington's will](https://cdn.discordapp.com/emojis/23787003258441957477.png) Granny potterington's will

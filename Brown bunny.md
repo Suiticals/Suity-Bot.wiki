@@ -1,1 +1,1 @@
-<:28:786971837757653013> **Brown bunny**
+![Brown bunny](https://cdn.discordapp.com/emojis/28786971837757653013.png) Brown bunny

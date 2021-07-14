@@ -1,1 +1,1 @@
-<:10:802914619819294782> **Living components**
+![Living components](https://cdn.discordapp.com/emojis/10802914619819294782.png) Living components

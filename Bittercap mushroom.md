@@ -1,1 +1,1 @@
-<:a4:796492632397709364> **Bittercap mushroom**
+![Bittercap mushroom](https://cdn.discordapp.com/emojis/4796492632397709364.png) Bittercap mushroom

@@ -1,1 +1,1 @@
-<:af:665782764859162631> **Adamant full helm**
+![Adamant full helm](https://cdn.discordapp.com/emojis/665782764859162631.png) Adamant full helm

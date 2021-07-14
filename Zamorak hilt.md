@@ -1,1 +1,1 @@
-<:a4:805468014300233758> **Zamorak hilt**
+![Zamorak hilt](https://cdn.discordapp.com/emojis/4805468014300233758.png) Zamorak hilt

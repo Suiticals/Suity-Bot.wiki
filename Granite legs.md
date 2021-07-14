@@ -1,1 +1,1 @@
-<:44:786991804531736647> **Granite legs**
+![Granite legs](https://cdn.discordapp.com/emojis/44786991804531736647.png) Granite legs

@@ -1,1 +1,1 @@
-<:a4:857741247007162458> **Ritual mummy**
+![Ritual mummy](https://cdn.discordapp.com/emojis/4857741247007162458.png) Ritual mummy

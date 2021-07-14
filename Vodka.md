@@ -1,1 +1,1 @@
-<:a9:786963136464420916> **Vodka**
+![Vodka](https://cdn.discordapp.com/emojis/9786963136464420916.png) Vodka

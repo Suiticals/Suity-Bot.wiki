@@ -1,1 +1,1 @@
-<:e2:666407347735887872> **Spider silk**
+![Spider silk](https://cdn.discordapp.com/emojis/2666407347735887872.png) Spider silk

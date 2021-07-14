@@ -1,1 +1,1 @@
-<:a8:787689698092515368> **Super fishing potion**
+![Super fishing potion](https://cdn.discordapp.com/emojis/8787689698092515368.png) Super fishing potion

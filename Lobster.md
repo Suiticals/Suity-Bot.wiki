@@ -1,1 +1,1 @@
-<:c9:663805166318780439> **Lobster**
+![Lobster](https://cdn.discordapp.com/emojis/9663805166318780439.png) Lobster

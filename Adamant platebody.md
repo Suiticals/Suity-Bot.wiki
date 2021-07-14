@@ -1,1 +1,1 @@
-<:a2:676236717253984286> **Adamant platebody**
+![Adamant platebody](https://cdn.discordapp.com/emojis/2676236717253984286.png) Adamant platebody

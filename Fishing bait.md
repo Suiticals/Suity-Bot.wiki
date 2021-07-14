@@ -1,1 +1,1 @@
-<:fb:663812701159555115> **Fishing bait**
+![Fishing bait](https://cdn.discordapp.com/emojis/663812701159555115.png) Fishing bait

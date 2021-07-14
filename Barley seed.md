@@ -1,1 +1,1 @@
-<:bs:663808898008088585> **Barley seed**
+![Barley seed](https://cdn.discordapp.com/emojis/663808898008088585.png) Barley seed

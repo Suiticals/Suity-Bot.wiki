@@ -1,1 +1,1 @@
-<:t1:663805354768990219> **Raw trout**
+![Raw trout](https://cdn.discordapp.com/emojis/1663805354768990219.png) Raw trout

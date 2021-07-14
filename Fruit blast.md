@@ -1,1 +1,1 @@
-<:28:786959340393070594> **Fruit blast**
+![Fruit blast](https://cdn.discordapp.com/emojis/28786959340393070594.png) Fruit blast

@@ -1,1 +1,1 @@
-<:43:787101533636526101> **Rune gauntlets**
+![Rune gauntlets](https://cdn.discordapp.com/emojis/43787101533636526101.png) Rune gauntlets

@@ -1,1 +1,1 @@
-<:32:860931756000280606> **Sami's sandy sanctuary deed**
+![Sami's sandy sanctuary deed](https://cdn.discordapp.com/emojis/32860931756000280606.png) Sami's sandy sanctuary deed

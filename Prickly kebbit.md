@@ -1,1 +1,1 @@
-<:e2:678358346666999823> **Prickly kebbit**
+![Prickly kebbit](https://cdn.discordapp.com/emojis/2678358346666999823.png) Prickly kebbit

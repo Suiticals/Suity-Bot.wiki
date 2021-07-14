@@ -1,1 +1,1 @@
-<:wb:665782670890106880> **Whiteberries**
+![Whiteberries](https://cdn.discordapp.com/emojis/665782670890106880.png) Whiteberries

@@ -1,1 +1,1 @@
-<:50:860931756017844254> **Beetle bits**
+![Beetle bits](https://cdn.discordapp.com/emojis/50860931756017844254.png) Beetle bits

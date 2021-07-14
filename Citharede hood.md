@@ -1,1 +1,1 @@
-<:a6:860937885435822090> **Citharede hood**
+![Citharede hood](https://cdn.discordapp.com/emojis/6860937885435822090.png) Citharede hood

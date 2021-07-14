@@ -1,1 +1,1 @@
- **Desert goat**
+![Desert goat](https://cdn.discordapp.com/emojis/.png) Desert goat

@@ -1,1 +1,1 @@
-<:a3:808817057537851433> **Keldagrim library**
+![Keldagrim library](https://cdn.discordapp.com/emojis/3808817057537851433.png) Keldagrim library

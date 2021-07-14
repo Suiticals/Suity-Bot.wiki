@@ -1,1 +1,1 @@
-<:ao:661025113721929728> **Adamantite ore**
+![Adamantite ore](https://cdn.discordapp.com/emojis/661025113721929728.png) Adamantite ore

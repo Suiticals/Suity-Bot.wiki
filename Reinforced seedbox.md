@@ -1,1 +1,1 @@
-<:45:787774104806752288> **Reinforced seedbox**
+![Reinforced seedbox](https://cdn.discordapp.com/emojis/45787774104806752288.png) Reinforced seedbox

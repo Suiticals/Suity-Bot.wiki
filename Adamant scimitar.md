@@ -1,1 +1,1 @@
-<:as:665787341507526666> **Adamant scimitar**
+![Adamant scimitar](https://cdn.discordapp.com/emojis/665787341507526666.png) Adamant scimitar

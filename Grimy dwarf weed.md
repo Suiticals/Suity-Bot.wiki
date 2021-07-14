@@ -1,1 +1,1 @@
-<:dw:663137369813286962> **Grimy dwarf weed**
+![Grimy dwarf weed](https://cdn.discordapp.com/emojis/663137369813286962.png) Grimy dwarf weed

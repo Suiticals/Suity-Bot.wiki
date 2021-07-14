@@ -1,1 +1,1 @@
-<:z1:712439092175962113> **Menaphite thug**
+![Menaphite thug](https://cdn.discordapp.com/emojis/1712439092175962113.png) Menaphite thug

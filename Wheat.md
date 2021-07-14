@@ -1,1 +1,1 @@
-<:w2:663809258567106569> **Wheat**
+![Wheat](https://cdn.discordapp.com/emojis/2663809258567106569.png) Wheat

@@ -1,1 +1,1 @@
-<:19:786985712670081055> **Magic funeral pyre**
+![Magic funeral pyre](https://cdn.discordapp.com/emojis/19786985712670081055.png) Magic funeral pyre

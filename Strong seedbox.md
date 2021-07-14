@@ -1,1 +1,1 @@
-<:46:787679133223223356> **Strong seedbox**
+![Strong seedbox](https://cdn.discordapp.com/emojis/46787679133223223356.png) Strong seedbox

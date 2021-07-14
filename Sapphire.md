@@ -1,1 +1,1 @@
-<:cs:661749250643722240> **Sapphire**
+![Sapphire](https://cdn.discordapp.com/emojis/661749250643722240.png) Sapphire

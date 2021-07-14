@@ -1,1 +1,1 @@
-<:27:800146368139231253> **Binding Shot**
+![Binding Shot](https://cdn.discordapp.com/emojis/27800146368139231253.png) Binding Shot

@@ -1,1 +1,1 @@
-<:30:860931755834081291> **Friendship relic of Apkemen**
+![Friendship relic of Apkemen](https://cdn.discordapp.com/emojis/30860931755834081291.png) Friendship relic of Apkemen

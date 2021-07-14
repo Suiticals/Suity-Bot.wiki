@@ -1,1 +1,1 @@
-<:42:789984727243030529> **Earth bolt**
+![Earth bolt](https://cdn.discordapp.com/emojis/42789984727243030529.png) Earth bolt

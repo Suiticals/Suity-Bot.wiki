@@ -1,1 +1,1 @@
-<:20:860937885242097664> **Ragged silk**
+![Ragged silk](https://cdn.discordapp.com/emojis/20860937885242097664.png) Ragged silk

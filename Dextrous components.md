@@ -1,1 +1,1 @@
-<:13:802914620071084082> **Dextrous components**
+![Dextrous components](https://cdn.discordapp.com/emojis/13802914620071084082.png) Dextrous components

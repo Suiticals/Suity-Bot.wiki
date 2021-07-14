@@ -1,1 +1,1 @@
-<:12:860931755656740905> **Rapid heal**
+![Rapid heal](https://cdn.discordapp.com/emojis/12860931755656740905.png) Rapid heal

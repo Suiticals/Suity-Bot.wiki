@@ -1,1 +1,1 @@
-<:42:800136914816467024> **Fury**
+![Fury](https://cdn.discordapp.com/emojis/42800136914816467024.png) Fury

@@ -1,1 +1,1 @@
-<:38:857741246943592448> **Elder cheetah**
+![Elder cheetah](https://cdn.discordapp.com/emojis/38857741246943592448.png) Elder cheetah

@@ -1,1 +1,1 @@
-<:30:855097266306416661> **Sila lamp**
+![Sila lamp](https://cdn.discordapp.com/emojis/30855097266306416661.png) Sila lamp

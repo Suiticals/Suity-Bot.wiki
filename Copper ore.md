@@ -1,1 +1,1 @@
-<:g_:582634804567212032> **Copper ore**
+![Copper ore](https://cdn.discordapp.com/emojis/582634804567212032.png) Copper ore

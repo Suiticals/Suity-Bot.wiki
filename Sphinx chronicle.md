@@ -1,1 +1,1 @@
-<:31:860931755976818718> **Sphinx chronicle**
+![Sphinx chronicle](https://cdn.discordapp.com/emojis/31860931755976818718.png) Sphinx chronicle

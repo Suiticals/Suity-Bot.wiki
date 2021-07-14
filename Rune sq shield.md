@@ -1,1 +1,1 @@
-<:rq:665787493073027072> **Rune sq shield**
+![Rune sq shield](https://cdn.discordapp.com/emojis/665787493073027072.png) Rune sq shield

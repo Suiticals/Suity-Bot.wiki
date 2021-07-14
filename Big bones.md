@@ -1,1 +1,1 @@
-<:c2:707669672807628842> **Big bones**
+![Big bones](https://cdn.discordapp.com/emojis/2707669672807628842.png) Big bones

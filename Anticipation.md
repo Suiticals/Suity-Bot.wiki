@@ -1,1 +1,1 @@
-<:a4:800230030214955009> **Anticipation**
+![Anticipation](https://cdn.discordapp.com/emojis/4800230030214955009.png) Anticipation

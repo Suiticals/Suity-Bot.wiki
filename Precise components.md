@@ -1,1 +1,1 @@
-<:23:802914619789803532> **Precise components**
+![Precise components](https://cdn.discordapp.com/emojis/23802914619789803532.png) Precise components

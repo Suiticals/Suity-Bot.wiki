@@ -1,1 +1,1 @@
-<:a2:787682804447707156> **Blurberry's cocktail book**
+![Blurberry's cocktail book](https://cdn.discordapp.com/emojis/2787682804447707156.png) Blurberry's cocktail book

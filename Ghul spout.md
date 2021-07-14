@@ -1,1 +1,1 @@
-<:21:855097266405507132> **Ghul spout**
+![Ghul spout](https://cdn.discordapp.com/emojis/21855097266405507132.png) Ghul spout

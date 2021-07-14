@@ -1,1 +1,1 @@
-<:11:802914620057976832> **Ethereal components**
+![Ethereal components](https://cdn.discordapp.com/emojis/11802914620057976832.png) Ethereal components

@@ -1,1 +1,1 @@
-<:a1:666404259767779416> **Pure essence**
+![Pure essence](https://cdn.discordapp.com/emojis/1666404259767779416.png) Pure essence

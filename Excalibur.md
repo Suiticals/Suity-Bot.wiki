@@ -1,1 +1,1 @@
-<:19:786711165530144788> **Excalibur**
+![Excalibur](https://cdn.discordapp.com/emojis/19786711165530144788.png) Excalibur

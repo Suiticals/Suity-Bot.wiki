@@ -1,1 +1,1 @@
-<:sd:661749391065088030> **Irit seed**
+![Irit seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Irit seed

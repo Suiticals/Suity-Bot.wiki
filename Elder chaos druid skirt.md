@@ -1,1 +1,1 @@
-<:p1:679134147243147275> **Elder chaos druid skirt**
+![Elder chaos druid skirt](https://cdn.discordapp.com/emojis/1679134147243147275.png) Elder chaos druid skirt

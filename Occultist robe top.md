@@ -1,1 +1,1 @@
-<:d1:679132194463154207> **Occultist robe top**
+![Occultist robe top](https://cdn.discordapp.com/emojis/1679132194463154207.png) Occultist robe top

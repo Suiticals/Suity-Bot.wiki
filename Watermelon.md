@@ -1,1 +1,1 @@
-<:rw:663139260580364315> **Watermelon**
+![Watermelon](https://cdn.discordapp.com/emojis/663139260580364315.png) Watermelon

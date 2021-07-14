@@ -1,1 +1,1 @@
-<:33:787470062856568863> **Red dragonhide body**
+![Red dragonhide body](https://cdn.discordapp.com/emojis/33787470062856568863.png) Red dragonhide body

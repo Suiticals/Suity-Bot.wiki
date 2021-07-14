@@ -1,1 +1,1 @@
-<:14:824710821950128138> **Spined larupia**
+![Spined larupia](https://cdn.discordapp.com/emojis/14824710821950128138.png) Spined larupia

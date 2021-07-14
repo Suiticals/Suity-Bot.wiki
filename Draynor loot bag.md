@@ -1,1 +1,1 @@
-<:50:786703772806021120> **Draynor loot bag**
+![Draynor loot bag](https://cdn.discordapp.com/emojis/50786703772806021120.png) Draynor loot bag

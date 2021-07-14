@@ -1,1 +1,1 @@
-<:a1:665787320728813568> **Adamant boots**
+![Adamant boots](https://cdn.discordapp.com/emojis/1665787320728813568.png) Adamant boots

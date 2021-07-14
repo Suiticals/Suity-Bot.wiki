@@ -1,1 +1,1 @@
-<:17:786711165513367552> **Cape of legends**
+![Cape of legends](https://cdn.discordapp.com/emojis/17786711165513367552.png) Cape of legends

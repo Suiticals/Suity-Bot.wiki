@@ -1,1 +1,1 @@
-<:a9:857741247116869673> **Fractured soul**
+![Fractured soul](https://cdn.discordapp.com/emojis/9857741247116869673.png) Fractured soul

@@ -1,1 +1,1 @@
-<:a2:808817058035793960> **Keldagrim consortium**
+![Keldagrim consortium](https://cdn.discordapp.com/emojis/2808817058035793960.png) Keldagrim consortium

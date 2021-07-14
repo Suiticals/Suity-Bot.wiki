@@ -1,1 +1,1 @@
-<:11:786963136414351371> **Whisky**
+![Whisky](https://cdn.discordapp.com/emojis/11786963136414351371.png) Whisky

@@ -1,1 +1,1 @@
-<:15:786971837341892639> **Black sheep**
+![Black sheep](https://cdn.discordapp.com/emojis/15786971837341892639.png) Black sheep

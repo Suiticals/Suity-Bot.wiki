@@ -1,1 +1,1 @@
-<:11:852661378531852299> **Yellow fortune stock**
+![Yellow fortune stock](https://cdn.discordapp.com/emojis/11852661378531852299.png) Yellow fortune stock

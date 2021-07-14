@@ -1,1 +1,1 @@
-<:a2:824750617943474216> **Orikalkum full helm**
+![Orikalkum full helm](https://cdn.discordapp.com/emojis/2824750617943474216.png) Orikalkum full helm

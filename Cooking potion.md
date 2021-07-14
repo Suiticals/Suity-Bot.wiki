@@ -1,1 +1,1 @@
-<:38:787706739709050930> **Cooking potion**
+![Cooking potion](https://cdn.discordapp.com/emojis/38787706739709050930.png) Cooking potion

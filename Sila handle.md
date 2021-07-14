@@ -1,1 +1,1 @@
-<:32:855097266650349598> **Sila handle**
+![Sila handle](https://cdn.discordapp.com/emojis/32855097266650349598.png) Sila handle

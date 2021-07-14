@@ -1,1 +1,1 @@
-<:o3:666901279024480256> **Snakeskin bandana**
+![Snakeskin bandana](https://cdn.discordapp.com/emojis/3666901279024480256.png) Snakeskin bandana

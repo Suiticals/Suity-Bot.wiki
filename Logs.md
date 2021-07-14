@@ -1,1 +1,1 @@
-<:a_:582613493077901364> **Logs**
+![Logs](https://cdn.discordapp.com/emojis/582613493077901364.png) Logs

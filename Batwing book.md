@@ -1,1 +1,1 @@
-<:41:789940140789071912> **Batwing book**
+![Batwing book](https://cdn.discordapp.com/emojis/41789940140789071912.png) Batwing book

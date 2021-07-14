@@ -1,1 +1,1 @@
-<:a3:860931756047073310> **Clarity of thought**
+![Clarity of thought](https://cdn.discordapp.com/emojis/3860931756047073310.png) Clarity of thought

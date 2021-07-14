@@ -1,1 +1,1 @@
-<:a2:787000992998621206> **Tokkul**
+![Tokkul](https://cdn.discordapp.com/emojis/2787000992998621206.png) Tokkul

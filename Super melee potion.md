@@ -1,1 +1,1 @@
-<:42:787708298882711553> **Super melee potion**
+![Super melee potion](https://cdn.discordapp.com/emojis/42787708298882711553.png) Super melee potion

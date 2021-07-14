@@ -1,1 +1,1 @@
-<:r1:679067020595167232> **Lion pelt**
+![Lion pelt](https://cdn.discordapp.com/emojis/1679067020595167232.png) Lion pelt

@@ -1,1 +1,1 @@
-<:rt:663139215768289290> **Tomato**
+![Tomato](https://cdn.discordapp.com/emojis/663139215768289290.png) Tomato

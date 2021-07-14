@@ -1,1 +1,1 @@
-<:a4:855130952702623744> **Ruined dragon slice**
+![Ruined dragon slice](https://cdn.discordapp.com/emojis/4855130952702623744.png) Ruined dragon slice

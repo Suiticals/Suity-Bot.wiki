@@ -1,1 +1,1 @@
-<:v_:582640888446976002> **Iron girder**
+![Iron girder](https://cdn.discordapp.com/emojis/582640888446976002.png) Iron girder

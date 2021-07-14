@@ -1,1 +1,1 @@
-<:38:787706739709050930> **Zeal potion**
+![Zeal potion](https://cdn.discordapp.com/emojis/38787706739709050930.png) Zeal potion

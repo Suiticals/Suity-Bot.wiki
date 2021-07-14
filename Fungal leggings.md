@@ -1,1 +1,1 @@
-<:p2:666408967093747712> **Fungal leggings**
+![Fungal leggings](https://cdn.discordapp.com/emojis/2666408967093747712.png) Fungal leggings

@@ -1,1 +1,1 @@
-<:kw:663136642227503154> **Grimy kwuarm**
+![Grimy kwuarm](https://cdn.discordapp.com/emojis/663136642227503154.png) Grimy kwuarm

@@ -1,1 +1,1 @@
-<:a1:678344581091164176> **Rune chainbody**
+![Rune chainbody](https://cdn.discordapp.com/emojis/1678344581091164176.png) Rune chainbody

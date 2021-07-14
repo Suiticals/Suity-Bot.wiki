@@ -1,1 +1,1 @@
-<:32:860931756000280606> **Squeck juice recipe**
+![Squeck juice recipe](https://cdn.discordapp.com/emojis/32860931756000280606.png) Squeck juice recipe

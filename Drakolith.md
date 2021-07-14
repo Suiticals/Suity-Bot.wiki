@@ -1,1 +1,1 @@
-<:a1:824750617917390888> **Drakolith**
+![Drakolith](https://cdn.discordapp.com/emojis/1824750617917390888.png) Drakolith

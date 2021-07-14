@@ -1,1 +1,1 @@
-<:a3:787000993178058774> **Sulphur**
+![Sulphur](https://cdn.discordapp.com/emojis/3787000993178058774.png) Sulphur

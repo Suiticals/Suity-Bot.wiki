@@ -1,1 +1,1 @@
- **Protect from magic**
+![Protect from magic](https://cdn.discordapp.com/emojis/.png) Protect from magic

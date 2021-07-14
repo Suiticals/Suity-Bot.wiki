@@ -1,1 +1,1 @@
-<:26:825799878969524275> **Dwarf multicannon manual**
+![Dwarf multicannon manual](https://cdn.discordapp.com/emojis/26825799878969524275.png) Dwarf multicannon manual

@@ -1,1 +1,1 @@
-<:40:787708013426376754> **Super overkill potion**
+![Super overkill potion](https://cdn.discordapp.com/emojis/40787708013426376754.png) Super overkill potion

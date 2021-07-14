@@ -1,1 +1,1 @@
-<:14:824710821950128138> **Larupia hat**
+![Larupia hat](https://cdn.discordapp.com/emojis/14824710821950128138.png) Larupia hat

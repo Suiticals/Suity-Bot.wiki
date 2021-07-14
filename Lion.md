@@ -1,1 +1,1 @@
-<:37:857741246935465994> **Lion**
+![Lion](https://cdn.discordapp.com/emojis/37857741246935465994.png) Lion

@@ -1,1 +1,1 @@
-<:w1:712437918681006181> **Sheepskin merchant**
+![Sheepskin merchant](https://cdn.discordapp.com/emojis/1712437918681006181.png) Sheepskin merchant

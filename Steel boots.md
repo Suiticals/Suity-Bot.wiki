@@ -1,1 +1,1 @@
-<:sb:665311072252854289> **Steel boots**
+![Steel boots](https://cdn.discordapp.com/emojis/665311072252854289.png) Steel boots

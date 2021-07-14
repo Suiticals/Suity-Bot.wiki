@@ -1,1 +1,1 @@
-<:a2:787682804447707156> **Aggie's book of dyes**
+![Aggie's book of dyes](https://cdn.discordapp.com/emojis/2787682804447707156.png) Aggie's book of dyes

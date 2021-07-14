@@ -1,1 +1,1 @@
-<:17:800146367942623243> **Chain**
+![Chain](https://cdn.discordapp.com/emojis/17800146367942623243.png) Chain

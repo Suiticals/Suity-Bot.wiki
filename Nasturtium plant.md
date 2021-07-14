@@ -1,1 +1,1 @@
-<:n1:665791210576805908> **Nasturtium plant**
+![Nasturtium plant](https://cdn.discordapp.com/emojis/1665791210576805908.png) Nasturtium plant

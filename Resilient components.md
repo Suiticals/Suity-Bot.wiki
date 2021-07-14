@@ -1,1 +1,1 @@
-<:36:802914620163620894> **Resilient components**
+![Resilient components](https://cdn.discordapp.com/emojis/36802914620163620894.png) Resilient components

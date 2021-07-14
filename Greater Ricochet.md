@@ -1,1 +1,1 @@
-<:41:800146368428900412> **Greater Ricochet**
+![Greater Ricochet](https://cdn.discordapp.com/emojis/41800146368428900412.png) Greater Ricochet

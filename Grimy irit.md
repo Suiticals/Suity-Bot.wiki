@@ -1,1 +1,1 @@
-<:ir:663136225464549377> **Grimy irit**
+![Grimy irit](https://cdn.discordapp.com/emojis/663136225464549377.png) Grimy irit

@@ -1,1 +1,1 @@
-<:at:665787271747731458> **Adamant kiteshield**
+![Adamant kiteshield](https://cdn.discordapp.com/emojis/665787271747731458.png) Adamant kiteshield

@@ -1,1 +1,1 @@
-<:22:824756664108318760> **Tool assembling gadget**
+![Tool assembling gadget](https://cdn.discordapp.com/emojis/22824756664108318760.png) Tool assembling gadget

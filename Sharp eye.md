@@ -1,1 +1,1 @@
-<:a5:860931756144066601> **Sharp eye**
+![Sharp eye](https://cdn.discordapp.com/emojis/5860931756144066601.png) Sharp eye

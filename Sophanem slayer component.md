@@ -1,1 +1,1 @@
-<:48:860931755862261781> **Sophanem slayer component**
+![Sophanem slayer component](https://cdn.discordapp.com/emojis/48860931755862261781.png) Sophanem slayer component

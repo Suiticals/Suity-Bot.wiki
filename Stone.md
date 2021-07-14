@@ -1,1 +1,1 @@
-<:a1:674023880125448212> **Stone**
+![Stone](https://cdn.discordapp.com/emojis/1674023880125448212.png) Stone

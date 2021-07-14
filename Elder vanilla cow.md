@@ -1,1 +1,1 @@
-<:24:786971837653057577> **Elder vanilla cow**
+![Elder vanilla cow](https://cdn.discordapp.com/emojis/24786971837653057577.png) Elder vanilla cow

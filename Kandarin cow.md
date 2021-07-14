@@ -1,1 +1,1 @@
-<:14:786971837329965087> **Kandarin cow**
+![Kandarin cow](https://cdn.discordapp.com/emojis/14786971837329965087.png) Kandarin cow

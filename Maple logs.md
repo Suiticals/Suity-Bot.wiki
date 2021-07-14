@@ -1,1 +1,1 @@
-<:mt:665782113970421760> **Maple logs**
+![Maple logs](https://cdn.discordapp.com/emojis/665782113970421760.png) Maple logs

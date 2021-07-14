@@ -1,1 +1,1 @@
-<:38:789983462652248094> **Earth strike**
+![Earth strike](https://cdn.discordapp.com/emojis/38789983462652248094.png) Earth strike

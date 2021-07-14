@@ -1,1 +1,1 @@
-<:sd:661749391065088030> **Cadantine seed**
+![Cadantine seed](https://cdn.discordapp.com/emojis/661749391065088030.png) Cadantine seed

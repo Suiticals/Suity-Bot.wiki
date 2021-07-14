@@ -1,1 +1,1 @@
-<:sq:663135573531426816> **Soda ash**
+![Soda ash](https://cdn.discordapp.com/emojis/663135573531426816.png) Soda ash

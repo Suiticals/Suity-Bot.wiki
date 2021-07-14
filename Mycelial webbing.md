@@ -1,1 +1,1 @@
-<:16:786985712477143082> **Mycelial webbing**
+![Mycelial webbing](https://cdn.discordapp.com/emojis/16786985712477143082.png) Mycelial webbing

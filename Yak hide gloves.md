@@ -1,1 +1,1 @@
-<:o3:679137158694699018> **Yak hide gloves**
+![Yak hide gloves](https://cdn.discordapp.com/emojis/3679137158694699018.png) Yak hide gloves

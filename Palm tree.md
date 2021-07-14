@@ -1,1 +1,1 @@
-<:a7:786963136505839646> **Palm tree**
+![Palm tree](https://cdn.discordapp.com/emojis/7786963136505839646.png) Palm tree

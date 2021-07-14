@@ -1,1 +1,1 @@
-<:45:786959340749586472> **Bread**
+![Bread](https://cdn.discordapp.com/emojis/45786959340749586472.png) Bread

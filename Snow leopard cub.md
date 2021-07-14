@@ -1,1 +1,1 @@
-<:41:857741246570299432> **Snow leopard cub**
+![Snow leopard cub](https://cdn.discordapp.com/emojis/41857741246570299432.png) Snow leopard cub

@@ -1,1 +1,1 @@
-<:16:787451151524167701> **White chain gloves**
+![White chain gloves](https://cdn.discordapp.com/emojis/16787451151524167701.png) White chain gloves

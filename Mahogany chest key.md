@@ -1,1 +1,1 @@
-<:w1:712616783303147590> **Mahogany chest key**
+![Mahogany chest key](https://cdn.discordapp.com/emojis/1712616783303147590.png) Mahogany chest key

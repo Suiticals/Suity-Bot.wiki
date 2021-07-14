@@ -1,1 +1,1 @@
-<:e1:674023963713863700> **Lime water**
+![Lime water](https://cdn.discordapp.com/emojis/1674023963713863700.png) Lime water

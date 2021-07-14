@@ -1,1 +1,1 @@
-<:rb:665790356717174825> **Rune boots**
+![Rune boots](https://cdn.discordapp.com/emojis/665790356717174825.png) Rune boots

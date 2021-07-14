@@ -1,1 +1,1 @@
-<:q1:679066993277534221> **Feldip weasel fur**
+![Feldip weasel fur](https://cdn.discordapp.com/emojis/1679066993277534221.png) Feldip weasel fur

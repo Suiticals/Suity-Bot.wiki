@@ -1,1 +1,1 @@
-<:20:824750617809256468> **Acadia fishing rod**
+![Acadia fishing rod](https://cdn.discordapp.com/emojis/20824750617809256468.png) Acadia fishing rod

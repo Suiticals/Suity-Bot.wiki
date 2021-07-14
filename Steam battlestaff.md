@@ -1,1 +1,1 @@
-<:16:805468014250164274> **Steam battlestaff**
+![Steam battlestaff](https://cdn.discordapp.com/emojis/16805468014250164274.png) Steam battlestaff

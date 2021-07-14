@@ -1,1 +1,1 @@
-<:45:836345678829060157> **Orikalkum hatchet**
+![Orikalkum hatchet](https://cdn.discordapp.com/emojis/45836345678829060157.png) Orikalkum hatchet

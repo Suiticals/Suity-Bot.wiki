@@ -1,1 +1,1 @@
-<:19:824710829998997524> **Graahk fur**
+![Graahk fur](https://cdn.discordapp.com/emojis/19824710829998997524.png) Graahk fur

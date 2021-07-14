@@ -1,1 +1,1 @@
-<:ct:661749216422395909> **Red topaz**
+![Red topaz](https://cdn.discordapp.com/emojis/661749216422395909.png) Red topaz

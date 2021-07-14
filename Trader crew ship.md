@@ -1,1 +1,1 @@
-<:e2:712440290538946631> **Trader crew ship**
+![Trader crew ship](https://cdn.discordapp.com/emojis/2712440290538946631.png) Trader crew ship

@@ -1,1 +1,1 @@
-<:44:786959340752863232> **Leaping salmon**
+![Leaping salmon](https://cdn.discordapp.com/emojis/44786959340752863232.png) Leaping salmon

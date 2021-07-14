@@ -1,1 +1,1 @@
-<:43:787710080056688641> **Vampyre dust**
+![Vampyre dust](https://cdn.discordapp.com/emojis/43787710080056688641.png) Vampyre dust

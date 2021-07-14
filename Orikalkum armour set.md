@@ -1,1 +1,1 @@
-<:27:825799879065468979> **Orikalkum armour set**
+![Orikalkum armour set](https://cdn.discordapp.com/emojis/27825799879065468979.png) Orikalkum armour set

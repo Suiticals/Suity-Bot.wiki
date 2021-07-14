@@ -1,1 +1,1 @@
-<:is:665309896098709544> **Iron scimitar**
+![Iron scimitar](https://cdn.discordapp.com/emojis/665309896098709544.png) Iron scimitar

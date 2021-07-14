@@ -1,1 +1,1 @@
-<:48:836357580128780349> **Lumberjack trousers**
+![Lumberjack trousers](https://cdn.discordapp.com/emojis/48836357580128780349.png) Lumberjack trousers

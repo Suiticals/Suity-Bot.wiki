@@ -1,1 +1,1 @@
-<:gu:663134982197215262> **Guam plant**
+![Guam plant](https://cdn.discordapp.com/emojis/663134982197215262.png) Guam plant

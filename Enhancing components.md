@@ -1,1 +1,1 @@
-<:a6:802914620489990174> **Enhancing components**
+![Enhancing components](https://cdn.discordapp.com/emojis/6802914620489990174.png) Enhancing components

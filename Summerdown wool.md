@@ -1,1 +1,1 @@
-<:29:786985712750297108> **Summerdown wool**
+![Summerdown wool](https://cdn.discordapp.com/emojis/29786985712750297108.png) Summerdown wool

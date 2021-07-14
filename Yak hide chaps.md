@@ -1,1 +1,1 @@
-<:h1:678347530488119317> **Yak hide chaps**
+![Yak hide chaps](https://cdn.discordapp.com/emojis/1678347530488119317.png) Yak hide chaps

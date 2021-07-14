@@ -1,1 +1,1 @@
-<:f2:678358380196134913> **Feral kebbits**
+![Feral kebbits](https://cdn.discordapp.com/emojis/2678358380196134913.png) Feral kebbits

@@ -1,1 +1,1 @@
-<:46:789985704855863298> **Earth blast**
+![Earth blast](https://cdn.discordapp.com/emojis/46789985704855863298.png) Earth blast

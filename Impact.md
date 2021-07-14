@@ -1,1 +1,1 @@
-<:a4:800146368551059476> **Impact**
+![Impact](https://cdn.discordapp.com/emojis/4800146368551059476.png) Impact

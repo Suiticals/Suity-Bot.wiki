@@ -1,1 +1,1 @@
-<:i2:666408724922892331> **Spider silk robe**
+![Spider silk robe](https://cdn.discordapp.com/emojis/2666408724922892331.png) Spider silk robe

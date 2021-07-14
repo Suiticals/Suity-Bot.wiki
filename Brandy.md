@@ -1,1 +1,1 @@
-<:a8:786963136472285205> **Brandy**
+![Brandy](https://cdn.discordapp.com/emojis/8786963136472285205.png) Brandy

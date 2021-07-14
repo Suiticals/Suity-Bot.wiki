@@ -1,1 +1,1 @@
-<:b2:707365349791891528> **Wool**
+![Wool](https://cdn.discordapp.com/emojis/2707365349791891528.png) Wool

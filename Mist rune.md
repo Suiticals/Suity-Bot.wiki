@@ -1,1 +1,1 @@
-<:s1:666405102428618762> **Mist rune**
+![Mist rune](https://cdn.discordapp.com/emojis/1666405102428618762.png) Mist rune

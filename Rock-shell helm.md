@@ -1,1 +1,1 @@
-<:16:805449563392835635> **Rock-shell helm**
+![Rock-shell helm](https://cdn.discordapp.com/emojis/16805449563392835635.png) Rock-shell helm

@@ -1,1 +1,1 @@
-<:rp:665787429071880222> **Rune platebody**
+![Rune platebody](https://cdn.discordapp.com/emojis/665787429071880222.png) Rune platebody

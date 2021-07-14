@@ -1,1 +1,1 @@
-<:p2:679130792617705472> **Wizard skirt**
+![Wizard skirt](https://cdn.discordapp.com/emojis/2679130792617705472.png) Wizard skirt

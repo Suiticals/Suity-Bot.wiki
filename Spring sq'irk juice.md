@@ -1,1 +1,1 @@
-<:49:786703772734717963> **Spring sq'irk juice**
+![Spring sq'irk juice](https://cdn.discordapp.com/emojis/49786703772734717963.png) Spring sq'irk juice

@@ -1,1 +1,1 @@
-<:29:855097266464751626> **Marid pot**
+![Marid pot](https://cdn.discordapp.com/emojis/29855097266464751626.png) Marid pot

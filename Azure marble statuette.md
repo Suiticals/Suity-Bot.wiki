@@ -1,1 +1,1 @@
-<:10:857741246536613948> **Azure marble statuette**
+![Azure marble statuette](https://cdn.discordapp.com/emojis/10857741246536613948.png) Azure marble statuette

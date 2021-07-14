@@ -1,1 +1,1 @@
-<a:50:860923763813777499> **Uzer rift**
+![Uzer rift](https://cdn.discordapp.com/emojis/50860923763813777499.png) Uzer rift

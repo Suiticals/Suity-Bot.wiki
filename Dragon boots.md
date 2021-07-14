@@ -1,1 +1,1 @@
-<:a5:787447942667304976> **Dragon boots**
+![Dragon boots](https://cdn.discordapp.com/emojis/5787447942667304976.png) Dragon boots

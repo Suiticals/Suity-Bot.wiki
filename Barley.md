@@ -1,1 +1,1 @@
-<:ba:663808742864977961> **Barley**
+![Barley](https://cdn.discordapp.com/emojis/663808742864977961.png) Barley

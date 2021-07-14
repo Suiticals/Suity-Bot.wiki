@@ -1,1 +1,1 @@
-<:q1:712437681220747374> **Ned's house**
+![Ned's house](https://cdn.discordapp.com/emojis/1712437681220747374.png) Ned's house

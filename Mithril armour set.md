@@ -1,1 +1,1 @@
-<:t1:678356405681520670> **Mithril armour set**
+![Mithril armour set](https://cdn.discordapp.com/emojis/1678356405681520670.png) Mithril armour set

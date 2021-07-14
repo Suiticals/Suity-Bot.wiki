@@ -1,1 +1,1 @@
-<:37:786959340686540860> **Roots**
+![Roots](https://cdn.discordapp.com/emojis/37786959340686540860.png) Roots

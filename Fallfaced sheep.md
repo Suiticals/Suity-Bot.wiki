@@ -1,1 +1,1 @@
-<:17:786971837388161065> **Fallfaced sheep**
+![Fallfaced sheep](https://cdn.discordapp.com/emojis/17786971837388161065.png) Fallfaced sheep

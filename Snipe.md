@@ -1,1 +1,1 @@
-<:32:800146368308051988> **Snipe**
+![Snipe](https://cdn.discordapp.com/emojis/32800146368308051988.png) Snipe

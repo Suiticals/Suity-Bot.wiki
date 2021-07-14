@@ -1,1 +1,1 @@
-<:n2:712441666874638487> **Gnome glider**
+![Gnome glider](https://cdn.discordapp.com/emojis/2712441666874638487.png) Gnome glider

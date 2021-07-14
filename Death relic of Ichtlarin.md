@@ -1,1 +1,1 @@
-<:30:860931755834081291> **Death relic of Ichtlarin**
+![Death relic of Ichtlarin](https://cdn.discordapp.com/emojis/30860931755834081291.png) Death relic of Ichtlarin

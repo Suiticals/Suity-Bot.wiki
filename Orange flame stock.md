@@ -1,1 +1,1 @@
-<:16:852661378799763497> **Orange flame stock**
+![Orange flame stock](https://cdn.discordapp.com/emojis/16852661378799763497.png) Orange flame stock

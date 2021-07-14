@@ -1,1 +1,1 @@
-<:a8:852661378723479582> **Red axe stock**
+![Red axe stock](https://cdn.discordapp.com/emojis/8852661378723479582.png) Red axe stock

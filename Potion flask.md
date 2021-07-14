@@ -1,1 +1,1 @@
-<:42:857741247002050590> **Potion flask**
+![Potion flask](https://cdn.discordapp.com/emojis/42857741247002050590.png) Potion flask

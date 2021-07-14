@@ -1,1 +1,1 @@
-<:12:802914620045393920> **Variable components**
+![Variable components](https://cdn.discordapp.com/emojis/12802914620045393920.png) Variable components

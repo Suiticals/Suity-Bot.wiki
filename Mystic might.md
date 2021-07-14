@@ -1,1 +1,1 @@
-<:23:860931755593433119> **Mystic might**
+![Mystic might](https://cdn.discordapp.com/emojis/23860931755593433119.png) Mystic might
