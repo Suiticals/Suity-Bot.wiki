@@ -1,1 +1,1 @@
-None [Snakeskin shield](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-shield)<br><br>===Requirements===<br><br><img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=25 height=25> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 30<br>
+None [Snakeskin shield](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-shield)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 30<br>

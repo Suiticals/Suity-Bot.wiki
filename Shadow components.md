@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802914620079079485.png width=25 height=25> [Shadow components](https://github.com/Suiticals/Suity-Bot/wiki/Shadow-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914620079079485.png width=20 height=20> [Shadow components](https://github.com/Suiticals/Suity-Bot/wiki/Shadow-components)<br><br>

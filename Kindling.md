@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/836345678820671554.png width=25 height=25> [Kindling](https://github.com/Suiticals/Suity-Bot/wiki/Kindling)<br><br>
+<img src=https://cdn.discordapp.com/emojis/836345678820671554.png width=20 height=20> [Kindling](https://github.com/Suiticals/Suity-Bot/wiki/Kindling)<br><br>

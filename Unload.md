@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800146368550797352.png width=25 height=25> [Unload](https://github.com/Suiticals/Suity-Bot/wiki/Unload)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368550797352.png width=20 height=20> [Unload](https://github.com/Suiticals/Suity-Bot/wiki/Unload)<br><br>

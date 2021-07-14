@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/857741247116869673.png width=25 height=25> [Fractured soul](https://github.com/Suiticals/Suity-Bot/wiki/Fractured-soul)<br><br>
+<img src=https://cdn.discordapp.com/emojis/857741247116869673.png width=20 height=20> [Fractured soul](https://github.com/Suiticals/Suity-Bot/wiki/Fractured-soul)<br><br>

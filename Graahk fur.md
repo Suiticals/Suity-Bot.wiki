@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/824710829998997524.png width=25 height=25> [Graahk fur](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-fur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710829998997524.png width=20 height=20> [Graahk fur](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-fur)<br><br>

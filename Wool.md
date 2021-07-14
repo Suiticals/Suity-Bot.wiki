@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=25 height=25> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool)<br><br>
+<img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool)<br><br>

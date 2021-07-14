@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/712611962504085524.png width=25 height=25> [Sheepskin](https://github.com/Suiticals/Suity-Bot/wiki/Sheepskin)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712611962504085524.png width=20 height=20> [Sheepskin](https://github.com/Suiticals/Suity-Bot/wiki/Sheepskin)<br><br>

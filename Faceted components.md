@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802916993966538776.png width=25 height=25> [Faceted components](https://github.com/Suiticals/Suity-Bot/wiki/Faceted-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802916993966538776.png width=20 height=20> [Faceted components](https://github.com/Suiticals/Suity-Bot/wiki/Faceted-components)<br><br>

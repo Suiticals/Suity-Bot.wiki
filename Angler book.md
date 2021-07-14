@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/825799878969524275.png width=25 height=25> [Angler book](https://github.com/Suiticals/Suity-Bot/wiki/Angler-book)<br><br>
+<img src=https://cdn.discordapp.com/emojis/825799878969524275.png width=20 height=20> [Angler book](https://github.com/Suiticals/Suity-Bot/wiki/Angler-book)<br><br>

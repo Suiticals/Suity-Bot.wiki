@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/800136914681724938.png width=25 height=25> [Lesser Smash](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Smash)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914681724938.png width=20 height=20> [Lesser Smash](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Smash)<br><br>

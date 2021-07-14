@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=25 height=25> [Blurberry's cocktail book](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry's-cocktail-book)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Blurberry's cocktail book](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry's-cocktail-book)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/786963137365934110.png width=25 height=25> [Equa leaves](https://github.com/Suiticals/Suity-Bot/wiki/Equa-leaves)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786963137365934110.png width=20 height=20> [Equa leaves](https://github.com/Suiticals/Suity-Bot/wiki/Equa-leaves)<br><br>

@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/802914620205039636.png width=25 height=25> [Armadyl components](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914620205039636.png width=20 height=20> [Armadyl components](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-components)<br><br>

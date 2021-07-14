@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/663139293941989447.png width=25 height=25> [Equa leaf seed](https://github.com/Suiticals/Suity-Bot/wiki/Equa-leaf-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663139293941989447.png width=20 height=20> [Equa leaf seed](https://github.com/Suiticals/Suity-Bot/wiki/Equa-leaf-seed)<br><br>

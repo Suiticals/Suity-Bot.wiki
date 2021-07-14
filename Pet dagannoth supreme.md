@@ -1,1 +1,1 @@
-<img src=https://cdn.discordapp.com/emojis/805449563766128680.png width=25 height=25> [Pet dagannoth supreme](https://github.com/Suiticals/Suity-Bot/wiki/Pet-dagannoth-supreme)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563766128680.png width=20 height=20> [Pet dagannoth supreme](https://github.com/Suiticals/Suity-Bot/wiki/Pet-dagannoth-supreme)<br><br>
