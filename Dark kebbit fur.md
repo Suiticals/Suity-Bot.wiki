@@ -1,1 +1,1 @@
-![Dark kebbit fur](https://cdn.discordapp.com/emojis/679067083891277826.png =32x32) [Dark kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-fur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067083891277826.png =32x32 width=32 height=32> [Dark kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-fur)<br><br>

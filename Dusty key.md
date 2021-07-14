@@ -1,1 +1,1 @@
-![Dusty key](https://cdn.discordapp.com/emojis/786711165715087390.png =32x32) [Dusty key](https://github.com/Suiticals/Suity-Bot/wiki/Dusty-key)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165715087390.png =32x32 width=32 height=32> [Dusty key](https://github.com/Suiticals/Suity-Bot/wiki/Dusty-key)<br><br>

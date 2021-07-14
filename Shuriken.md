@@ -1,1 +1,1 @@
-![Shuriken](https://cdn.discordapp.com/emojis/857741247052382228.png =32x32) [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken)<br><br>
+<img src=https://cdn.discordapp.com/emojis/857741247052382228.png =32x32 width=32 height=32> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken)<br><br>

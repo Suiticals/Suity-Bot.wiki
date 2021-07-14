@@ -1,1 +1,1 @@
-![Shrivelled dagannoth claw](https://cdn.discordapp.com/emojis/805449563732836402.png =32x32) [Shrivelled dagannoth claw](https://github.com/Suiticals/Suity-Bot/wiki/Shrivelled-dagannoth-claw)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563732836402.png =32x32 width=32 height=32> [Shrivelled dagannoth claw](https://github.com/Suiticals/Suity-Bot/wiki/Shrivelled-dagannoth-claw)<br><br>

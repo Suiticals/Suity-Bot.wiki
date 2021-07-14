@@ -1,1 +1,1 @@
-![Uncut jade](https://cdn.discordapp.com/emojis/661749306889601069.png =32x32) [Uncut jade](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-jade)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749306889601069.png =32x32 width=32 height=32> [Uncut jade](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-jade)<br><br>

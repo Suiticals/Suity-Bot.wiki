@@ -1,1 +1,1 @@
-![Snape grass](https://cdn.discordapp.com/emojis/663139320005263381.png =32x32) [Snape grass](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663139320005263381.png =32x32 width=32 height=32> [Snape grass](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass)<br><br>

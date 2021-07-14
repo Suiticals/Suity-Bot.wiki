@@ -1,1 +1,1 @@
-![Binding Shot](https://cdn.discordapp.com/emojis/800146368139231253.png =32x32) [Binding Shot](https://github.com/Suiticals/Suity-Bot/wiki/Binding-Shot)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368139231253.png =32x32 width=32 height=32> [Binding Shot](https://github.com/Suiticals/Suity-Bot/wiki/Binding-Shot)<br><br>

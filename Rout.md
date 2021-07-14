@@ -1,1 +1,1 @@
-![Rout](https://cdn.discordapp.com/emojis/800146368252477451.png =32x32) [Rout](https://github.com/Suiticals/Suity-Bot/wiki/Rout)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368252477451.png =32x32 width=32 height=32> [Rout](https://github.com/Suiticals/Suity-Bot/wiki/Rout)<br><br>

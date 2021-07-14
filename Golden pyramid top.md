@@ -1,1 +1,1 @@
-![Golden pyramid top](https://cdn.discordapp.com/emojis/855097266352291851.png =32x32) [Golden pyramid top](https://github.com/Suiticals/Suity-Bot/wiki/Golden-pyramid-top)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855097266352291851.png =32x32 width=32 height=32> [Golden pyramid top](https://github.com/Suiticals/Suity-Bot/wiki/Golden-pyramid-top)<br><br>

@@ -1,1 +1,1 @@
-![Deep Impact](https://cdn.discordapp.com/emojis/800146597761515520.png =32x32) [Deep Impact](https://github.com/Suiticals/Suity-Bot/wiki/Deep-Impact)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146597761515520.png =32x32 width=32 height=32> [Deep Impact](https://github.com/Suiticals/Suity-Bot/wiki/Deep-Impact)<br><br>

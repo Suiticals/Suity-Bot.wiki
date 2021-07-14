@@ -1,1 +1,1 @@
-![Feldip weasel fur](https://cdn.discordapp.com/emojis/679066993277534221.png =32x32) [Feldip weasel fur](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel-fur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679066993277534221.png =32x32 width=32 height=32> [Feldip weasel fur](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel-fur)<br><br>

@@ -1,1 +1,1 @@
-![Scam scarab](https://cdn.discordapp.com/emojis/855097266641043456.png =32x32) [Scam scarab](https://github.com/Suiticals/Suity-Bot/wiki/Scam-scarab)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855097266641043456.png =32x32 width=32 height=32> [Scam scarab](https://github.com/Suiticals/Suity-Bot/wiki/Scam-scarab)<br><br>

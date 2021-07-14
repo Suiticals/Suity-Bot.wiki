@@ -1,1 +1,1 @@
-![Panther pelt](https://cdn.discordapp.com/emojis/679067083891277826.png =32x32) [Panther pelt](https://github.com/Suiticals/Suity-Bot/wiki/Panther-pelt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067083891277826.png =32x32 width=32 height=32> [Panther pelt](https://github.com/Suiticals/Suity-Bot/wiki/Panther-pelt)<br><br>

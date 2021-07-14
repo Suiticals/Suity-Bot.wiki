@@ -1,1 +1,1 @@
-![Golden scarab](https://cdn.discordapp.com/emojis/855097266585993276.png =32x32) [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855097266585993276.png =32x32 width=32 height=32> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab)<br><br>

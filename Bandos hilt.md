@@ -1,1 +1,1 @@
-![Bandos hilt](https://cdn.discordapp.com/emojis/805468014287388672.png =32x32) [Bandos hilt](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-hilt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014287388672.png =32x32 width=32 height=32> [Bandos hilt](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-hilt)<br><br>

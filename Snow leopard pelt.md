@@ -1,1 +1,1 @@
-![Snow leopard pelt](https://cdn.discordapp.com/emojis/679066971270283314.png =32x32) [Snow leopard pelt](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-pelt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679066971270283314.png =32x32 width=32 height=32> [Snow leopard pelt](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-pelt)<br><br>

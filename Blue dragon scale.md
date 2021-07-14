@@ -1,1 +1,1 @@
-![Blue dragon scale](https://cdn.discordapp.com/emojis/786985712788176896.png =32x32) [Blue dragon scale](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-scale)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712788176896.png =32x32 width=32 height=32> [Blue dragon scale](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-scale)<br><br>

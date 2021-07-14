@@ -1,1 +1,1 @@
-![Winterwold wool](https://cdn.discordapp.com/emojis/786985712956342303.png =32x32) [Winterwold wool](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-wool)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712956342303.png =32x32 width=32 height=32> [Winterwold wool](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-wool)<br><br>

@@ -1,1 +1,1 @@
-![Long kebbit spike](https://cdn.discordapp.com/emojis/679067250514198528.png =32x32) [Long kebbit spike](https://github.com/Suiticals/Suity-Bot/wiki/Long-kebbit-spike)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067250514198528.png =32x32 width=32 height=32> [Long kebbit spike](https://github.com/Suiticals/Suity-Bot/wiki/Long-kebbit-spike)<br><br>

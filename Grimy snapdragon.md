@@ -1,1 +1,1 @@
-![Grimy snapdragon](https://cdn.discordapp.com/emojis/663136755305938954.png =32x32) [Grimy snapdragon](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-snapdragon)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663136755305938954.png =32x32 width=32 height=32> [Grimy snapdragon](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-snapdragon)<br><br>

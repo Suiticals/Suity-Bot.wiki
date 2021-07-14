@@ -1,1 +1,1 @@
-![Plover feather](https://cdn.discordapp.com/emojis/855130952455946306.png =32x32) [Plover feather](https://github.com/Suiticals/Suity-Bot/wiki/Plover-feather)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855130952455946306.png =32x32 width=32 height=32> [Plover feather](https://github.com/Suiticals/Suity-Bot/wiki/Plover-feather)<br><br>

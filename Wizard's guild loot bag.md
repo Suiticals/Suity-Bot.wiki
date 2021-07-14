@@ -1,1 +1,1 @@
-![Wizard's guild loot bag](https://cdn.discordapp.com/emojis/786703772365357067.png =32x32) [Wizard's guild loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-loot-bag)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772365357067.png =32x32 width=32 height=32> [Wizard's guild loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-loot-bag)<br><br>

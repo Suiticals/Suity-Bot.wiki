@@ -1,1 +1,1 @@
-![Book on game hunting](https://cdn.discordapp.com/emojis/787682804447707156.png =32x32) [Book on game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Book-on-game-hunting)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787682804447707156.png =32x32 width=32 height=32> [Book on game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Book-on-game-hunting)<br><br>

@@ -1,1 +1,1 @@
-![Squeck juice recipe](https://cdn.discordapp.com/emojis/860931756000280606.png =32x32) [Squeck juice recipe](https://github.com/Suiticals/Suity-Bot/wiki/Squeck-juice-recipe)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931756000280606.png =32x32 width=32 height=32> [Squeck juice recipe](https://github.com/Suiticals/Suity-Bot/wiki/Squeck-juice-recipe)<br><br>

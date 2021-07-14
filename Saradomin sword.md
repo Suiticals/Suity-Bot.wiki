@@ -1,1 +1,1 @@
-![Saradomin sword](https://cdn.discordapp.com/emojis/805468014354628628.png =32x32) [Saradomin sword](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-sword)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014354628628.png =32x32 width=32 height=32> [Saradomin sword](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-sword)<br><br>

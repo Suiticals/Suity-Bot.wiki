@@ -1,1 +1,1 @@
-![Uncut ruby](https://cdn.discordapp.com/emojis/661749354121396234.png =32x32) [Uncut ruby](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-ruby)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749354121396234.png =32x32 width=32 height=32> [Uncut ruby](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-ruby)<br><br>

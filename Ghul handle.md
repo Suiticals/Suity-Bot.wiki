@@ -1,1 +1,1 @@
-![Ghul handle](https://cdn.discordapp.com/emojis/855097266557550612.png =32x32) [Ghul handle](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-handle)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855097266557550612.png =32x32 width=32 height=32> [Ghul handle](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-handle)<br><br>

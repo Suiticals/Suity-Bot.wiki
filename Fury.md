@@ -1,1 +1,1 @@
-![Fury](https://cdn.discordapp.com/emojis/800136914816467024.png =32x32) [Fury](https://github.com/Suiticals/Suity-Bot/wiki/Fury)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914816467024.png =32x32 width=32 height=32> [Fury](https://github.com/Suiticals/Suity-Bot/wiki/Fury)<br><br>

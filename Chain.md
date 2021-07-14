@@ -1,1 +1,1 @@
-![Chain](https://cdn.discordapp.com/emojis/800146367942623243.png =32x32) [Chain](https://github.com/Suiticals/Suity-Bot/wiki/Chain)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146367942623243.png =32x32 width=32 height=32> [Chain](https://github.com/Suiticals/Suity-Bot/wiki/Chain)<br><br>

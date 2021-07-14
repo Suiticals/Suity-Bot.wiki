@@ -1,1 +1,1 @@
-![Dragon sq shield](https://cdn.discordapp.com/emojis/787447942277627945.png =32x32) [Dragon sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-sq-shield)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787447942277627945.png =32x32 width=32 height=32> [Dragon sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-sq-shield)<br><br>

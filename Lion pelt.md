@@ -1,1 +1,1 @@
-![Lion pelt](https://cdn.discordapp.com/emojis/679067020595167232.png =32x32) [Lion pelt](https://github.com/Suiticals/Suity-Bot/wiki/Lion-pelt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067020595167232.png =32x32 width=32 height=32> [Lion pelt](https://github.com/Suiticals/Suity-Bot/wiki/Lion-pelt)<br><br>

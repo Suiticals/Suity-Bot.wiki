@@ -1,1 +1,1 @@
-![Zamorakian spear](https://cdn.discordapp.com/emojis/805468013989855262.png =32x32) [Zamorakian spear](https://github.com/Suiticals/Suity-Bot/wiki/Zamorakian-spear)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468013989855262.png =32x32 width=32 height=32> [Zamorakian spear](https://github.com/Suiticals/Suity-Bot/wiki/Zamorakian-spear)<br><br>

@@ -1,1 +1,1 @@
-![Bittercap mushroom spore](https://cdn.discordapp.com/emojis/796492632268341279.png =32x32) [Bittercap mushroom spore](https://github.com/Suiticals/Suity-Bot/wiki/Bittercap-mushroom-spore)<br><br>
+<img src=https://cdn.discordapp.com/emojis/796492632268341279.png =32x32 width=32 height=32> [Bittercap mushroom spore](https://github.com/Suiticals/Suity-Bot/wiki/Bittercap-mushroom-spore)<br><br>

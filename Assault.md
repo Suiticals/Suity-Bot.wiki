@@ -1,1 +1,1 @@
-![Assault](https://cdn.discordapp.com/emojis/800136914828394556.png =32x32) [Assault](https://github.com/Suiticals/Suity-Bot/wiki/Assault)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914828394556.png =32x32 width=32 height=32> [Assault](https://github.com/Suiticals/Suity-Bot/wiki/Assault)<br><br>

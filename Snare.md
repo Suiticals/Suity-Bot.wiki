@@ -1,1 +1,1 @@
-![Snare](https://cdn.discordapp.com/emojis/808814341654315100.png =32x32) [Snare](https://github.com/Suiticals/Suity-Bot/wiki/Snare)<br><br>
+<img src=https://cdn.discordapp.com/emojis/808814341654315100.png =32x32 width=32 height=32> [Snare](https://github.com/Suiticals/Suity-Bot/wiki/Snare)<br><br>

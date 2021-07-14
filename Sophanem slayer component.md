@@ -1,1 +1,1 @@
-![Sophanem slayer component](https://cdn.discordapp.com/emojis/860931755862261781.png =32x32) [Sophanem slayer component](https://github.com/Suiticals/Suity-Bot/wiki/Sophanem-slayer-component)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931755862261781.png =32x32 width=32 height=32> [Sophanem slayer component](https://github.com/Suiticals/Suity-Bot/wiki/Sophanem-slayer-component)<br><br>

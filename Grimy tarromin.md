@@ -1,1 +1,1 @@
-![Grimy tarromin](https://cdn.discordapp.com/emojis/663135714103263262.png =32x32) [Grimy tarromin](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-tarromin)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663135714103263262.png =32x32 width=32 height=32> [Grimy tarromin](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-tarromin)<br><br>

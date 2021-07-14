@@ -1,1 +1,1 @@
-![Carapace](https://cdn.discordapp.com/emojis/666901192466759682.png =32x32) [Carapace](https://github.com/Suiticals/Suity-Bot/wiki/Carapace)<br><br>
+<img src=https://cdn.discordapp.com/emojis/666901192466759682.png =32x32 width=32 height=32> [Carapace](https://github.com/Suiticals/Suity-Bot/wiki/Carapace)<br><br>

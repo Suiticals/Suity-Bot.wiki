@@ -1,1 +1,1 @@
-![Bone dagger](https://cdn.discordapp.com/emojis/787000993350680654.png =32x32) [Bone dagger](https://github.com/Suiticals/Suity-Bot/wiki/Bone-dagger)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787000993350680654.png =32x32 width=32 height=32> [Bone dagger](https://github.com/Suiticals/Suity-Bot/wiki/Bone-dagger)<br><br>

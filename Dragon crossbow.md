@@ -1,1 +1,1 @@
-![Dragon crossbow](https://cdn.discordapp.com/emojis/855130952396832790.png =32x32) [Dragon crossbow](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-crossbow)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855130952396832790.png =32x32 width=32 height=32> [Dragon crossbow](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-crossbow)<br><br>

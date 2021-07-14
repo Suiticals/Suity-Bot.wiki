@@ -1,1 +1,1 @@
-![Cottontail](https://cdn.discordapp.com/emojis/786985712754229249.png =32x32) [Cottontail](https://github.com/Suiticals/Suity-Bot/wiki/Cottontail)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712754229249.png =32x32 width=32 height=32> [Cottontail](https://github.com/Suiticals/Suity-Bot/wiki/Cottontail)<br><br>

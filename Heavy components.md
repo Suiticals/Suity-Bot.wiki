@@ -1,1 +1,1 @@
-![Heavy components](https://cdn.discordapp.com/emojis/802914620196913153.png =32x32) [Heavy components](https://github.com/Suiticals/Suity-Bot/wiki/Heavy-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914620196913153.png =32x32 width=32 height=32> [Heavy components](https://github.com/Suiticals/Suity-Bot/wiki/Heavy-components)<br><br>

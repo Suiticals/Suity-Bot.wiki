@@ -1,1 +1,1 @@
-![Snakeskin](https://cdn.discordapp.com/emojis/678347628450152519.png =32x32) [Snakeskin](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin)<br><br>
+<img src=https://cdn.discordapp.com/emojis/678347628450152519.png =32x32 width=32 height=32> [Snakeskin](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin)<br><br>

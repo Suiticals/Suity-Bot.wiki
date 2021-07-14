@@ -1,1 +1,1 @@
-![Dwarf multicannon manual](https://cdn.discordapp.com/emojis/825799878969524275.png =32x32) [Dwarf multicannon manual](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-multicannon-manual)<br><br>
+<img src=https://cdn.discordapp.com/emojis/825799878969524275.png =32x32 width=32 height=32> [Dwarf multicannon manual](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-multicannon-manual)<br><br>

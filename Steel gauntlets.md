@@ -1,1 +1,1 @@
-![Steel gauntlets](https://cdn.discordapp.com/emojis/787101533807443969.png =32x32) [Steel gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Steel-gauntlets)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787101533807443969.png =32x32 width=32 height=32> [Steel gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Steel-gauntlets)<br><br>

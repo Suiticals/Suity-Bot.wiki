@@ -1,1 +1,1 @@
-![Spider silk](https://cdn.discordapp.com/emojis/666407347735887872.png =32x32) [Spider silk](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/666407347735887872.png =32x32 width=32 height=32> [Spider silk](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk)<br><br>

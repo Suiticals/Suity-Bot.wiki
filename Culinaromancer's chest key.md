@@ -1,1 +1,1 @@
-![Culinaromancer's chest key](https://cdn.discordapp.com/emojis/786703772570091541.png =32x32) [Culinaromancer's chest key](https://github.com/Suiticals/Suity-Bot/wiki/Culinaromancer's-chest-key)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772570091541.png =32x32 width=32 height=32> [Culinaromancer's chest key](https://github.com/Suiticals/Suity-Bot/wiki/Culinaromancer's-chest-key)<br><br>

@@ -1,1 +1,1 @@
-![Black mushroom spore](https://cdn.discordapp.com/emojis/855130952614412298.png =32x32) [Black mushroom spore](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-spore)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855130952614412298.png =32x32 width=32 height=32> [Black mushroom spore](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-spore)<br><br>

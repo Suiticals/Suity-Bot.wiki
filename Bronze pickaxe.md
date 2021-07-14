@@ -1,1 +1,1 @@
-![Bronze pickaxe](https://cdn.discordapp.com/emojis/824750617754075186.png =32x32) [Bronze pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-pickaxe)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824750617754075186.png =32x32 width=32 height=32> [Bronze pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-pickaxe)<br><br>

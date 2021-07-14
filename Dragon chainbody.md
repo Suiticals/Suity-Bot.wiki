@@ -1,1 +1,1 @@
-![Dragon chainbody](https://cdn.discordapp.com/emojis/787447300011589654.png =32x32) [Dragon chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-chainbody)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787447300011589654.png =32x32 width=32 height=32> [Dragon chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-chainbody)<br><br>

@@ -1,1 +1,1 @@
-![Lemon](https://cdn.discordapp.com/emojis/786963136635863070.png =32x32) [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786963136635863070.png =32x32 width=32 height=32> [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon)<br><br>

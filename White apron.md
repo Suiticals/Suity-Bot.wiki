@@ -1,1 +1,1 @@
-![White apron](https://cdn.discordapp.com/emojis/712614807068737557.png =32x32) [White apron](https://github.com/Suiticals/Suity-Bot/wiki/White-apron)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712614807068737557.png =32x32 width=32 height=32> [White apron](https://github.com/Suiticals/Suity-Bot/wiki/White-apron)<br><br>

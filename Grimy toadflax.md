@@ -1,1 +1,1 @@
-![Grimy toadflax](https://cdn.discordapp.com/emojis/663136161992146963.png =32x32) [Grimy toadflax](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-toadflax)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663136161992146963.png =32x32 width=32 height=32> [Grimy toadflax](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-toadflax)<br><br>

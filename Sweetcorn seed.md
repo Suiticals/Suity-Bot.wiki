@@ -1,1 +1,1 @@
-![Sweetcorn seed](https://cdn.discordapp.com/emojis/663139150911897615.png =32x32) [Sweetcorn seed](https://github.com/Suiticals/Suity-Bot/wiki/Sweetcorn-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663139150911897615.png =32x32 width=32 height=32> [Sweetcorn seed](https://github.com/Suiticals/Suity-Bot/wiki/Sweetcorn-seed)<br><br>

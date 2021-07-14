@@ -1,1 +1,1 @@
-![Head parts](https://cdn.discordapp.com/emojis/802910118647169114.png =32x32) [Head parts](https://github.com/Suiticals/Suity-Bot/wiki/Head-parts)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802910118647169114.png =32x32 width=32 height=32> [Head parts](https://github.com/Suiticals/Suity-Bot/wiki/Head-parts)<br><br>

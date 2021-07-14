@@ -1,1 +1,1 @@
-![Regenerate](https://cdn.discordapp.com/emojis/800230074888093706.png =32x32) [Regenerate](https://github.com/Suiticals/Suity-Bot/wiki/Regenerate)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800230074888093706.png =32x32 width=32 height=32> [Regenerate](https://github.com/Suiticals/Suity-Bot/wiki/Regenerate)<br><br>

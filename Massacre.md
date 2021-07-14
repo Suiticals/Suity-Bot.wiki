@@ -1,1 +1,1 @@
-![Massacre](https://cdn.discordapp.com/emojis/800136914816204830.png =32x32) [Massacre](https://github.com/Suiticals/Suity-Bot/wiki/Massacre)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914816204830.png =32x32 width=32 height=32> [Massacre](https://github.com/Suiticals/Suity-Bot/wiki/Massacre)<br><br>

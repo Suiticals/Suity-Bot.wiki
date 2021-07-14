@@ -1,1 +1,1 @@
-![Pet dagannoth prime](https://cdn.discordapp.com/emojis/805449563284570143.png =32x32) [Pet dagannoth prime](https://github.com/Suiticals/Suity-Bot/wiki/Pet-dagannoth-prime)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563284570143.png =32x32 width=32 height=32> [Pet dagannoth prime](https://github.com/Suiticals/Suity-Bot/wiki/Pet-dagannoth-prime)<br><br>

@@ -1,1 +1,1 @@
-![Red hot sauce](https://cdn.discordapp.com/emojis/786706363816083466.png =32x32) [Red hot sauce](https://github.com/Suiticals/Suity-Bot/wiki/Red-hot-sauce)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786706363816083466.png =32x32 width=32 height=32> [Red hot sauce](https://github.com/Suiticals/Suity-Bot/wiki/Red-hot-sauce)<br><br>

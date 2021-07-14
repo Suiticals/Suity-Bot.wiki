@@ -1,1 +1,1 @@
-![Chef's hat](https://cdn.discordapp.com/emojis/712440393379348481.png =32x32) [Chef's hat](https://github.com/Suiticals/Suity-Bot/wiki/Chef's-hat)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712440393379348481.png =32x32 width=32 height=32> [Chef's hat](https://github.com/Suiticals/Suity-Bot/wiki/Chef's-hat)<br><br>

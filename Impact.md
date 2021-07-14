@@ -1,1 +1,1 @@
-![Impact](https://cdn.discordapp.com/emojis/800146368551059476.png =32x32) [Impact](https://github.com/Suiticals/Suity-Bot/wiki/Impact)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368551059476.png =32x32 width=32 height=32> [Impact](https://github.com/Suiticals/Suity-Bot/wiki/Impact)<br><br>

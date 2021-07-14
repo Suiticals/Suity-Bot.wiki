@@ -1,1 +1,1 @@
-![Ardougne Castle loot bag](https://cdn.discordapp.com/emojis/786703772214099970.png =32x32) [Ardougne Castle loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-loot-bag)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772214099970.png =32x32 width=32 height=32> [Ardougne Castle loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-loot-bag)<br><br>

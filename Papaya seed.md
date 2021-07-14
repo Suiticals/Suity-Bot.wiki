@@ -1,1 +1,1 @@
-![Papaya seed](https://cdn.discordapp.com/emojis/786959340380487681.png =32x32) [Papaya seed](https://github.com/Suiticals/Suity-Bot/wiki/Papaya-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786959340380487681.png =32x32 width=32 height=32> [Papaya seed](https://github.com/Suiticals/Suity-Bot/wiki/Papaya-seed)<br><br>

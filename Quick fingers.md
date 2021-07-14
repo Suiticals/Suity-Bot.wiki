@@ -1,1 +1,1 @@
-![Quick fingers](https://cdn.discordapp.com/emojis/860931755963449354.png =32x32) [Quick fingers](https://github.com/Suiticals/Suity-Bot/wiki/Quick-fingers)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931755963449354.png =32x32 width=32 height=32> [Quick fingers](https://github.com/Suiticals/Suity-Bot/wiki/Quick-fingers)<br><br>

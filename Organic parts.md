@@ -1,1 +1,1 @@
-![Organic parts](https://cdn.discordapp.com/emojis/802910118625673217.png =32x32) [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802910118625673217.png =32x32 width=32 height=32> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts)<br><br>

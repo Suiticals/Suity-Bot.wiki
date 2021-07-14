@@ -1,1 +1,1 @@
-![Milk](https://cdn.discordapp.com/emojis/786985712707698718.png =32x32) [Milk](https://github.com/Suiticals/Suity-Bot/wiki/Milk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712707698718.png =32x32 width=32 height=32> [Milk](https://github.com/Suiticals/Suity-Bot/wiki/Milk)<br><br>

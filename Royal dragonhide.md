@@ -1,1 +1,1 @@
-![Royal dragonhide](https://cdn.discordapp.com/emojis/786975825000923177.png =32x32) [Royal dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786975825000923177.png =32x32 width=32 height=32> [Royal dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide)<br><br>

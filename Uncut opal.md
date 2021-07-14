@@ -1,1 +1,1 @@
-![Uncut opal](https://cdn.discordapp.com/emojis/661749337797427202.png =32x32) [Uncut opal](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-opal)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749337797427202.png =32x32 width=32 height=32> [Uncut opal](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-opal)<br><br>

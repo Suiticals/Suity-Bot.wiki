@@ -1,1 +1,1 @@
-![Mort myre fungus](https://cdn.discordapp.com/emojis/786985712708485170.png =32x32) [Mort myre fungus](https://github.com/Suiticals/Suity-Bot/wiki/Mort-myre-fungus)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712708485170.png =32x32 width=32 height=32> [Mort myre fungus](https://github.com/Suiticals/Suity-Bot/wiki/Mort-myre-fungus)<br><br>

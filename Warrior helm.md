@@ -1,1 +1,1 @@
-![Warrior helm](https://cdn.discordapp.com/emojis/805449563577909268.png =32x32) [Warrior helm](https://github.com/Suiticals/Suity-Bot/wiki/Warrior-helm)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563577909268.png =32x32 width=32 height=32> [Warrior helm](https://github.com/Suiticals/Suity-Bot/wiki/Warrior-helm)<br><br>

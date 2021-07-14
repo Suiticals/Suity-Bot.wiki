@@ -1,1 +1,1 @@
-![Escape](https://cdn.discordapp.com/emojis/800146368433618975.png =32x32) [Escape](https://github.com/Suiticals/Suity-Bot/wiki/Escape)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368433618975.png =32x32 width=32 height=32> [Escape](https://github.com/Suiticals/Suity-Bot/wiki/Escape)<br><br>

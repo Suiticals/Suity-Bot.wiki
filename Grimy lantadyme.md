@@ -1,1 +1,1 @@
-![Grimy lantadyme](https://cdn.discordapp.com/emojis/663137275160297492.png =32x32) [Grimy lantadyme](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-lantadyme)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663137275160297492.png =32x32 width=32 height=32> [Grimy lantadyme](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-lantadyme)<br><br>

@@ -1,1 +1,1 @@
-![Sea turtle bait](https://cdn.discordapp.com/emojis/824710827650318367.png =32x32) [Sea turtle bait](https://github.com/Suiticals/Suity-Bot/wiki/Sea-turtle-bait)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710827650318367.png =32x32 width=32 height=32> [Sea turtle bait](https://github.com/Suiticals/Suity-Bot/wiki/Sea-turtle-bait)<br><br>

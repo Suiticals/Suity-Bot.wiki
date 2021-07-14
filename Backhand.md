@@ -1,1 +1,1 @@
-![Backhand](https://cdn.discordapp.com/emojis/797290614751494155.png =32x32) [Backhand](https://github.com/Suiticals/Suity-Bot/wiki/Backhand)<br><br>
+<img src=https://cdn.discordapp.com/emojis/797290614751494155.png =32x32 width=32 height=32> [Backhand](https://github.com/Suiticals/Suity-Bot/wiki/Backhand)<br><br>

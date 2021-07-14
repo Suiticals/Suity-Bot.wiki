@@ -1,1 +1,1 @@
-![Tiger pelt](https://cdn.discordapp.com/emojis/679067020595167232.png =32x32) [Tiger pelt](https://github.com/Suiticals/Suity-Bot/wiki/Tiger-pelt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067020595167232.png =32x32 width=32 height=32> [Tiger pelt](https://github.com/Suiticals/Suity-Bot/wiki/Tiger-pelt)<br><br>

@@ -1,1 +1,1 @@
-![Archer ring](https://cdn.discordapp.com/emojis/805449563585642576.png =32x32) [Archer ring](https://github.com/Suiticals/Suity-Bot/wiki/Archer-ring)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563585642576.png =32x32 width=32 height=32> [Archer ring](https://github.com/Suiticals/Suity-Bot/wiki/Archer-ring)<br><br>

@@ -1,1 +1,1 @@
-![Rabbit foot](https://cdn.discordapp.com/emojis/786985712473866292.png =32x32) [Rabbit foot](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-foot)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712473866292.png =32x32 width=32 height=32> [Rabbit foot](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-foot)<br><br>

@@ -1,1 +1,1 @@
-![Raw meat](https://cdn.discordapp.com/emojis/661749192162672652.png =32x32) [Raw meat](https://github.com/Suiticals/Suity-Bot/wiki/Raw-meat)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749192162672652.png =32x32 width=32 height=32> [Raw meat](https://github.com/Suiticals/Suity-Bot/wiki/Raw-meat)<br><br>

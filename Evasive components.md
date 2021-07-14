@@ -1,1 +1,1 @@
-![Evasive components](https://cdn.discordapp.com/emojis/802914620384739378.png =32x32) [Evasive components](https://github.com/Suiticals/Suity-Bot/wiki/Evasive-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914620384739378.png =32x32 width=32 height=32> [Evasive components](https://github.com/Suiticals/Suity-Bot/wiki/Evasive-components)<br><br>

@@ -1,1 +1,1 @@
-![Bronze hatchet](https://cdn.discordapp.com/emojis/836345678845313065.png =32x32) [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet)<br><br>
+<img src=https://cdn.discordapp.com/emojis/836345678845313065.png =32x32 width=32 height=32> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet)<br><br>

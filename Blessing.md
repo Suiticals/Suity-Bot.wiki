@@ -1,1 +1,1 @@
-![Blessing](https://cdn.discordapp.com/emojis/860943041429635082.png =32x32) [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860943041429635082.png =32x32 width=32 height=32> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing)<br><br>

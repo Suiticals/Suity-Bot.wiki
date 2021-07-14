@@ -1,1 +1,1 @@
-![White chain gloves](https://cdn.discordapp.com/emojis/787451151524167701.png =32x32) [White chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/White-chain-gloves)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787451151524167701.png =32x32 width=32 height=32> [White chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/White-chain-gloves)<br><br>

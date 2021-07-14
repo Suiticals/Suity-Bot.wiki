@@ -1,1 +1,1 @@
-![Auburn lock](https://cdn.discordapp.com/emojis/805449563703738368.png =32x32) [Auburn lock](https://github.com/Suiticals/Suity-Bot/wiki/Auburn-lock)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563703738368.png =32x32 width=32 height=32> [Auburn lock](https://github.com/Suiticals/Suity-Bot/wiki/Auburn-lock)<br><br>

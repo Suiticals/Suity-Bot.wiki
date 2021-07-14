@@ -1,1 +1,1 @@
-![Pineapple seed](https://cdn.discordapp.com/emojis/786959340691128359.png =32x32) [Pineapple seed](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786959340691128359.png =32x32 width=32 height=32> [Pineapple seed](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-seed)<br><br>

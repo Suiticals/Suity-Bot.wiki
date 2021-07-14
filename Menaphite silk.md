@@ -1,1 +1,1 @@
-![Menaphite silk](https://cdn.discordapp.com/emojis/860938991532638289.png =32x32) [Menaphite silk](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-silk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860938991532638289.png =32x32 width=32 height=32> [Menaphite silk](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-silk)<br><br>

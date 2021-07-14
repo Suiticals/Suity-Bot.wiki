@@ -1,1 +1,1 @@
-![Harralander seed](https://cdn.discordapp.com/emojis/661749391065088030.png =32x32) [Harralander seed](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749391065088030.png =32x32 width=32 height=32> [Harralander seed](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-seed)<br><br>

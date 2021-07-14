@@ -1,1 +1,1 @@
-![Dragonkin register](https://cdn.discordapp.com/emojis/712618093977010196.png =32x32) [Dragonkin register](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin-register)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712618093977010196.png =32x32 width=32 height=32> [Dragonkin register](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin-register)<br><br>

@@ -1,1 +1,1 @@
-![Splitbark](https://cdn.discordapp.com/emojis/666408861866917888.png =32x32) [Splitbark](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark)<br><br>
+<img src=https://cdn.discordapp.com/emojis/666408861866917888.png =32x32 width=32 height=32> [Splitbark](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark)<br><br>

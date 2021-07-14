@@ -1,1 +1,1 @@
-![Brown engine stock](https://cdn.discordapp.com/emojis/852661378762145832.png =32x32) [Brown engine stock](https://github.com/Suiticals/Suity-Bot/wiki/Brown-engine-stock)<br><br>
+<img src=https://cdn.discordapp.com/emojis/852661378762145832.png =32x32 width=32 height=32> [Brown engine stock](https://github.com/Suiticals/Suity-Bot/wiki/Brown-engine-stock)<br><br>

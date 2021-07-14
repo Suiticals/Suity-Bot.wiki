@@ -1,1 +1,1 @@
-![Barley](https://cdn.discordapp.com/emojis/663808742864977961.png =32x32) [Barley](https://github.com/Suiticals/Suity-Bot/wiki/Barley)<br><br>
+<img src=https://cdn.discordapp.com/emojis/663808742864977961.png =32x32 width=32 height=32> [Barley](https://github.com/Suiticals/Suity-Bot/wiki/Barley)<br><br>

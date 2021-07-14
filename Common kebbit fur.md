@@ -1,1 +1,1 @@
-![Common kebbit fur](https://cdn.discordapp.com/emojis/679066938839662624.png =32x32) [Common kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Common-kebbit-fur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679066938839662624.png =32x32 width=32 height=32> [Common kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Common-kebbit-fur)<br><br>

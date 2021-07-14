@@ -1,1 +1,1 @@
-![Sharp components](https://cdn.discordapp.com/emojis/802914620053913620.png =32x32) [Sharp components](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914620053913620.png =32x32 width=32 height=32> [Sharp components](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-components)<br><br>

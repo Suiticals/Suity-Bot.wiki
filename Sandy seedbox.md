@@ -1,1 +1,1 @@
-![Sandy seedbox](https://cdn.discordapp.com/emojis/855130952702492722.png =32x32) [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855130952702492722.png =32x32 width=32 height=32> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox)<br><br>

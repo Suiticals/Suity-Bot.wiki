@@ -1,1 +1,1 @@
-![Meteor Strike](https://cdn.discordapp.com/emojis/800136914736644106.png =32x32) [Meteor Strike](https://github.com/Suiticals/Suity-Bot/wiki/Meteor-Strike)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914736644106.png =32x32 width=32 height=32> [Meteor Strike](https://github.com/Suiticals/Suity-Bot/wiki/Meteor-Strike)<br><br>

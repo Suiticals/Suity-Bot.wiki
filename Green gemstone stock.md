@@ -1,1 +1,1 @@
-![Green gemstone stock](https://cdn.discordapp.com/emojis/852661378489253949.png =32x32) [Green gemstone stock](https://github.com/Suiticals/Suity-Bot/wiki/Green-gemstone-stock)<br><br>
+<img src=https://cdn.discordapp.com/emojis/852661378489253949.png =32x32 width=32 height=32> [Green gemstone stock](https://github.com/Suiticals/Suity-Bot/wiki/Green-gemstone-stock)<br><br>

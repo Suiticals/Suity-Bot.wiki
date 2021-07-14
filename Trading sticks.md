@@ -1,1 +1,1 @@
-![Trading sticks](https://cdn.discordapp.com/emojis/786711165501571083.png =32x32) [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165501571083.png =32x32 width=32 height=32> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks)<br><br>

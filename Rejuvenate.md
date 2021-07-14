@@ -1,1 +1,1 @@
-![Rejuvenate](https://cdn.discordapp.com/emojis/800230074900676608.png =32x32) [Rejuvenate](https://github.com/Suiticals/Suity-Bot/wiki/Rejuvenate)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800230074900676608.png =32x32 width=32 height=32> [Rejuvenate](https://github.com/Suiticals/Suity-Bot/wiki/Rejuvenate)<br><br>

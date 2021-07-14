@@ -1,1 +1,1 @@
-![Willow seed](https://cdn.discordapp.com/emojis/665782251618828334.png =32x32) [Willow seed](https://github.com/Suiticals/Suity-Bot/wiki/Willow-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/665782251618828334.png =32x32 width=32 height=32> [Willow seed](https://github.com/Suiticals/Suity-Bot/wiki/Willow-seed)<br><br>

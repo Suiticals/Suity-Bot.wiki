@@ -1,1 +1,1 @@
-![Destroy](https://cdn.discordapp.com/emojis/800136914623135796.png =32x32) [Destroy](https://github.com/Suiticals/Suity-Bot/wiki/Destroy)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914623135796.png =32x32 width=32 height=32> [Destroy](https://github.com/Suiticals/Suity-Bot/wiki/Destroy)<br><br>

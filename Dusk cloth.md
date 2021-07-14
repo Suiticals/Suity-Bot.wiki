@@ -1,1 +1,1 @@
-![Dusk cloth](https://cdn.discordapp.com/emojis/789924171022991361.png =32x32) [Dusk cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-cloth)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789924171022991361.png =32x32 width=32 height=32> [Dusk cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-cloth)<br><br>

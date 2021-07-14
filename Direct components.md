@@ -1,1 +1,1 @@
-![Direct components](https://cdn.discordapp.com/emojis/802914620204515368.png =32x32) [Direct components](https://github.com/Suiticals/Suity-Bot/wiki/Direct-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914620204515368.png =32x32 width=32 height=32> [Direct components](https://github.com/Suiticals/Suity-Bot/wiki/Direct-components)<br><br>

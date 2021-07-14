@@ -1,1 +1,1 @@
-![Stethoscope](https://cdn.discordapp.com/emojis/860931755804065833.png =32x32) [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png =32x32 width=32 height=32> [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope)<br><br>

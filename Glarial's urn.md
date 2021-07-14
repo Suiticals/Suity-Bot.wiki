@@ -1,1 +1,1 @@
-![Glarial's urn](https://cdn.discordapp.com/emojis/786711165559636028.png =32x32) [Glarial's urn](https://github.com/Suiticals/Suity-Bot/wiki/Glarial's-urn)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165559636028.png =32x32 width=32 height=32> [Glarial's urn](https://github.com/Suiticals/Suity-Bot/wiki/Glarial's-urn)<br><br>

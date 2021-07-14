@@ -1,1 +1,1 @@
-![Baby magical zygomite](https://cdn.discordapp.com/emojis/786975773164044298.png =32x32) [Baby magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-magical-zygomite)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786975773164044298.png =32x32 width=32 height=32> [Baby magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-magical-zygomite)<br><br>

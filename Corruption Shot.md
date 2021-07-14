@@ -1,1 +1,1 @@
-![Corruption Shot](https://cdn.discordapp.com/emojis/800146368634159155.png =32x32) [Corruption Shot](https://github.com/Suiticals/Suity-Bot/wiki/Corruption-Shot)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368634159155.png =32x32 width=32 height=32> [Corruption Shot](https://github.com/Suiticals/Suity-Bot/wiki/Corruption-Shot)<br><br>

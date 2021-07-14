@@ -1,1 +1,1 @@
-![Demoralise](https://cdn.discordapp.com/emojis/800146368316178462.png =32x32) [Demoralise](https://github.com/Suiticals/Suity-Bot/wiki/Demoralise)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368316178462.png =32x32 width=32 height=32> [Demoralise](https://github.com/Suiticals/Suity-Bot/wiki/Demoralise)<br><br>

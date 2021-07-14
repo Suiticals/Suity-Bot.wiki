@@ -1,1 +1,1 @@
-![Corporeal components](https://cdn.discordapp.com/emojis/802914620267560990.png =32x32) [Corporeal components](https://github.com/Suiticals/Suity-Bot/wiki/Corporeal-components)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914620267560990.png =32x32 width=32 height=32> [Corporeal components](https://github.com/Suiticals/Suity-Bot/wiki/Corporeal-components)<br><br>

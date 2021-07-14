@@ -1,1 +1,1 @@
-![Salawa tooth](https://cdn.discordapp.com/emojis/860931756001460294.png =32x32) [Salawa tooth](https://github.com/Suiticals/Suity-Bot/wiki/Salawa-tooth)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931756001460294.png =32x32 width=32 height=32> [Salawa tooth](https://github.com/Suiticals/Suity-Bot/wiki/Salawa-tooth)<br><br>

@@ -1,1 +1,1 @@
-![Barge](https://cdn.discordapp.com/emojis/800136914698502144.png =32x32) [Barge](https://github.com/Suiticals/Suity-Bot/wiki/Barge)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914698502144.png =32x32 width=32 height=32> [Barge](https://github.com/Suiticals/Suity-Bot/wiki/Barge)<br><br>

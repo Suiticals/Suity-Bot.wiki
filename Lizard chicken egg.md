@@ -1,1 +1,1 @@
-![Lizard chicken egg](https://cdn.discordapp.com/emojis/786971837723836455.png =32x32) [Lizard chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-chicken-egg)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786971837723836455.png =32x32 width=32 height=32> [Lizard chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-chicken-egg)<br><br>

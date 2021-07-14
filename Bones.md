@@ -1,1 +1,1 @@
-![Bones](https://cdn.discordapp.com/emojis/660626058286202922.png =32x32) [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones)<br><br>
+<img src=https://cdn.discordapp.com/emojis/660626058286202922.png =32x32 width=32 height=32> [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones)<br><br>

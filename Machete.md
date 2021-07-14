@@ -1,1 +1,1 @@
-![Machete](https://cdn.discordapp.com/emojis/712618004432814117.png =32x32) [Machete](https://github.com/Suiticals/Suity-Bot/wiki/Machete)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712618004432814117.png =32x32 width=32 height=32> [Machete](https://github.com/Suiticals/Suity-Bot/wiki/Machete)<br><br>

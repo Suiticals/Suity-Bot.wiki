@@ -1,1 +1,1 @@
-![Fungal flake](https://cdn.discordapp.com/emojis/789924171663540254.png =32x32) [Fungal flake](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-flake)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789924171663540254.png =32x32 width=32 height=32> [Fungal flake](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-flake)<br><br>

@@ -1,1 +1,1 @@
-![Bandos gloves](https://cdn.discordapp.com/emojis/805468013834928129.png =32x32) [Bandos gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-gloves)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468013834928129.png =32x32 width=32 height=32> [Bandos gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-gloves)<br><br>

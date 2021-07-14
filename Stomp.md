@@ -1,1 +1,1 @@
-![Stomp](https://cdn.discordapp.com/emojis/800136914710560779.png =32x32) [Stomp](https://github.com/Suiticals/Suity-Bot/wiki/Stomp)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914710560779.png =32x32 width=32 height=32> [Stomp](https://github.com/Suiticals/Suity-Bot/wiki/Stomp)<br><br>

@@ -1,1 +1,1 @@
-![Curry seed](https://cdn.discordapp.com/emojis/786959340359516231.png =32x32) [Curry seed](https://github.com/Suiticals/Suity-Bot/wiki/Curry-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786959340359516231.png =32x32 width=32 height=32> [Curry seed](https://github.com/Suiticals/Suity-Bot/wiki/Curry-seed)<br><br>

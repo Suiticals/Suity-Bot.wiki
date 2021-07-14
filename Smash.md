@@ -1,1 +1,1 @@
-![Smash](https://cdn.discordapp.com/emojis/800136914404769813.png =32x32) [Smash](https://github.com/Suiticals/Suity-Bot/wiki/Smash)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914404769813.png =32x32 width=32 height=32> [Smash](https://github.com/Suiticals/Suity-Bot/wiki/Smash)<br><br>

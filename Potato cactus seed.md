@@ -1,1 +1,1 @@
-![Potato cactus seed](https://cdn.discordapp.com/emojis/855130952651898881.png =32x32) [Potato cactus seed](https://github.com/Suiticals/Suity-Bot/wiki/Potato-cactus-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855130952651898881.png =32x32 width=32 height=32> [Potato cactus seed](https://github.com/Suiticals/Suity-Bot/wiki/Potato-cactus-seed)<br><br>

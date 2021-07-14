@@ -1,1 +1,1 @@
-![Bandos boots](https://cdn.discordapp.com/emojis/805468014089863248.png =32x32) [Bandos boots](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-boots)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014089863248.png =32x32 width=32 height=32> [Bandos boots](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-boots)<br><br>

@@ -1,1 +1,1 @@
-![Wise old man's diary](https://cdn.discordapp.com/emojis/787682804447707156.png =32x32) [Wise old man's diary](https://github.com/Suiticals/Suity-Bot/wiki/Wise-old-man's-diary)<br><br>
+<img src=https://cdn.discordapp.com/emojis/787682804447707156.png =32x32 width=32 height=32> [Wise old man's diary](https://github.com/Suiticals/Suity-Bot/wiki/Wise-old-man's-diary)<br><br>

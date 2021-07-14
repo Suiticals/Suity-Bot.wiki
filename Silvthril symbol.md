@@ -1,1 +1,1 @@
-![Silvthril symbol](https://cdn.discordapp.com/emojis/712437648417095822.png =32x32) [Silvthril symbol](https://github.com/Suiticals/Suity-Bot/wiki/Silvthril-symbol)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712437648417095822.png =32x32 width=32 height=32> [Silvthril symbol](https://github.com/Suiticals/Suity-Bot/wiki/Silvthril-symbol)<br><br>

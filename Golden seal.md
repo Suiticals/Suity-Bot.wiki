@@ -1,1 +1,1 @@
-![Golden seal](https://cdn.discordapp.com/emojis/855097266675384330.png =32x32) [Golden seal](https://github.com/Suiticals/Suity-Bot/wiki/Golden-seal)<br><br>
+<img src=https://cdn.discordapp.com/emojis/855097266675384330.png =32x32 width=32 height=32> [Golden seal](https://github.com/Suiticals/Suity-Bot/wiki/Golden-seal)<br><br>

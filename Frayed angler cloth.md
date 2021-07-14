@@ -1,1 +1,1 @@
-![Frayed angler cloth](https://cdn.discordapp.com/emojis/824710821706858517.png =32x32) [Frayed angler cloth](https://github.com/Suiticals/Suity-Bot/wiki/Frayed-angler-cloth)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710821706858517.png =32x32 width=32 height=32> [Frayed angler cloth](https://github.com/Suiticals/Suity-Bot/wiki/Frayed-angler-cloth)<br><br>

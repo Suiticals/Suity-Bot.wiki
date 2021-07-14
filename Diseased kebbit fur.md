@@ -1,1 +1,1 @@
-![Diseased kebbit fur](https://cdn.discordapp.com/emojis/679067370752442391.png =32x32) [Diseased kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Diseased-kebbit-fur)<br><br>
+<img src=https://cdn.discordapp.com/emojis/679067370752442391.png =32x32 width=32 height=32> [Diseased kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Diseased-kebbit-fur)<br><br>

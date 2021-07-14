@@ -1,1 +1,1 @@
-![Dwellberries](https://cdn.discordapp.com/emojis/665782582809460746.png =32x32) [Dwellberries](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberries)<br><br>
+<img src=https://cdn.discordapp.com/emojis/665782582809460746.png =32x32 width=32 height=32> [Dwellberries](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberries)<br><br>

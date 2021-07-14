@@ -1,1 +1,1 @@
-![Neem drupe](https://cdn.discordapp.com/emojis/786985712808362045.png =32x32) [Neem drupe](https://github.com/Suiticals/Suity-Bot/wiki/Neem-drupe)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712808362045.png =32x32 width=32 height=32> [Neem drupe](https://github.com/Suiticals/Suity-Bot/wiki/Neem-drupe)<br><br>

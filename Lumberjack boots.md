@@ -1,1 +1,1 @@
-![Lumberjack boots](https://cdn.discordapp.com/emojis/836357580614795295.png =32x32) [Lumberjack boots](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-boots)<br><br>
+<img src=https://cdn.discordapp.com/emojis/836357580614795295.png =32x32 width=32 height=32> [Lumberjack boots](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-boots)<br><br>

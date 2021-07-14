@@ -1,1 +1,1 @@
-![Marigold seed](https://cdn.discordapp.com/emojis/665791170231664690.png =32x32) [Marigold seed](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-seed)<br><br>
+<img src=https://cdn.discordapp.com/emojis/665791170231664690.png =32x32 width=32 height=32> [Marigold seed](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-seed)<br><br>

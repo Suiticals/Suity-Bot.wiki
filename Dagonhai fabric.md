@@ -1,1 +1,1 @@
-![Dagonhai fabric](https://cdn.discordapp.com/emojis/789927086822654014.png =32x32) [Dagonhai fabric](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-fabric)<br><br>
+<img src=https://cdn.discordapp.com/emojis/789927086822654014.png =32x32 width=32 height=32> [Dagonhai fabric](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-fabric)<br><br>

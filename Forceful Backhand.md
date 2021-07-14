@@ -1,1 +1,1 @@
-![Forceful Backhand](https://cdn.discordapp.com/emojis/800136914258493491.png =32x32) [Forceful Backhand](https://github.com/Suiticals/Suity-Bot/wiki/Forceful-Backhand)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914258493491.png =32x32 width=32 height=32> [Forceful Backhand](https://github.com/Suiticals/Suity-Bot/wiki/Forceful-Backhand)<br><br>

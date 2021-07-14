@@ -1,1 +1,1 @@
-![Oryx pelt](https://cdn.discordapp.com/emojis/860931755976294431.png =32x32) [Oryx pelt](https://github.com/Suiticals/Suity-Bot/wiki/Oryx-pelt)<br><br>
+<img src=https://cdn.discordapp.com/emojis/860931755976294431.png =32x32 width=32 height=32> [Oryx pelt](https://github.com/Suiticals/Suity-Bot/wiki/Oryx-pelt)<br><br>

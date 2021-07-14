@@ -1,1 +1,1 @@
-![Angler fishing net](https://cdn.discordapp.com/emojis/824710823628243044.png =32x32) [Angler fishing net](https://github.com/Suiticals/Suity-Bot/wiki/Angler-fishing-net)<br><br>
+<img src=https://cdn.discordapp.com/emojis/824710823628243044.png =32x32 width=32 height=32> [Angler fishing net](https://github.com/Suiticals/Suity-Bot/wiki/Angler-fishing-net)<br><br>

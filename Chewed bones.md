@@ -1,1 +1,1 @@
-![Chewed bones](https://cdn.discordapp.com/emojis/786711165261578261.png =32x32) [Chewed bones](https://github.com/Suiticals/Suity-Bot/wiki/Chewed-bones)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786711165261578261.png =32x32 width=32 height=32> [Chewed bones](https://github.com/Suiticals/Suity-Bot/wiki/Chewed-bones)<br><br>

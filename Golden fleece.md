@@ -1,1 +1,1 @@
-![Golden fleece](https://cdn.discordapp.com/emojis/786985712671129660.png =32x32) [Golden fleece](https://github.com/Suiticals/Suity-Bot/wiki/Golden-fleece)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786985712671129660.png =32x32 width=32 height=32> [Golden fleece](https://github.com/Suiticals/Suity-Bot/wiki/Golden-fleece)<br><br>

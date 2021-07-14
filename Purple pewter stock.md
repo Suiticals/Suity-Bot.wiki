@@ -1,1 +1,1 @@
-![Purple pewter stock](https://cdn.discordapp.com/emojis/852661378719809566.png =32x32) [Purple pewter stock](https://github.com/Suiticals/Suity-Bot/wiki/Purple-pewter-stock)<br><br>
+<img src=https://cdn.discordapp.com/emojis/852661378719809566.png =32x32 width=32 height=32> [Purple pewter stock](https://github.com/Suiticals/Suity-Bot/wiki/Purple-pewter-stock)<br><br>

@@ -1,1 +1,1 @@
-![White treasure room key](https://cdn.discordapp.com/emojis/712614785279197234.png =32x32) [White treasure room key](https://github.com/Suiticals/Suity-Bot/wiki/White-treasure-room-key)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712614785279197234.png =32x32 width=32 height=32> [White treasure room key](https://github.com/Suiticals/Suity-Bot/wiki/White-treasure-room-key)<br><br>

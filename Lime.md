@@ -1,1 +1,1 @@
-![Lime](https://cdn.discordapp.com/emojis/786963136552239104.png =32x32) [Lime](https://github.com/Suiticals/Suity-Bot/wiki/Lime)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786963136552239104.png =32x32 width=32 height=32> [Lime](https://github.com/Suiticals/Suity-Bot/wiki/Lime)<br><br>

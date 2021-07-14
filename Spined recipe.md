@@ -1,1 +1,1 @@
-![Spined recipe](https://cdn.discordapp.com/emojis/805449563606483025.png =32x32) [Spined recipe](https://github.com/Suiticals/Suity-Bot/wiki/Spined-recipe)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449563606483025.png =32x32 width=32 height=32> [Spined recipe](https://github.com/Suiticals/Suity-Bot/wiki/Spined-recipe)<br><br>

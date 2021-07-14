@@ -1,1 +1,1 @@
-![Pulverise](https://cdn.discordapp.com/emojis/800136914653020191.png =32x32) [Pulverise](https://github.com/Suiticals/Suity-Bot/wiki/Pulverise)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914653020191.png =32x32 width=32 height=32> [Pulverise](https://github.com/Suiticals/Suity-Bot/wiki/Pulverise)<br><br>

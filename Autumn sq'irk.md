@@ -1,1 +1,1 @@
-![Autumn sq'irk](https://cdn.discordapp.com/emojis/786703772536799242.png =32x32) [Autumn sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786703772536799242.png =32x32 width=32 height=32> [Autumn sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk)<br><br>

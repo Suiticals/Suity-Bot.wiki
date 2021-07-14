@@ -1,1 +1,1 @@
-![Flexible parts](https://cdn.discordapp.com/emojis/802914619852455947.png =32x32) [Flexible parts](https://github.com/Suiticals/Suity-Bot/wiki/Flexible-parts)<br><br>
+<img src=https://cdn.discordapp.com/emojis/802914619852455947.png =32x32 width=32 height=32> [Flexible parts](https://github.com/Suiticals/Suity-Bot/wiki/Flexible-parts)<br><br>

@@ -1,1 +1,1 @@
-![Bandos warshield](https://cdn.discordapp.com/emojis/805468014186725472.png =32x32) [Bandos warshield](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-warshield)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805468014186725472.png =32x32 width=32 height=32> [Bandos warshield](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-warshield)<br><br>

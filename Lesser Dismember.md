@@ -1,1 +1,1 @@
-![Lesser Dismember](https://cdn.discordapp.com/emojis/800136914769543179.png =32x32) [Lesser Dismember](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Dismember)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800136914769543179.png =32x32 width=32 height=32> [Lesser Dismember](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Dismember)<br><br>

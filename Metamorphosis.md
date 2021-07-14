@@ -1,1 +1,1 @@
-![Metamorphosis](https://cdn.discordapp.com/emojis/800146368094011403.png =32x32) [Metamorphosis](https://github.com/Suiticals/Suity-Bot/wiki/Metamorphosis)<br><br>
+<img src=https://cdn.discordapp.com/emojis/800146368094011403.png =32x32 width=32 height=32> [Metamorphosis](https://github.com/Suiticals/Suity-Bot/wiki/Metamorphosis)<br><br>

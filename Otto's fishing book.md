@@ -1,1 +1,1 @@
-![Otto's fishing book](https://cdn.discordapp.com/emojis/786713093924585513.png =32x32) [Otto's fishing book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-book)<br><br>
+<img src=https://cdn.discordapp.com/emojis/786713093924585513.png =32x32 width=32 height=32> [Otto's fishing book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-book)<br><br>

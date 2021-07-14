@@ -1,1 +1,1 @@
-![Berserker ring](https://cdn.discordapp.com/emojis/805449537853587486.png =32x32) [Berserker ring](https://github.com/Suiticals/Suity-Bot/wiki/Berserker-ring)<br><br>
+<img src=https://cdn.discordapp.com/emojis/805449537853587486.png =32x32 width=32 height=32> [Berserker ring](https://github.com/Suiticals/Suity-Bot/wiki/Berserker-ring)<br><br>

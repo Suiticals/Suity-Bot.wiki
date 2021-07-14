@@ -1,1 +1,1 @@
-![Coast is clear](https://cdn.discordapp.com/emojis/712616755117424710.png =32x32) [Coast is clear](https://github.com/Suiticals/Suity-Bot/wiki/Coast-is-clear)<br><br>
+<img src=https://cdn.discordapp.com/emojis/712616755117424710.png =32x32 width=32 height=32> [Coast is clear](https://github.com/Suiticals/Suity-Bot/wiki/Coast-is-clear)<br><br>

@@ -1,1 +1,1 @@
-![Uncut emerald](https://cdn.discordapp.com/emojis/661749442579529730.png =32x32) [Uncut emerald](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-emerald)<br><br>
+<img src=https://cdn.discordapp.com/emojis/661749442579529730.png =32x32 width=32 height=32> [Uncut emerald](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-emerald)<br><br>
