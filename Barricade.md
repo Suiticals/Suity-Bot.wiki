@@ -1,1 +1,1 @@
-![Barricade](https://cdn.discordapp.com/emojis/800230074821246986.png) [Barricade](https://github.com/Suiticals/Suity-Bot/wiki/Barricade)
+![Barricade](https://cdn.discordapp.com/emojis/800230074821246986.png =32x32) [Barricade](https://github.com/Suiticals/Suity-Bot/wiki/Barricade)<br><br>

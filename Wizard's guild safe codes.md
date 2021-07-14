@@ -1,1 +1,1 @@
-![Wizard's guild safe codes](https://cdn.discordapp.com/emojis/808814341906366464.png) [Wizard's guild safe codes](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-safe-codes)
+![Wizard's guild safe codes](https://cdn.discordapp.com/emojis/808814341906366464.png =32x32) [Wizard's guild safe codes](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-safe-codes)<br><br>

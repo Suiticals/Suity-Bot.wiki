@@ -1,1 +1,1 @@
-![Khazard helmet](https://cdn.discordapp.com/emojis/824710783463063603.png) [Khazard helmet](https://github.com/Suiticals/Suity-Bot/wiki/Khazard-helmet)
+![Khazard helmet](https://cdn.discordapp.com/emojis/824710783463063603.png =32x32) [Khazard helmet](https://github.com/Suiticals/Suity-Bot/wiki/Khazard-helmet)<br><br>

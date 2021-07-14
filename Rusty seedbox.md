@@ -1,1 +1,1 @@
-![Rusty seedbox](https://cdn.discordapp.com/emojis/787679133232660550.png) [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox)
+![Rusty seedbox](https://cdn.discordapp.com/emojis/787679133232660550.png =32x32) [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox)<br><br>

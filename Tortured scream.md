@@ -1,1 +1,1 @@
-![Tortured scream](https://cdn.discordapp.com/emojis/787002906011500635.png) [Tortured scream](https://github.com/Suiticals/Suity-Bot/wiki/Tortured-scream)
+![Tortured scream](https://cdn.discordapp.com/emojis/787002906011500635.png =32x32) [Tortured scream](https://github.com/Suiticals/Suity-Bot/wiki/Tortured-scream)<br><br>

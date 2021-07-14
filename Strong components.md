@@ -1,1 +1,1 @@
-![Strong components](https://cdn.discordapp.com/emojis/802914620116959242.png) [Strong components](https://github.com/Suiticals/Suity-Bot/wiki/Strong-components)
+![Strong components](https://cdn.discordapp.com/emojis/802914620116959242.png =32x32) [Strong components](https://github.com/Suiticals/Suity-Bot/wiki/Strong-components)<br><br>

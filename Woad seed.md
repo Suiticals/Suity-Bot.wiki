@@ -1,1 +1,1 @@
-![Woad seed](https://cdn.discordapp.com/emojis/665791247763374080.png) [Woad seed](https://github.com/Suiticals/Suity-Bot/wiki/Woad-seed)
+![Woad seed](https://cdn.discordapp.com/emojis/665791247763374080.png =32x32) [Woad seed](https://github.com/Suiticals/Suity-Bot/wiki/Woad-seed)<br><br>

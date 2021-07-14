@@ -1,1 +1,1 @@
-![Dashing kebbit fur](https://cdn.discordapp.com/emojis/679067102950457365.png) [Dashing kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dashing-kebbit-fur)
+![Dashing kebbit fur](https://cdn.discordapp.com/emojis/679067102950457365.png =32x32) [Dashing kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dashing-kebbit-fur)<br><br>

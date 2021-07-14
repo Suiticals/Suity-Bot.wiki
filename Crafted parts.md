@@ -1,1 +1,1 @@
-![Crafted parts](https://cdn.discordapp.com/emojis/802910118735249438.png) [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts)
+![Crafted parts](https://cdn.discordapp.com/emojis/802910118735249438.png =32x32) [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts)<br><br>

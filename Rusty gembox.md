@@ -1,1 +1,1 @@
-![Rusty gembox](https://cdn.discordapp.com/emojis/787679133161357322.png) [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox)
+![Rusty gembox](https://cdn.discordapp.com/emojis/787679133161357322.png =32x32) [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox)<br><br>

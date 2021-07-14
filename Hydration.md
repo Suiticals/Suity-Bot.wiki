@@ -1,1 +1,1 @@
-![Hydration](https://cdn.discordapp.com/emojis/860937885112991764.png) [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration)
+![Hydration](https://cdn.discordapp.com/emojis/860937885112991764.png =32x32) [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration)<br><br>

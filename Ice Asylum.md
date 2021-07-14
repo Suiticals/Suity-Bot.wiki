@@ -1,1 +1,1 @@
-![Ice Asylum](https://cdn.discordapp.com/emojis/800230074900152370.png) [Ice Asylum](https://github.com/Suiticals/Suity-Bot/wiki/Ice-Asylum)
+![Ice Asylum](https://cdn.discordapp.com/emojis/800230074900152370.png =32x32) [Ice Asylum](https://github.com/Suiticals/Suity-Bot/wiki/Ice-Asylum)<br><br>

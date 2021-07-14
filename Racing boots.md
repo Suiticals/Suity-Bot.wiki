@@ -1,1 +1,1 @@
-![Racing boots](https://cdn.discordapp.com/emojis/786706363631403049.png) [Racing boots](https://github.com/Suiticals/Suity-Bot/wiki/Racing-boots)
+![Racing boots](https://cdn.discordapp.com/emojis/786706363631403049.png =32x32) [Racing boots](https://github.com/Suiticals/Suity-Bot/wiki/Racing-boots)<br><br>

@@ -1,1 +1,1 @@
-![Sandy hand](https://cdn.discordapp.com/emojis/824710829190414357.png) [Sandy hand](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-hand)
+![Sandy hand](https://cdn.discordapp.com/emojis/824710829190414357.png =32x32) [Sandy hand](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-hand)<br><br>

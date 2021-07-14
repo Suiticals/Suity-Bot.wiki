@@ -1,1 +1,1 @@
-![Smooth parts](https://cdn.discordapp.com/emojis/802910118705627136.png) [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts)
+![Smooth parts](https://cdn.discordapp.com/emojis/802910118705627136.png =32x32) [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts)<br><br>

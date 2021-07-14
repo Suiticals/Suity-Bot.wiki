@@ -1,1 +1,1 @@
-![Bandos components](https://cdn.discordapp.com/emojis/802914620356296774.png) [Bandos components](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-components)
+![Bandos components](https://cdn.discordapp.com/emojis/802914620356296774.png =32x32) [Bandos components](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-components)<br><br>

@@ -1,1 +1,1 @@
-![Oomlie meat](https://cdn.discordapp.com/emojis/786985712725000253.png) [Oomlie meat](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-meat)
+![Oomlie meat](https://cdn.discordapp.com/emojis/786985712725000253.png =32x32) [Oomlie meat](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-meat)<br><br>

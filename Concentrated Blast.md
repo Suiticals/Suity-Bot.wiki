@@ -1,1 +1,1 @@
-![Concentrated Blast](https://cdn.discordapp.com/emojis/800146367661080588.png) [Concentrated Blast](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated-Blast)
+![Concentrated Blast](https://cdn.discordapp.com/emojis/800146367661080588.png =32x32) [Concentrated Blast](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated-Blast)<br><br>

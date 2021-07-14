@@ -1,1 +1,1 @@
-![Broad arrowheads](https://cdn.discordapp.com/emojis/797619677001154570.png) [Broad arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrowheads)
+![Broad arrowheads](https://cdn.discordapp.com/emojis/797619677001154570.png =32x32) [Broad arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrowheads)<br><br>

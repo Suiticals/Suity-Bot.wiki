@@ -1,1 +1,1 @@
-![Potato](https://cdn.discordapp.com/emojis/663138988059787306.png) [Potato](https://github.com/Suiticals/Suity-Bot/wiki/Potato)
+![Potato](https://cdn.discordapp.com/emojis/663138988059787306.png =32x32) [Potato](https://github.com/Suiticals/Suity-Bot/wiki/Potato)<br><br>

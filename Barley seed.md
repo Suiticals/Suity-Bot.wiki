@@ -1,1 +1,1 @@
-![Barley seed](https://cdn.discordapp.com/emojis/663808898008088585.png) [Barley seed](https://github.com/Suiticals/Suity-Bot/wiki/Barley-seed)
+![Barley seed](https://cdn.discordapp.com/emojis/663808898008088585.png =32x32) [Barley seed](https://github.com/Suiticals/Suity-Bot/wiki/Barley-seed)<br><br>

@@ -1,1 +1,1 @@
-![Chemistry book](https://cdn.discordapp.com/emojis/787682804447707156.png) [Chemistry book](https://github.com/Suiticals/Suity-Bot/wiki/Chemistry-book)
+![Chemistry book](https://cdn.discordapp.com/emojis/787682804447707156.png =32x32) [Chemistry book](https://github.com/Suiticals/Suity-Bot/wiki/Chemistry-book)<br><br>

@@ -1,1 +1,1 @@
-![Cactus seed](https://cdn.discordapp.com/emojis/855130952480587787.png) [Cactus seed](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-seed)
+![Cactus seed](https://cdn.discordapp.com/emojis/855130952480587787.png =32x32) [Cactus seed](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-seed)<br><br>

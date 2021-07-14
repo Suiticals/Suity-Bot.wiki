@@ -1,1 +1,1 @@
-![Padded parts](https://cdn.discordapp.com/emojis/802910118647169124.png) [Padded parts](https://github.com/Suiticals/Suity-Bot/wiki/Padded-parts)
+![Padded parts](https://cdn.discordapp.com/emojis/802910118647169124.png =32x32) [Padded parts](https://github.com/Suiticals/Suity-Bot/wiki/Padded-parts)<br><br>

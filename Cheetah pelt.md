@@ -1,1 +1,1 @@
-![Cheetah pelt](https://cdn.discordapp.com/emojis/679067102950457365.png) [Cheetah pelt](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-pelt)
+![Cheetah pelt](https://cdn.discordapp.com/emojis/679067102950457365.png =32x32) [Cheetah pelt](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-pelt)<br><br>

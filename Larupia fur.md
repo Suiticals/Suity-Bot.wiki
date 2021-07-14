@@ -1,1 +1,1 @@
-![Larupia fur](https://cdn.discordapp.com/emojis/824710828569657375.png) [Larupia fur](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-fur)
+![Larupia fur](https://cdn.discordapp.com/emojis/824710828569657375.png =32x32) [Larupia fur](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-fur)<br><br>

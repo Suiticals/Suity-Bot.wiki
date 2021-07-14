@@ -1,1 +1,1 @@
-![Spring sq'irk](https://cdn.discordapp.com/emojis/786703772570746940.png) [Spring sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk)
+![Spring sq'irk](https://cdn.discordapp.com/emojis/786703772570746940.png =32x32) [Spring sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk)<br><br>

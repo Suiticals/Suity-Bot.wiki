@@ -1,1 +1,1 @@
-![Rabbit teeth](https://cdn.discordapp.com/emojis/786985712805347388.png) [Rabbit teeth](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-teeth)
+![Rabbit teeth](https://cdn.discordapp.com/emojis/786985712805347388.png =32x32) [Rabbit teeth](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-teeth)<br><br>

@@ -1,1 +1,1 @@
-![HAM shirt](https://cdn.discordapp.com/emojis/673880755792904192.png) [HAM shirt](https://github.com/Suiticals/Suity-Bot/wiki/HAM-shirt)
+![HAM shirt](https://cdn.discordapp.com/emojis/673880755792904192.png =32x32) [HAM shirt](https://github.com/Suiticals/Suity-Bot/wiki/HAM-shirt)<br><br>

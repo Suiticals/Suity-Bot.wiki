@@ -1,1 +1,1 @@
-![Grimy avantoe](https://cdn.discordapp.com/emojis/663136420822515755.png) [Grimy avantoe](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-avantoe)
+![Grimy avantoe](https://cdn.discordapp.com/emojis/663136420822515755.png =32x32) [Grimy avantoe](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-avantoe)<br><br>

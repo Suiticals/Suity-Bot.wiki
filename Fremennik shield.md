@@ -1,1 +1,1 @@
-![Fremennik shield](https://cdn.discordapp.com/emojis/805449563728117760.png) [Fremennik shield](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-shield)
+![Fremennik shield](https://cdn.discordapp.com/emojis/805449563728117760.png =32x32) [Fremennik shield](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-shield)<br><br>

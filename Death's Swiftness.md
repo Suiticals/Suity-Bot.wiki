@@ -1,1 +1,1 @@
-![Death's Swiftness](https://cdn.discordapp.com/emojis/800146368601653338.png) [Death's Swiftness](https://github.com/Suiticals/Suity-Bot/wiki/Death's-Swiftness)
+![Death's Swiftness](https://cdn.discordapp.com/emojis/800146368601653338.png =32x32) [Death's Swiftness](https://github.com/Suiticals/Suity-Bot/wiki/Death's-Swiftness)<br><br>

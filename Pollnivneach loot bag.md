@@ -1,1 +1,1 @@
-![Pollnivneach loot bag](https://cdn.discordapp.com/emojis/786703772806021120.png) [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag)
+![Pollnivneach loot bag](https://cdn.discordapp.com/emojis/786703772806021120.png =32x32) [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag)<br><br>

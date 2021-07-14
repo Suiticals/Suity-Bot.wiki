@@ -1,1 +1,1 @@
-![Poison ivy seed](https://cdn.discordapp.com/emojis/665793005357236224.png) [Poison ivy seed](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-seed)
+![Poison ivy seed](https://cdn.discordapp.com/emojis/665793005357236224.png =32x32) [Poison ivy seed](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-seed)<br><br>

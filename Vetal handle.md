@@ -1,1 +1,1 @@
-![Vetal handle](https://cdn.discordapp.com/emojis/855097266741182504.png) [Vetal handle](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-handle)
+![Vetal handle](https://cdn.discordapp.com/emojis/855097266741182504.png =32x32) [Vetal handle](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-handle)<br><br>

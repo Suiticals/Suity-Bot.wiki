@@ -1,1 +1,1 @@
-![Dragon gauntlets](https://cdn.discordapp.com/emojis/787101533887791114.png) [Dragon gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gauntlets)
+![Dragon gauntlets](https://cdn.discordapp.com/emojis/787101533887791114.png =32x32) [Dragon gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gauntlets)<br><br>

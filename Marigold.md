@@ -1,1 +1,1 @@
-![Marigold](https://cdn.discordapp.com/emojis/665782381180878883.png) [Marigold](https://github.com/Suiticals/Suity-Bot/wiki/Marigold)
+![Marigold](https://cdn.discordapp.com/emojis/665782381180878883.png =32x32) [Marigold](https://github.com/Suiticals/Suity-Bot/wiki/Marigold)<br><br>

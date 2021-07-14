@@ -1,1 +1,1 @@
-![Tree seed](https://cdn.discordapp.com/emojis/665791134186078208.png) [Tree seed](https://github.com/Suiticals/Suity-Bot/wiki/Tree-seed)
+![Tree seed](https://cdn.discordapp.com/emojis/665791134186078208.png =32x32) [Tree seed](https://github.com/Suiticals/Suity-Bot/wiki/Tree-seed)<br><br>

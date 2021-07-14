@@ -1,1 +1,1 @@
-![Dwarf weed seed](https://cdn.discordapp.com/emojis/661749391065088030.png) [Dwarf weed seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-weed-seed)
+![Dwarf weed seed](https://cdn.discordapp.com/emojis/661749391065088030.png =32x32) [Dwarf weed seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-weed-seed)<br><br>

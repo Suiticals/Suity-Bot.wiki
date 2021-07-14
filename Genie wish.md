@@ -1,1 +1,1 @@
-![Genie wish](https://cdn.discordapp.com/emojis/857741247287263252.png) [Genie wish](https://github.com/Suiticals/Suity-Bot/wiki/Genie-wish)
+![Genie wish](https://cdn.discordapp.com/emojis/857741247287263252.png =32x32) [Genie wish](https://github.com/Suiticals/Suity-Bot/wiki/Genie-wish)<br><br>

@@ -1,1 +1,1 @@
-![Armadyl hilt](https://cdn.discordapp.com/emojis/805468014186987520.png) [Armadyl hilt](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-hilt)
+![Armadyl hilt](https://cdn.discordapp.com/emojis/805468014186987520.png =32x32) [Armadyl hilt](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-hilt)<br><br>

@@ -1,1 +1,1 @@
-![Delicate parts](https://cdn.discordapp.com/emojis/802910118835912754.png) [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts)
+![Delicate parts](https://cdn.discordapp.com/emojis/802910118835912754.png =32x32) [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts)<br><br>

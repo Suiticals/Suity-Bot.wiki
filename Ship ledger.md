@@ -1,1 +1,1 @@
-![Ship ledger](https://cdn.discordapp.com/emojis/712614710364864534.png) [Ship ledger](https://github.com/Suiticals/Suity-Bot/wiki/Ship-ledger)
+![Ship ledger](https://cdn.discordapp.com/emojis/712614710364864534.png =32x32) [Ship ledger](https://github.com/Suiticals/Suity-Bot/wiki/Ship-ledger)<br><br>

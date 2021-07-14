@@ -1,1 +1,1 @@
-![Detonate](https://cdn.discordapp.com/emojis/800146368060456991.png) [Detonate](https://github.com/Suiticals/Suity-Bot/wiki/Detonate)
+![Detonate](https://cdn.discordapp.com/emojis/800146368060456991.png =32x32) [Detonate](https://github.com/Suiticals/Suity-Bot/wiki/Detonate)<br><br>

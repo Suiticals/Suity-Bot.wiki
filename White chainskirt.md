@@ -1,1 +1,1 @@
-![White chainskirt](https://cdn.discordapp.com/emojis/787451151233974273.png) [White chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/White-chainskirt)
+![White chainskirt](https://cdn.discordapp.com/emojis/787451151233974273.png =32x32) [White chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/White-chainskirt)<br><br>

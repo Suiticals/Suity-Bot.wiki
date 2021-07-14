@@ -1,1 +1,1 @@
-![HAM logo](https://cdn.discordapp.com/emojis/673880822817882133.png) [HAM logo](https://github.com/Suiticals/Suity-Bot/wiki/HAM-logo)
+![HAM logo](https://cdn.discordapp.com/emojis/673880822817882133.png =32x32) [HAM logo](https://github.com/Suiticals/Suity-Bot/wiki/HAM-logo)<br><br>

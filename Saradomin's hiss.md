@@ -1,1 +1,1 @@
-![Saradomin's hiss](https://cdn.discordapp.com/emojis/805449563715534858.png) [Saradomin's hiss](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-hiss)
+![Saradomin's hiss](https://cdn.discordapp.com/emojis/805449563715534858.png =32x32) [Saradomin's hiss](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-hiss)<br><br>

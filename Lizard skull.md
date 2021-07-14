@@ -1,1 +1,1 @@
-![Lizard skull](https://cdn.discordapp.com/emojis/786985712620273676.png) [Lizard skull](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-skull)
+![Lizard skull](https://cdn.discordapp.com/emojis/786985712620273676.png =32x32) [Lizard skull](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-skull)<br><br>

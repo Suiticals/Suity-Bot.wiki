@@ -1,1 +1,1 @@
-![Powerful components](https://cdn.discordapp.com/emojis/802914620402040832.png) [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components)
+![Powerful components](https://cdn.discordapp.com/emojis/802914620402040832.png =32x32) [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components)<br><br>

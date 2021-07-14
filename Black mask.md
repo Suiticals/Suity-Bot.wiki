@@ -1,1 +1,1 @@
-![Black mask](https://cdn.discordapp.com/emojis/787000993463795742.png) [Black mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-mask)
+![Black mask](https://cdn.discordapp.com/emojis/787000993463795742.png =32x32) [Black mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-mask)<br><br>

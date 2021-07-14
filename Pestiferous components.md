@@ -1,1 +1,1 @@
-![Pestiferous components](https://cdn.discordapp.com/emojis/802914620280537138.png) [Pestiferous components](https://github.com/Suiticals/Suity-Bot/wiki/Pestiferous-components)
+![Pestiferous components](https://cdn.discordapp.com/emojis/802914620280537138.png =32x32) [Pestiferous components](https://github.com/Suiticals/Suity-Bot/wiki/Pestiferous-components)<br><br>

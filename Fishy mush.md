@@ -1,1 +1,1 @@
-![Fishy mush](https://cdn.discordapp.com/emojis/786971910697254922.png) [Fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Fishy-mush)
+![Fishy mush](https://cdn.discordapp.com/emojis/786971910697254922.png =32x32) [Fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Fishy-mush)<br><br>

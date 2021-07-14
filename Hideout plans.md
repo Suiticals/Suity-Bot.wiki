@@ -1,1 +1,1 @@
-![Hideout plans](https://cdn.discordapp.com/emojis/712444649800859708.png) [Hideout plans](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-plans)
+![Hideout plans](https://cdn.discordapp.com/emojis/712444649800859708.png =32x32) [Hideout plans](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-plans)<br><br>

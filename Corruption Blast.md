@@ -1,1 +1,1 @@
-![Corruption Blast](https://cdn.discordapp.com/emojis/800146367724257311.png) [Corruption Blast](https://github.com/Suiticals/Suity-Bot/wiki/Corruption-Blast)
+![Corruption Blast](https://cdn.discordapp.com/emojis/800146367724257311.png =32x32) [Corruption Blast](https://github.com/Suiticals/Suity-Bot/wiki/Corruption-Blast)<br><br>

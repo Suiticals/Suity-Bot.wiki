@@ -1,1 +1,1 @@
-![Aloe seed](https://cdn.discordapp.com/emojis/857741246961156156.png) [Aloe seed](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-seed)
+![Aloe seed](https://cdn.discordapp.com/emojis/857741246961156156.png =32x32) [Aloe seed](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-seed)<br><br>

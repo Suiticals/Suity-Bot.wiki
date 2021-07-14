@@ -1,1 +1,1 @@
-![Quake](https://cdn.discordapp.com/emojis/800136914933252127.png) [Quake](https://github.com/Suiticals/Suity-Bot/wiki/Quake)
+![Quake](https://cdn.discordapp.com/emojis/800136914933252127.png =32x32) [Quake](https://github.com/Suiticals/Suity-Bot/wiki/Quake)<br><br>

@@ -1,1 +1,1 @@
-![Cywir components](https://cdn.discordapp.com/emojis/802916994345074698.png) [Cywir components](https://github.com/Suiticals/Suity-Bot/wiki/Cywir-components)
+![Cywir components](https://cdn.discordapp.com/emojis/802916994345074698.png =32x32) [Cywir components](https://github.com/Suiticals/Suity-Bot/wiki/Cywir-components)<br><br>

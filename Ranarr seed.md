@@ -1,1 +1,1 @@
-![Ranarr seed](https://cdn.discordapp.com/emojis/661749391065088030.png) [Ranarr seed](https://github.com/Suiticals/Suity-Bot/wiki/Ranarr-seed)
+![Ranarr seed](https://cdn.discordapp.com/emojis/661749391065088030.png =32x32) [Ranarr seed](https://github.com/Suiticals/Suity-Bot/wiki/Ranarr-seed)<br><br>

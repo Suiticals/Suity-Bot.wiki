@@ -1,1 +1,1 @@
-![Sonic Wave](https://cdn.discordapp.com/emojis/800146368609386536.png) [Sonic Wave](https://github.com/Suiticals/Suity-Bot/wiki/Sonic-Wave)
+![Sonic Wave](https://cdn.discordapp.com/emojis/800146368609386536.png =32x32) [Sonic Wave](https://github.com/Suiticals/Suity-Bot/wiki/Sonic-Wave)<br><br>

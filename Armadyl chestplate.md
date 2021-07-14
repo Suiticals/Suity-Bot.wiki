@@ -1,1 +1,1 @@
-![Armadyl chestplate](https://cdn.discordapp.com/emojis/805468014040186920.png) [Armadyl chestplate](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-chestplate)
+![Armadyl chestplate](https://cdn.discordapp.com/emojis/805468014040186920.png =32x32) [Armadyl chestplate](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-chestplate)<br><br>

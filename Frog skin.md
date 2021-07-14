@@ -1,1 +1,1 @@
-None [Frog skin](https://github.com/Suiticals/Suity-Bot/wiki/Frog-skin)
+None [Frog skin](https://github.com/Suiticals/Suity-Bot/wiki/Frog-skin)<br><br>

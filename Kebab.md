@@ -1,1 +1,1 @@
-![Kebab](https://cdn.discordapp.com/emojis/712612008905932810.png) [Kebab](https://github.com/Suiticals/Suity-Bot/wiki/Kebab)
+![Kebab](https://cdn.discordapp.com/emojis/712612008905932810.png =32x32) [Kebab](https://github.com/Suiticals/Suity-Bot/wiki/Kebab)<br><br>

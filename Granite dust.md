@@ -1,1 +1,1 @@
-![Granite dust](https://cdn.discordapp.com/emojis/786991804531867678.png) [Granite dust](https://github.com/Suiticals/Suity-Bot/wiki/Granite-dust)
+![Granite dust](https://cdn.discordapp.com/emojis/786991804531867678.png =32x32) [Granite dust](https://github.com/Suiticals/Suity-Bot/wiki/Granite-dust)<br><br>

@@ -1,1 +1,1 @@
-![Tomato seed](https://cdn.discordapp.com/emojis/663139199679201302.png) [Tomato seed](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-seed)
+![Tomato seed](https://cdn.discordapp.com/emojis/663139199679201302.png =32x32) [Tomato seed](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-seed)<br><br>

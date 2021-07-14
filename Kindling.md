@@ -1,1 +1,1 @@
-![Kindling](https://cdn.discordapp.com/emojis/836345678820671554.png) [Kindling](https://github.com/Suiticals/Suity-Bot/wiki/Kindling)
+![Kindling](https://cdn.discordapp.com/emojis/836345678820671554.png =32x32) [Kindling](https://github.com/Suiticals/Suity-Bot/wiki/Kindling)<br><br>

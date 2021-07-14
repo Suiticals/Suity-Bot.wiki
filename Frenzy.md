@@ -1,1 +1,1 @@
-![Frenzy](https://cdn.discordapp.com/emojis/800136914476728341.png) [Frenzy](https://github.com/Suiticals/Suity-Bot/wiki/Frenzy)
+![Frenzy](https://cdn.discordapp.com/emojis/800136914476728341.png =32x32) [Frenzy](https://github.com/Suiticals/Suity-Bot/wiki/Frenzy)<br><br>

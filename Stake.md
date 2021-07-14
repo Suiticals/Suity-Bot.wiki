@@ -1,1 +1,1 @@
-![Stake](https://cdn.discordapp.com/emojis/712444710643564674.png) [Stake](https://github.com/Suiticals/Suity-Bot/wiki/Stake)
+![Stake](https://cdn.discordapp.com/emojis/712444710643564674.png =32x32) [Stake](https://github.com/Suiticals/Suity-Bot/wiki/Stake)<br><br>

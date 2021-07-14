@@ -1,1 +1,1 @@
-![Undead components](https://cdn.discordapp.com/emojis/802914619920351275.png) [Undead components](https://github.com/Suiticals/Suity-Bot/wiki/Undead-components)
+![Undead components](https://cdn.discordapp.com/emojis/802914619920351275.png =32x32) [Undead components](https://github.com/Suiticals/Suity-Bot/wiki/Undead-components)<br><br>

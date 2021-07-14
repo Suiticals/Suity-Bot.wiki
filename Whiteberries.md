@@ -1,1 +1,1 @@
-![Whiteberries](https://cdn.discordapp.com/emojis/665782670890106880.png) [Whiteberries](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberries)
+![Whiteberries](https://cdn.discordapp.com/emojis/665782670890106880.png =32x32) [Whiteberries](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberries)<br><br>

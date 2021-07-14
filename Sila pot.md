@@ -1,1 +1,1 @@
-![Sila pot](https://cdn.discordapp.com/emojis/855097266276663327.png) [Sila pot](https://github.com/Suiticals/Suity-Bot/wiki/Sila-pot)
+![Sila pot](https://cdn.discordapp.com/emojis/855097266276663327.png =32x32) [Sila pot](https://github.com/Suiticals/Suity-Bot/wiki/Sila-pot)<br><br>

@@ -1,1 +1,1 @@
-![Ruined dragon shard](https://cdn.discordapp.com/emojis/860937885523771462.png) [Ruined dragon shard](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-shard)
+![Ruined dragon shard](https://cdn.discordapp.com/emojis/860937885523771462.png =32x32) [Ruined dragon shard](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-shard)<br><br>

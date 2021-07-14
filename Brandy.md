@@ -1,1 +1,1 @@
-![Brandy](https://cdn.discordapp.com/emojis/786963136472285205.png) [Brandy](https://github.com/Suiticals/Suity-Bot/wiki/Brandy)
+![Brandy](https://cdn.discordapp.com/emojis/786963136472285205.png =32x32) [Brandy](https://github.com/Suiticals/Suity-Bot/wiki/Brandy)<br><br>

@@ -1,1 +1,1 @@
-![Cover parts](https://cdn.discordapp.com/emojis/802910118810222652.png) [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts)
+![Cover parts](https://cdn.discordapp.com/emojis/802910118810222652.png =32x32) [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts)<br><br>

@@ -1,1 +1,1 @@
-![Boon of Vengeance](https://cdn.discordapp.com/emojis/860931756001329153.png) [Boon of Vengeance](https://github.com/Suiticals/Suity-Bot/wiki/Boon-of-Vengeance)
+![Boon of Vengeance](https://cdn.discordapp.com/emojis/860931756001329153.png =32x32) [Boon of Vengeance](https://github.com/Suiticals/Suity-Bot/wiki/Boon-of-Vengeance)<br><br>

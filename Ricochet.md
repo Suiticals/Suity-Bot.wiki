@@ -1,1 +1,1 @@
-![Ricochet](https://cdn.discordapp.com/emojis/800146368332693514.png) [Ricochet](https://github.com/Suiticals/Suity-Bot/wiki/Ricochet)
+![Ricochet](https://cdn.discordapp.com/emojis/800146368332693514.png =32x32) [Ricochet](https://github.com/Suiticals/Suity-Bot/wiki/Ricochet)<br><br>

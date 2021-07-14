@@ -1,1 +1,1 @@
-![Ifrit spout](https://cdn.discordapp.com/emojis/855097266443124766.png) [Ifrit spout](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-spout)
+![Ifrit spout](https://cdn.discordapp.com/emojis/855097266443124766.png =32x32) [Ifrit spout](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-spout)<br><br>

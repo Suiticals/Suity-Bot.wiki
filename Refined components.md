@@ -1,1 +1,1 @@
-![Refined components](https://cdn.discordapp.com/emojis/802914620314615838.png) [Refined components](https://github.com/Suiticals/Suity-Bot/wiki/Refined-components)
+![Refined components](https://cdn.discordapp.com/emojis/802914620314615838.png =32x32) [Refined components](https://github.com/Suiticals/Suity-Bot/wiki/Refined-components)<br><br>

@@ -1,1 +1,1 @@
-![Horror](https://cdn.discordapp.com/emojis/800146367641026611.png) [Horror](https://github.com/Suiticals/Suity-Bot/wiki/Horror)
+![Horror](https://cdn.discordapp.com/emojis/800146367641026611.png =32x32) [Horror](https://github.com/Suiticals/Suity-Bot/wiki/Horror)<br><br>

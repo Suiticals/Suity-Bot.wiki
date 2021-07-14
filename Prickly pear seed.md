@@ -1,1 +1,1 @@
-![Prickly pear seed](https://cdn.discordapp.com/emojis/855130952668938251.png) [Prickly pear seed](https://github.com/Suiticals/Suity-Bot/wiki/Prickly-pear-seed)
+![Prickly pear seed](https://cdn.discordapp.com/emojis/855130952668938251.png =32x32) [Prickly pear seed](https://github.com/Suiticals/Suity-Bot/wiki/Prickly-pear-seed)<br><br>

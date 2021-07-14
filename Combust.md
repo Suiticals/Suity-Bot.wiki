@@ -1,1 +1,1 @@
-![Combust](https://cdn.discordapp.com/emojis/800146368042631198.png) [Combust](https://github.com/Suiticals/Suity-Bot/wiki/Combust)
+![Combust](https://cdn.discordapp.com/emojis/800146368042631198.png =32x32) [Combust](https://github.com/Suiticals/Suity-Bot/wiki/Combust)<br><br>

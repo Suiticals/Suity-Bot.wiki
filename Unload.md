@@ -1,1 +1,1 @@
-![Unload](https://cdn.discordapp.com/emojis/800146368550797352.png) [Unload](https://github.com/Suiticals/Suity-Bot/wiki/Unload)
+![Unload](https://cdn.discordapp.com/emojis/800146368550797352.png =32x32) [Unload](https://github.com/Suiticals/Suity-Bot/wiki/Unload)<br><br>

@@ -1,1 +1,1 @@
-![Anticipation](https://cdn.discordapp.com/emojis/800230030214955009.png) [Anticipation](https://github.com/Suiticals/Suity-Bot/wiki/Anticipation)
+![Anticipation](https://cdn.discordapp.com/emojis/800230030214955009.png =32x32) [Anticipation](https://github.com/Suiticals/Suity-Bot/wiki/Anticipation)<br><br>

@@ -1,1 +1,1 @@
-![Icthlarin's sceptre](https://cdn.discordapp.com/emojis/855134874686717953.png) [Icthlarin's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Icthlarin's-sceptre)
+![Icthlarin's sceptre](https://cdn.discordapp.com/emojis/855134874686717953.png =32x32) [Icthlarin's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Icthlarin's-sceptre)<br><br>

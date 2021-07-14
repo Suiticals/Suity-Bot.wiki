@@ -1,1 +1,1 @@
-![Overpower](https://cdn.discordapp.com/emojis/800136914669010966.png) [Overpower](https://github.com/Suiticals/Suity-Bot/wiki/Overpower)
+![Overpower](https://cdn.discordapp.com/emojis/800136914669010966.png =32x32) [Overpower](https://github.com/Suiticals/Suity-Bot/wiki/Overpower)<br><br>

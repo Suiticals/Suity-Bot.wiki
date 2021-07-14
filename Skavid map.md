@@ -1,1 +1,1 @@
-![Skavid map](https://cdn.discordapp.com/emojis/808814341704122440.png) [Skavid map](https://github.com/Suiticals/Suity-Bot/wiki/Skavid-map)
+![Skavid map](https://cdn.discordapp.com/emojis/808814341704122440.png =32x32) [Skavid map](https://github.com/Suiticals/Suity-Bot/wiki/Skavid-map)<br><br>

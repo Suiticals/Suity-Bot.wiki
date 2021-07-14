@@ -1,1 +1,1 @@
-![Spiritual parts](https://cdn.discordapp.com/emojis/802910118643367986.png) [Spiritual parts](https://github.com/Suiticals/Suity-Bot/wiki/Spiritual-parts)
+![Spiritual parts](https://cdn.discordapp.com/emojis/802910118643367986.png =32x32) [Spiritual parts](https://github.com/Suiticals/Suity-Bot/wiki/Spiritual-parts)<br><br>

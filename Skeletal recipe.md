@@ -1,1 +1,1 @@
-![Skeletal recipe](https://cdn.discordapp.com/emojis/805449563606483025.png) [Skeletal recipe](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-recipe)
+![Skeletal recipe](https://cdn.discordapp.com/emojis/805449563606483025.png =32x32) [Skeletal recipe](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-recipe)<br><br>

@@ -1,1 +1,1 @@
-![Lesser Needle Strike](https://cdn.discordapp.com/emojis/800146368253001745.png) [Lesser Needle Strike](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Needle-Strike)
+![Lesser Needle Strike](https://cdn.discordapp.com/emojis/800146368253001745.png =32x32) [Lesser Needle Strike](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Needle-Strike)<br><br>

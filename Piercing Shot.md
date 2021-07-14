@@ -1,1 +1,1 @@
-![Piercing Shot](https://cdn.discordapp.com/emojis/800146368194674688.png) [Piercing Shot](https://github.com/Suiticals/Suity-Bot/wiki/Piercing-Shot)
+![Piercing Shot](https://cdn.discordapp.com/emojis/800146368194674688.png =32x32) [Piercing Shot](https://github.com/Suiticals/Suity-Bot/wiki/Piercing-Shot)<br><br>

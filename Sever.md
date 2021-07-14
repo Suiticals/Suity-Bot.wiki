@@ -1,1 +1,1 @@
-![Sever](https://cdn.discordapp.com/emojis/800136914404638761.png) [Sever](https://github.com/Suiticals/Suity-Bot/wiki/Sever)
+![Sever](https://cdn.discordapp.com/emojis/800136914404638761.png =32x32) [Sever](https://github.com/Suiticals/Suity-Bot/wiki/Sever)<br><br>

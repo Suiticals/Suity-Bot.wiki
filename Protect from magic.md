@@ -1,1 +1,1 @@
-None [Protect from magic](https://github.com/Suiticals/Suity-Bot/wiki/Protect-from-magic)===Requirements===<br>![Coming Soon](https://cdn.discordapp.com/emojis/557347296225001473.png) [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) completed<br>
+None [Protect from magic](https://github.com/Suiticals/Suity-Bot/wiki/Protect-from-magic)<br><br>===Requirements===<br>![Coming Soon](https://cdn.discordapp.com/emojis/557347296225001473.png =32x32) [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) research completed<br>

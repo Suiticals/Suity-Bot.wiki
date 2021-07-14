@@ -1,1 +1,1 @@
-![Otto's ancient cavern book](https://cdn.discordapp.com/emojis/786713093924585513.png) [Otto's ancient cavern book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-ancient-cavern-book)
+![Otto's ancient cavern book](https://cdn.discordapp.com/emojis/786713093924585513.png =32x32) [Otto's ancient cavern book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-ancient-cavern-book)<br><br>

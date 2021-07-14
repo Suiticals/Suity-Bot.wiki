@@ -1,1 +1,1 @@
-![Frozen splinter](https://cdn.discordapp.com/emojis/786706363812020254.png) [Frozen splinter](https://github.com/Suiticals/Suity-Bot/wiki/Frozen-splinter)
+![Frozen splinter](https://cdn.discordapp.com/emojis/786706363812020254.png =32x32) [Frozen splinter](https://github.com/Suiticals/Suity-Bot/wiki/Frozen-splinter)<br><br>

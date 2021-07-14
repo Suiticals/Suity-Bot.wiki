@@ -1,1 +1,1 @@
-![Decimate](https://cdn.discordapp.com/emojis/800136915029459024.png) [Decimate](https://github.com/Suiticals/Suity-Bot/wiki/Decimate)
+![Decimate](https://cdn.discordapp.com/emojis/800136915029459024.png =32x32) [Decimate](https://github.com/Suiticals/Suity-Bot/wiki/Decimate)<br><br>

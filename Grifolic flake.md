@@ -1,1 +1,1 @@
-![Grifolic flake](https://cdn.discordapp.com/emojis/789924171407687700.png) [Grifolic flake](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-flake)
+![Grifolic flake](https://cdn.discordapp.com/emojis/789924171407687700.png =32x32) [Grifolic flake](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-flake)<br><br>

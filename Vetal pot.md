@@ -1,1 +1,1 @@
-![Vetal pot](https://cdn.discordapp.com/emojis/855097266477334558.png) [Vetal pot](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-pot)
+![Vetal pot](https://cdn.discordapp.com/emojis/855097266477334558.png =32x32) [Vetal pot](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-pot)<br><br>

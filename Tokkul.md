@@ -1,1 +1,1 @@
-![Tokkul](https://cdn.discordapp.com/emojis/787000992998621206.png) [Tokkul](https://github.com/Suiticals/Suity-Bot/wiki/Tokkul)
+![Tokkul](https://cdn.discordapp.com/emojis/787000992998621206.png =32x32) [Tokkul](https://github.com/Suiticals/Suity-Bot/wiki/Tokkul)<br><br>

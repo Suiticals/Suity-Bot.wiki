@@ -1,1 +1,1 @@
-![Grapevine seed](https://cdn.discordapp.com/emojis/712614488213553223.png) [Grapevine seed](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine-seed)
+![Grapevine seed](https://cdn.discordapp.com/emojis/712614488213553223.png =32x32) [Grapevine seed](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine-seed)<br><br>

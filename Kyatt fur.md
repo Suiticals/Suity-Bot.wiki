@@ -1,1 +1,1 @@
-![Kyatt fur](https://cdn.discordapp.com/emojis/824710828061229096.png) [Kyatt fur](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-fur)
+![Kyatt fur](https://cdn.discordapp.com/emojis/824710828061229096.png =32x32) [Kyatt fur](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-fur)<br><br>

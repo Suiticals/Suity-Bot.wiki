@@ -1,1 +1,1 @@
-![Snape grass seed](https://cdn.discordapp.com/emojis/787675185700405277.png) [Snape grass seed](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-seed)
+![Snape grass seed](https://cdn.discordapp.com/emojis/787675185700405277.png =32x32) [Snape grass seed](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-seed)<br><br>

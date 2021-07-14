@@ -1,1 +1,1 @@
-![Iron chain recipe](https://cdn.discordapp.com/emojis/787000993505214474.png) [Iron chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-recipe)
+![Iron chain recipe](https://cdn.discordapp.com/emojis/787000993505214474.png =32x32) [Iron chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-recipe)<br><br>

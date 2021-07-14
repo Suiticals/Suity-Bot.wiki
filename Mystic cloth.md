@@ -1,1 +1,1 @@
-![Mystic cloth](https://cdn.discordapp.com/emojis/789924171538759710.png) [Mystic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-cloth)
+![Mystic cloth](https://cdn.discordapp.com/emojis/789924171538759710.png =32x32) [Mystic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-cloth)<br><br>

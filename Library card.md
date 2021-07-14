@@ -1,1 +1,1 @@
-![Library card](https://cdn.discordapp.com/emojis/808817057843642368.png) [Library card](https://github.com/Suiticals/Suity-Bot/wiki/Library-card)
+![Library card](https://cdn.discordapp.com/emojis/808817057843642368.png =32x32) [Library card](https://github.com/Suiticals/Suity-Bot/wiki/Library-card)<br><br>

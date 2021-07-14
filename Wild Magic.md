@@ -1,1 +1,1 @@
-![Wild Magic](https://cdn.discordapp.com/emojis/800146368092962826.png) [Wild Magic](https://github.com/Suiticals/Suity-Bot/wiki/Wild-Magic)
+![Wild Magic](https://cdn.discordapp.com/emojis/800146368092962826.png =32x32) [Wild Magic](https://github.com/Suiticals/Suity-Bot/wiki/Wild-Magic)<br><br>

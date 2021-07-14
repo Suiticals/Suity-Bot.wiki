@@ -1,1 +1,1 @@
-None [Protect from missles](https://github.com/Suiticals/Suity-Bot/wiki/Protect-from-missles)===Requirements===<br>![Coming Soon](https://cdn.discordapp.com/emojis/557347296225001473.png) [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) completed<br>
+None [Protect from missles](https://github.com/Suiticals/Suity-Bot/wiki/Protect-from-missles)<br><br>===Requirements===<br>![Coming Soon](https://cdn.discordapp.com/emojis/557347296225001473.png =32x32) [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) research completed<br>

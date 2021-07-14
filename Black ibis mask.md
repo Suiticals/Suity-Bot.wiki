@@ -1,1 +1,1 @@
-![Black ibis mask](https://cdn.discordapp.com/emojis/857741246906236929.png) [Black ibis mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-mask)
+![Black ibis mask](https://cdn.discordapp.com/emojis/857741246906236929.png =32x32) [Black ibis mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-mask)<br><br>

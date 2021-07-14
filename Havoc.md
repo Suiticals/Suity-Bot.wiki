@@ -1,1 +1,1 @@
-![Havoc](https://cdn.discordapp.com/emojis/800136914295717939.png) [Havoc](https://github.com/Suiticals/Suity-Bot/wiki/Havoc)
+![Havoc](https://cdn.discordapp.com/emojis/800136914295717939.png =32x32) [Havoc](https://github.com/Suiticals/Suity-Bot/wiki/Havoc)<br><br>

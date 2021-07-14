@@ -1,1 +1,1 @@
-![Harnessed components](https://cdn.discordapp.com/emojis/802914619902394410.png) [Harnessed components](https://github.com/Suiticals/Suity-Bot/wiki/Harnessed-components)
+![Harnessed components](https://cdn.discordapp.com/emojis/802914619902394410.png =32x32) [Harnessed components](https://github.com/Suiticals/Suity-Bot/wiki/Harnessed-components)<br><br>

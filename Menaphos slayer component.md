@@ -1,1 +1,1 @@
-![Menaphos slayer component](https://cdn.discordapp.com/emojis/860931756046680095.png) [Menaphos slayer component](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-slayer-component)
+![Menaphos slayer component](https://cdn.discordapp.com/emojis/860931756046680095.png =32x32) [Menaphos slayer component](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-slayer-component)<br><br>

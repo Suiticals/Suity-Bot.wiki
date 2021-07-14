@@ -1,1 +1,1 @@
-![Linen](https://cdn.discordapp.com/emojis/855130952492908635.png) [Linen](https://github.com/Suiticals/Suity-Bot/wiki/Linen)
+![Linen](https://cdn.discordapp.com/emojis/855130952492908635.png =32x32) [Linen](https://github.com/Suiticals/Suity-Bot/wiki/Linen)<br><br>

@@ -1,1 +1,1 @@
-![Cabbage seed](https://cdn.discordapp.com/emojis/663139089771528213.png) [Cabbage seed](https://github.com/Suiticals/Suity-Bot/wiki/Cabbage-seed)
+![Cabbage seed](https://cdn.discordapp.com/emojis/663139089771528213.png =32x32) [Cabbage seed](https://github.com/Suiticals/Suity-Bot/wiki/Cabbage-seed)<br><br>

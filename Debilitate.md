@@ -1,1 +1,1 @@
-![Debilitate](https://cdn.discordapp.com/emojis/800230074816266240.png) [Debilitate](https://github.com/Suiticals/Suity-Bot/wiki/Debilitate)
+![Debilitate](https://cdn.discordapp.com/emojis/800230074816266240.png =32x32) [Debilitate](https://github.com/Suiticals/Suity-Bot/wiki/Debilitate)<br><br>

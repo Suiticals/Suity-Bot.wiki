@@ -1,1 +1,1 @@
-![Coconut](https://cdn.discordapp.com/emojis/786963136505839646.png) [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut)
+![Coconut](https://cdn.discordapp.com/emojis/786963136505839646.png =32x32) [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut)<br><br>

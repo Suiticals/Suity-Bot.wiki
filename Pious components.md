@@ -1,1 +1,1 @@
-![Pious components](https://cdn.discordapp.com/emojis/802914620342927380.png) [Pious components](https://github.com/Suiticals/Suity-Bot/wiki/Pious-components)
+![Pious components](https://cdn.discordapp.com/emojis/802914620342927380.png =32x32) [Pious components](https://github.com/Suiticals/Suity-Bot/wiki/Pious-components)<br><br>

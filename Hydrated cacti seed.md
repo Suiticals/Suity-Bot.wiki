@@ -1,1 +1,1 @@
-![Hydrated cacti seed](https://cdn.discordapp.com/emojis/855146634818879498.png) [Hydrated cacti seed](https://github.com/Suiticals/Suity-Bot/wiki/Hydrated-cacti-seed)
+![Hydrated cacti seed](https://cdn.discordapp.com/emojis/855146634818879498.png =32x32) [Hydrated cacti seed](https://github.com/Suiticals/Suity-Bot/wiki/Hydrated-cacti-seed)<br><br>

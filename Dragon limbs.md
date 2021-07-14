@@ -1,1 +1,1 @@
-![Dragon limbs](https://cdn.discordapp.com/emojis/855130952698822666.png) [Dragon limbs](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-limbs)
+![Dragon limbs](https://cdn.discordapp.com/emojis/855130952698822666.png =32x32) [Dragon limbs](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-limbs)<br><br>

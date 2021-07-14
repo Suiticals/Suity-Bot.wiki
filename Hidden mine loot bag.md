@@ -1,1 +1,1 @@
-![Hidden mine loot bag](https://cdn.discordapp.com/emojis/786703772365357067.png) [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag)
+![Hidden mine loot bag](https://cdn.discordapp.com/emojis/786703772365357067.png =32x32) [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag)<br><br>

@@ -1,1 +1,1 @@
-![Marrentill seed](https://cdn.discordapp.com/emojis/661749391065088030.png) [Marrentill seed](https://github.com/Suiticals/Suity-Bot/wiki/Marrentill-seed)
+![Marrentill seed](https://cdn.discordapp.com/emojis/661749391065088030.png =32x32) [Marrentill seed](https://github.com/Suiticals/Suity-Bot/wiki/Marrentill-seed)<br><br>

@@ -1,1 +1,1 @@
-![Berserk](https://cdn.discordapp.com/emojis/797290614860414976.png) [Berserk](https://github.com/Suiticals/Suity-Bot/wiki/Berserk)
+![Berserk](https://cdn.discordapp.com/emojis/797290614860414976.png =32x32) [Berserk](https://github.com/Suiticals/Suity-Bot/wiki/Berserk)<br><br>

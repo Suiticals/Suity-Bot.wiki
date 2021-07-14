@@ -1,1 +1,1 @@
-![Pirate hook](https://cdn.discordapp.com/emojis/712618029539655711.png) [Pirate hook](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-hook)
+![Pirate hook](https://cdn.discordapp.com/emojis/712618029539655711.png =32x32) [Pirate hook](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-hook)<br><br>

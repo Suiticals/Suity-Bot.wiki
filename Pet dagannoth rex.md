@@ -1,1 +1,1 @@
-![Pet dagannoth rex](https://cdn.discordapp.com/emojis/805449563698888706.png) [Pet dagannoth rex](https://github.com/Suiticals/Suity-Bot/wiki/Pet-dagannoth-rex)
+![Pet dagannoth rex](https://cdn.discordapp.com/emojis/805449563698888706.png =32x32) [Pet dagannoth rex](https://github.com/Suiticals/Suity-Bot/wiki/Pet-dagannoth-rex)<br><br>

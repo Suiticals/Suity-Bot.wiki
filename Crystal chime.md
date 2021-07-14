@@ -1,1 +1,1 @@
-![Crystal chime](https://cdn.discordapp.com/emojis/786711165266690139.png) [Crystal chime](https://github.com/Suiticals/Suity-Bot/wiki/Crystal-chime)
+![Crystal chime](https://cdn.discordapp.com/emojis/786711165266690139.png =32x32) [Crystal chime](https://github.com/Suiticals/Suity-Bot/wiki/Crystal-chime)<br><br>

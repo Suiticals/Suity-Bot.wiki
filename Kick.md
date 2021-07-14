@@ -1,1 +1,1 @@
-![Kick](https://cdn.discordapp.com/emojis/797290614911533106.png) [Kick](https://github.com/Suiticals/Suity-Bot/wiki/Kick)
+![Kick](https://cdn.discordapp.com/emojis/797290614911533106.png =32x32) [Kick](https://github.com/Suiticals/Suity-Bot/wiki/Kick)<br><br>

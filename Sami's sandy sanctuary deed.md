@@ -1,1 +1,1 @@
-![Sami's sandy sanctuary deed](https://cdn.discordapp.com/emojis/860931756000280606.png) [Sami's sandy sanctuary deed](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-sandy-sanctuary-deed)
+![Sami's sandy sanctuary deed](https://cdn.discordapp.com/emojis/860931756000280606.png =32x32) [Sami's sandy sanctuary deed](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-sandy-sanctuary-deed)<br><br>

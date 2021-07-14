@@ -1,1 +1,1 @@
-![Rock-shell recipe](https://cdn.discordapp.com/emojis/805449563606483025.png) [Rock-shell recipe](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-recipe)
+![Rock-shell recipe](https://cdn.discordapp.com/emojis/805449563606483025.png =32x32) [Rock-shell recipe](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-recipe)<br><br>

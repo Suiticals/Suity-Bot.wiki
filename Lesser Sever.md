@@ -1,1 +1,1 @@
-![Lesser Sever](https://cdn.discordapp.com/emojis/800136915289374760.png) [Lesser Sever](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Sever)
+![Lesser Sever](https://cdn.discordapp.com/emojis/800136915289374760.png =32x32) [Lesser Sever](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Sever)<br><br>

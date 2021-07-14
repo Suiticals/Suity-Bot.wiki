@@ -1,1 +1,1 @@
-![Shock](https://cdn.discordapp.com/emojis/800146368042631238.png) [Shock](https://github.com/Suiticals/Suity-Bot/wiki/Shock)
+![Shock](https://cdn.discordapp.com/emojis/800146368042631238.png =32x32) [Shock](https://github.com/Suiticals/Suity-Bot/wiki/Shock)<br><br>

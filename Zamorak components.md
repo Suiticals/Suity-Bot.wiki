@@ -1,1 +1,1 @@
-![Zamorak components](https://cdn.discordapp.com/emojis/802914620687253564.png) [Zamorak components](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak-components)
+![Zamorak components](https://cdn.discordapp.com/emojis/802914620687253564.png =32x32) [Zamorak components](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak-components)<br><br>

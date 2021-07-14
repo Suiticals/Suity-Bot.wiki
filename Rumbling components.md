@@ -1,1 +1,1 @@
-![Rumbling components](https://cdn.discordapp.com/emojis/802914620334538762.png) [Rumbling components](https://github.com/Suiticals/Suity-Bot/wiki/Rumbling-components)
+![Rumbling components](https://cdn.discordapp.com/emojis/802914620334538762.png =32x32) [Rumbling components](https://github.com/Suiticals/Suity-Bot/wiki/Rumbling-components)<br><br>

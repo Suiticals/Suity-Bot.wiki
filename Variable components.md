@@ -1,1 +1,1 @@
-![Variable components](https://cdn.discordapp.com/emojis/802914620045393920.png) [Variable components](https://github.com/Suiticals/Suity-Bot/wiki/Variable-components)
+![Variable components](https://cdn.discordapp.com/emojis/802914620045393920.png =32x32) [Variable components](https://github.com/Suiticals/Suity-Bot/wiki/Variable-components)<br><br>

@@ -1,1 +1,1 @@
-![Gianne's cook book](https://cdn.discordapp.com/emojis/787682804447707156.png) [Gianne's cook book](https://github.com/Suiticals/Suity-Bot/wiki/Gianne's-cook-book)
+![Gianne's cook book](https://cdn.discordapp.com/emojis/787682804447707156.png =32x32) [Gianne's cook book](https://github.com/Suiticals/Suity-Bot/wiki/Gianne's-cook-book)<br><br>

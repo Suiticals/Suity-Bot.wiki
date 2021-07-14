@@ -1,1 +1,1 @@
-![Punish](https://cdn.discordapp.com/emojis/800136915055542302.png) [Punish](https://github.com/Suiticals/Suity-Bot/wiki/Punish)
+![Punish](https://cdn.discordapp.com/emojis/800136915055542302.png =32x32) [Punish](https://github.com/Suiticals/Suity-Bot/wiki/Punish)<br><br>

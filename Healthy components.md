@@ -1,1 +1,1 @@
-![Healthy components](https://cdn.discordapp.com/emojis/802914620405973022.png) [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components)
+![Healthy components](https://cdn.discordapp.com/emojis/802914620405973022.png =32x32) [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components)<br><br>

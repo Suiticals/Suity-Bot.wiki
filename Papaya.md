@@ -1,1 +1,1 @@
-![Papaya](https://cdn.discordapp.com/emojis/786963136291930203.png) [Papaya](https://github.com/Suiticals/Suity-Bot/wiki/Papaya)
+![Papaya](https://cdn.discordapp.com/emojis/786963136291930203.png =32x32) [Papaya](https://github.com/Suiticals/Suity-Bot/wiki/Papaya)<br><br>

@@ -1,1 +1,1 @@
-![Culinary components](https://cdn.discordapp.com/emojis/802914620217884712.png) [Culinary components](https://github.com/Suiticals/Suity-Bot/wiki/Culinary-components)
+![Culinary components](https://cdn.discordapp.com/emojis/802914620217884712.png =32x32) [Culinary components](https://github.com/Suiticals/Suity-Bot/wiki/Culinary-components)<br><br>

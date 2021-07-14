@@ -1,1 +1,1 @@
-![Lemon seed](https://cdn.discordapp.com/emojis/787681514363027476.png) [Lemon seed](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-seed)
+![Lemon seed](https://cdn.discordapp.com/emojis/787681514363027476.png =32x32) [Lemon seed](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-seed)<br><br>

@@ -1,1 +1,1 @@
-![Mystical mirror](https://cdn.discordapp.com/emojis/786706363816476672.png) [Mystical mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mystical-mirror)
+![Mystical mirror](https://cdn.discordapp.com/emojis/786706363816476672.png =32x32) [Mystical mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mystical-mirror)<br><br>

@@ -1,1 +1,1 @@
-![Grand Tree loot bag](https://cdn.discordapp.com/emojis/786703772214099970.png) [Grand Tree loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Grand-Tree-loot-bag)
+![Grand Tree loot bag](https://cdn.discordapp.com/emojis/786703772214099970.png =32x32) [Grand Tree loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Grand-Tree-loot-bag)<br><br>

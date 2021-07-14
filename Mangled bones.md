@@ -1,1 +1,1 @@
-![Mangled bones](https://cdn.discordapp.com/emojis/786711165261578261.png) [Mangled bones](https://github.com/Suiticals/Suity-Bot/wiki/Mangled-bones)
+![Mangled bones](https://cdn.discordapp.com/emojis/786711165261578261.png =32x32) [Mangled bones](https://github.com/Suiticals/Suity-Bot/wiki/Mangled-bones)<br><br>

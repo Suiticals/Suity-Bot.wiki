@@ -1,1 +1,1 @@
-![Ghul pot](https://cdn.discordapp.com/emojis/855097266003509281.png) [Ghul pot](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-pot)
+![Ghul pot](https://cdn.discordapp.com/emojis/855097266003509281.png =32x32) [Ghul pot](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-pot)<br><br>

@@ -1,1 +1,1 @@
-![Karamjan rum](https://cdn.discordapp.com/emojis/712614738663571526.png) [Karamjan rum](https://github.com/Suiticals/Suity-Bot/wiki/Karamjan-rum)
+![Karamjan rum](https://cdn.discordapp.com/emojis/712614738663571526.png =32x32) [Karamjan rum](https://github.com/Suiticals/Suity-Bot/wiki/Karamjan-rum)<br><br>

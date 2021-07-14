@@ -1,1 +1,1 @@
-![Jangerberries](https://cdn.discordapp.com/emojis/665782644352745483.png) [Jangerberries](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberries)
+![Jangerberries](https://cdn.discordapp.com/emojis/665782644352745483.png =32x32) [Jangerberries](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberries)<br><br>

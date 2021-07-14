@@ -1,1 +1,1 @@
-![Saradomin hilt](https://cdn.discordapp.com/emojis/805468014098120725.png) [Saradomin hilt](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-hilt)
+![Saradomin hilt](https://cdn.discordapp.com/emojis/805468014098120725.png =32x32) [Saradomin hilt](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-hilt)<br><br>

@@ -1,1 +1,1 @@
-![Hand of mute](https://cdn.discordapp.com/emojis/860931756034883604.png) [Hand of mute](https://github.com/Suiticals/Suity-Bot/wiki/Hand-of-mute)
+![Hand of mute](https://cdn.discordapp.com/emojis/860931756034883604.png =32x32) [Hand of mute](https://github.com/Suiticals/Suity-Bot/wiki/Hand-of-mute)<br><br>

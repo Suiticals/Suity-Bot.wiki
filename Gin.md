@@ -1,1 +1,1 @@
-![Gin](https://cdn.discordapp.com/emojis/786963136217088052.png) [Gin](https://github.com/Suiticals/Suity-Bot/wiki/Gin)
+![Gin](https://cdn.discordapp.com/emojis/786963136217088052.png =32x32) [Gin](https://github.com/Suiticals/Suity-Bot/wiki/Gin)<br><br>

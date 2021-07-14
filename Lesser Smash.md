@@ -1,1 +1,1 @@
-![Lesser Smash](https://cdn.discordapp.com/emojis/800136914681724938.png) [Lesser Smash](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Smash)
+![Lesser Smash](https://cdn.discordapp.com/emojis/800136914681724938.png =32x32) [Lesser Smash](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-Smash)<br><br>

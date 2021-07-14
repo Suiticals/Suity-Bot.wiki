@@ -1,1 +1,1 @@
-![Tensile parts](https://cdn.discordapp.com/emojis/802910118931857438.png) [Tensile parts](https://github.com/Suiticals/Suity-Bot/wiki/Tensile-parts)
+![Tensile parts](https://cdn.discordapp.com/emojis/802910118931857438.png =32x32) [Tensile parts](https://github.com/Suiticals/Suity-Bot/wiki/Tensile-parts)<br><br>

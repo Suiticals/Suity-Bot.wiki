@@ -1,1 +1,1 @@
-![Deflecting parts](https://cdn.discordapp.com/emojis/802910118701563945.png) [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts)
+![Deflecting parts](https://cdn.discordapp.com/emojis/802910118701563945.png =32x32) [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts)<br><br>

@@ -1,1 +1,1 @@
-![Light components](https://cdn.discordapp.com/emojis/802914620041592912.png) [Light components](https://github.com/Suiticals/Suity-Bot/wiki/Light-components)
+![Light components](https://cdn.discordapp.com/emojis/802914620041592912.png =32x32) [Light components](https://github.com/Suiticals/Suity-Bot/wiki/Light-components)<br><br>

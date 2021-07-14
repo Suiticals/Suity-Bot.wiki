@@ -1,1 +1,1 @@
-![Gloves of subjugation](https://cdn.discordapp.com/emojis/805468014103101471.png) [Gloves of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Gloves-of-subjugation)
+![Gloves of subjugation](https://cdn.discordapp.com/emojis/805468014103101471.png =32x32) [Gloves of subjugation](https://github.com/Suiticals/Suity-Bot/wiki/Gloves-of-subjugation)<br><br>

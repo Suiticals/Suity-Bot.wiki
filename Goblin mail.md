@@ -1,1 +1,1 @@
-![Goblin mail](https://cdn.discordapp.com/emojis/661749102853357589.png) [Goblin mail](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-mail)
+![Goblin mail](https://cdn.discordapp.com/emojis/661749102853357589.png =32x32) [Goblin mail](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-mail)<br><br>

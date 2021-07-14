@@ -1,1 +1,1 @@
-![Reflect](https://cdn.discordapp.com/emojis/800230074833436672.png) [Reflect](https://github.com/Suiticals/Suity-Bot/wiki/Reflect)
+![Reflect](https://cdn.discordapp.com/emojis/800230074833436672.png =32x32) [Reflect](https://github.com/Suiticals/Suity-Bot/wiki/Reflect)<br><br>

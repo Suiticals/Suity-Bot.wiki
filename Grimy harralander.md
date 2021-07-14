@@ -1,1 +1,1 @@
-![Grimy harralander](https://cdn.discordapp.com/emojis/663135789424574507.png) [Grimy harralander](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-harralander)
+![Grimy harralander](https://cdn.discordapp.com/emojis/663135789424574507.png =32x32) [Grimy harralander](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-harralander)<br><br>

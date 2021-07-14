@@ -1,1 +1,1 @@
-![Precious components](https://cdn.discordapp.com/emojis/802914620376481812.png) [Precious components](https://github.com/Suiticals/Suity-Bot/wiki/Precious-components)
+![Precious components](https://cdn.discordapp.com/emojis/802914620376481812.png =32x32) [Precious components](https://github.com/Suiticals/Suity-Bot/wiki/Precious-components)<br><br>

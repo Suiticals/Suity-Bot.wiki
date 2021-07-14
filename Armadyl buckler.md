@@ -1,1 +1,1 @@
-![Armadyl buckler](https://cdn.discordapp.com/emojis/805468014019477514.png) [Armadyl buckler](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-buckler)
+![Armadyl buckler](https://cdn.discordapp.com/emojis/805468014019477514.png =32x32) [Armadyl buckler](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-buckler)<br><br>

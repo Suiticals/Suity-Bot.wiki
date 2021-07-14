@@ -1,1 +1,1 @@
-![Manta ray bait](https://cdn.discordapp.com/emojis/824710828207898652.png) [Manta ray bait](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-bait)
+![Manta ray bait](https://cdn.discordapp.com/emojis/824710828207898652.png =32x32) [Manta ray bait](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-bait)<br><br>

@@ -1,1 +1,1 @@
-![Golden lamb](https://cdn.discordapp.com/emojis/786971837410050061.png) [Golden lamb](https://github.com/Suiticals/Suity-Bot/wiki/Golden-lamb)
+![Golden lamb](https://cdn.discordapp.com/emojis/786971837410050061.png =32x32) [Golden lamb](https://github.com/Suiticals/Suity-Bot/wiki/Golden-lamb)<br><br>

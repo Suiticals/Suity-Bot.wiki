@@ -1,1 +1,1 @@
-![Grimy kwuarm](https://cdn.discordapp.com/emojis/663136642227503154.png) [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm)
+![Grimy kwuarm](https://cdn.discordapp.com/emojis/663136642227503154.png =32x32) [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm)<br><br>

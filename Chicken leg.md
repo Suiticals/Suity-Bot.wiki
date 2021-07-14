@@ -1,1 +1,1 @@
-![Chicken leg](https://cdn.discordapp.com/emojis/786985712683057203.png) [Chicken leg](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-leg)
+![Chicken leg](https://cdn.discordapp.com/emojis/786985712683057203.png =32x32) [Chicken leg](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-leg)<br><br>

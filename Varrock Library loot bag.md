@@ -1,1 +1,1 @@
-![Varrock Library loot bag](https://cdn.discordapp.com/emojis/786703772214099970.png) [Varrock Library loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-loot-bag)
+![Varrock Library loot bag](https://cdn.discordapp.com/emojis/786703772214099970.png =32x32) [Varrock Library loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-loot-bag)<br><br>

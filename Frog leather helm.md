@@ -1,1 +1,1 @@
-None [Frog leather helm](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-helm)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 20<br>
+None [Frog leather helm](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-helm)<br><br>===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png =32x32) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 20<br>

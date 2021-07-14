@@ -1,1 +1,1 @@
-![Coins](https://cdn.discordapp.com/emojis/675488209249239061.png) [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins)
+![Coins](https://cdn.discordapp.com/emojis/675488209249239061.png =32x32) [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins)<br><br>

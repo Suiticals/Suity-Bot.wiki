@@ -1,1 +1,1 @@
-![White gloves](https://cdn.discordapp.com/emojis/787449977219579924.png) [White gloves](https://github.com/Suiticals/Suity-Bot/wiki/White-gloves)
+![White gloves](https://cdn.discordapp.com/emojis/787449977219579924.png =32x32) [White gloves](https://github.com/Suiticals/Suity-Bot/wiki/White-gloves)<br><br>

@@ -1,1 +1,1 @@
-![White full helm](https://cdn.discordapp.com/emojis/787449977248415775.png) [White full helm](https://github.com/Suiticals/Suity-Bot/wiki/White-full-helm)
+![White full helm](https://cdn.discordapp.com/emojis/787449977248415775.png =32x32) [White full helm](https://github.com/Suiticals/Suity-Bot/wiki/White-full-helm)<br><br>

@@ -1,1 +1,1 @@
-![Ice cubes](https://cdn.discordapp.com/emojis/786985713018470450.png) [Ice cubes](https://github.com/Suiticals/Suity-Bot/wiki/Ice-cubes)
+![Ice cubes](https://cdn.discordapp.com/emojis/786985713018470450.png =32x32) [Ice cubes](https://github.com/Suiticals/Suity-Bot/wiki/Ice-cubes)<br><br>

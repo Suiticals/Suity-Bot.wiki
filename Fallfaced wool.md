@@ -1,1 +1,1 @@
-![Fallfaced wool](https://cdn.discordapp.com/emojis/786985712775462932.png) [Fallfaced wool](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-wool)
+![Fallfaced wool](https://cdn.discordapp.com/emojis/786985712775462932.png =32x32) [Fallfaced wool](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-wool)<br><br>

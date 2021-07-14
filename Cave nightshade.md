@@ -1,1 +1,1 @@
-![Cave nightshade](https://cdn.discordapp.com/emojis/808814341654183938.png) [Cave nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade)
+![Cave nightshade](https://cdn.discordapp.com/emojis/808814341654183938.png =32x32) [Cave nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade)<br><br>

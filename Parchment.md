@@ -1,1 +1,1 @@
-![Parchment](https://cdn.discordapp.com/emojis/855097266459901962.png) [Parchment](https://github.com/Suiticals/Suity-Bot/wiki/Parchment)
+![Parchment](https://cdn.discordapp.com/emojis/855097266459901962.png =32x32) [Parchment](https://github.com/Suiticals/Suity-Bot/wiki/Parchment)<br><br>

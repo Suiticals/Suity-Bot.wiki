@@ -1,1 +1,1 @@
-![Dazing Shot](https://cdn.discordapp.com/emojis/800146368286294027.png) [Dazing Shot](https://github.com/Suiticals/Suity-Bot/wiki/Dazing-Shot)
+![Dazing Shot](https://cdn.discordapp.com/emojis/800146368286294027.png =32x32) [Dazing Shot](https://github.com/Suiticals/Suity-Bot/wiki/Dazing-Shot)<br><br>

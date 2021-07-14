@@ -1,1 +1,1 @@
-![Momentum](https://cdn.discordapp.com/emojis/673880725631795230.png) [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum)
+![Momentum](https://cdn.discordapp.com/emojis/673880725631795230.png =32x32) [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum)<br><br>

@@ -1,1 +1,1 @@
-![Marid spout](https://cdn.discordapp.com/emojis/855097266019893260.png) [Marid spout](https://github.com/Suiticals/Suity-Bot/wiki/Marid-spout)
+![Marid spout](https://cdn.discordapp.com/emojis/855097266019893260.png =32x32) [Marid spout](https://github.com/Suiticals/Suity-Bot/wiki/Marid-spout)<br><br>

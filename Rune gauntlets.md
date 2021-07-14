@@ -1,1 +1,1 @@
-![Rune gauntlets](https://cdn.discordapp.com/emojis/787101533636526101.png) [Rune gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Rune-gauntlets)
+![Rune gauntlets](https://cdn.discordapp.com/emojis/787101533636526101.png =32x32) [Rune gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Rune-gauntlets)<br><br>

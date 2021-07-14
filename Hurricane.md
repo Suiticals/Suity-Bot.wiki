@@ -1,1 +1,1 @@
-![Hurricane](https://cdn.discordapp.com/emojis/800136914661408779.png) [Hurricane](https://github.com/Suiticals/Suity-Bot/wiki/Hurricane)
+![Hurricane](https://cdn.discordapp.com/emojis/800136914661408779.png =32x32) [Hurricane](https://github.com/Suiticals/Suity-Bot/wiki/Hurricane)<br><br>

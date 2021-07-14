@@ -1,1 +1,1 @@
-![Summer sq'irk seed](https://cdn.discordapp.com/emojis/787677171598360578.png) [Summer sq'irk seed](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-seed)
+![Summer sq'irk seed](https://cdn.discordapp.com/emojis/787677171598360578.png =32x32) [Summer sq'irk seed](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-seed)<br><br>

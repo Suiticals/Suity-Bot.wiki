@@ -1,1 +1,1 @@
-![Pantheon relic](https://cdn.discordapp.com/emojis/860931755834081291.png) [Pantheon relic](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-relic)
+![Pantheon relic](https://cdn.discordapp.com/emojis/860931755834081291.png =32x32) [Pantheon relic](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-relic)<br><br>

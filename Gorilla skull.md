@@ -1,1 +1,1 @@
-![Gorilla skull](https://cdn.discordapp.com/emojis/860931756266094612.png) [Gorilla skull](https://github.com/Suiticals/Suity-Bot/wiki/Gorilla-skull)
+![Gorilla skull](https://cdn.discordapp.com/emojis/860931756266094612.png =32x32) [Gorilla skull](https://github.com/Suiticals/Suity-Bot/wiki/Gorilla-skull)<br><br>

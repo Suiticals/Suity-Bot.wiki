@@ -1,1 +1,1 @@
-![Sacrifice](https://cdn.discordapp.com/emojis/800230075165179926.png) [Sacrifice](https://github.com/Suiticals/Suity-Bot/wiki/Sacrifice)
+![Sacrifice](https://cdn.discordapp.com/emojis/800230075165179926.png =32x32) [Sacrifice](https://github.com/Suiticals/Suity-Bot/wiki/Sacrifice)<br><br>

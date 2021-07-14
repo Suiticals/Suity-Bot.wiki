@@ -1,1 +1,1 @@
-![Cowhide](https://cdn.discordapp.com/emojis/661749038844084234.png) [Cowhide](https://github.com/Suiticals/Suity-Bot/wiki/Cowhide)
+![Cowhide](https://cdn.discordapp.com/emojis/661749038844084234.png =32x32) [Cowhide](https://github.com/Suiticals/Suity-Bot/wiki/Cowhide)<br><br>

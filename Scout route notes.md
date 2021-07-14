@@ -1,1 +1,1 @@
-![Scout route notes](https://cdn.discordapp.com/emojis/712614575916449904.png) [Scout route notes](https://github.com/Suiticals/Suity-Bot/wiki/Scout-route-notes)
+![Scout route notes](https://cdn.discordapp.com/emojis/712614575916449904.png =32x32) [Scout route notes](https://github.com/Suiticals/Suity-Bot/wiki/Scout-route-notes)<br><br>

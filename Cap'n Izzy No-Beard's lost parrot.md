@@ -1,1 +1,1 @@
-![Cap'n Izzy No-Beard's lost parrot](https://cdn.discordapp.com/emojis/824710829488210032.png) [Cap'n Izzy No-Beard's lost parrot](https://github.com/Suiticals/Suity-Bot/wiki/Cap'n-Izzy-No-Beard's-lost-parrot)
+![Cap'n Izzy No-Beard's lost parrot](https://cdn.discordapp.com/emojis/824710829488210032.png =32x32) [Cap'n Izzy No-Beard's lost parrot](https://github.com/Suiticals/Suity-Bot/wiki/Cap'n-Izzy-No-Beard's-lost-parrot)<br><br>

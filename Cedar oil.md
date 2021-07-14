@@ -1,1 +1,1 @@
-![Cedar oil](https://cdn.discordapp.com/emojis/860931755682037761.png) [Cedar oil](https://github.com/Suiticals/Suity-Bot/wiki/Cedar-oil)
+![Cedar oil](https://cdn.discordapp.com/emojis/860931755682037761.png =32x32) [Cedar oil](https://github.com/Suiticals/Suity-Bot/wiki/Cedar-oil)<br><br>

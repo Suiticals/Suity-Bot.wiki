@@ -1,1 +1,1 @@
-![Connector parts](https://cdn.discordapp.com/emojis/802910118639173682.png) [Connector parts](https://github.com/Suiticals/Suity-Bot/wiki/Connector-parts)
+![Connector parts](https://cdn.discordapp.com/emojis/802910118639173682.png =32x32) [Connector parts](https://github.com/Suiticals/Suity-Bot/wiki/Connector-parts)<br><br>

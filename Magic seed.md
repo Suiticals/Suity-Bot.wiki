@@ -1,1 +1,1 @@
-![Magic seed](https://cdn.discordapp.com/emojis/665782351481012235.png) [Magic seed](https://github.com/Suiticals/Suity-Bot/wiki/Magic-seed)
+![Magic seed](https://cdn.discordapp.com/emojis/665782351481012235.png =32x32) [Magic seed](https://github.com/Suiticals/Suity-Bot/wiki/Magic-seed)<br><br>

@@ -1,1 +1,1 @@
-![Limpwurt seed](https://cdn.discordapp.com/emojis/665791260120055809.png) [Limpwurt seed](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-seed)
+![Limpwurt seed](https://cdn.discordapp.com/emojis/665791260120055809.png =32x32) [Limpwurt seed](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-seed)<br><br>

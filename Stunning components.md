@@ -1,1 +1,1 @@
-![Stunning components](https://cdn.discordapp.com/emojis/802914620426682368.png) [Stunning components](https://github.com/Suiticals/Suity-Bot/wiki/Stunning-components)
+![Stunning components](https://cdn.discordapp.com/emojis/802914620426682368.png =32x32) [Stunning components](https://github.com/Suiticals/Suity-Bot/wiki/Stunning-components)<br><br>

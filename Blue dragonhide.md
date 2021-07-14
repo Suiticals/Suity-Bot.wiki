@@ -1,1 +1,1 @@
-![Blue dragonhide](https://cdn.discordapp.com/emojis/674023997817487361.png) [Blue dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide)
+![Blue dragonhide](https://cdn.discordapp.com/emojis/674023997817487361.png =32x32) [Blue dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide)<br><br>

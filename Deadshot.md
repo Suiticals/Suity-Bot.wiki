@@ -1,1 +1,1 @@
-![Deadshot](https://cdn.discordapp.com/emojis/800146368374243339.png) [Deadshot](https://github.com/Suiticals/Suity-Bot/wiki/Deadshot)
+![Deadshot](https://cdn.discordapp.com/emojis/800146368374243339.png =32x32) [Deadshot](https://github.com/Suiticals/Suity-Bot/wiki/Deadshot)<br><br>

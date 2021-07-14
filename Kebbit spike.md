@@ -1,1 +1,1 @@
-![Kebbit spike](https://cdn.discordapp.com/emojis/679067237893537805.png) [Kebbit spike](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-spike)
+![Kebbit spike](https://cdn.discordapp.com/emojis/679067237893537805.png =32x32) [Kebbit spike](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-spike)<br><br>

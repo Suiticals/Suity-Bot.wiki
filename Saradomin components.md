@@ -1,1 +1,1 @@
-![Saradomin components](https://cdn.discordapp.com/emojis/802914620146188328.png) [Saradomin components](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-components)
+![Saradomin components](https://cdn.discordapp.com/emojis/802914620146188328.png =32x32) [Saradomin components](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-components)<br><br>

@@ -1,1 +1,1 @@
-![Marid handle](https://cdn.discordapp.com/emojis/855097266398691358.png) [Marid handle](https://github.com/Suiticals/Suity-Bot/wiki/Marid-handle)
+![Marid handle](https://cdn.discordapp.com/emojis/855097266398691358.png =32x32) [Marid handle](https://github.com/Suiticals/Suity-Bot/wiki/Marid-handle)<br><br>

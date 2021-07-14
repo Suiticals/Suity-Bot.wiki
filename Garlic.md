@@ -1,1 +1,1 @@
-![Garlic](https://cdn.discordapp.com/emojis/786703772138471475.png) [Garlic](https://github.com/Suiticals/Suity-Bot/wiki/Garlic)
+![Garlic](https://cdn.discordapp.com/emojis/786703772138471475.png =32x32) [Garlic](https://github.com/Suiticals/Suity-Bot/wiki/Garlic)<br><br>

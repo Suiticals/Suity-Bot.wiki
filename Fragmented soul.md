@@ -1,1 +1,1 @@
-![Fragmented soul](https://cdn.discordapp.com/emojis/857741247116869673.png) [Fragmented soul](https://github.com/Suiticals/Suity-Bot/wiki/Fragmented-soul)
+![Fragmented soul](https://cdn.discordapp.com/emojis/857741247116869673.png =32x32) [Fragmented soul](https://github.com/Suiticals/Suity-Bot/wiki/Fragmented-soul)<br><br>

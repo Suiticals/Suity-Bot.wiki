@@ -1,1 +1,1 @@
-![Ushabti](https://cdn.discordapp.com/emojis/857741246906892299.png) [Ushabti](https://github.com/Suiticals/Suity-Bot/wiki/Ushabti)
+![Ushabti](https://cdn.discordapp.com/emojis/857741246906892299.png =32x32) [Ushabti](https://github.com/Suiticals/Suity-Bot/wiki/Ushabti)<br><br>

@@ -1,1 +1,1 @@
-![Onslaught](https://cdn.discordapp.com/emojis/800230075005534218.png) [Onslaught](https://github.com/Suiticals/Suity-Bot/wiki/Onslaught)
+![Onslaught](https://cdn.discordapp.com/emojis/800230075005534218.png =32x32) [Onslaught](https://github.com/Suiticals/Suity-Bot/wiki/Onslaught)<br><br>

@@ -1,1 +1,1 @@
-![Linseed pack](https://cdn.discordapp.com/emojis/666902485088075776.png) [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack)
+![Linseed pack](https://cdn.discordapp.com/emojis/666902485088075776.png =32x32) [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack)<br><br>

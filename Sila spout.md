@@ -1,1 +1,1 @@
-![Sila spout](https://cdn.discordapp.com/emojis/855097266511020032.png) [Sila spout](https://github.com/Suiticals/Suity-Bot/wiki/Sila-spout)
+![Sila spout](https://cdn.discordapp.com/emojis/855097266511020032.png =32x32) [Sila spout](https://github.com/Suiticals/Suity-Bot/wiki/Sila-spout)<br><br>

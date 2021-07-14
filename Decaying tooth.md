@@ -1,1 +1,1 @@
-![Decaying tooth](https://cdn.discordapp.com/emojis/805449563909521428.png) [Decaying tooth](https://github.com/Suiticals/Suity-Bot/wiki/Decaying-tooth)
+![Decaying tooth](https://cdn.discordapp.com/emojis/805449563909521428.png =32x32) [Decaying tooth](https://github.com/Suiticals/Suity-Bot/wiki/Decaying-tooth)<br><br>

@@ -1,1 +1,1 @@
-![Toolbelt strap](https://cdn.discordapp.com/emojis/824759358867898449.png) [Toolbelt strap](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt-strap)
+![Toolbelt strap](https://cdn.discordapp.com/emojis/824759358867898449.png =32x32) [Toolbelt strap](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt-strap)<br><br>

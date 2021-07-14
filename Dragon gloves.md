@@ -1,1 +1,1 @@
-![Dragon gloves](https://cdn.discordapp.com/emojis/787447300535615528.png) [Dragon gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gloves)
+![Dragon gloves](https://cdn.discordapp.com/emojis/787447300535615528.png =32x32) [Dragon gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gloves)<br><br>

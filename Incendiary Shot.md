@@ -1,1 +1,1 @@
-![Incendiary Shot](https://cdn.discordapp.com/emojis/800146368562724884.png) [Incendiary Shot](https://github.com/Suiticals/Suity-Bot/wiki/Incendiary-Shot)
+![Incendiary Shot](https://cdn.discordapp.com/emojis/800146368562724884.png =32x32) [Incendiary Shot](https://github.com/Suiticals/Suity-Bot/wiki/Incendiary-Shot)<br><br>

@@ -1,1 +1,1 @@
-![Dragon Breath](https://cdn.discordapp.com/emojis/800146368671776808.png) [Dragon Breath](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-Breath)
+![Dragon Breath](https://cdn.discordapp.com/emojis/800146368671776808.png =32x32) [Dragon Breath](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-Breath)<br><br>

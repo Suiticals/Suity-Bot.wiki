@@ -1,1 +1,1 @@
-None [Yak hide shield](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-shield)===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 15<br>
+None [Yak hide shield](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-shield)<br><br>===Requirements===<br>![Crafting](https://cdn.discordapp.com/emojis/557347209948168202.png =32x32) [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 15<br>

@@ -1,1 +1,1 @@
-![Grand menaphite gift offering](https://cdn.discordapp.com/emojis/855097266648907776.png) [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering)
+![Grand menaphite gift offering](https://cdn.discordapp.com/emojis/855097266648907776.png =32x32) [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering)<br><br>

@@ -1,1 +1,1 @@
-![Grapes](https://cdn.discordapp.com/emojis/712614514671091713.png) [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes)
+![Grapes](https://cdn.discordapp.com/emojis/712614514671091713.png =32x32) [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes)<br><br>

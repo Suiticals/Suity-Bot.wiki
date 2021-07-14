@@ -1,1 +1,1 @@
-![Slice](https://cdn.discordapp.com/emojis/797290614902226944.png) [Slice](https://github.com/Suiticals/Suity-Bot/wiki/Slice)
+![Slice](https://cdn.discordapp.com/emojis/797290614902226944.png =32x32) [Slice](https://github.com/Suiticals/Suity-Bot/wiki/Slice)<br><br>

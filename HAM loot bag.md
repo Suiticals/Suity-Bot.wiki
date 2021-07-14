@@ -1,1 +1,1 @@
-![HAM loot bag](https://cdn.discordapp.com/emojis/786703772806021120.png) [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag)
+![HAM loot bag](https://cdn.discordapp.com/emojis/786703772806021120.png =32x32) [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag)<br><br>

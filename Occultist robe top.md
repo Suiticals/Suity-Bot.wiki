@@ -1,1 +1,1 @@
-![Occultist robe top](https://cdn.discordapp.com/emojis/679132194463154207.png) [Occultist robe top](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-top)
+![Occultist robe top](https://cdn.discordapp.com/emojis/679132194463154207.png =32x32) [Occultist robe top](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-top)<br><br>

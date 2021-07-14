@@ -1,1 +1,1 @@
-![Occultist hat](https://cdn.discordapp.com/emojis/679132178042454066.png) [Occultist hat](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-hat)
+![Occultist hat](https://cdn.discordapp.com/emojis/679132178042454066.png =32x32) [Occultist hat](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-hat)<br><br>

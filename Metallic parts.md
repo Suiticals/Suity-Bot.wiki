@@ -1,1 +1,1 @@
-![Metallic parts](https://cdn.discordapp.com/emojis/802910118810353664.png) [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts)
+![Metallic parts](https://cdn.discordapp.com/emojis/802910118810353664.png =32x32) [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts)<br><br>

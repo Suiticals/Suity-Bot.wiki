@@ -1,1 +1,1 @@
-![Bandos tassets](https://cdn.discordapp.com/emojis/805468014010826772.png) [Bandos tassets](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-tassets)
+![Bandos tassets](https://cdn.discordapp.com/emojis/805468014010826772.png =32x32) [Bandos tassets](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-tassets)<br><br>
