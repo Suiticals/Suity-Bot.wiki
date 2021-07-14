@@ -1,1 +1,0 @@
-![Acadia funeral pyre](https://cdn.discordapp.com/emojis/39855097266515476521.png) Acadia funeral pyre
