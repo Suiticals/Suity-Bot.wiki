@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/678358380196134913.png width=20 height=20> [Feral kebbits](https://github.com/Suiticals/Suity-Bot/wiki/Feral-kebbits)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 28<br>
+<img src=https://cdn.discordapp.com/emojis/678358380196134913.png width=20 height=20> [Feral kebbits](https://github.com/Suiticals/Suity-Bot/wiki/Feral-kebbits)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 28

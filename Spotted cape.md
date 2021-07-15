@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/679122206319706152.png width=20 height=20> [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 68<br>
+<img src=https://cdn.discordapp.com/emojis/679122206319706152.png width=20 height=20> [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 68

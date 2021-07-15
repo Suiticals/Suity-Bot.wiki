@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/857741247014764554.png width=20 height=20> [Adamant mace](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-mace)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 30<br>
+<img src=https://cdn.discordapp.com/emojis/857741247014764554.png width=20 height=20> [Adamant mace](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-mace)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 30

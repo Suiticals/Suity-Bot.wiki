@@ -1,1 +1,6 @@
-None [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 21<br><img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division) research completed<br>
+None [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 21
+<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division) research completed

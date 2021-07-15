@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 22<br>
+<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 22

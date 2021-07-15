@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Magic fire](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fire)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking): 50<br>
+<img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Magic fire](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fire)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking): 50

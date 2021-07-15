@@ -1,1 +1,6 @@
-<img src=https://cdn.discordapp.com/emojis/660630415987703814.png width=20 height=20> [Bronze boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-boots)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing): 1<br><img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Metallurgy) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/660630415987703814.png width=20 height=20> [Bronze boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-boots)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing): 1
+<img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Metallurgy) research completed

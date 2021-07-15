@@ -1,1 +1,2 @@
-None [Druidic silk pack](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk-pack)<br><br>
+None [Druidic silk pack](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk-pack)
+

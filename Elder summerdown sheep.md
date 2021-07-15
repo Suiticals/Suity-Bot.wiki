@@ -1,1 +1,6 @@
-<img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Elder summerdown sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-summerdown-sheep)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 47<br><img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Elder summerdown sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-summerdown-sheep)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 47
+<img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm) research completed

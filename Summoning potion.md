@@ -1,1 +1,6 @@
-None [Summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Summoning-potion)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 13<br><img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) research completed<br>
+None [Summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Summoning-potion)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 13
+<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon) research completed

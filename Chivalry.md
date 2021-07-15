@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/860931755833950289.png width=20 height=20> [Chivalry](https://github.com/Suiticals/Suity-Bot/wiki/Chivalry)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 60<br>
+<img src=https://cdn.discordapp.com/emojis/860931755833950289.png width=20 height=20> [Chivalry](https://github.com/Suiticals/Suity-Bot/wiki/Chivalry)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 60

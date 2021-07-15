@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/860931755866325002.png width=20 height=20> [Unrelenting force](https://github.com/Suiticals/Suity-Bot/wiki/Unrelenting-force)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 38<br>
+<img src=https://cdn.discordapp.com/emojis/860931755866325002.png width=20 height=20> [Unrelenting force](https://github.com/Suiticals/Suity-Bot/wiki/Unrelenting-force)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 38

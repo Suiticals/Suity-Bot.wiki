@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/789986905684574220.png width=20 height=20> [Fire wave](https://github.com/Suiticals/Suity-Bot/wiki/Fire-wave)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 75<br>
+<img src=https://cdn.discordapp.com/emojis/789986905684574220.png width=20 height=20> [Fire wave](https://github.com/Suiticals/Suity-Bot/wiki/Fire-wave)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 75

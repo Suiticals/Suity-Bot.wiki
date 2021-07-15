@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/786963136515276820.png width=20 height=20> [Curry tree](https://github.com/Suiticals/Suity-Bot/wiki/Curry-tree)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 56<br>
+<img src=https://cdn.discordapp.com/emojis/786963136515276820.png width=20 height=20> [Curry tree](https://github.com/Suiticals/Suity-Bot/wiki/Curry-tree)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 56

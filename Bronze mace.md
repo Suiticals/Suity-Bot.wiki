@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/857741247002574878.png width=20 height=20> [Bronze mace](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-mace)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 1<br>
+<img src=https://cdn.discordapp.com/emojis/857741247002574878.png width=20 height=20> [Bronze mace](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-mace)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 1

@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-bush)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 52<br>
+<img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-bush)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 52

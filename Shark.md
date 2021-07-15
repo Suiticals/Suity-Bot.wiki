@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/663803302743375932.png width=20 height=20> [Shark](https://github.com/Suiticals/Suity-Bot/wiki/Shark)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 76<br>
+<img src=https://cdn.discordapp.com/emojis/663803302743375932.png width=20 height=20> [Shark](https://github.com/Suiticals/Suity-Bot/wiki/Shark)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 76

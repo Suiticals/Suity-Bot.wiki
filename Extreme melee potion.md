@@ -1,1 +1,6 @@
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-melee-potion)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 80<br>None [Desert combat potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-combat-potions) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-melee-potion)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 80
+None [Desert combat potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-combat-potions) research completed

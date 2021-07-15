@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-potion)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 3<br>
+<img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-potion)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore): 3

@@ -1,1 +1,6 @@
-<img src=https://cdn.discordapp.com/emojis/824710829944471652.png width=20 height=20> [Kyatt top](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-top)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 56<br><img src=https://cdn.discordapp.com/emojis/824710828569657375.png width=20 height=20> [Fur dressing](https://github.com/Suiticals/Suity-Bot/wiki/Fur-dressing) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/824710829944471652.png width=20 height=20> [Kyatt top](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-top)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting): 56
+<img src=https://cdn.discordapp.com/emojis/824710828569657375.png width=20 height=20> [Fur dressing](https://github.com/Suiticals/Suity-Bot/wiki/Fur-dressing) research completed

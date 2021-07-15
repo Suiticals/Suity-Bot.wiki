@@ -1,1 +1,6 @@
-<img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced lamb](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-lamb)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 57<br><img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced lamb](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-lamb)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 57
+<img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm) research completed

@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Forged chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Forged-chronicle)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district II](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-II) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Forged chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Forged-chronicle)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district II](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-II) research completed

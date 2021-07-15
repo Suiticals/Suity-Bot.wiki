@@ -1,1 +1,7 @@
-<img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summerdown sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sq'irk-juice)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 51<br><img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Sorcerer's garden](https://github.com/Suiticals/Suity-Bot/wiki/Sorcerer's-garden) research completed<br><img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summerdown sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sq'irk-juice)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 51
+<img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Sorcerer's garden](https://github.com/Suiticals/Suity-Bot/wiki/Sorcerer's-garden) research completed
+<img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm) research completed

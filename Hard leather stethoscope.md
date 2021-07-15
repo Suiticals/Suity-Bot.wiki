@@ -1,1 +1,7 @@
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 5<br><img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention): 5<br>None [Stethoscopes](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscopes) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 5
+<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention): 5
+None [Stethoscopes](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscopes) research completed

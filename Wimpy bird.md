@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/678356680567816251.png width=20 height=20> [Wimpy bird](https://github.com/Suiticals/Suity-Bot/wiki/Wimpy-bird)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 39<br>
+<img src=https://cdn.discordapp.com/emojis/678356680567816251.png width=20 height=20> [Wimpy bird](https://github.com/Suiticals/Suity-Bot/wiki/Wimpy-bird)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 39

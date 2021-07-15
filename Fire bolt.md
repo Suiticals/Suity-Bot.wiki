@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/789984727578705920.png width=20 height=20> [Fire bolt](https://github.com/Suiticals/Suity-Bot/wiki/Fire-bolt)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 35<br>
+<img src=https://cdn.discordapp.com/emojis/789984727578705920.png width=20 height=20> [Fire bolt](https://github.com/Suiticals/Suity-Bot/wiki/Fire-bolt)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting): 35

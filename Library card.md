@@ -1,1 +1,2 @@
-<img src=https://cdn.discordapp.com/emojis/808817057843642368.png width=20 height=20> [Library card](https://github.com/Suiticals/Suity-Bot/wiki/Library-card)<br><br>
+<img src=https://cdn.discordapp.com/emojis/808817057843642368.png width=20 height=20> [Library card](https://github.com/Suiticals/Suity-Bot/wiki/Library-card)
+

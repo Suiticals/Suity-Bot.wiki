@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/860937884193783849.png width=20 height=20> [Druidic robe top](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-robe-top)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 10<br>
+<img src=https://cdn.discordapp.com/emojis/860937884193783849.png width=20 height=20> [Druidic robe top](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-robe-top)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer): 10

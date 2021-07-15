@@ -1,1 +1,6 @@
-<img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome spice](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-spice)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 54<br><img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome cuisine](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-cuisine) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome spice](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-spice)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 54
+<img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome cuisine](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-cuisine) research completed

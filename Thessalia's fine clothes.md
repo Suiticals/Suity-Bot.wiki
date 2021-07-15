@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/712440359535509525.png width=20 height=20> [Thessalia's fine clothes](https://github.com/Suiticals/Suity-Bot/wiki/Thessalia's-fine-clothes)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 31<br>
+<img src=https://cdn.discordapp.com/emojis/712440359535509525.png width=20 height=20> [Thessalia's fine clothes](https://github.com/Suiticals/Suity-Bot/wiki/Thessalia's-fine-clothes)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 31

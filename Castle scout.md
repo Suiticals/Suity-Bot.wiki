@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/712440199661224027.png width=20 height=20> [Castle scout](https://github.com/Suiticals/Suity-Bot/wiki/Castle-scout)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 24<br>
+<img src=https://cdn.discordapp.com/emojis/712440199661224027.png width=20 height=20> [Castle scout](https://github.com/Suiticals/Suity-Bot/wiki/Castle-scout)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving): 24

@@ -1,1 +1,6 @@
-<img src=https://cdn.discordapp.com/emojis/678344619859378207.png width=20 height=20> [Rune chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-boots)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing): 40<br><img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail) research completed<br>
+<img src=https://cdn.discordapp.com/emojis/678344619859378207.png width=20 height=20> [Rune chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-boots)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing): 40
+<img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail) research completed

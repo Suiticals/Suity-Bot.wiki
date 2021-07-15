@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/663805166318780439.png width=20 height=20> [Lobster](https://github.com/Suiticals/Suity-Bot/wiki/Lobster)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 40<br>
+<img src=https://cdn.discordapp.com/emojis/663805166318780439.png width=20 height=20> [Lobster](https://github.com/Suiticals/Suity-Bot/wiki/Lobster)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 40

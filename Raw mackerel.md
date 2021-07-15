@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/663805530954792975.png width=20 height=20> [Raw mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Raw-mackerel)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 16<br>
+<img src=https://cdn.discordapp.com/emojis/663805530954792975.png width=20 height=20> [Raw mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Raw-mackerel)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing): 16

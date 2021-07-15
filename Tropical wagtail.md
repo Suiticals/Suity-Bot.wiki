@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/678356664935514124.png width=20 height=20> [Tropical wagtail](https://github.com/Suiticals/Suity-Bot/wiki/Tropical-wagtail)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 19<br>
+<img src=https://cdn.discordapp.com/emojis/678356664935514124.png width=20 height=20> [Tropical wagtail](https://github.com/Suiticals/Suity-Bot/wiki/Tropical-wagtail)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter): 19

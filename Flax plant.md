@@ -1,1 +1,5 @@
-<img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant)<br><br>### Requirements<br><br><img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 1<br>
+<img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant)
+
+### Requirements
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming): 1
