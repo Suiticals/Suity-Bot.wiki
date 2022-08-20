@@ -13,4 +13,7 @@ Theft became more organised, mere pickpockets became bandits. We called it organ
 
 * <img src=https://cdn.discordapp.com/emojis/660626058286202922.png width=20 height=20> [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 2
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Steal from Lumbridge church](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Steal-from-Lumbridge-church-(Research)) research
+

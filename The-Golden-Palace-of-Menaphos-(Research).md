@@ -23,4 +23,7 @@
 * <img src=https://cdn.discordapp.com/emojis/860937885435822090.png width=20 height=20> [Citharede hood](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-hood-(Item)): 800
 * <img src=https://cdn.discordapp.com/emojis/860937885519839242.png width=20 height=20> [Citharede robe top](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-robe-top-(Item)): 800
 * <img src=https://cdn.discordapp.com/emojis/860937885859315782.png width=20 height=20> [Citharede robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-robe-bottoms-(Item)): 800
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Sphinx chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Sphinx-chronicle-(Item)) recipe
+

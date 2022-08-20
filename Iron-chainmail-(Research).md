@@ -11,6 +11,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Iron chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-recipe-(Item)): 1
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/787453825715666945.png width=20 height=20> [Iron chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678339486584930335.png width=20 height=20> [Iron chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainbody-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678339511037591592.png width=20 height=20> [Iron chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainskirt-(Item)) recipe
@@ -18,3 +20,4 @@
 * <img src=https://cdn.discordapp.com/emojis/678339726750646282.png width=20 height=20> [Iron chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665310879587500033.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787453825715666945.png width=20 height=20> [Iron chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainmail-(Collection))
+

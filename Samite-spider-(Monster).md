@@ -18,7 +18,7 @@
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 ((50%))
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (50%)
 * No item ((50%))
 ## Skinning
 
@@ -30,5 +30,5 @@ Every kill will grant you special skinning loot and additional hunter experience
 
 These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/666407347735887872.png width=20 height=20> [Spider silk](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/666407347735887872.png width=20 height=20> [Spider silk](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-(Item)): 1 (40%)
 * No item ((60%))

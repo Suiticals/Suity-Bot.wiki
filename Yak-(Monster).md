@@ -36,5 +36,5 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/678347462053986331.png width=20 height=20> [Yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/678347462053986331.png width=20 height=20> [Yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-(Item)): 1 (40%)
 * No item ((60%))

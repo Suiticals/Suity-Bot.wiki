@@ -18,9 +18,9 @@
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (30%)
 * No item ((40%))
-* <img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=20 height=20> [Tattered shaman cloth](https://github.com/Suiticals/Suity-Bot/wiki/Tattered-shaman-cloth-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=20 height=20> [Tattered shaman cloth](https://github.com/Suiticals/Suity-Bot/wiki/Tattered-shaman-cloth-(Item)): 1 (30%)
 #### Pickpocketing
 
 

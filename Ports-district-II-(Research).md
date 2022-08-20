@@ -10,6 +10,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=20 height=20> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item)): 100,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/675521789065166848.png width=20 height=20> [Cactus](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-(Patch)) farming patch
 * <img src=https://cdn.discordapp.com/emojis/660629008228286496.png width=20 height=20> [Cedarwood tree](https://github.com/Suiticals/Suity-Bot/wiki/Cedarwood-tree-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952635383828.png width=20 height=20> [Cactus spine](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-spine-(Item)) recipe
@@ -20,3 +22,4 @@
 * <img src=https://cdn.discordapp.com/emojis/857741247027085323.png width=20 height=20> [Aloe](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855135585555578900.png width=20 height=20> [Ports district III](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-III-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos upper lower division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-upper-lower-division-(Research)) research
+

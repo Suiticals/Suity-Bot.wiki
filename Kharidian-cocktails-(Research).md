@@ -12,8 +12,11 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=20 height=20> [Kharidian cocktails recipe book](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-cocktails-recipe-book-(Item)): 1
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Cocktails-(Collection))
+

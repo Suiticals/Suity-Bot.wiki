@@ -19,9 +19,9 @@
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 ((50%))
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (50%)
 * No item ((49%))
-* <img src=https://cdn.discordapp.com/emojis/679132205708214294.png width=20 height=20> [Occultist robe bottom](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-bottom-(Item)): 1 ((1%))
+* <img src=https://cdn.discordapp.com/emojis/679132205708214294.png width=20 height=20> [Occultist robe bottom](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-bottom-(Item)): 1 (1%)
 ## Skinning
 
 Every kill will grant you special skinning loot and additional hunter experience. Skinning loot is in additional to regular loot.
@@ -37,5 +37,5 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/666408806103777281.png width=20 height=20> [Batwing](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/666408806103777281.png width=20 height=20> [Batwing](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-(Item)): 1 (40%)
 * No item ((60%))

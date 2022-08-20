@@ -17,6 +17,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 200,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Light relic of Tumeken](https://github.com/Suiticals/Suity-Bot/wiki/Light-relic-of-Tumeken-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Fertility relic of Elidinis](https://github.com/Suiticals/Suity-Bot/wiki/Fertility-relic-of-Elidinis-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Death relic of Ichtlarin](https://github.com/Suiticals/Suity-Bot/wiki/Death-relic-of-Ichtlarin-(Item)) recipe
@@ -26,3 +28,4 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Strength relic of Het](https://github.com/Suiticals/Suity-Bot/wiki/Strength-relic-of-Het-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Wisdom relic of Scabaras](https://github.com/Suiticals/Suity-Bot/wiki/Wisdom-relic-of-Scabaras-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert Pantheon II](https://github.com/Suiticals/Suity-Bot/wiki/Desert-Pantheon-II-(Research)) research
+

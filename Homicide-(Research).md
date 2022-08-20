@@ -9,6 +9,9 @@ We, uncivilised beings, began to fight amongst one another, leading to the death
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [World gate](https://github.com/Suiticals/Suity-Bot/wiki/World-gate-(Research)) research completed.
 
 
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> [Melee](https://github.com/Suiticals/Suity-Bot/wiki/Melee-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Kill-a-man-(Research)) research
+

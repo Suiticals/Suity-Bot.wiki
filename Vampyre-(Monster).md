@@ -22,10 +22,10 @@
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (30%)
 * No item ((49%))
-* <img src=https://cdn.discordapp.com/emojis/787710080056688641.png width=20 height=20> [Vampyre dust](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-dust-(Item)): 1 ((20%))
-* <img src=https://cdn.discordapp.com/emojis/679132194463154207.png width=20 height=20> [Occultist robe top](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-top-(Item)): 1 ((1%))
+* <img src=https://cdn.discordapp.com/emojis/787710080056688641.png width=20 height=20> [Vampyre dust](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-dust-(Item)): 1 (20%)
+* <img src=https://cdn.discordapp.com/emojis/679132194463154207.png width=20 height=20> [Occultist robe top](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-top-(Item)): 1 (1%)
 ## Tags
 
 `Undead` 

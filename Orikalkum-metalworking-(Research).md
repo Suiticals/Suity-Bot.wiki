@@ -12,6 +12,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Forcae's lost journal](https://github.com/Suiticals/Suity-Bot/wiki/Forcae's-lost-journal-(Item)): 1
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/824750617943474216.png width=20 height=20> [Orikalkum full helm](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-full-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617813581835.png width=20 height=20> [Orikalkum platebody](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-platebody-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617867845653.png width=20 height=20> [Orikalkum platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-platelegs-(Item)) recipe
@@ -27,3 +29,4 @@
 * <img src=https://cdn.discordapp.com/emojis/825799879065468979.png width=20 height=20> [Orikalkum armour set](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-armour-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710827780603966.png width=20 height=20> [Dragonfire shield smithing](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield-smithing-(Research)) research
+

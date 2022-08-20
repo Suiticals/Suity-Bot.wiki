@@ -24,6 +24,6 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (30%)
 * No item ((40%))
-* <img src=https://cdn.discordapp.com/emojis/789924171663540254.png width=20 height=20> [Fungal flake](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-flake-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/789924171663540254.png width=20 height=20> [Fungal flake](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-flake-(Item)): 1 (30%)

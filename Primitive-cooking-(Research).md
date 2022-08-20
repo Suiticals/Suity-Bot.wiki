@@ -10,6 +10,9 @@ Great discovery! We learned that heating our food over a fire makes it healthier
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Catch-some-minnow-(Research)) research completed.
 
 
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/584478059021860864.png width=20 height=20> [Range](https://github.com/Suiticals/Suity-Bot/wiki/Range-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Cook some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Cook-some-minnow-(Research)) research
+

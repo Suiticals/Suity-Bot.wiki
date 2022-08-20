@@ -30,8 +30,8 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Item)): 1 ((90%))
-* <img src=https://cdn.discordapp.com/emojis/860931756046680095.png width=20 height=20> [Menaphos slayer component](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-slayer-component-(Item)): 1 ((10%))
+* <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Item)): 1 (90%)
+* <img src=https://cdn.discordapp.com/emojis/860931756046680095.png width=20 height=20> [Menaphos slayer component](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-slayer-component-(Item)): 1 (10%)
 ## Tags
 
 `Akh` `Humanoid` 

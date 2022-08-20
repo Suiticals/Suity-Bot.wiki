@@ -22,8 +22,8 @@
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 (30%)
 * No item ((40%))
-* <img src=https://cdn.discordapp.com/emojis/787000993178058774.png width=20 height=20> [Sulphur](https://github.com/Suiticals/Suity-Bot/wiki/Sulphur-(Item)): 1 ((10%))
-* <img src=https://cdn.discordapp.com/emojis/786711165266690139.png width=20 height=20> [Crystal chime](https://github.com/Suiticals/Suity-Bot/wiki/Crystal-chime-(Item)): 30 ((10%))
-* <img src=https://cdn.discordapp.com/emojis/786711165506027550.png width=20 height=20> [Toad's legs](https://github.com/Suiticals/Suity-Bot/wiki/Toad's-legs-(Item)): 1 ((10%))
+* <img src=https://cdn.discordapp.com/emojis/787000993178058774.png width=20 height=20> [Sulphur](https://github.com/Suiticals/Suity-Bot/wiki/Sulphur-(Item)): 1 (10%)
+* <img src=https://cdn.discordapp.com/emojis/786711165266690139.png width=20 height=20> [Crystal chime](https://github.com/Suiticals/Suity-Bot/wiki/Crystal-chime-(Item)): 30 (10%)
+* <img src=https://cdn.discordapp.com/emojis/786711165506027550.png width=20 height=20> [Toad's legs](https://github.com/Suiticals/Suity-Bot/wiki/Toad's-legs-(Item)): 1 (10%)

@@ -13,5 +13,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 1,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246565842974.png width=20 height=20> [Kharidian slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-slayer-helmet-(Research)) research
+

@@ -10,6 +10,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/855135585596604467.png width=20 height=20> [Imperial district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-reputation-(Item)): 100,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/857741246536613948.png width=20 height=20> [Azure marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Azure-marble-statuette-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246654578729.png width=20 height=20> [Viridescent marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Viridescent-marble-statuette-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246546313286.png width=20 height=20> [Crimson marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Crimson-marble-statuette-(Item)) recipe
@@ -24,3 +26,4 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Calefaction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Calefaction-chronicle-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district III](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-III-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos upper lower division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-upper-lower-division-(Research)) research
+

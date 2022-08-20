@@ -13,5 +13,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 100
 * <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item)): 250
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786599107238166579.png width=20 height=20> [Cave horror](https://github.com/Suiticals/Suity-Bot/wiki/Cave-horror-(Monster))
+

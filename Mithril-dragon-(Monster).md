@@ -25,9 +25,9 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Item)): 2 ((40%))
+* <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Item)): 2 (40%)
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Mangled bones](https://github.com/Suiticals/Suity-Bot/wiki/Mangled-bones-(Item)): 1 (39.62%)
-* <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Chewed bones](https://github.com/Suiticals/Suity-Bot/wiki/Chewed-bones-(Item)): 1 ((20%))
+* <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Chewed bones](https://github.com/Suiticals/Suity-Bot/wiki/Chewed-bones-(Item)): 1 (20%)
 * <img src=https://cdn.discordapp.com/emojis/789925293434601503.png width=20 height=20> [Dragon ward](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-ward-(Item)): 1 (0.3%)
 * <img src=https://cdn.discordapp.com/emojis/824710822818218084.png width=20 height=20> [Draconic visage](https://github.com/Suiticals/Suity-Bot/wiki/Draconic-visage-(Item)): 1 (0.08%)
 ## Tags

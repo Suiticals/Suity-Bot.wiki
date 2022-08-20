@@ -13,6 +13,8 @@ We are the masters of efficiency now. Once we were bound to limitations, but tho
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune bar](https://github.com/Suiticals/Suity-Bot/wiki/Rune-bar-(Item)): 125
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/665787381667987456.png width=20 height=20> [Rune full helm](https://github.com/Suiticals/Suity-Bot/wiki/Rune-full-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665787429071880222.png width=20 height=20> [Rune platebody](https://github.com/Suiticals/Suity-Bot/wiki/Rune-platebody-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665787452354592818.png width=20 height=20> [Rune platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Rune-platelegs-(Item)) recipe
@@ -28,3 +30,4 @@ We are the masters of efficiency now. Once we were bound to limitations, but tho
 * <img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip rune equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-rune-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665787381667987456.png width=20 height=20> [Rune platemail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-platemail-(Collection))
+

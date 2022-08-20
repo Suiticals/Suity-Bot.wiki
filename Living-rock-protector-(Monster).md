@@ -27,5 +27,5 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/838517995700617238.png width=20 height=20> [Living minerals](https://github.com/Suiticals/Suity-Bot/wiki/Living-minerals-(Item)): 10 ((20%))
+* <img src=https://cdn.discordapp.com/emojis/838517995700617238.png width=20 height=20> [Living minerals](https://github.com/Suiticals/Suity-Bot/wiki/Living-minerals-(Item)): 10 (20%)
 * No item ((80%))

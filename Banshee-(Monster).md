@@ -19,9 +19,9 @@
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 ((40%))
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 (40%)
 * No item ((50%))
-* <img src=https://cdn.discordapp.com/emojis/787002906011500635.png width=20 height=20> [Tortured scream](https://github.com/Suiticals/Suity-Bot/wiki/Tortured-scream-(Item)): 1 ((10%))
+* <img src=https://cdn.discordapp.com/emojis/787002906011500635.png width=20 height=20> [Tortured scream](https://github.com/Suiticals/Suity-Bot/wiki/Tortured-scream-(Item)): 1 (10%)
 ## Tags
 
 `Undead` 

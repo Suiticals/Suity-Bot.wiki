@@ -11,6 +11,9 @@ We now understand that water has a multitude of uses. With our knowledge of glas
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item)): 100
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/709170689080557629.png width=20 height=20> [Chemistry](https://github.com/Suiticals/Suity-Bot/wiki/Chemistry-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Otto's herblore training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-herblore-training-(Research)) research
+

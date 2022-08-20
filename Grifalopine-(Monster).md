@@ -19,6 +19,6 @@
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 (30%)
 * No item ((40%))
-* <img src=https://cdn.discordapp.com/emojis/789924171407687700.png width=20 height=20> [Grifolic flake](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-flake-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/789924171407687700.png width=20 height=20> [Grifolic flake](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-flake-(Item)): 1 (30%)

@@ -15,6 +15,9 @@ The wizards at the tower have learned that by harnessing the power of the abyss,
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666404349752246282.png width=20 height=20> [Water rune](https://github.com/Suiticals/Suity-Bot/wiki/Water-rune-(Item)): 10
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/666405102428618762.png width=20 height=20> [Mist rune](https://github.com/Suiticals/Suity-Bot/wiki/Mist-rune-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Neutral runes](https://github.com/Suiticals/Suity-Bot/wiki/Neutral-runes-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mist runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mist-runes-(Research)) research
+

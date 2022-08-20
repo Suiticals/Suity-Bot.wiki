@@ -12,6 +12,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=20 height=20> [Sami's sandy sanctuary deed](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-sandy-sanctuary-deed-(Item)): 1
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Lion cub](https://github.com/Suiticals/Suity-Bot/wiki/Lion-cub-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Lion](https://github.com/Suiticals/Suity-Bot/wiki/Lion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Elder lion](https://github.com/Suiticals/Suity-Bot/wiki/Elder-lion-(Item)) recipe
@@ -34,3 +36,4 @@
 * <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Sami's large pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-large-pen-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787053054289641493.png width=20 height=20> [Sami's breeding pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-breeding-pen-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Big cats](https://github.com/Suiticals/Suity-Bot/wiki/Big-cats-(Collection))
+

@@ -37,5 +37,5 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/661749038844084234.png width=20 height=20> [Cowhide](https://github.com/Suiticals/Suity-Bot/wiki/Cowhide-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/661749038844084234.png width=20 height=20> [Cowhide](https://github.com/Suiticals/Suity-Bot/wiki/Cowhide-(Item)): 1 (50%)
 * No item ((50%))

@@ -13,7 +13,10 @@ Interesting, some metals are rarer than others and require extra care. The extra
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/972835239648964637.png width=20 height=20> [Silver ore](https://github.com/Suiticals/Suity-Bot/wiki/Silver-ore-(Item)): 100
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/708473302301016106.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Gold bar](https://github.com/Suiticals/Suity-Bot/wiki/Gold-bar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707368036998578217.png width=20 height=20> [Jewellery](https://github.com/Suiticals/Suity-Bot/wiki/Jewellery-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coinage](https://github.com/Suiticals/Suity-Bot/wiki/Coinage-(Research)) research
+

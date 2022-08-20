@@ -11,6 +11,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)): 750,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower regal division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-regal-division-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> [A zealous nature](https://github.com/Suiticals/Suity-Bot/wiki/A-zealous-nature-(Research)) research
@@ -26,3 +28,4 @@
 * <img src=https://cdn.discordapp.com/emojis/860937884651094057.png width=20 height=20> [Druidic silk](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk-(Item)) sold in the shop for  2 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
 * <img src=https://cdn.discordapp.com/emojis/860937884534308885.png width=20 height=20> [Reverence silk](https://github.com/Suiticals/Suity-Bot/wiki/Reverence-silk-(Item)) sold in the shop for  3 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
 * <img src=https://cdn.discordapp.com/emojis/860938991532638289.png width=20 height=20> [Menaphite silk](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-silk-(Item)) sold in the shop for  4 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
+

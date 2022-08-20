@@ -12,6 +12,8 @@ While mining, we have noticed that some rocks are much different. Some rocks hav
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/674023880125448212.png width=20 height=20> [Stone](https://github.com/Suiticals/Suity-Bot/wiki/Stone-(Item)): 10
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/582634804567212032.png width=20 height=20> [Copper ore](https://github.com/Suiticals/Suity-Bot/wiki/Copper-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/582634804525400092.png width=20 height=20> [Tin ore](https://github.com/Suiticals/Suity-Bot/wiki/Tin-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/583006412666306560.png width=20 height=20> [Iron ore](https://github.com/Suiticals/Suity-Bot/wiki/Iron-ore-(Item)) recipe
@@ -24,3 +26,4 @@ While mining, we have noticed that some rocks are much different. Some rocks hav
 * <img src=https://cdn.discordapp.com/emojis/824710827713626112.png width=20 height=20> [Orichalcite ore](https://github.com/Suiticals/Suity-Bot/wiki/Orichalcite-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617917390888.png width=20 height=20> [Drakolith](https://github.com/Suiticals/Suity-Bot/wiki/Drakolith-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Mine-some-ore-(Research)) research
+

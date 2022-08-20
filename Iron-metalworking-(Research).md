@@ -13,6 +13,8 @@ Our metallurgic skills have advanced. We are exiting the Bronze Age into a new, 
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron bar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-bar-(Item)): 20
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/665309713365336094.png width=20 height=20> [Iron full helm](https://github.com/Suiticals/Suity-Bot/wiki/Iron-full-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665309763768156180.png width=20 height=20> [Iron platebody](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platebody-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665309780973322280.png width=20 height=20> [Iron platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platelegs-(Item)) recipe
@@ -30,3 +32,4 @@ Our metallurgic skills have advanced. We are exiting the Bronze Age into a new, 
 * <img src=https://cdn.discordapp.com/emojis/665309697623982090.png width=20 height=20> [Iron chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-iron-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665309713365336094.png width=20 height=20> [Iron platemail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platemail-(Collection))
+

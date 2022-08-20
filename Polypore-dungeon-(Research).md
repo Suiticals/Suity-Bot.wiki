@@ -15,6 +15,8 @@ A Ramokee Skinweave who left her tribe because she was born into a role she did 
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 75
 * <img src=https://cdn.discordapp.com/emojis/582634804651229196.png width=20 height=20> [Bricks](https://github.com/Suiticals/Suity-Bot/wiki/Bricks-(Item)): 150
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)): 200
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/666407043221028894.png width=20 height=20> [Mycelium visor](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-visor-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/666407105527283723.png width=20 height=20> [Mycelium poncho](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-poncho-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/666407129896321056.png width=20 height=20> [Mycelium leggings](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-leggings-(Item)) recipe
@@ -29,3 +31,4 @@ A Ramokee Skinweave who left her tribe because she was born into a role she did 
 * <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Fungal rodent](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-rodent-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/789934593930690611.png width=20 height=20> [Fungal mage](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-mage-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifalopine](https://github.com/Suiticals/Suity-Bot/wiki/Grifalopine-(Monster))
+

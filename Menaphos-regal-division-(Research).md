@@ -27,6 +27,8 @@
 * <img src=https://cdn.discordapp.com/emojis/857741246541725697.png width=20 height=20> [Menaphite hood](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-hood-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/857741246566236201.png width=20 height=20> [Menaphite robe top](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-robe-top-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/857741246540808202.png width=20 height=20> [Menaphite robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-robe-bottoms-(Item)): 1,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb reeds](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-reeds-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb enchanted doors](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-enchanted-doors-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb obstacles](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-obstacles-(Item)) recipe
@@ -44,3 +46,4 @@
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb bats](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-bats-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266426347560.png width=20 height=20> [Lamps from the Golden City](https://github.com/Suiticals/Suity-Bot/wiki/Lamps-from-the-Golden-City-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos-(Research)) research
+

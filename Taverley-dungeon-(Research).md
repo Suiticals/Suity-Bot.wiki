@@ -12,9 +12,12 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786711165715087390.png width=20 height=20> [Dusty key](https://github.com/Suiticals/Suity-Bot/wiki/Dusty-key-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 300
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/679064081982029834.png width=20 height=20> [Giant bat](https://github.com/Suiticals/Suity-Bot/wiki/Giant-bat-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/679064712658550786.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/786599107246424074.png width=20 height=20> [Lesser demon](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-demon-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/786599107195174982.png width=20 height=20> [Greater demon](https://github.com/Suiticals/Suity-Bot/wiki/Greater-demon-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/786601279602032642.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/786599107136323634.png width=20 height=20> [Black demon](https://github.com/Suiticals/Suity-Bot/wiki/Black-demon-(Monster))
+

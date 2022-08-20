@@ -15,6 +15,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)): 500,000
+## Unlocks
+
 *  [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/982617311984889856.png width=20 height=20> [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Item)) recipe
@@ -30,3 +32,4 @@
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert survivalist potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-survivalist-potions-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert gathering potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-gathering-potions-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert naturalist potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-naturalist-potions-(Research)) research
+

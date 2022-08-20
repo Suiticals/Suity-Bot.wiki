@@ -13,4 +13,7 @@ We are getting better at every day at automating. We have learned from our mista
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel bar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-bar-(Item)): 50
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel girder](https://github.com/Suiticals/Suity-Bot/wiki/Steel-girder-(Item)) recipe
+

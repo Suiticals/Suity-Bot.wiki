@@ -9,6 +9,8 @@ We have begun extracting the newly discovered rare metals and we have discovered
 * <img src=https://cdn.discordapp.com/emojis/787004086087450624.png width=20 height=20> [Furnace](https://github.com/Suiticals/Suity-Bot/wiki/Furnace-(Research)) research completed.
 
 
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707365220640751636.png width=20 height=20> [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platebody-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707365236587495505.png width=20 height=20> [Bronze platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platelegs-(Item)) recipe
@@ -24,3 +26,4 @@ We have begun extracting the newly discovered rare metals and we have discovered
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Fletch-bronze-arrows-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip bronze equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-bronze-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze platemail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platemail-(Collection))
+

@@ -37,5 +37,5 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)): 3
+* <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)): 3 (50%)
 * No item ((50%))

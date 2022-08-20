@@ -12,6 +12,9 @@ We discovered that the timber burned to produce heat.
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/582613493077901364.png width=20 height=20> [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs-(Item)): 3
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Primitive cooking](https://github.com/Suiticals/Suity-Bot/wiki/Primitive-cooking-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make a fire](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-a-fire-(Research)) research
+

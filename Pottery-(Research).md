@@ -13,4 +13,7 @@ We've mastered the use of clay to create far subtler creations than from tools o
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/663808774204817462.png width=20 height=20> [Clay](https://github.com/Suiticals/Suity-Bot/wiki/Clay-(Item)): 5
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/663809030950617109.png width=20 height=20> [Pot](https://github.com/Suiticals/Suity-Bot/wiki/Pot-(Item)) recipe
+

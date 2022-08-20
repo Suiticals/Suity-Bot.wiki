@@ -10,6 +10,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Book on fur dressing](https://github.com/Suiticals/Suity-Bot/wiki/Book-on-fur-dressing-(Item)): 1
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Larupia hat](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-hat-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710830054309908.png width=20 height=20> [Larupia top](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-top-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710823099760721.png width=20 height=20> [Larupia legs](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-legs-(Item)) recipe
@@ -19,3 +21,4 @@
 * <img src=https://cdn.discordapp.com/emojis/824710830079344691.png width=20 height=20> [Kyatt hat](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-hat-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710829944471652.png width=20 height=20> [Kyatt top](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-top-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710828904153108.png width=20 height=20> [Kyatt legs](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-legs-(Item)) recipe
+

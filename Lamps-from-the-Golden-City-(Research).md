@@ -10,6 +10,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)): 25,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/855097266426347560.png width=20 height=20> [Lamp of the Djinn](https://github.com/Suiticals/Suity-Bot/wiki/Lamp-of-the-Djinn-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266390302720.png width=20 height=20> [Ghul lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-lamp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266503286844.png width=20 height=20> [Ifrit lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-lamp-(Item)) recipe
@@ -17,3 +19,4 @@
 * <img src=https://cdn.discordapp.com/emojis/855097266306416661.png width=20 height=20> [Sila lamp](https://github.com/Suiticals/Suity-Bot/wiki/Sila-lamp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266616533022.png width=20 height=20> [Vetal lamp](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-lamp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [A whole new world](https://github.com/Suiticals/Suity-Bot/wiki/A-whole-new-world-(Research)) research
+

@@ -13,6 +13,8 @@ We are nearly at our peak, but there is still work to be done. We have exerted d
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/985463912176705536.png width=20 height=20> [Adamant bar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-bar-(Item)): 80
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/665782764859162631.png width=20 height=20> [Adamant full helm](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-full-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/676236717253984286.png width=20 height=20> [Adamant platebody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platebody-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665787062615801906.png width=20 height=20> [Adamant platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platelegs-(Item)) recipe
@@ -28,3 +30,4 @@ We are nearly at our peak, but there is still work to be done. We have exerted d
 * <img src=https://cdn.discordapp.com/emojis/665782734974746624.png width=20 height=20> [Adamant chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip adamant equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-adamant-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665782764859162631.png width=20 height=20> [Adamant platemail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platemail-(Collection))
+

@@ -29,8 +29,8 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/860931756001460294.png width=20 height=20> [Salawa tooth](https://github.com/Suiticals/Suity-Bot/wiki/Salawa-tooth-(Item)): 1 ((30%))
-* <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/860931756001460294.png width=20 height=20> [Salawa tooth](https://github.com/Suiticals/Suity-Bot/wiki/Salawa-tooth-(Item)): 1 (30%)
+* <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Item)): 1 (30%)
 * No item ((40%))
 ## Tags
 

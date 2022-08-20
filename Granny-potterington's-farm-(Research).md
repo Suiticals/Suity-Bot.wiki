@@ -10,6 +10,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/787003258441957477.png width=20 height=20> [Granny potterington's will](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-will-(Item)): 1
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/787053054289641493.png width=20 height=20> [Breeding pen](https://github.com/Suiticals/Suity-Bot/wiki/Breeding-pen-(Patch)) farming patch
 * <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Brown-rabbit-(Item)) recipe
@@ -120,3 +122,4 @@
 * <img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=20 height=20> [Yak](https://github.com/Suiticals/Suity-Bot/wiki/Yak-(Collection))
 * <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-(Collection))
 * <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Dragon](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-(Collection))
+

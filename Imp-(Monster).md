@@ -18,9 +18,9 @@
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 ((40%))
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (40%)
 * No item ((50%))
-* <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item)): 1 ((10%))
+* <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item)): 1 (10%)
 ## Skinning
 
 Every kill will grant you special skinning loot and additional hunter experience. Skinning loot is in additional to regular loot.
@@ -31,7 +31,7 @@ Every kill will grant you special skinning loot and additional hunter experience
 
 These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/666407332036476951.png width=20 height=20> [Imphide](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/666407332036476951.png width=20 height=20> [Imphide](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-(Item)): 1 (40%)
 * No item ((60%))
 ## Tags
 

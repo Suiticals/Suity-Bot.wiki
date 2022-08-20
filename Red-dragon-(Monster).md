@@ -37,7 +37,7 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/786959340795854868.png width=20 height=20> [Red dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786959340795854868.png width=20 height=20> [Red dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-(Item)): 1 (40%)
 * No item ((60%))
 ## Tags
 

@@ -12,6 +12,9 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786706363812020254.png width=20 height=20> [Frozen splinter](https://github.com/Suiticals/Suity-Bot/wiki/Frozen-splinter-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 250
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/786599107312484352.png width=20 height=20> [Ice warrior](https://github.com/Suiticals/Suity-Bot/wiki/Ice-warrior-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/786599107338174484.png width=20 height=20> [Ice giant](https://github.com/Suiticals/Suity-Bot/wiki/Ice-giant-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/786599107187441704.png width=20 height=20> [Skeletal wyvern](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-wyvern-(Monster))
+

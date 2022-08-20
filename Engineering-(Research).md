@@ -19,6 +19,9 @@
 * <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item)): 750
 * <img src=https://cdn.discordapp.com/emojis/802914620402040832.png width=20 height=20> [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item)): 20
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Toolbelt](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/824750620439216139.png width=20 height=20> [Dwarven furnace](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-furnace-(Research)) research
+

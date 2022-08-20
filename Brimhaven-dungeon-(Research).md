@@ -13,8 +13,11 @@
 * <img src=https://cdn.discordapp.com/emojis/786711165475881010.png width=20 height=20> [Dragonkin tablet](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin-tablet-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 400
 * <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item)): 400
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Ancient cavern](https://github.com/Suiticals/Suity-Bot/wiki/Ancient-cavern-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/582634804277805076.png width=20 height=20> [Gabooty's store](https://github.com/Suiticals/Suity-Bot/wiki/Gabooty's-store-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786599107236986931.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/786599107229253643.png width=20 height=20> [Iron dragon](https://github.com/Suiticals/Suity-Bot/wiki/Iron-dragon-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/786599107178266654.png width=20 height=20> [Steel dragon](https://github.com/Suiticals/Suity-Bot/wiki/Steel-dragon-(Monster))
+

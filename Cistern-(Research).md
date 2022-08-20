@@ -13,6 +13,8 @@ Water is a commodity that cannot be taken for granted. With our aqueducts we hav
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)): 10
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/674023963713863700.png width=20 height=20> [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime-water-(Item)) recipe
@@ -21,3 +23,4 @@ Water is a commodity that cannot be taken for granted. With our aqueducts we hav
 * <img src=https://cdn.discordapp.com/emojis/709170689080557629.png width=20 height=20> [Apothecary](https://github.com/Suiticals/Suity-Bot/wiki/Apothecary-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some buckets of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-buckets-of-water-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some jugs of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-jugs-of-water-(Research)) research
+

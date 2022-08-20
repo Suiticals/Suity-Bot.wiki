@@ -14,6 +14,8 @@
 * <img src=https://cdn.discordapp.com/emojis/789924171365875732.png width=20 height=20> [Dawn cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dawn-cloth-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/708862917340037154.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)): 5,000
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/855097266352291851.png width=20 height=20> [Agility pyramid](https://github.com/Suiticals/Suity-Bot/wiki/Agility-pyramid-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855135585592016916.png width=20 height=20> [Worker district I](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-I-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district I](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-I-(Research)) research
@@ -36,3 +38,4 @@
 * <img src=https://cdn.discordapp.com/emojis/855135585551384618.png width=20 height=20> [Worker district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-reputation-(Item)) sold in the shop for  10 x <img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=20 height=20> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item))
 * <img src=https://cdn.discordapp.com/emojis/855135585551384618.png width=20 height=20> [Worker district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-reputation-(Item)) sold in the shop for  10 x <img src=https://cdn.discordapp.com/emojis/855135585596604467.png width=20 height=20> [Imperial district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-reputation-(Item))
 * <img src=https://cdn.discordapp.com/emojis/855135585551384618.png width=20 height=20> [Worker district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-reputation-(Item)) sold in the shop for  10 x <img src=https://cdn.discordapp.com/emojis/855135585627013150.png width=20 height=20> [Merchant district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-reputation-(Item))
+

@@ -17,4 +17,7 @@ The secrets of the mines has led to the discovery of a fallen shaft deep beneath
 * <img src=https://cdn.discordapp.com/emojis/712614738663571526.png width=20 height=20> [Karamjan rum](https://github.com/Suiticals/Suity-Bot/wiki/Karamjan-rum-(Item)): 100
 * <img src=https://cdn.discordapp.com/emojis/963822472174661683.png width=20 height=20> [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope-(Item)): 100
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 5,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/838517291011801128.png width=20 height=20> [Living rock protectors](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-protectors-(Research)) research
+

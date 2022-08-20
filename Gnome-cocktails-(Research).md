@@ -11,6 +11,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Blurberry's cocktail book](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry's-cocktail-book-(Item)): 1
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Item)) recipe
@@ -24,3 +26,4 @@
 * <img src=https://cdn.discordapp.com/emojis/786963136217088052.png width=20 height=20> [Gin](https://github.com/Suiticals/Suity-Bot/wiki/Gin-(Item)) sold in the shop for  1,200 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 * <img src=https://cdn.discordapp.com/emojis/786963136414351371.png width=20 height=20> [Whisky](https://github.com/Suiticals/Suity-Bot/wiki/Whisky-(Item)) sold in the shop for  1,300 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 * <img src=https://cdn.discordapp.com/emojis/786963136472285205.png width=20 height=20> [Brandy](https://github.com/Suiticals/Suity-Bot/wiki/Brandy-(Item)) sold in the shop for  1,400 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+

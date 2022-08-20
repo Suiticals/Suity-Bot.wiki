@@ -12,4 +12,7 @@ It is important to make structures that not only enrich our lives, but also simp
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)): 20
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/663809048650579972.png width=20 height=20> [Flour](https://github.com/Suiticals/Suity-Bot/wiki/Flour-(Item)) recipe
+

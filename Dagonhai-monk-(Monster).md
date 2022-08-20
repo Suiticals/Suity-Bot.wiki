@@ -24,9 +24,9 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 (30%)
 * No item ((40%))
-* <img src=https://cdn.discordapp.com/emojis/789927086822654014.png width=20 height=20> [Dagonhai fabric](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-fabric-(Item)): 1 ((30%))
+* <img src=https://cdn.discordapp.com/emojis/789927086822654014.png width=20 height=20> [Dagonhai fabric](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-fabric-(Item)): 1 (30%)
 #### Pickpocketing
 
 

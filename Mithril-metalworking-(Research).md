@@ -13,6 +13,8 @@ Our confidence in efficiency has greatly improved. We have flew through the Stee
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril bar](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-bar-(Item)): 60
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/665311693147996161.png width=20 height=20> [Mithril full helm](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-full-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665311724504743956.png width=20 height=20> [Mithril platebody](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-platebody-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665311738232569876.png width=20 height=20> [Mithril platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-platelegs-(Item)) recipe
@@ -30,3 +32,4 @@ Our confidence in efficiency has greatly improved. We have flew through the Stee
 * <img src=https://cdn.discordapp.com/emojis/665311673027919883.png width=20 height=20> [Mithril chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip mithril equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-mithril-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665311693147996161.png width=20 height=20> [Mithril platemail](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-platemail-(Collection))
+

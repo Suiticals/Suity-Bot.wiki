@@ -11,6 +11,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/855135585627013150.png width=20 height=20> [Merchant district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-reputation-(Item)): 500,000
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 5,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855130952753348608.png width=20 height=20> [Corrupted worker](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-worker-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/855130952770256946.png width=20 height=20> [Corrupted scorpion](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-scorpion-(Monster))
@@ -29,3 +31,4 @@
 * <img src=https://cdn.discordapp.com/emojis/789921787931525140.png width=20 height=20> [Rune essence](https://github.com/Suiticals/Suity-Bot/wiki/Rune-essence-(Item)) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 400 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 * <img src=https://cdn.discordapp.com/emojis/855097266585993276.png width=20 height=20> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab-(Item)) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855097266675384330.png width=20 height=20> [Golden seal](https://github.com/Suiticals/Suity-Bot/wiki/Golden-seal-(Item))
 * <img src=https://cdn.discordapp.com/emojis/855097266675384330.png width=20 height=20> [Golden seal](https://github.com/Suiticals/Suity-Bot/wiki/Golden-seal-(Item)) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855097266585993276.png width=20 height=20> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab-(Item))
+

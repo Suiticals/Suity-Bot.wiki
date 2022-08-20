@@ -11,7 +11,10 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/860937885523771462.png width=20 height=20> [Ruined dragon shard](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-shard-(Item)): 2
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-crafting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fletching-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-smithing-potion-(Item)) recipe
+

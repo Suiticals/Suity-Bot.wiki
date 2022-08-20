@@ -14,6 +14,9 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)): 250,000
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/989983674667774043.png width=20 height=20> [Gullible tourist](https://github.com/Suiticals/Suity-Bot/wiki/Gullible-tourist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district III](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-III-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division-(Research)) research
+

@@ -8,6 +8,8 @@
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon-(Research)) research completed.
 
 
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/661749172998897675.png width=20 height=20> [Opal](https://github.com/Suiticals/Suity-Bot/wiki/Opal-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/661749118732992513.png width=20 height=20> [Jade](https://github.com/Suiticals/Suity-Bot/wiki/Jade-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/661749216422395909.png width=20 height=20> [Red topaz](https://github.com/Suiticals/Suity-Bot/wiki/Red-topaz-(Item)) recipe
@@ -19,3 +21,4 @@
 * <img src=https://cdn.discordapp.com/emojis/661749070175666207.png width=20 height=20> [Dragonstone](https://github.com/Suiticals/Suity-Bot/wiki/Dragonstone-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/661749156658020401.png width=20 height=20> [Onyx](https://github.com/Suiticals/Suity-Bot/wiki/Onyx-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707368036998578217.png width=20 height=20> [Jewellery](https://github.com/Suiticals/Suity-Bot/wiki/Jewellery-(Research)) research
+

@@ -9,6 +9,8 @@ To facilitate the proper flow of water, we must create pathways. Ploughing our f
 * <img src=https://cdn.discordapp.com/emojis/709166154161062162.png width=20 height=20> [Irrigation](https://github.com/Suiticals/Suity-Bot/wiki/Irrigation-(Research)) research completed.
 
 
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/675521657053642782.png width=20 height=20> [Hops](https://github.com/Suiticals/Suity-Bot/wiki/Hops-(Patch)) farming patch
 * <img src=https://cdn.discordapp.com/emojis/675521685377777664.png width=20 height=20> [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree-(Patch)) farming patch
 * <img src=https://cdn.discordapp.com/emojis/675521730080407573.png width=20 height=20> [Bush](https://github.com/Suiticals/Suity-Bot/wiki/Bush-(Patch)) farming patch
@@ -17,3 +19,4 @@ To facilitate the proper flow of water, we must create pathways. Ploughing our f
 * <img src=https://cdn.discordapp.com/emojis/709179904947781655.png width=20 height=20> [Fertiliser](https://github.com/Suiticals/Suity-Bot/wiki/Fertiliser-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/663134982197215262.png width=20 height=20> [Greenhouse](https://github.com/Suiticals/Suity-Bot/wiki/Greenhouse-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/796492632397709364.png width=20 height=20> [Mushroom patch](https://github.com/Suiticals/Suity-Bot/wiki/Mushroom-patch-(Research)) research
+

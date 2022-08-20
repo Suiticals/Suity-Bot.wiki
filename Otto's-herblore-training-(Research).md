@@ -12,6 +12,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/786713093924585513.png width=20 height=20> [Otto's herblore book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-herblore-book-(Item)): 1
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/787689029617451029.png width=20 height=20> [Super firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-firemaking-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-crafting-potion-(Item)) recipe
@@ -35,3 +37,4 @@
 * <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787708013426376754.png width=20 height=20> [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787688491475533874.png width=20 height=20> [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion-(Item)) recipe
+

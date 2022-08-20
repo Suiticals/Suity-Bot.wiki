@@ -13,6 +13,8 @@ Say goodbye to the Iron Age; we have entered the Steel Age! Our tools, weapons, 
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel bar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-bar-(Item)): 40
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/665310900026212352.png width=20 height=20> [Steel full helm](https://github.com/Suiticals/Suity-Bot/wiki/Steel-full-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665310945723154434.png width=20 height=20> [Steel platebody](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platebody-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665310969618104356.png width=20 height=20> [Steel platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platelegs-(Item)) recipe
@@ -30,3 +32,4 @@ Say goodbye to the Iron Age; we have entered the Steel Age! Our tools, weapons, 
 * <img src=https://cdn.discordapp.com/emojis/665310879587500033.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-steel-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665310900026212352.png width=20 height=20> [Steel platemail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platemail-(Collection))
+

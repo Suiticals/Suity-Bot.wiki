@@ -13,6 +13,8 @@ The Order of the Slayer Master begin to notice our exploits, rewarding us for ou
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/660626058286202922.png width=20 height=20> [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones-(Item)): 100
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Lumbridge swamp caves](https://github.com/Suiticals/Suity-Bot/wiki/Lumbridge-swamp-caves-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre slayer](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-slayer-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/679063987517784070.png width=20 height=20> [Smoke dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Smoke-dungeon-(Research)) research
@@ -29,3 +31,4 @@ The Order of the Slayer Master begin to notice our exploits, rewarding us for ou
 * <img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Slayer tower](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-tower-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Polypore dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Polypore-dungeon-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broader fletching](https://github.com/Suiticals/Suity-Bot/wiki/Broader-fletching-(Research)) research
+

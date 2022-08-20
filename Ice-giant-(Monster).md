@@ -24,11 +24,11 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 ((44%))
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 (44%)
 * No item ((49%))
-* <img src=https://cdn.discordapp.com/emojis/786985713018470450.png width=20 height=20> [Ice cubes](https://github.com/Suiticals/Suity-Bot/wiki/Ice-cubes-(Item)): 5 ((5%))
-* <img src=https://cdn.discordapp.com/emojis/786985713018470450.png width=20 height=20> [Ice cubes](https://github.com/Suiticals/Suity-Bot/wiki/Ice-cubes-(Item)): 10 ((1%))
-* <img src=https://cdn.discordapp.com/emojis/789921098434084875.png width=20 height=20> [Warlock robe top](https://github.com/Suiticals/Suity-Bot/wiki/Warlock-robe-top-(Item)): 1 ((1%))
+* <img src=https://cdn.discordapp.com/emojis/786985713018470450.png width=20 height=20> [Ice cubes](https://github.com/Suiticals/Suity-Bot/wiki/Ice-cubes-(Item)): 5 (5%)
+* <img src=https://cdn.discordapp.com/emojis/786985713018470450.png width=20 height=20> [Ice cubes](https://github.com/Suiticals/Suity-Bot/wiki/Ice-cubes-(Item)): 10 (1%)
+* <img src=https://cdn.discordapp.com/emojis/789921098434084875.png width=20 height=20> [Warlock robe top](https://github.com/Suiticals/Suity-Bot/wiki/Warlock-robe-top-(Item)): 1 (1%)
 ## Tags
 
 `Humanoid` 

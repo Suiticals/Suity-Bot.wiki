@@ -9,5 +9,8 @@ Trees were abundant. We created a tool to strike at them which we called 'hatche
 * <img src=https://cdn.discordapp.com/emojis/709166005020131358.png width=20 height=20> [Rudimentary tools](https://github.com/Suiticals/Suity-Bot/wiki/Rudimentary-tools-(Research)) research completed.
 
 
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Chop-some-logs-(Research)) research
+

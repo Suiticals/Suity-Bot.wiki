@@ -7,6 +7,8 @@
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 500
 
 
+## Unlocks
+
 * <img src=https://cdn.discordapp.com/emojis/802922904064098386.png width=20 height=20> [Sigilweaving](https://github.com/Suiticals/Suity-Bot/wiki/Sigilweaving-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/796603928644026388.png width=20 height=20> [Sigil 1](https://github.com/Suiticals/Suity-Bot/wiki/Sigil-1-(Slot)) equipment slot
 * <img src=https://cdn.discordapp.com/emojis/796603928644026388.png width=20 height=20> [Sigil 2](https://github.com/Suiticals/Suity-Bot/wiki/Sigil-2-(Slot)) equipment slot
@@ -109,3 +111,4 @@
 * <img src=https://cdn.discordapp.com/emojis/805815509672919060.png width=20 height=20> [Kree'arra](https://github.com/Suiticals/Suity-Bot/wiki/Kree'arra-(Collection))
 * <img src=https://cdn.discordapp.com/emojis/805815509634383893.png width=20 height=20> [General Graardor](https://github.com/Suiticals/Suity-Bot/wiki/General-Graardor-(Collection))
 *  [Assassination reroll token](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-reroll-token-(Item)) sold in the shop for  200 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
+
