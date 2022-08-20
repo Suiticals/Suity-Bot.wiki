@@ -16,9 +16,9 @@ Time: 1 minute, 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Otto's fishing training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-training-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786959340711837706.png width=20 height=20> [Caviar](https://github.com/Suiticals/Suity-Bot/wiki/Caviar-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340711837706.png width=20 height=20> [Caviar](https://github.com/Suiticals/Suity-Bot/wiki/Caviar-(Item)) recipe
 
 ## Disassemble
 

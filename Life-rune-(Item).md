@@ -17,19 +17,19 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mind runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mind-runes-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666404628765737000.png width=20 height=20> [Nature rune ](https://github.com/Suiticals/Suity-Bot/wiki/Nature-rune--(Item))
-* <img src=https://cdn.discordapp.com/emojis/789944333934788638.png width=20 height=20> [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-hat-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789944334043971604.png width=20 height=20> [Enchanted robe](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-robe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789944334056816660.png width=20 height=20> [Enchanted skirt](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-skirt-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149430353950.png width=20 height=20> [Light mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-hat-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149178302475.png width=20 height=20> [Light mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-robe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149497724978.png width=20 height=20> [Light mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-skirt-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149698920448.png width=20 height=20> [Light mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-gloves-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149564178432.png width=20 height=20> [Light mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-boots-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789940140746997800.png width=20 height=20> [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666404628765737000.png width=20 height=20> [Nature rune ](https://github.com/Suiticals/Suity-Bot/wiki/Nature-rune--(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789944333934788638.png width=20 height=20> [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-hat-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789944334043971604.png width=20 height=20> [Enchanted robe](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-robe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789944334056816660.png width=20 height=20> [Enchanted skirt](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-skirt-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149430353950.png width=20 height=20> [Light mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-hat-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149178302475.png width=20 height=20> [Light mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-robe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149497724978.png width=20 height=20> [Light mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-skirt-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149698920448.png width=20 height=20> [Light mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-gloves-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149564178432.png width=20 height=20> [Light mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-boots-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789940140746997800.png width=20 height=20> [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item)) recipe
 
 ## Disassemble
 

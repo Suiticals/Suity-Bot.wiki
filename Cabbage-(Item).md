@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/663139108029333547.png width=20 height=20> [Cabbage](https://github.com/Suiticals/Suity-Bot/wiki/Cabbage-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787693076234764318.png width=20 height=20> [Agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Agility-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787693076234764318.png width=20 height=20> [Agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Agility-potion-(Item)) recipe
 
 ## Disassemble
 

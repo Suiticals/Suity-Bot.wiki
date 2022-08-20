@@ -15,9 +15,9 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 1
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp-(Item))
+* <img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Catch some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Catch-some-shrimp-(Research)) research
 
 ## Disassemble

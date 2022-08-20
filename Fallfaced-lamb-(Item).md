@@ -15,9 +15,9 @@ Time: 50 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced sheep](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sheep-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced sheep](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sheep-(Item)) recipe
 
 ## Tags
 

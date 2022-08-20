@@ -1,13 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/582613493077901364.png width=20 height=20> [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663809066296016909.png width=20 height=20> [Bucket](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-(Item))
-* <img src=https://cdn.discordapp.com/emojis/666892530578882560.png width=20 height=20> [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow-(Item))
-* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire-(Item))
-* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Arrow-shaft-(Item))
-* <img src=https://cdn.discordapp.com/emojis/708862830660681728.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item))
-* <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663809066296016909.png width=20 height=20> [Bucket](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666892530578882560.png width=20 height=20> [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Arrow-shaft-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/708862830660681728.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709170713679888384.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research

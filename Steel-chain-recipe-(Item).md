@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Steel chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chain-recipe-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/665310879587500033.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Research)) research
 

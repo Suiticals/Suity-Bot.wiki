@@ -15,9 +15,9 @@ Time: 3 hours, 20 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-yak-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-yak-(Item)) recipe
 
 ## Tags
 

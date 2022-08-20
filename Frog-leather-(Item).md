@@ -17,14 +17,14 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666900490537402378.png width=20 height=20> [Frog leather body](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-body-(Item))
-* <img src=https://cdn.discordapp.com/emojis/666900518345637908.png width=20 height=20> [Frog leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-chaps-(Item))
-* <img src=https://cdn.discordapp.com/emojis/666900547059843092.png width=20 height=20> [Frog leather boots](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-boots-(Item))
-*  [Frog leather helm](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-helm-(Item))
-*  [Frog leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-gloves-(Item))
-*  [Frog leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666900490537402378.png width=20 height=20> [Frog leather body](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-body-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666900518345637908.png width=20 height=20> [Frog leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-chaps-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666900547059843092.png width=20 height=20> [Frog leather boots](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-boots-(Item)) recipe
+*  [Frog leather helm](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-helm-(Item)) recipe
+*  [Frog leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-gloves-(Item)) recipe
+*  [Frog leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-shield-(Item)) recipe
 
 ## Disassemble
 

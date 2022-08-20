@@ -17,9 +17,9 @@ Time: 15 seconds
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item)) recipe
 
 ## Tags
 

@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Dwarf weed seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-weed-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663137369813286962.png width=20 height=20> [Dwarf weed plant](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-weed-plant-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663137369813286962.png width=20 height=20> [Dwarf weed plant](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-weed-plant-(Item)) recipe
 
 ## Disassemble
 

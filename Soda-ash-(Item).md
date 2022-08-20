@@ -17,9 +17,9 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/787003639758716968.png width=20 height=20> [Blast furnace](https://github.com/Suiticals/Suity-Bot/wiki/Blast-furnace-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item))
+* <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Cook-some-soda-ash-(Research)) research
 
 ## Disassemble

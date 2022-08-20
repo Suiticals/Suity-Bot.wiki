@@ -1,9 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/678347462053986331.png width=20 height=20> [Yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/678347473680465960.png width=20 height=20> [Cured yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Cured-yak-hide-(Item))
-* <img src=https://cdn.discordapp.com/emojis/963822472174661683.png width=20 height=20> [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678347473680465960.png width=20 height=20> [Cured yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Cured-yak-hide-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/963822472174661683.png width=20 height=20> [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope-(Item)) recipe
 
 ## Disassemble
 

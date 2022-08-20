@@ -1,12 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663134982197215262.png width=20 height=20> [Grimy guam](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-guam-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787700511431720980.png width=20 height=20> [Fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-potion-(Item))
-*  [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787708298928586802.png width=20 height=20> [Melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Melee-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787700511431720980.png width=20 height=20> [Fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-potion-(Item)) recipe
+*  [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787708298928586802.png width=20 height=20> [Melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Melee-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)) recipe
 
 ## Disassemble
 

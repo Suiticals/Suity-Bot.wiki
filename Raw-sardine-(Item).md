@@ -26,10 +26,10 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663805698718564352.png width=20 height=20> [Sardine](https://github.com/Suiticals/Suity-Bot/wiki/Sardine-(Item))
-* <img src=https://cdn.discordapp.com/emojis/663805530954792975.png width=20 height=20> [Raw mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Raw-mackerel-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663805698718564352.png width=20 height=20> [Sardine](https://github.com/Suiticals/Suity-Bot/wiki/Sardine-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663805530954792975.png width=20 height=20> [Raw mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Raw-mackerel-(Item)) recipe
 
 ## Disassemble
 

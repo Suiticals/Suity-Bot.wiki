@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Gianne's cook book](https://github.com/Suiticals/Suity-Bot/wiki/Gianne's-cook-book-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome cuisine](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-cuisine-(Research)) research
 

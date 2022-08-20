@@ -26,10 +26,10 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663805166318780439.png width=20 height=20> [Lobster](https://github.com/Suiticals/Suity-Bot/wiki/Lobster-(Item))
-* <img src=https://cdn.discordapp.com/emojis/663803237899436054.png width=20 height=20> [Raw monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-monkfish-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663805166318780439.png width=20 height=20> [Lobster](https://github.com/Suiticals/Suity-Bot/wiki/Lobster-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663803237899436054.png width=20 height=20> [Raw monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-monkfish-(Item)) recipe
 
 ## Disassemble
 

@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665782476899221504.png width=20 height=20> [Woad leaf](https://github.com/Suiticals/Suity-Bot/wiki/Woad-leaf-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion-(Item)) recipe
 
 ## Disassemble
 

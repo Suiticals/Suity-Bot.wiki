@@ -16,10 +16,10 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Otto's fishing training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-training-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786959340752863232.png width=20 height=20> [Leaping salmon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-salmon-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340938199080.png width=20 height=20> [Leaping sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-sturgeon-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340752863232.png width=20 height=20> [Leaping salmon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-salmon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340938199080.png width=20 height=20> [Leaping sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-sturgeon-(Item)) recipe
 
 ## Disassemble
 

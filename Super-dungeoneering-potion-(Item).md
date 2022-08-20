@@ -17,9 +17,9 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-dungeoneering-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-dungeoneering-potion-(Item)) recipe
 
 ## Disassemble
 

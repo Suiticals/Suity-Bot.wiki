@@ -27,7 +27,7 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 2
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Cook-some-shrimp-(Research)) research
 

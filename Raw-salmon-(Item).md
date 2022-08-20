@@ -26,10 +26,10 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663805268165001236.png width=20 height=20> [Salmon](https://github.com/Suiticals/Suity-Bot/wiki/Salmon-(Item))
-* <img src=https://cdn.discordapp.com/emojis/663805217338556428.png width=20 height=20> [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663805268165001236.png width=20 height=20> [Salmon](https://github.com/Suiticals/Suity-Bot/wiki/Salmon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663805217338556428.png width=20 height=20> [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna-(Item)) recipe
 
 ## Disassemble
 

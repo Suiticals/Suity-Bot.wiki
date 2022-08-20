@@ -16,9 +16,9 @@ Time: 50 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Otto's fishing training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-training-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)) recipe
 
 ## Disassemble
 

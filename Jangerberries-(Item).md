@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665782644352745483.png width=20 height=20> [Jangerberries](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberries-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item)) recipe
 
 ## Disassemble
 

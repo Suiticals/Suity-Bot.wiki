@@ -1,11 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (medium)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(medium)-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (hard)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(hard)-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (medium)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(medium)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (hard)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(hard)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Lumbridge swamp caves](https://github.com/Suiticals/Suity-Bot/wiki/Lumbridge-swamp-caves-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786599107154149407.png width=20 height=20> [Cave goblins](https://github.com/Suiticals/Suity-Bot/wiki/Cave-goblins-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre slayer](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-slayer-(Research)) research

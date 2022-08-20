@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Bronze chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-recipe-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/707365169168384000.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research
 

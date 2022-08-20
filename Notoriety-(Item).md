@@ -1,11 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (medium)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(medium)-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (hard)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(hard)-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (medium)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(medium)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (hard)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(hard)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [HAM Hideout heist planning](https://github.com/Suiticals/Suity-Bot/wiki/HAM-Hideout-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Al Kharid palace heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Al-Kharid-palace-heist-planning-(Research)) research

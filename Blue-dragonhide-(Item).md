@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/674023997817487361.png width=20 height=20> [Blue dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666895676717793300.png width=20 height=20> [Blue dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666895676717793300.png width=20 height=20> [Blue dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-leather-(Item)) recipe
 
 ## Disassemble
 

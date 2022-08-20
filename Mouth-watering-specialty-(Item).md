@@ -17,7 +17,7 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 1
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/808817057969078272.png width=20 height=20> [Pickaxe-is-mine shop](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-is-mine-shop-(Item))
+* <img src=https://cdn.discordapp.com/emojis/808817057969078272.png width=20 height=20> [Pickaxe-is-mine shop](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-is-mine-shop-(Item)) recipe
 

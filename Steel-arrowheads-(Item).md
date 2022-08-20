@@ -17,9 +17,9 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Steel-metalworking-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666892746279354389.png width=20 height=20> [Steel arrow](https://github.com/Suiticals/Suity-Bot/wiki/Steel-arrow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892746279354389.png width=20 height=20> [Steel arrow](https://github.com/Suiticals/Suity-Bot/wiki/Steel-arrow-(Item)) recipe
 
 ## Disassemble
 

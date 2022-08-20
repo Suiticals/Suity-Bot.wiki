@@ -17,9 +17,9 @@ Time: 45 seconds
 * <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Metallurgy-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666892695708499979.png width=20 height=20> [Bronze arrow](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892695708499979.png width=20 height=20> [Bronze arrow](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrow-(Item)) recipe
 
 ## Disassemble
 

@@ -16,7 +16,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Desert mining camp](https://github.com/Suiticals/Suity-Bot/wiki/Desert-mining-camp-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786599107355475988.png width=20 height=20> [Gargoyle](https://github.com/Suiticals/Suity-Bot/wiki/Gargoyle-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/786599107355475988.png width=20 height=20> [Gargoyle](https://github.com/Suiticals/Suity-Bot/wiki/Gargoyle-(Monster)) kills
 

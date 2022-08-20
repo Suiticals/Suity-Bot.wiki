@@ -26,9 +26,9 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663803052800606236.png width=20 height=20> [Bass](https://github.com/Suiticals/Suity-Bot/wiki/Bass-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663803052800606236.png width=20 height=20> [Bass](https://github.com/Suiticals/Suity-Bot/wiki/Bass-(Item)) recipe
 
 ## Disassemble
 

@@ -31,7 +31,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item))
+* <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item)) recipe
 

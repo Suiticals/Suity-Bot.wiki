@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/786959340686540860.png width=20 height=20> [Roots](https://github.com/Suiticals/Suity-Bot/wiki/Roots-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787694886979502080.png width=20 height=20> [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787694886979502080.png width=20 height=20> [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming-potion-(Item)) recipe
 
 ## Disassemble
 

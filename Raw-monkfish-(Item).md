@@ -26,9 +26,9 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663803262138318872.png width=20 height=20> [Monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Monkfish-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663803262138318872.png width=20 height=20> [Monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Monkfish-(Item)) recipe
 
 ## Disassemble
 

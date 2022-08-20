@@ -1,9 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=20 height=20> [Mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mirror-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=20 height=20> [Mirrors](https://github.com/Suiticals/Suity-Bot/wiki/Mirrors-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/786599107053617213.png width=20 height=20> [Basilisk](https://github.com/Suiticals/Suity-Bot/wiki/Basilisk-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/786599107053617213.png width=20 height=20> [Basilisk](https://github.com/Suiticals/Suity-Bot/wiki/Basilisk-(Monster)) kills
 
 ## Disassemble
 

@@ -17,9 +17,9 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Sorcerer's garden](https://github.com/Suiticals/Suity-Bot/wiki/Sorcerer's-garden-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Springsheared sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sq'irk-juice-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Springsheared sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sq'irk-juice-(Item)) recipe
 
 ## Disassemble
 

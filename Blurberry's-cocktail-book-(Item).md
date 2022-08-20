@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Blurberry's cocktail book](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry's-cocktail-book-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Gnome cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-cocktails-(Research)) research
 

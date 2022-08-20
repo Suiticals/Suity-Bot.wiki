@@ -1,14 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/789924171022991361.png width=20 height=20> [Dusk cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-cloth-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/789948149476491304.png width=20 height=20> [Dusk mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-hat-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149170569237.png width=20 height=20> [Dusk mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-robe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149602582538.png width=20 height=20> [Dusk mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-skirt-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149455781888.png width=20 height=20> [Dusk mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-gloves-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789948149023244309.png width=20 height=20> [Dusk mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-boots-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789940140759973918.png width=20 height=20> [Teacher wand](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-wand-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149476491304.png width=20 height=20> [Dusk mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-hat-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149170569237.png width=20 height=20> [Dusk mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-robe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149602582538.png width=20 height=20> [Dusk mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-skirt-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149455781888.png width=20 height=20> [Dusk mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-gloves-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789948149023244309.png width=20 height=20> [Dusk mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-boots-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789940140759973918.png width=20 height=20> [Teacher wand](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-wand-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item)) recipe
 
 ## Disassemble
 

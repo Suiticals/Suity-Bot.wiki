@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/855130952614412298.png width=20 height=20> [Black mushroom spore](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-spore-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/855130952563687505.png width=20 height=20> [Black mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855130952563687505.png width=20 height=20> [Black mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-(Item)) recipe
 
 ## Disassemble
 

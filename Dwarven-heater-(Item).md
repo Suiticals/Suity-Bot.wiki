@@ -19,9 +19,9 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/824750620439216139.png width=20 height=20> [Dwarven furnace](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-furnace-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)) recipe
 
 ## Tags
 

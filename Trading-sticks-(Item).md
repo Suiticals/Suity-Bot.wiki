@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Cave horrors](https://github.com/Suiticals/Suity-Bot/wiki/Cave-horrors-(Research)) research
 *  [Brimhaven dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-dungeon-(Research)) research

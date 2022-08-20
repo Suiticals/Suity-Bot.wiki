@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Cadantine seed](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663136988521693233.png width=20 height=20> [Cadantine plant](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-plant-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663136988521693233.png width=20 height=20> [Cadantine plant](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-plant-(Item)) recipe
 
 ## Disassemble
 

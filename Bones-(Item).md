@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/660626058286202922.png width=20 height=20> [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Lawless order](https://github.com/Suiticals/Suity-Bot/wiki/Lawless-order-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Illicit purloining](https://github.com/Suiticals/Suity-Bot/wiki/Illicit-purloining-(Research)) research

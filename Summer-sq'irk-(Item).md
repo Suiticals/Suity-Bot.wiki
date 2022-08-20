@@ -1,9 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Summer sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summer sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-juice-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summer sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-juice-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item)) recipe
 
 ## Tags
 

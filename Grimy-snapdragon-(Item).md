@@ -1,13 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/663136755305938954.png width=20 height=20> [Grimy snapdragon](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-snapdragon-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-slayer-potion-(Item))
-*  [Super sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-sailing-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Item))
-*  [Super dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-dungeoneering-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787688491475533874.png width=20 height=20> [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-slayer-potion-(Item)) recipe
+*  [Super sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-sailing-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Item)) recipe
+*  [Super dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-dungeoneering-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787688491475533874.png width=20 height=20> [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion-(Item)) recipe
 
 ## Disassemble
 

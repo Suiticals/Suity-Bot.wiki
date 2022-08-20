@@ -1,13 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/663135648076529668.png width=20 height=20> [Grimy marrentill](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-marrentill-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787693076234764318.png width=20 height=20> [Agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Agility-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787695173730828318.png width=20 height=20> [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787689698126069810.png width=20 height=20> [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787693076234764318.png width=20 height=20> [Agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Agility-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787695173730828318.png width=20 height=20> [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787689698126069810.png width=20 height=20> [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion-(Item)) recipe
 
 ## Disassemble
 

@@ -1,10 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712439050925113344.png width=20 height=20> [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard-(Item))
-* <img src=https://cdn.discordapp.com/emojis/712440255609045002.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item))
-* <img src=https://cdn.discordapp.com/emojis/985460910246207488.png width=20 height=20> [Simon templeton](https://github.com/Suiticals/Suity-Bot/wiki/Simon-templeton-(Item))
+* <img src=https://cdn.discordapp.com/emojis/712439050925113344.png width=20 height=20> [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/712440255609045002.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/985460910246207488.png width=20 height=20> [Simon templeton](https://github.com/Suiticals/Suity-Bot/wiki/Simon-templeton-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [HAM Hideout heist planning](https://github.com/Suiticals/Suity-Bot/wiki/HAM-Hideout-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Al Kharid palace heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Al-Kharid-palace-heist-planning-(Research)) research

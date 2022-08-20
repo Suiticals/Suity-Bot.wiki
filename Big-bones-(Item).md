@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/989987613547036773.png width=20 height=20> [Big bones](https://github.com/Suiticals/Suity-Bot/wiki/Big-bones-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Item)) recipe
 
 ## Disassemble
 

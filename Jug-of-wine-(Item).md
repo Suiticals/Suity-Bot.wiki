@@ -16,10 +16,10 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 21
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712440255609045002.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/712440255609045002.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion-(Item)) recipe
 
 ## Disassemble
 

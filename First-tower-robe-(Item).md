@@ -28,9 +28,9 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 64
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 105
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 58
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/789943860193263636.png width=20 height=20> [Second tower robe](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789943860193263636.png width=20 height=20> [Second tower robe](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-robe-(Item)) recipe
 
 ## Disassemble
 

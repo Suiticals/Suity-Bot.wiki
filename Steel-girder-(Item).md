@@ -16,7 +16,7 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Steel-manufacturing-factory-(Research)) research completed.
 
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/708475024310272041.png width=20 height=20> [Grand exchange](https://github.com/Suiticals/Suity-Bot/wiki/Grand-exchange-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Research)) research

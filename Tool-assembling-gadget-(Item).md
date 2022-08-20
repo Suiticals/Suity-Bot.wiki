@@ -20,31 +20,31 @@
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 10
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Oak fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fishing-rod-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Willow fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fishing-rod-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Maple fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fishing-rod-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Yew fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fishing-rod-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Magic fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fishing-rod-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617813581834.png width=20 height=20> [Mithril pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-pickaxe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617812533318.png width=20 height=20> [Adamant pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-pickaxe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617406734387.png width=20 height=20> [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-pickaxe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617914245210.png width=20 height=20> [Orikalkum pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-pickaxe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item))
-* <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item))
-* <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item))
-* <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item))
-* <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item))
-* <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Yak hide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-stethoscope-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-stethoscope-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Green dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-stethoscope-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Blue dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-stethoscope-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Red dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-stethoscope-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Black dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-stethoscope-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Acadia fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fishing-rod-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Oak fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fishing-rod-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Willow fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fishing-rod-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Maple fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fishing-rod-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Yew fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fishing-rod-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Magic fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fishing-rod-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617813581834.png width=20 height=20> [Mithril pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-pickaxe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617812533318.png width=20 height=20> [Adamant pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-pickaxe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617406734387.png width=20 height=20> [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-pickaxe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617914245210.png width=20 height=20> [Orikalkum pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-pickaxe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Yak hide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-stethoscope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-stethoscope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Green dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-stethoscope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Blue dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-stethoscope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Red dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-stethoscope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Black dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-stethoscope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Acadia fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fishing-rod-(Item)) recipe
 

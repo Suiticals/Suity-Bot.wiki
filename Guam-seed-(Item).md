@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Guam seed](https://github.com/Suiticals/Suity-Bot/wiki/Guam-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663134982197215262.png width=20 height=20> [Guam plant](https://github.com/Suiticals/Suity-Bot/wiki/Guam-plant-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663134982197215262.png width=20 height=20> [Guam plant](https://github.com/Suiticals/Suity-Bot/wiki/Guam-plant-(Item)) recipe
 
 ## Disassemble
 

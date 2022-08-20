@@ -1,9 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/661749038844084234.png width=20 height=20> [Cowhide](https://github.com/Suiticals/Suity-Bot/wiki/Cowhide-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/674024015471575059.png width=20 height=20> [Leather](https://github.com/Suiticals/Suity-Bot/wiki/Leather-(Item))
-* <img src=https://cdn.discordapp.com/emojis/674024028935028751.png width=20 height=20> [Hard leather](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674024015471575059.png width=20 height=20> [Leather](https://github.com/Suiticals/Suity-Bot/wiki/Leather-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/674024028935028751.png width=20 height=20> [Hard leather](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-(Item)) recipe
 
 ## Disassemble
 

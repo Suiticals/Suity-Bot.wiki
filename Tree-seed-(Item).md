@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665791134186078208.png width=20 height=20> [Tree seed](https://github.com/Suiticals/Suity-Bot/wiki/Tree-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665782046458773544.png width=20 height=20> [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665782046458773544.png width=20 height=20> [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree-(Item)) recipe
 
 ## Disassemble
 

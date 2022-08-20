@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665791287613587459.png width=20 height=20> [Redberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Redberry-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Redberry-bush-(Item))
+* <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Redberry-bush-(Item)) recipe
 
 ## Disassemble
 

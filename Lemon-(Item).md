@@ -1,13 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item)) recipe
 
 ## Disassemble
 

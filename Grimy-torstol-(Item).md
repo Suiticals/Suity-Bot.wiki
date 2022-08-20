@@ -1,14 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/663137524591624254.png width=20 height=20> [Grimy torstol](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-torstol-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-farming-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-smithing-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-melee-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-archaeology-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-farming-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-smithing-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-melee-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-archaeology-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Item)) recipe
 
 ## Disassemble
 

@@ -1,12 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786963136438730773.png width=20 height=20> [Pineapple](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item)) recipe
 
 ## Disassemble
 

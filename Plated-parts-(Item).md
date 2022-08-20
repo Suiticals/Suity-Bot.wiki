@@ -1,7 +1,7 @@
 <img src=https://cdn.discordapp.com/emojis/802910118681247794.png width=20 height=20> [Plated parts](https://github.com/Suiticals/Suity-Bot/wiki/Plated-parts-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/824750620439216139.png width=20 height=20> [Dwarven heater](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-heater-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750620439216139.png width=20 height=20> [Dwarven heater](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-heater-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Engineering](https://github.com/Suiticals/Suity-Bot/wiki/Engineering-(Research)) research
 

@@ -1,13 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/660628966192971778.png width=20 height=20> [Magic logs](https://github.com/Suiticals/Suity-Bot/wiki/Magic-logs-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666892677887033364.png width=20 height=20> [Magic shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Magic-shortbow-(Item))
-* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Magic fire](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fire-(Item))
-* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Magic arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Magic-arrow-shaft-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786985712670081055.png width=20 height=20> [Magic funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Magic-funeral-pyre-(Item))
-* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Magic fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fishing-rod-(Item))
-* <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892677887033364.png width=20 height=20> [Magic shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Magic-shortbow-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Magic fire](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Magic arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Magic-arrow-shaft-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786985712670081055.png width=20 height=20> [Magic funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Magic-funeral-pyre-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Magic fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fishing-rod-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item)) recipe
 
 ## Disassemble
 

@@ -16,9 +16,9 @@ Time: 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 1
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786959340749586472.png width=20 height=20> [Bread](https://github.com/Suiticals/Suity-Bot/wiki/Bread-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340749586472.png width=20 height=20> [Bread](https://github.com/Suiticals/Suity-Bot/wiki/Bread-(Item)) recipe
 
 ## Disassemble
 

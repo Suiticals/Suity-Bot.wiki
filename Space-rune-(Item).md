@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/789929462741205053.png width=20 height=20> [Space rune](https://github.com/Suiticals/Suity-Bot/wiki/Space-rune-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666404778170908725.png width=20 height=20> [Astral rune](https://github.com/Suiticals/Suity-Bot/wiki/Astral-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666404778170908725.png width=20 height=20> [Astral rune](https://github.com/Suiticals/Suity-Bot/wiki/Astral-rune-(Item)) recipe
 
 ## Disassemble
 

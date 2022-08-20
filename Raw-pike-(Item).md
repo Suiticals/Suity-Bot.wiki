@@ -26,10 +26,10 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663813993344794672.png width=20 height=20> [Pike](https://github.com/Suiticals/Suity-Bot/wiki/Pike-(Item))
-* <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663813993344794672.png width=20 height=20> [Pike](https://github.com/Suiticals/Suity-Bot/wiki/Pike-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item)) recipe
 
 ## Disassemble
 

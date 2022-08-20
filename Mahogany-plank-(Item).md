@@ -16,7 +16,7 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/709170713679888384.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research completed.
 
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden City of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-City-of-Menaphos-(Research)) research

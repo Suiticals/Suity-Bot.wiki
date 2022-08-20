@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/857741247116869673.png width=20 height=20> [Fractured soul](https://github.com/Suiticals/Suity-Bot/wiki/Fractured-soul-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Soul obelisk upgrade I](https://github.com/Suiticals/Suity-Bot/wiki/Soul-obelisk-upgrade-I-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Soul obelisk upgrade II](https://github.com/Suiticals/Suity-Bot/wiki/Soul-obelisk-upgrade-II-(Research)) research

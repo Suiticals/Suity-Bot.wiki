@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Harralander seed](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663135789424574507.png width=20 height=20> [Harralander plant](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-plant-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663135789424574507.png width=20 height=20> [Harralander plant](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-plant-(Item)) recipe
 
 ## Disassemble
 

@@ -1,9 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/582634804558692393.png width=20 height=20> [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Teak fire](https://github.com/Suiticals/Suity-Bot/wiki/Teak-fire-(Item))
-* <img src=https://cdn.discordapp.com/emojis/708862886851772436.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item))
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Teak fire](https://github.com/Suiticals/Suity-Bot/wiki/Teak-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/708862886851772436.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item)) recipe
 
 ## Disassemble
 

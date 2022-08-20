@@ -1,11 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberries](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberries-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787071991177412668.png width=20 height=20> [Tangled toad legs gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-toad-legs-gnomebowl-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787071991177412668.png width=20 height=20> [Tangled toad legs gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-toad-legs-gnomebowl-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item)) recipe
 
 ## Disassemble
 

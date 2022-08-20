@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665782381180878883.png width=20 height=20> [Marigold](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Item)) recipe
 
 ## Disassemble
 

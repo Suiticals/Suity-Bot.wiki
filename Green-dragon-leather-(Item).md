@@ -17,15 +17,15 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666906506431561728.png width=20 height=20> [Green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-coif-(Item))
-* <img src=https://cdn.discordapp.com/emojis/666906526790844416.png width=20 height=20> [Green dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-body-(Item))
-* <img src=https://cdn.discordapp.com/emojis/666906552376229906.png width=20 height=20> [Green dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-vambraces-(Item))
-* <img src=https://cdn.discordapp.com/emojis/666906581182709760.png width=20 height=20> [Green dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-chaps-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787464905304440863.png width=20 height=20> [Green dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-boots-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787457794731278399.png width=20 height=20> [Green dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-shield-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Green dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-stethoscope-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666906506431561728.png width=20 height=20> [Green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-coif-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666906526790844416.png width=20 height=20> [Green dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-body-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666906552376229906.png width=20 height=20> [Green dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-vambraces-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666906581182709760.png width=20 height=20> [Green dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-chaps-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787464905304440863.png width=20 height=20> [Green dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-boots-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787457794731278399.png width=20 height=20> [Green dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-shield-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Green dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-stethoscope-(Item)) recipe
 
 ## Disassemble
 

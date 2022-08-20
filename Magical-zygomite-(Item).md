@@ -17,7 +17,7 @@ Time: 4 hours, 10 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Elder magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-magical-zygomite-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Elder magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-magical-zygomite-(Item)) recipe
 

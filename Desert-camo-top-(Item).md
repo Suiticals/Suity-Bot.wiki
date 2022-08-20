@@ -25,9 +25,9 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/855097266352291851.png width=20 height=20> [Agility pyramid](https://github.com/Suiticals/Suity-Bot/wiki/Agility-pyramid-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855097266352291851.png width=20 height=20> [Agility pyramid](https://github.com/Suiticals/Suity-Bot/wiki/Agility-pyramid-(Item)) recipe
 
 ## Disassemble
 

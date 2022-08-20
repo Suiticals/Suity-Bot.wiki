@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item)) recipe
 
 ## Disassemble
 

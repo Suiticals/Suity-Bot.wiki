@@ -17,8 +17,8 @@ Time: 25 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [Oomlie chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-egg-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-oomlie-chicken-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [Oomlie chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-egg-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-oomlie-chicken-(Item)) recipe
 

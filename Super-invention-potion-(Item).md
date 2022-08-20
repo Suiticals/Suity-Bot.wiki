@@ -18,9 +18,9 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Item)) recipe
 
 ## Disassemble
 

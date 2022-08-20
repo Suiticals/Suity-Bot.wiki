@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/663139320005263381.png width=20 height=20> [Snape grass](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-(Item))
 
-##Uses
+## Uses
 
-*  [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Item))
+*  [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Item)) recipe
 
 ## Disassemble
 

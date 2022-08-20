@@ -16,7 +16,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/663809030950617109.png width=20 height=20> [Pottery](https://github.com/Suiticals/Suity-Bot/wiki/Pottery-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663809048650579972.png width=20 height=20> [Flour](https://github.com/Suiticals/Suity-Bot/wiki/Flour-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663809048650579972.png width=20 height=20> [Flour](https://github.com/Suiticals/Suity-Bot/wiki/Flour-(Item)) recipe
 

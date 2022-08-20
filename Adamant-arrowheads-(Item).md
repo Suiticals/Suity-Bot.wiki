@@ -17,9 +17,9 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/707365135244591164.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666892782581055490.png width=20 height=20> [Adamant arrow](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892782581055490.png width=20 height=20> [Adamant arrow](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrow-(Item)) recipe
 
 ## Disassemble
 

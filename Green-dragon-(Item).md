@@ -17,8 +17,8 @@ Time: 8 hours, 20 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786975825290723338.png width=20 height=20> [Green dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-egg-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Elder green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-green-dragon-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786975825290723338.png width=20 height=20> [Green dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-egg-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Elder green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-green-dragon-(Item)) recipe
 

@@ -19,9 +19,9 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Otto's herblore training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-herblore-training-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-melee-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-melee-potion-(Item)) recipe
 
 ## Disassemble
 

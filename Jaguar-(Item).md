@@ -17,8 +17,8 @@ Time: 5 hours, 33 minutes
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Jaguar cub](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar-cub-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Elder-jaguar-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Jaguar cub](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar-cub-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Elder-jaguar-(Item)) recipe
 

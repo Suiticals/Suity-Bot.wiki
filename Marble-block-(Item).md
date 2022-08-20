@@ -17,12 +17,12 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585592016916.png width=20 height=20> [Worker district II](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-II-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/857741246536613948.png width=20 height=20> [Azure marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Azure-marble-statuette-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246654578729.png width=20 height=20> [Viridescent marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Viridescent-marble-statuette-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246546313286.png width=20 height=20> [Crimson marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Crimson-marble-statuette-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246541856768.png width=20 height=20> [Diamond marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Diamond-marble-statuette-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741246536613948.png width=20 height=20> [Azure marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Azure-marble-statuette-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246654578729.png width=20 height=20> [Viridescent marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Viridescent-marble-statuette-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246546313286.png width=20 height=20> [Crimson marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Crimson-marble-statuette-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246541856768.png width=20 height=20> [Diamond marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Diamond-marble-statuette-(Item)) recipe
 
 ## Tags
 

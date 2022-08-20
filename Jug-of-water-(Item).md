@@ -14,11 +14,11 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item))
-* <img src=https://cdn.discordapp.com/emojis/663808762120896526.png width=20 height=20> [Dough](https://github.com/Suiticals/Suity-Bot/wiki/Dough-(Item))
-* <img src=https://cdn.discordapp.com/emojis/989990369670344714.png width=20 height=20> [Jug of wine](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-wine-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663808762120896526.png width=20 height=20> [Dough](https://github.com/Suiticals/Suity-Bot/wiki/Dough-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/989990369670344714.png width=20 height=20> [Jug of wine](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-wine-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Imbuing runestones](https://github.com/Suiticals/Suity-Bot/wiki/Imbuing-runestones-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some jugs of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-jugs-of-water-(Research)) research
 

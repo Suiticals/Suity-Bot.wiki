@@ -16,12 +16,12 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709165375719342151.png width=20 height=20> [Glassblowing](https://github.com/Suiticals/Suity-Bot/wiki/Glassblowing-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summer sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-juice-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Spring sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-juice-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winter sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-juice-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786703772645982248.png width=20 height=20> [Autumn sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-juice-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summer sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-juice-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Spring sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-juice-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winter sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-juice-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772645982248.png width=20 height=20> [Autumn sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-juice-(Item)) recipe
 
 ## Disassemble
 

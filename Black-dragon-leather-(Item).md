@@ -17,15 +17,15 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787470062964441149.png width=20 height=20> [Black dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-coif-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787470062851981393.png width=20 height=20> [Black dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-body-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787470062843330590.png width=20 height=20> [Black dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-vambraces-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787470062537801769.png width=20 height=20> [Black dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-chaps-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787464905640640512.png width=20 height=20> [Black dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-boots-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787457795053191168.png width=20 height=20> [Black dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-shield-(Item))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Black dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-stethoscope-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787470062964441149.png width=20 height=20> [Black dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-coif-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787470062851981393.png width=20 height=20> [Black dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-body-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787470062843330590.png width=20 height=20> [Black dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-vambraces-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787470062537801769.png width=20 height=20> [Black dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-chaps-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787464905640640512.png width=20 height=20> [Black dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-boots-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787457795053191168.png width=20 height=20> [Black dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-shield-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Black dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-stethoscope-(Item)) recipe
 
 ## Disassemble
 

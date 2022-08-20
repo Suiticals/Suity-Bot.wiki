@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/786963136515276820.png width=20 height=20> [Curry leaf](https://github.com/Suiticals/Suity-Bot/wiki/Curry-leaf-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome spice](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-spice-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome spice](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-spice-(Item)) recipe
 
 ## Disassemble
 

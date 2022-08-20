@@ -1,14 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/663135714103263262.png width=20 height=20> [Grimy tarromin](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-tarromin-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion-(Item))
-*  [Summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Summoning-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item))
-*  [Divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Divination-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion-(Item)) recipe
+*  [Summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Summoning-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item)) recipe
+*  [Divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Divination-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) recipe
 
 ## Disassemble
 

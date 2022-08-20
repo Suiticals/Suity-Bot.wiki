@@ -1,13 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/663136420822515755.png width=20 height=20> [Grimy avantoe](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-avantoe-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-crafting-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-smithing-potion-(Item))
-*  [Super summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-summoning-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787691862994452490.png width=20 height=20> [Super ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-ranged-potion-(Item))
-*  [Super divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-divination-potion-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-crafting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-smithing-potion-(Item)) recipe
+*  [Super summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-summoning-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787691862994452490.png width=20 height=20> [Super ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-ranged-potion-(Item)) recipe
+*  [Super divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-divination-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item)) recipe
 
 ## Disassemble
 

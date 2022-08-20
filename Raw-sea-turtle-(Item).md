@@ -27,9 +27,9 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/824710831064744006.png width=20 height=20> [Sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Sea-turtle-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710831064744006.png width=20 height=20> [Sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Sea-turtle-(Item)) recipe
 
 ## Disassemble
 

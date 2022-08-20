@@ -16,15 +16,15 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-air-runes-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666404999357792274.png width=20 height=20> [Dust rune](https://github.com/Suiticals/Suity-Bot/wiki/Dust-rune-(Item))
-* <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item))
-* <img src=https://cdn.discordapp.com/emojis/666405151162105883.png width=20 height=20> [Mud rune](https://github.com/Suiticals/Suity-Bot/wiki/Mud-rune-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789983462652248094.png width=20 height=20> [Earth strike](https://github.com/Suiticals/Suity-Bot/wiki/Earth-strike-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789984727243030529.png width=20 height=20> [Earth bolt](https://github.com/Suiticals/Suity-Bot/wiki/Earth-bolt-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789985704855863298.png width=20 height=20> [Earth blast](https://github.com/Suiticals/Suity-Bot/wiki/Earth-blast-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789986449759797249.png width=20 height=20> [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666404999357792274.png width=20 height=20> [Dust rune](https://github.com/Suiticals/Suity-Bot/wiki/Dust-rune-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666405151162105883.png width=20 height=20> [Mud rune](https://github.com/Suiticals/Suity-Bot/wiki/Mud-rune-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789983462652248094.png width=20 height=20> [Earth strike](https://github.com/Suiticals/Suity-Bot/wiki/Earth-strike-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789984727243030529.png width=20 height=20> [Earth bolt](https://github.com/Suiticals/Suity-Bot/wiki/Earth-bolt-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789985704855863298.png width=20 height=20> [Earth blast](https://github.com/Suiticals/Suity-Bot/wiki/Earth-blast-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789986449759797249.png width=20 height=20> [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave-(Item)) recipe
 
 ## Disassemble
 

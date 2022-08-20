@@ -17,9 +17,9 @@ Time: 5 hours, 33 minutes
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Panther cub](https://github.com/Suiticals/Suity-Bot/wiki/Panther-cub-(Item))
-* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Elder panther](https://github.com/Suiticals/Suity-Bot/wiki/Elder-panther-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Panther cub](https://github.com/Suiticals/Suity-Bot/wiki/Panther-cub-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Elder panther](https://github.com/Suiticals/Suity-Bot/wiki/Elder-panther-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos regal division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-regal-division-(Research)) research
 

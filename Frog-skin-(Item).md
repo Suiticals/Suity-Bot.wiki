@@ -1,8 +1,8 @@
  [Frog skin](https://github.com/Suiticals/Suity-Bot/wiki/Frog-skin-(Item))
 
-##Uses
+## Uses
 
-*  [Frog leather](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-(Item))
+*  [Frog leather](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-(Item)) recipe
 
 ## Disassemble
 

@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/663139236916101125.png width=20 height=20> [Watermelon seed](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663139260580364315.png width=20 height=20> [Watermelon field](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-field-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663139260580364315.png width=20 height=20> [Watermelon field](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-field-(Item)) recipe
 
 ## Disassemble
 

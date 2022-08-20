@@ -17,13 +17,13 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789924171358404629.png width=20 height=20> [Negative runes](https://github.com/Suiticals/Suity-Bot/wiki/Negative-runes-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666404954113572895.png width=20 height=20> [Soul rune](https://github.com/Suiticals/Suity-Bot/wiki/Soul-rune-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789982929932910592.png width=20 height=20> [Air strike](https://github.com/Suiticals/Suity-Bot/wiki/Air-strike-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789983462438076426.png width=20 height=20> [Water strike](https://github.com/Suiticals/Suity-Bot/wiki/Water-strike-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789983462652248094.png width=20 height=20> [Earth strike](https://github.com/Suiticals/Suity-Bot/wiki/Earth-strike-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789983462634815528.png width=20 height=20> [Fire strike](https://github.com/Suiticals/Suity-Bot/wiki/Fire-strike-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666404954113572895.png width=20 height=20> [Soul rune](https://github.com/Suiticals/Suity-Bot/wiki/Soul-rune-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789982929932910592.png width=20 height=20> [Air strike](https://github.com/Suiticals/Suity-Bot/wiki/Air-strike-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789983462438076426.png width=20 height=20> [Water strike](https://github.com/Suiticals/Suity-Bot/wiki/Water-strike-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789983462652248094.png width=20 height=20> [Earth strike](https://github.com/Suiticals/Suity-Bot/wiki/Earth-strike-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789983462634815528.png width=20 height=20> [Fire strike](https://github.com/Suiticals/Suity-Bot/wiki/Fire-strike-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make body runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-body-runes-(Research)) research
 
 ## Disassemble

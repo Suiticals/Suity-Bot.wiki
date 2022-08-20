@@ -16,14 +16,14 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 38
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/789943860104658994.png width=20 height=20> [First tower hat](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-hat-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789943860141752360.png width=20 height=20> [First tower robe](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-robe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789943860209909780.png width=20 height=20> [First tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-skirt-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789943860221706260.png width=20 height=20> [Second tower hat](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-hat-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789943860193263636.png width=20 height=20> [Second tower robe](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-robe-(Item))
-* <img src=https://cdn.discordapp.com/emojis/789943860096139345.png width=20 height=20> [Second tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789943860104658994.png width=20 height=20> [First tower hat](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-hat-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789943860141752360.png width=20 height=20> [First tower robe](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-robe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789943860209909780.png width=20 height=20> [First tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-skirt-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789943860221706260.png width=20 height=20> [Second tower hat](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-hat-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789943860193263636.png width=20 height=20> [Second tower robe](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-robe-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789943860096139345.png width=20 height=20> [Second tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-skirt-(Item)) recipe
 
 ## Tags
 

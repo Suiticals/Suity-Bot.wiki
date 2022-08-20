@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665793005357236224.png width=20 height=20> [Poison ivy seed](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berry-bush-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berry-bush-(Item)) recipe
 
 ## Disassemble
 

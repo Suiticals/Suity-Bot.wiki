@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos regal division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-regal-division-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert pantheon](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pantheon-(Research)) research
@@ -9,7 +9,7 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert Pantheon II](https://github.com/Suiticals/Suity-Bot/wiki/Desert-Pantheon-II-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert Pantheon III](https://github.com/Suiticals/Suity-Bot/wiki/Desert-Pantheon-III-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Ritual Torches](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-Torches-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/855130952753348608.png width=20 height=20> [Corrupted worker](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-worker-(Monster))
-* <img src=https://cdn.discordapp.com/emojis/855130952724250684.png width=20 height=20> [Umbral akh](https://github.com/Suiticals/Suity-Bot/wiki/Umbral-akh-(Monster))
-* <img src=https://cdn.discordapp.com/emojis/855130952467873823.png width=20 height=20> [Imperial warrior akh](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-warrior-akh-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952753348608.png width=20 height=20> [Corrupted worker](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-worker-(Monster)) kills
+* <img src=https://cdn.discordapp.com/emojis/855130952724250684.png width=20 height=20> [Umbral akh](https://github.com/Suiticals/Suity-Bot/wiki/Umbral-akh-(Monster)) kills
+* <img src=https://cdn.discordapp.com/emojis/855130952467873823.png width=20 height=20> [Imperial warrior akh](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-warrior-akh-(Monster)) kills
 

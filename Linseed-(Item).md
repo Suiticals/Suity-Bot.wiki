@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant-(Item)) recipe
 
 ## Disassemble
 

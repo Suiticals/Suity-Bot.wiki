@@ -25,9 +25,9 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 42
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/678347713309310978.png width=20 height=20> [Studded leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678347713309310978.png width=20 height=20> [Studded leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-shield-(Item)) recipe
 
 ## Disassemble
 

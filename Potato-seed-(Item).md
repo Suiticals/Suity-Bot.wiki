@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/663137912245714959.png width=20 height=20> [Potato seed](https://github.com/Suiticals/Suity-Bot/wiki/Potato-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=20 height=20> [Potato field](https://github.com/Suiticals/Suity-Bot/wiki/Potato-field-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=20 height=20> [Potato field](https://github.com/Suiticals/Suity-Bot/wiki/Potato-field-(Item)) recipe
 
 ## Disassemble
 

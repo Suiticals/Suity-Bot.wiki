@@ -17,8 +17,8 @@ Time: 50 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White-lamb-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [Elder white sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-white-sheep-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White-lamb-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [Elder white sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-white-sheep-(Item)) recipe
 

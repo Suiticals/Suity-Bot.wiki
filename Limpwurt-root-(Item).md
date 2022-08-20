@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665782502975209474.png width=20 height=20> [Limpwurt root](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-root-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787708013506723840.png width=20 height=20> [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787708013506723840.png width=20 height=20> [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion-(Item)) recipe
 
 ## Disassemble
 

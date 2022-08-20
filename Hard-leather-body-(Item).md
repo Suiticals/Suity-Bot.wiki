@@ -26,9 +26,9 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 54
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 37
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666898796415942656.png width=20 height=20> [Studded leather body](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-body-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666898796415942656.png width=20 height=20> [Studded leather body](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-body-(Item)) recipe
 
 ## Disassemble
 

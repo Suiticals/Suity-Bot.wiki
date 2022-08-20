@@ -1,6 +1,6 @@
 <img src=https://cdn.discordapp.com/emojis/786713093924585513.png width=20 height=20> [Otto's ancient cavern book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-ancient-cavern-book-(Item))
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Ancient cavern](https://github.com/Suiticals/Suity-Bot/wiki/Ancient-cavern-(Research)) research
 

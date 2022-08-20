@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/665791355154464768.png width=20 height=20> [Jangerberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberry-seed-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665782644352745483.png width=20 height=20> [Jangerberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberry-bush-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665782644352745483.png width=20 height=20> [Jangerberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberry-bush-(Item)) recipe
 
 ## Disassemble
 

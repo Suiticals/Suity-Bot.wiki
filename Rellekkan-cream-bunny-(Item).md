@@ -15,9 +15,9 @@ Time: 2 minutes, 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-rabbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-rabbit-(Item)) recipe
 
 ## Tags
 

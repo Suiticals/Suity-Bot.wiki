@@ -1,8 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/663810573175357460.png width=20 height=20> [Strawberry](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-(Item))
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Item)) recipe
 
 ## Disassemble
 

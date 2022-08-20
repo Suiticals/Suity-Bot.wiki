@@ -15,9 +15,9 @@ Time: 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 20
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item))
-* <img src=https://cdn.discordapp.com/emojis/786959340716163093.png width=20 height=20> [Chocolate saturday](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-saturday-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787071991151722526>.png width=20 height=20> [Chocolate bomb gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-bomb-gnomebowl-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340716163093.png width=20 height=20> [Chocolate saturday](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-saturday-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787071991151722526>.png width=20 height=20> [Chocolate bomb gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-bomb-gnomebowl-(Item)) recipe
 

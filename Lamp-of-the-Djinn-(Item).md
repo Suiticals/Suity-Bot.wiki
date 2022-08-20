@@ -18,10 +18,10 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/855097266426347560.png width=20 height=20> [Lamps from the Golden City](https://github.com/Suiticals/Suity-Bot/wiki/Lamps-from-the-Golden-City-(Research)) research completed.
 
 
-##Uses
+## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [A whole new world](https://github.com/Suiticals/Suity-Bot/wiki/A-whole-new-world-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills
 
 ## Tags
 

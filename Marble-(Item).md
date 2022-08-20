@@ -16,9 +16,9 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/855135585592016916.png width=20 height=20> [Worker district II](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-II-(Research)) research completed.
 
 
-##Uses
+## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/855097266603294740.png width=20 height=20> [Marble block](https://github.com/Suiticals/Suity-Bot/wiki/Marble-block-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855097266603294740.png width=20 height=20> [Marble block](https://github.com/Suiticals/Suity-Bot/wiki/Marble-block-(Item)) recipe
 
 ## Tags
 
