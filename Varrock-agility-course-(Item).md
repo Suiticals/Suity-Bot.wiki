@@ -5,7 +5,13 @@
 Time: 1 minute, 5 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill))
-## Experience
+### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill)): 120
 
-## Ingredients* <img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum-(Item)): 20
+### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum-(Item)): 20
+### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill)): 30
+
+

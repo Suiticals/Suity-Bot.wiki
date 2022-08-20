@@ -5,7 +5,14 @@
 Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill))
-## Experience
+### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)): 160
 
-## Ingredients* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1
+### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1
+### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)): 65
+* <img src=https://cdn.discordapp.com/emojis/855135585592016916.png width=20 height=20> [Worker district II](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-II-(Research)) research completed.
+
+

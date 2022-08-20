@@ -5,9 +5,16 @@
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-## Experience
+### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 25
 
-## Ingredients* <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item)): 1
+### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/674023948912033820.png width=20 height=20> [Limestone](https://github.com/Suiticals/Suity-Bot/wiki/Limestone-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1
+### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 69
+* <img src=https://cdn.discordapp.com/emojis/855135585600667708.png width=20 height=20> [Merchant district II](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-II-(Research)) research completed.
+
+

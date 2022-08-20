@@ -5,11 +5,20 @@
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
-## Experience
+### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 250
 
-## Ingredients* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item)): 1
+### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron bar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-bar-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/582613493077901364.png width=20 height=20> [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 1,000
+### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)): 10
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 10
+* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Hatchets](https://github.com/Suiticals/Suity-Bot/wiki/Hatchets-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Iron-metalworking-(Research)) research completed.
+
+

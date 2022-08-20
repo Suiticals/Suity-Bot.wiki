@@ -5,7 +5,14 @@
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill))
-## Experience
+### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 20
 
-## Ingredients* <img src=https://cdn.discordapp.com/emojis/582634804382793749.png width=20 height=20> [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs-(Item)): 3
+### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/582634804382793749.png width=20 height=20> [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs-(Item)): 3
+### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 10
+* <img src=https://cdn.discordapp.com/emojis/709170713679888384.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research completed.
+
+

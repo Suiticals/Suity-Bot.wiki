@@ -5,11 +5,20 @@
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
-## Experience
+### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 1,500
 
-## Ingredients* <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)): 1
+### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/985463912176705536.png width=20 height=20> [Adamant bar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-bar-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/665782113970421760.png width=20 height=20> [Maple logs](https://github.com/Suiticals/Suity-Bot/wiki/Maple-logs-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 1,000
+### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)): 40
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 40
+* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Hatchets](https://github.com/Suiticals/Suity-Bot/wiki/Hatchets-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/707365135244591164.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research completed.
+
+

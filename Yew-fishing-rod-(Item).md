@@ -5,9 +5,17 @@
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
-## Experience
+### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 2,000
 
-## Ingredients* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Maple fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fishing-rod-(Item)): 1
+### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Maple fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fishing-rod-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/660628986199539722.png width=20 height=20> [Yew logs](https://github.com/Suiticals/Suity-Bot/wiki/Yew-logs-(Item)): 2,000
+### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 40
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 40
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Fishing rods](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rods-(Research)) research completed.
+
+
