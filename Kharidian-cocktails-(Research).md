@@ -18,5 +18,5 @@
 * <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Cocktails-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Cocktails-(Collection)) collection
 

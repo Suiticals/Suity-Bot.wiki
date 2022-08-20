@@ -19,5 +19,5 @@
 * <img src=https://cdn.discordapp.com/emojis/678343799981735941.png width=20 height=20> [Adamant chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/679746044094971946.png width=20 height=20> [Adamant chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/787453825576992771.png width=20 height=20> [Adamant chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainmail-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/787453825576992771.png width=20 height=20> [Adamant chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainmail-(Collection)) collection
 

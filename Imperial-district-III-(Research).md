@@ -21,6 +21,6 @@
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Master baiter](https://github.com/Suiticals/Suity-Bot/wiki/Master-baiter-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Kharidian cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-cocktails-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/857741246906236929.png width=20 height=20> [Black ibis](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/857741246906236929.png width=20 height=20> [Black ibis](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Item)) () sold in the shop for  5 x <img src=https://cdn.discordapp.com/emojis/855097266585993276.png width=20 height=20> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab-(Item))
 

@@ -115,11 +115,11 @@
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Small paddock](https://github.com/Suiticals/Suity-Bot/wiki/Small-paddock-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-seedy-mush-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Sheep](https://github.com/Suiticals/Suity-Bot/wiki/Sheep-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=20 height=20> [Yak](https://github.com/Suiticals/Suity-Bot/wiki/Yak-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Dragon](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Sheep](https://github.com/Suiticals/Suity-Bot/wiki/Sheep-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=20 height=20> [Yak](https://github.com/Suiticals/Suity-Bot/wiki/Yak-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Dragon](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-(Collection)) collection
 

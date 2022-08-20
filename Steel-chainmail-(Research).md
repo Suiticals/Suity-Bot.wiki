@@ -19,5 +19,5 @@
 * <img src=https://cdn.discordapp.com/emojis/678339800041783306.png width=20 height=20> [Steel chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chain-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678339816982708282.png width=20 height=20> [Steel chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chain-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665311673027919883.png width=20 height=20> [Mithril chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chainmail-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/787453826126184449.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/787453826126184449.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Collection)) collection
 

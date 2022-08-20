@@ -31,5 +31,5 @@ Say goodbye to the Iron Age; we have entered the Steel Age! Our tools, weapons, 
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Steel-manufacturing-factory-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665310879587500033.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-steel-equipment-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/665310900026212352.png width=20 height=20> [Steel platemail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platemail-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/665310900026212352.png width=20 height=20> [Steel platemail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platemail-(Collection)) collection
 

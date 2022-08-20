@@ -19,5 +19,5 @@
 * <img src=https://cdn.discordapp.com/emojis/678344619859378207.png width=20 height=20> [Rune chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678344636976070667.png width=20 height=20> [Rune chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710822952697938.png width=20 height=20> [Orikalkum metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-metalworking-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/787453825963393045.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/787453825963393045.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Collection)) collection
 

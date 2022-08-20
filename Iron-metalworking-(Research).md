@@ -31,5 +31,5 @@ Our metallurgic skills have advanced. We are exiting the Bronze Age into a new, 
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Iron-manufacturing-factory-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665309697623982090.png width=20 height=20> [Iron chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-iron-equipment-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/665309713365336094.png width=20 height=20> [Iron platemail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platemail-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/665309713365336094.png width=20 height=20> [Iron platemail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platemail-(Collection)) collection
 

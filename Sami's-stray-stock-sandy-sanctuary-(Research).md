@@ -35,5 +35,5 @@
 * <img src=https://cdn.discordapp.com/emojis/787052384403718236.png width=20 height=20> [Sami's medium pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-medium-pen-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Sami's large pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-large-pen-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787053054289641493.png width=20 height=20> [Sami's breeding pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-breeding-pen-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Big cats](https://github.com/Suiticals/Suity-Bot/wiki/Big-cats-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Big cats](https://github.com/Suiticals/Suity-Bot/wiki/Big-cats-(Collection)) collection
 

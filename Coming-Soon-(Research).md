@@ -90,25 +90,25 @@
 *  [Blurite equipment](https://github.com/Suiticals/Suity-Bot/wiki/Blurite-equipment-(Research)) research
 *  [Ice strykewyrm](https://github.com/Suiticals/Suity-Bot/wiki/Ice-strykewyrm-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/855130952694104145.png width=20 height=20> [Tormented demon](https://github.com/Suiticals/Suity-Bot/wiki/Tormented-demon-(Monster))
-* <img src=https://cdn.discordapp.com/emojis/805449563598094387.png width=20 height=20> [Gud raider equipment](https://github.com/Suiticals/Suity-Bot/wiki/Gud-raider-equipment-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449563737554994.png width=20 height=20> [Fremennik equipment](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-equipment-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449537853587486.png width=20 height=20> [Dagannoth rings](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-rings-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449563392835635.png width=20 height=20> [Rock-shell armour](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-armour-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449563657469962.png width=20 height=20> [Spined armour](https://github.com/Suiticals/Suity-Bot/wiki/Spined-armour-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449563359543347.png width=20 height=20> [Skeletal armour](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-armour-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449563698888706.png width=20 height=20> [Dagannoth rex](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-rex-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449563766128680.png width=20 height=20> [Dagannoth supreme](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-supreme-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449563284570143.png width=20 height=20> [Dagannoth prime](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-prime-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805468014250033152.png width=20 height=20> [Godswords](https://github.com/Suiticals/Suity-Bot/wiki/Godswords-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805468014064828426.png width=20 height=20> [Subjugation equipment](https://github.com/Suiticals/Suity-Bot/wiki/Subjugation-equipment-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805468014027472906.png width=20 height=20> [Armadyl equipment](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-equipment-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805468014039793664.png width=20 height=20> [Bandos equipment](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-equipment-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805449563527315467.png width=20 height=20> [Saradomin necklaces](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-necklaces-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805468014186987520.png width=20 height=20> [Godsword hilts](https://github.com/Suiticals/Suity-Bot/wiki/Godsword-hilts-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805468014354628628.png width=20 height=20> [God wars weapons](https://github.com/Suiticals/Suity-Bot/wiki/God-wars-weapons-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805815509676457984.png width=20 height=20> [K'ril Tsutsaroth](https://github.com/Suiticals/Suity-Bot/wiki/K'ril-Tsutsaroth-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805815509530181644.png width=20 height=20> [Commander Zilyana](https://github.com/Suiticals/Suity-Bot/wiki/Commander-Zilyana-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805815509672919060.png width=20 height=20> [Kree'arra](https://github.com/Suiticals/Suity-Bot/wiki/Kree'arra-(Collection))
-* <img src=https://cdn.discordapp.com/emojis/805815509634383893.png width=20 height=20> [General Graardor](https://github.com/Suiticals/Suity-Bot/wiki/General-Graardor-(Collection))
+* <img src=https://cdn.discordapp.com/emojis/805449563598094387.png width=20 height=20> [Gud raider equipment](https://github.com/Suiticals/Suity-Bot/wiki/Gud-raider-equipment-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449563737554994.png width=20 height=20> [Fremennik equipment](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-equipment-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449537853587486.png width=20 height=20> [Dagannoth rings](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-rings-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449563392835635.png width=20 height=20> [Rock-shell armour](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-armour-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449563657469962.png width=20 height=20> [Spined armour](https://github.com/Suiticals/Suity-Bot/wiki/Spined-armour-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449563359543347.png width=20 height=20> [Skeletal armour](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-armour-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449563698888706.png width=20 height=20> [Dagannoth rex](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-rex-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449563766128680.png width=20 height=20> [Dagannoth supreme](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-supreme-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449563284570143.png width=20 height=20> [Dagannoth prime](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-prime-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805468014250033152.png width=20 height=20> [Godswords](https://github.com/Suiticals/Suity-Bot/wiki/Godswords-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805468014064828426.png width=20 height=20> [Subjugation equipment](https://github.com/Suiticals/Suity-Bot/wiki/Subjugation-equipment-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805468014027472906.png width=20 height=20> [Armadyl equipment](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-equipment-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805468014039793664.png width=20 height=20> [Bandos equipment](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-equipment-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805449563527315467.png width=20 height=20> [Saradomin necklaces](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-necklaces-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805468014186987520.png width=20 height=20> [Godsword hilts](https://github.com/Suiticals/Suity-Bot/wiki/Godsword-hilts-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805468014354628628.png width=20 height=20> [God wars weapons](https://github.com/Suiticals/Suity-Bot/wiki/God-wars-weapons-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805815509676457984.png width=20 height=20> [K'ril Tsutsaroth](https://github.com/Suiticals/Suity-Bot/wiki/K'ril-Tsutsaroth-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805815509530181644.png width=20 height=20> [Commander Zilyana](https://github.com/Suiticals/Suity-Bot/wiki/Commander-Zilyana-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805815509672919060.png width=20 height=20> [Kree'arra](https://github.com/Suiticals/Suity-Bot/wiki/Kree'arra-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/805815509634383893.png width=20 height=20> [General Graardor](https://github.com/Suiticals/Suity-Bot/wiki/General-Graardor-(Collection)) collection
 *  [Assassination reroll token](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-reroll-token-(Item)) () sold in the shop for  200 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
 
