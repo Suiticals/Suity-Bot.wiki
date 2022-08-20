@@ -6,7 +6,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/673880822817882133.png width=20 height=20> [HAM logo](https://github.com/Suiticals/Suity-Bot/wiki/HAM-logo-(Item))
 * <img src=https://cdn.discordapp.com/emojis/786706363812282398.png width=20 height=20> [Mayoral jewels](https://github.com/Suiticals/Suity-Bot/wiki/Mayoral-jewels-(Item))
 * <img src=https://cdn.discordapp.com/emojis/805449563673985034.png width=20 height=20> [Saradomin's murmur](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-murmur-(Item))

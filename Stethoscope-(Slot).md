@@ -7,7 +7,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Item))
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope-(Item))
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Yak hide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-stethoscope-(Item))

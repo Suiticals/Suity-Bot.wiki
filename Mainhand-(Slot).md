@@ -6,7 +6,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/660630245543510050.png width=20 height=20> [Bronze scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-scimitar-(Item))
 * <img src=https://cdn.discordapp.com/emojis/665309896098709544.png width=20 height=20> [Iron scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-scimitar-(Item))
 * <img src=https://cdn.discordapp.com/emojis/665311104171376642.png width=20 height=20> [Steel scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-scimitar-(Item))

@@ -2,7 +2,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/805449563585642576.png width=20 height=20> [Archer ring](https://github.com/Suiticals/Suity-Bot/wiki/Archer-ring-(Item))
 * <img src=https://cdn.discordapp.com/emojis/805449537913094154.png width=20 height=20> [Warrior ring](https://github.com/Suiticals/Suity-Bot/wiki/Warrior-ring-(Item))
 * <img src=https://cdn.discordapp.com/emojis/805449563267399691.png width=20 height=20> [Farseer ring](https://github.com/Suiticals/Suity-Bot/wiki/Farseer-ring-(Item))

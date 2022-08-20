@@ -6,7 +6,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/787453825690763266.png width=20 height=20> [Bronze chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-helm-(Item))
 * <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item))
 * <img src=https://cdn.discordapp.com/emojis/787453825715666945.png width=20 height=20> [Iron chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-helm-(Item))

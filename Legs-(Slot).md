@@ -6,7 +6,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/707365236587495505.png width=20 height=20> [Bronze platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platelegs-(Item))
 * <img src=https://cdn.discordapp.com/emojis/678339438367211573.png width=20 height=20> [Bronze chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainskirt-(Item))
 * <img src=https://cdn.discordapp.com/emojis/665309780973322280.png width=20 height=20> [Iron platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platelegs-(Item))

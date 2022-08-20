@@ -6,7 +6,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/665793026232287242.png width=20 height=20> [Bronze gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gloves-(Item))
 * <img src=https://cdn.discordapp.com/emojis/665793045026832384.png width=20 height=20> [Iron gloves](https://github.com/Suiticals/Suity-Bot/wiki/Iron-gloves-(Item))
 * <img src=https://cdn.discordapp.com/emojis/665793065436315674.png width=20 height=20> [Steel gloves](https://github.com/Suiticals/Suity-Bot/wiki/Steel-gloves-(Item))

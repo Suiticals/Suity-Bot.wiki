@@ -6,7 +6,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/707365254048251934.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item))
 * <img src=https://cdn.discordapp.com/emojis/707365314190377071.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item))
 * <img src=https://cdn.discordapp.com/emojis/660630245543510050.png width=20 height=20> [Bronze scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-scimitar-(Item))

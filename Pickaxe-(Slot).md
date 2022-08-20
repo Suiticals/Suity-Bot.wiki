@@ -7,7 +7,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Bronze pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-pickaxe-(Item))
 * <img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item))
 * <img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Item))

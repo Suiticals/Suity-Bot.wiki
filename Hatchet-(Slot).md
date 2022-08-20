@@ -7,7 +7,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item))
 * <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item))
 * <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item))

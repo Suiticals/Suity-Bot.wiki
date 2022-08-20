@@ -11,7 +11,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp-(Item))
 * <img src=https://cdn.discordapp.com/emojis/660626044457320468.png width=20 height=20> [Anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Anchovies-(Item))
 * <img src=https://cdn.discordapp.com/emojis/661749192162672652.png width=20 height=20> [Raw meat](https://github.com/Suiticals/Suity-Bot/wiki/Raw-meat-(Item))
@@ -55,7 +55,7 @@ The following items are equippable in this slot.
 * <img src=https://cdn.discordapp.com/emojis/787071991156703262.png width=20 height=20> [Fruity gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-gnomebowl-(Item))
 * <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item))
 * <img src=https://cdn.discordapp.com/emojis/787071991177412668.png width=20 height=20> [Tangled toad legs gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-toad-legs-gnomebowl-(Item))
-* <img src=https://cdn.discordapp.com/emojis/787071991151722526>.png width=20 height=20> [Chocolate bomb gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-bomb-gnomebowl-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787071991151722526.png width=20 height=20> [Chocolate bomb gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-bomb-gnomebowl-(Item))
 * <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item))
 * <img src=https://cdn.discordapp.com/emojis/824710829039157309.png width=20 height=20> [Manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-(Item))
 * <img src=https://cdn.discordapp.com/emojis/824710827730665473.png width=20 height=20> [Raw sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Raw-sea-turtle-(Item))

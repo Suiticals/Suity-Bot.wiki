@@ -7,7 +7,7 @@
 
 ## Items
 
-The following items are equippable in this slot.
+The following items are equippable in this slot:
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod-(Item))
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Oak fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fishing-rod-(Item))
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Willow fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fishing-rod-(Item))
