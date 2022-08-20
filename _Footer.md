@@ -1,1 +1,1 @@
-Test footer 2
+Idlescape Wiki
