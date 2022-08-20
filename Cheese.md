@@ -1,5 +1,0 @@
-<img src=https://cdn.discordapp.com/emojis/786991804339585035.png width=20 height=20> [Cheese](https://github.com/Suiticals/Suity-Bot/wiki/Cheese)
-
-### Requirements
-
-<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking): 20

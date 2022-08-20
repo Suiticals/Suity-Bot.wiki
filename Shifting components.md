@@ -1,2 +1,0 @@
-<img src=https://cdn.discordapp.com/emojis/802914619970420757.png width=20 height=20> [Shifting components](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-components)
-
