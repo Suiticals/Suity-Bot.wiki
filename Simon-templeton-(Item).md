@@ -18,3 +18,6 @@ Time: 2 minutes, 55 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585600667708.png width=20 height=20> [Merchant district I](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-I-(Research)) research completed.
 
 
+## Tags
+
+`menaphos` 

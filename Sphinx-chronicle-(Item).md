@@ -17,3 +17,6 @@ Time: 30 seconds
 * 30 collections completed.
 
 
+## Tags
+
+`chronicle` `menaphos` 

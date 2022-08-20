@@ -19,3 +19,6 @@ Time: 5 minutes, 50 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Varrock Library heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

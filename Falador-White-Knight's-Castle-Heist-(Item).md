@@ -18,3 +18,6 @@ Time: 5 minutes, 25 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Falador White Knight's Castle heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Falador-White-Knight's-Castle-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

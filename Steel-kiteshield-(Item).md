@@ -26,3 +26,6 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 52
+## Tags
+
+`melee` 

@@ -20,3 +20,6 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Otto's firemaking training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-firemaking-training-(Research)) research completed.
 
 
+## Tags
+
+`menaphos` 

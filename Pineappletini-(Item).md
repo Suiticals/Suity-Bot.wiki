@@ -21,3 +21,6 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Kharidian cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-cocktails-(Research)) research completed.
 
 
+## Tags
+
+`cocktail` `menaphos` 

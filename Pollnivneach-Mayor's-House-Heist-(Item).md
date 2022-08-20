@@ -20,3 +20,6 @@ Time: 4 minutes, 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Pollnivneach mayor's house heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-mayor's-house-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

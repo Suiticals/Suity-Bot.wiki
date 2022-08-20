@@ -15,6 +15,3 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/796603928644026388.png width=20 height=20> [Sigil 8](https://github.com/Suiticals/Suity-Bot/wiki/Sigil-8-(Slot))
 * <img src=https://cdn.discordapp.com/emojis/796603928644026388.png width=20 height=20> [Sigil 9](https://github.com/Suiticals/Suity-Bot/wiki/Sigil-9-(Slot))
 * <img src=https://cdn.discordapp.com/emojis/796603928644026388.png width=20 height=20> [Sigil 10](https://github.com/Suiticals/Suity-Bot/wiki/Sigil-10-(Slot))
-#### Equipment Stats
-
-* This item provides no stats.

@@ -17,3 +17,6 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district I](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-I-(Research)) research completed.
 
 
+## Tags
+
+`menaphos` 

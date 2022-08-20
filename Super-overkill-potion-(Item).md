@@ -19,3 +19,6 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Otto's herblore training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-herblore-training-(Research)) research completed.
 
 
+## Tags
+
+`potion` 

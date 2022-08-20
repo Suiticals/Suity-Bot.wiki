@@ -29,3 +29,6 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 25
+## Tags
+
+`fish` `menaphos` `food` 

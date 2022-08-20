@@ -17,3 +17,6 @@ Time: 45 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585592016916.png width=20 height=20> [Worker district III](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-III-(Research)) research completed.
 
 
+## Tags
+
+`menaphos` 

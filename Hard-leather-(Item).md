@@ -17,3 +17,6 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research completed.
 
 
+## Tags
+
+`leather` 

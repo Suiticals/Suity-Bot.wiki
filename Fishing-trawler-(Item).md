@@ -17,3 +17,6 @@ Time: 4 minutes
 * <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler-(Research)) research completed.
 
 
+## Tags
+
+`elitegathering` 

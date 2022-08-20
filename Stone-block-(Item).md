@@ -16,3 +16,6 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Masonry](https://github.com/Suiticals/Suity-Bot/wiki/Masonry-(Research)) research completed.
 
 
+## Tags
+
+`building` 

@@ -17,3 +17,6 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789924171358404629.png width=20 height=20> [Negative runes](https://github.com/Suiticals/Suity-Bot/wiki/Negative-runes-(Research)) research completed.
 
 
+## Tags
+
+`rune` 

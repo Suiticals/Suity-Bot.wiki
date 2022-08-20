@@ -16,3 +16,6 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/855097266426347560.png width=20 height=20> [Lamps from the Golden City](https://github.com/Suiticals/Suity-Bot/wiki/Lamps-from-the-Golden-City-(Research)) research completed.
 
 
+## Tags
+
+`menaphos` `lamp` 

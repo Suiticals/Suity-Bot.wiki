@@ -18,3 +18,6 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Combination runes](https://github.com/Suiticals/Suity-Bot/wiki/Combination-runes-(Research)) research completed.
 
 
+## Tags
+
+`rune` 

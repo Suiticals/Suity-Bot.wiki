@@ -21,3 +21,6 @@ Time: 7 minutes, 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

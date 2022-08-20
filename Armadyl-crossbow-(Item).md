@@ -10,3 +10,6 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 499
+## Tags
+
+`ranged` `weapon` 

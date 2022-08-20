@@ -17,3 +17,6 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Precious metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Precious-metallurgy-(Research)) research completed.
 
 
+## Tags
+
+`bar` 

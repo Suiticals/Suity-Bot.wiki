@@ -25,3 +25,6 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 726
+## Tags
+
+`mage` `spell` 

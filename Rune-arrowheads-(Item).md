@@ -17,3 +17,6 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Rune-metalworking-(Research)) research completed.
 
 
+## Tags
+
+`arrow` 

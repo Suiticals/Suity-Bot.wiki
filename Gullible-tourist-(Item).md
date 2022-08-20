@@ -17,3 +17,6 @@ Time: 2 minutes, 55 seconds
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos upper lower division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-upper-lower-division-(Research)) research completed.
 
 
+## Tags
+
+`menaphos` 

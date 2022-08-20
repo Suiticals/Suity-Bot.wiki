@@ -19,3 +19,6 @@ Time: 2 minutes, 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

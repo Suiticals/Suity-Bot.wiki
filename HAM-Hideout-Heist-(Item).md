@@ -18,3 +18,6 @@ Time: 1 minute, 40 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [HAM Hideout heist planning](https://github.com/Suiticals/Suity-Bot/wiki/HAM-Hideout-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

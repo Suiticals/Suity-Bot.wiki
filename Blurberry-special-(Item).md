@@ -23,3 +23,6 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Gnome cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-cocktails-(Research)) research completed.
 
 
+## Tags
+
+`cocktail` 

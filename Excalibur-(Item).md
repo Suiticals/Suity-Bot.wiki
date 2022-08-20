@@ -11,3 +11,9 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 665
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 37
+### Equipment Buffs
+
+This item provides the following buffs when equipped:
+## Tags
+
+`melee` `weapon` 

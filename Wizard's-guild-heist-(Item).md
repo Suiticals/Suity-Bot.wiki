@@ -18,3 +18,6 @@ Time: 9 minutes, 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

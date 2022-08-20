@@ -16,3 +16,6 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/582634804651229196.png width=20 height=20> [Bricklaying](https://github.com/Suiticals/Suity-Bot/wiki/Bricklaying-(Research)) research completed.
 
 
+## Tags
+
+`building` 

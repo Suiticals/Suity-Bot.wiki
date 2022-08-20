@@ -20,3 +20,6 @@ Time: 8 minutes, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Karamja Skull Temple heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Karamja-Skull-Temple-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

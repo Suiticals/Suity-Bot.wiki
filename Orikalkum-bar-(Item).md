@@ -18,3 +18,6 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/824710822952697938.png width=20 height=20> [Orikalkum metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-metalworking-(Research)) research completed.
 
 
+## Tags
+
+`bar` 

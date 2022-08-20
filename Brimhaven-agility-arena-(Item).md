@@ -17,3 +17,6 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Brimhaven agility arena](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-agility-arena-(Research)) research completed.
 
 
+## Tags
+
+`agility` 

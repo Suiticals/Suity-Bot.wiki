@@ -15,3 +15,6 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill)): 35
 
 
+## Tags
+
+`agility` 

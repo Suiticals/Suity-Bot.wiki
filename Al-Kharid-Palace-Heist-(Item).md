@@ -19,3 +19,6 @@ Time: 3 minutes, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Al Kharid palace heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Al-Kharid-palace-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

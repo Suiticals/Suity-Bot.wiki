@@ -16,3 +16,6 @@ Time: 2 minutes
 * <img src=https://cdn.discordapp.com/emojis/582634804609024008.png width=20 height=20> [Living rock caverns: Concentrated ore veins](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-caverns:-Concentrated-ore-veins-(Research)) research completed.
 
 
+## Tags
+
+`ore` 

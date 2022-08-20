@@ -17,3 +17,6 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-metalworking-(Research)) research completed.
 
 
+## Tags
+
+`arrow` 

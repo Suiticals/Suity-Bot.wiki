@@ -13,3 +13,6 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 20
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 20
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 20
+## Tags
+
+`melee` `weapon` `mage` `paladin` `ranged` 

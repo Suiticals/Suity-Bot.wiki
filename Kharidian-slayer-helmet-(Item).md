@@ -32,3 +32,9 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 84
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 184
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 58
+### Equipment Buffs
+
+This item provides the following buffs when equipped:
+## Tags
+
+`melee` `mage` `ranged` `paladin` 

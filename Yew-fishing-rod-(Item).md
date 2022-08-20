@@ -25,6 +25,6 @@ Time: 2 minutes
 
 This item is equippable in the following slots:
 *  [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod-(Slot))
-#### Equipment Stats
+### Equipment Buffs
 
-* This item provides no stats.
+This item provides the following buffs when equipped:

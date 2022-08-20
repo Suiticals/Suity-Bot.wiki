@@ -19,3 +19,6 @@ Time: 10 minutes
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-planning-(Research)) research completed.
 
 
+## Tags
+
+`heist` 

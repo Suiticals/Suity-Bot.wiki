@@ -22,6 +22,6 @@ Time: 30 seconds
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))
-#### Equipment Stats
+## Tags
 
-* This item provides no stats.
+`melee` `ranged` `mage` `paladin` `clothing` 

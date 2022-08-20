@@ -15,3 +15,6 @@ Time: 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 10
 
 
+## Tags
+
+`cook` `food` 

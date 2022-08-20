@@ -19,3 +19,6 @@ Time: 3 minutes, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden City of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-City-of-Menaphos-(Research)) research completed.
 
 
+## Tags
+
+`menaphos` `agility` 

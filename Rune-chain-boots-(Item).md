@@ -28,3 +28,6 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 12
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 22
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 18
+## Tags
+
+`melee` 

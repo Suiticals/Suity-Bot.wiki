@@ -20,6 +20,9 @@ Time: 5 seconds
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))
-#### Equipment Stats
+### Equipment Buffs
 
-* This item provides no stats.
+This item provides the following buffs when equipped:
+## Tags
+
+`prayer` 

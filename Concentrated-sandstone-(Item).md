@@ -16,3 +16,6 @@ Time: 40 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585592016916.png width=20 height=20> [Worker district I](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-I-(Research)) research completed.
 
 
+## Tags
+
+`ore` `menaphos` 

@@ -6,6 +6,6 @@
 
 This item is equippable in the following slots:
 *  [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Slot))
-#### Equipment Stats
+### Equipment Buffs
 
-* This item provides no stats.
+This item provides the following buffs when equipped:

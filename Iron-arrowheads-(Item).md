@@ -17,3 +17,6 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Iron-metalworking-(Research)) research completed.
 
 
+## Tags
+
+`arrow` 

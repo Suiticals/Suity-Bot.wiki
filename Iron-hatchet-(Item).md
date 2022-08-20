@@ -28,6 +28,6 @@ Time: 2 minutes
 
 This item is equippable in the following slots:
 *  [Hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Hatchet-(Slot))
-#### Equipment Stats
+### Equipment Buffs
 
-* This item provides no stats.
+This item provides the following buffs when equipped:

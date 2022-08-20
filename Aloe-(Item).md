@@ -17,3 +17,6 @@ Time: 5 minutes, 15 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585555578900.png width=20 height=20> [Ports district II](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-II-(Research)) research completed.
 
 
+## Tags
+
+`menaphos` 
