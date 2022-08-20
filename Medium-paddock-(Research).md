@@ -18,5 +18,5 @@
 * <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Large paddock](https://github.com/Suiticals/Suity-Bot/wiki/Large-paddock-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Sheep](https://github.com/Suiticals/Suity-Bot/wiki/Sheep-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-(Collection)) collection
-* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White-lamb-(Item)) () sold in the shop for  10,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White-lamb-(Item))  sold in the shop for  10,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 

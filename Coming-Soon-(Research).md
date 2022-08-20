@@ -110,5 +110,5 @@
 * <img src=https://cdn.discordapp.com/emojis/805815509530181644.png width=20 height=20> [Commander Zilyana](https://github.com/Suiticals/Suity-Bot/wiki/Commander-Zilyana-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/805815509672919060.png width=20 height=20> [Kree'arra](https://github.com/Suiticals/Suity-Bot/wiki/Kree'arra-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/805815509634383893.png width=20 height=20> [General Graardor](https://github.com/Suiticals/Suity-Bot/wiki/General-Graardor-(Collection)) collection
-*  [Assassination reroll token](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-reroll-token-(Item)) () sold in the shop for  200 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
+*  [Assassination reroll token](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-reroll-token-(Item))  sold in the shop for  200 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
 
