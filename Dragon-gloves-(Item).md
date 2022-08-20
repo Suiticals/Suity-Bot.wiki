@@ -1,0 +1,34 @@
+<img src=https://cdn.discordapp.com/emojis/787447300535615528.png width=20 height=20> [Dragon gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gloves-(Item))
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897340501721108.png width=20 height=20> [Hands](https://github.com/Suiticals/Suity-Bot/wiki/Hands-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 40
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 19
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 34%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118681247794.png width=20 height=20> [Plated parts](https://github.com/Suiticals/Suity-Bot/wiki/Plated-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620116959242.png width=20 height=20> [Strong components](https://github.com/Suiticals/Suity-Bot/wiki/Strong-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+## Tags
+
+`Melee` `Dragon` 

@@ -1,0 +1,50 @@
+<img src=https://cdn.discordapp.com/emojis/660630245543510050.png width=20 height=20> [Bronze scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-scimitar-(Item))
+
+## Recipe
+
+Time: 2 minutes
+
+<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 60
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Bronze bar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-bar-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 80
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 1
+* <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Metallurgy-(Research)) research completed.
+
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897394939592705.png width=20 height=20> [Mainhand](https://github.com/Suiticals/Suity-Bot/wiki/Mainhand-(Slot))
+* <img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 195
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 98%
+* Component rolls per disassemble: 6
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118441648199.png width=20 height=20> [Blade parts](https://github.com/Suiticals/Suity-Bot/wiki/Blade-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620053913620.png width=20 height=20> [Sharp components](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620071084082.png width=20 height=20> [Dextrous components](https://github.com/Suiticals/Suity-Bot/wiki/Dextrous-components-(Item))
+## Tags
+
+`Melee` `Weapon` 

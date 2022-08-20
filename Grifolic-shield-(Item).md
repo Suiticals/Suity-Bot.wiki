@@ -1,0 +1,50 @@
+<img src=https://cdn.discordapp.com/emojis/789946836034387998.png width=20 height=20> [Grifolic shield](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-shield-(Item))
+
+## Recipe
+
+Time: 3 minutes
+
+<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 900
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/789924171407687700.png width=20 height=20> [Grifolic flake](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-flake-(Item)): 3
+* <img src=https://cdn.discordapp.com/emojis/789929462467657739.png width=20 height=20> [Light rune](https://github.com/Suiticals/Suity-Bot/wiki/Light-rune-(Item)): 30
+* <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item)): 30
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 50
+* <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Polypore dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Polypore-dungeon-(Research)) research completed.
+
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 139
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 44%
+* Component rolls per disassemble: 6
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620116959242.png width=20 height=20> [Strong components](https://github.com/Suiticals/Suity-Bot/wiki/Strong-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+## Tags
+
+`Mage` 

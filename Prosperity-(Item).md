@@ -1,0 +1,27 @@
+<img src=https://cdn.discordapp.com/emojis/860931755850203136.png width=20 height=20> [Prosperity](https://github.com/Suiticals/Suity-Bot/wiki/Prosperity-(Item))
+
+## Recipe
+
+Time: 5 seconds
+
+<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 2
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)): 34
+
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))
+### Equipment Buffs
+
+This item provides the following buffs when equipped:
+## Tags
+
+`Prayer` 

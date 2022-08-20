@@ -1,0 +1,26 @@
+<img src=https://cdn.discordapp.com/emojis/786713093924585513.png width=20 height=20> [Otto's fishing book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-book-(Item))
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Otto's fishing training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-training-(Research)) research
+
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 78%
+* Component rolls per disassemble: 2
+#### Guaranteed Roll
+
+Disassembling this item will guarantee the following components per disassemble:
+
+* <img src=https://cdn.discordapp.com/emojis/855097266459901962.png width=20 height=20> [Parchment](https://github.com/Suiticals/Suity-Bot/wiki/Parchment-(Item)): 1
+#### Common Roll
+
+There is a **70%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Uncommon Roll
+
+There is a **30%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))

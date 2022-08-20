@@ -1,0 +1,18 @@
+<img src=https://cdn.discordapp.com/emojis/855097266459901962.png width=20 height=20> [Parchment](https://github.com/Suiticals/Suity-Bot/wiki/Parchment-(Item))
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Concoction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Concoction-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Velocity chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Velocity-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Forged chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Forged-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Veiled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Veiled-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Dexterity chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Dexterity-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Archmage chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Archmage-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Tangled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Calefaction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Calefaction-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Sphinx chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Sphinx-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (medium)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(medium)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (hard)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(hard)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item)) recipe
+
