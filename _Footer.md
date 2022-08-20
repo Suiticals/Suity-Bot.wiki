@@ -1,1 +1,1 @@
-Idlescape Wiki
+Idlescape Wiki for Suitybot. Last Updated: 2022-08-20 11:50:09.550849
