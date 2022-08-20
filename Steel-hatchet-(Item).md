@@ -31,3 +31,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item))
+

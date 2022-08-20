@@ -11,6 +11,28 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/661749024914800689.png width=20 height=20> [Meat](https://github.com/Suiticals/Suity-Bot/wiki/Meat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678356698787741706.png width=20 height=20> [Pelage kebbits](https://github.com/Suiticals/Suity-Bot/wiki/Pelage-kebbits-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678356698787741706.png width=20 height=20> [Common kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Common-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358305889845266.png width=20 height=20> [Wild kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Wild-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358346666999823.png width=20 height=20> [Prickly kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Prickly-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358380196134913.png width=20 height=20> [Razor-backed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Razor-backed-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358423171235860.png width=20 height=20> [Spotted kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358476338102292.png width=20 height=20> [Dark kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358512392470539.png width=20 height=20> [Dashing kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Dashing-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358548761280545.png width=20 height=20> [Polar kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358576195960868.png width=20 height=20> [Sabre-toothed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Sabre-toothed-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358621389717516.png width=20 height=20> [Feldip weasel](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358671243214890.png width=20 height=20> [Barb-tailed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Barb-tailed-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358707746242560.png width=20 height=20> [Diseased kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Diseased-kebbit-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358732261949440.png width=20 height=20> [Desert devil](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678358380196134913.png width=20 height=20> [Feral kebbits](https://github.com/Suiticals/Suity-Bot/wiki/Feral-kebbits-(Item))
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunting](https://github.com/Suiticals/Suity-Bot/wiki/Hunting-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709165907846365274.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Skin a rat](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Skin-a-rat-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

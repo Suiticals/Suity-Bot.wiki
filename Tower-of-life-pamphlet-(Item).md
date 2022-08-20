@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/825808057598083104.png width=20 height=20> [Tower of life pamphlet](https://github.com/Suiticals/Suity-Bot/wiki/Tower-of-life-pamphlet-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/824750617594429451.png width=20 height=20> [Unicorns](https://github.com/Suiticals/Suity-Bot/wiki/Unicorns-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -19,3 +19,19 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666895656354578433.png width=20 height=20> [Green dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666895676717793300.png width=20 height=20> [Blue dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674024015471575059.png width=20 height=20> [Leather](https://github.com/Suiticals/Suity-Bot/wiki/Leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674024028935028751.png width=20 height=20> [Hard leather](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678347473680465960.png width=20 height=20> [Cured yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Cured-yak-hide-(Item))
+*  [Frog leather](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678347574742351889.png width=20 height=20> [Snake leather](https://github.com/Suiticals/Suity-Bot/wiki/Snake-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340988268564.png width=20 height=20> [Red dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340795068426.png width=20 height=20> [Black dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786975824884400179.png width=20 height=20> [Royal dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-leather-(Item))
+* <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Imbuing runestones, again](https://github.com/Suiticals/Suity-Bot/wiki/Imbuing-runestones,-again-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-lime-water-(Research)) research
+

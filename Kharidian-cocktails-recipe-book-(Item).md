@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=20 height=20> [Kharidian cocktails recipe book](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-cocktails-recipe-book-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Kharidian cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-cocktails-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

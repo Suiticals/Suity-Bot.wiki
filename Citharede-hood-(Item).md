@@ -27,6 +27,10 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 74
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 125
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 61
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos-(Research)) research
+
 ## Tags
 
 `Paladin` 

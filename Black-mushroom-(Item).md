@@ -17,6 +17,11 @@ Time: 3 minutes
 * <img src=https://cdn.discordapp.com/emojis/855135585555578900.png width=20 height=20> [Ports district II](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-II-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -16,6 +16,29 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Otto's fishing training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-training-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787689029617451029.png width=20 height=20> [Super firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-firemaking-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-crafting-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787694886988152862.png width=20 height=20> [Super farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-farming-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787700511247826985.png width=20 height=20> [Super fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fletching-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787693076088487956.png width=20 height=20> [Super agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-agility-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-smithing-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-slayer-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787696466566447106.png width=20 height=20> [Super herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-herblore-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787708298882711553.png width=20 height=20> [Super melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-melee-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787695173861638204.png width=20 height=20> [Super defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-defence-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787691862994452490.png width=20 height=20> [Super ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-ranged-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787689698092515368.png width=20 height=20> [Super fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fishing-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787690193926619138.png width=20 height=20> [Super woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-woodcutting-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787708013426376754.png width=20 height=20> [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787688491475533874.png width=20 height=20> [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -22,6 +22,11 @@ Time: 30 seconds
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897315306405909.png width=20 height=20> [Cape](https://github.com/Suiticals/Suity-Bot/wiki/Cape-(Slot))
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/808814341813698570.png width=20 height=20> [Yanille agility dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Yanille-agility-dungeon-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Brimhaven agility arena](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-agility-arena-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

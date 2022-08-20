@@ -15,6 +15,10 @@ Time: 5 hours, 33 minutes
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-(Item))
+
 ## Tags
 
 `Breeding` 

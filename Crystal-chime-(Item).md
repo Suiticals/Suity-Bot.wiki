@@ -1,2 +1,8 @@
 <img src=https://cdn.discordapp.com/emojis/786711165266690139.png width=20 height=20> [Crystal chime](https://github.com/Suiticals/Suity-Bot/wiki/Crystal-chime-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786711165266690139.png width=20 height=20> [Poison waste dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Poison-waste-dungeon-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/786599107330179132.png width=20 height=20> [Warped terrorbird](https://github.com/Suiticals/Suity-Bot/wiki/Warped-terrorbird-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/786599107280109578.png width=20 height=20> [Warped tortoise](https://github.com/Suiticals/Suity-Bot/wiki/Warped-tortoise-(Monster))
+

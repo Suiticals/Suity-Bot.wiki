@@ -17,3 +17,12 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Steel-metalworking-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666898764543295525.png width=20 height=20> [Studded leather coif](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-coif-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666898796415942656.png width=20 height=20> [Studded leather body](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-body-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666898825767551016.png width=20 height=20> [Studded leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666898847439519747.png width=20 height=20> [Studded leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-chaps-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666898912237453333.png width=20 height=20> [Studded leather boots](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678347713309310978.png width=20 height=20> [Studded leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-shield-(Item))
+

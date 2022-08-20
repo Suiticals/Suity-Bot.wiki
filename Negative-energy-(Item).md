@@ -1,2 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/789924171358404629.png width=20 height=20> [Negative energy](https://github.com/Suiticals/Suity-Bot/wiki/Negative-energy-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666404477175201813.png width=20 height=20> [Body rune](https://github.com/Suiticals/Suity-Bot/wiki/Body-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666404571211497494.png width=20 height=20> [Chaos rune](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666404727218503691.png width=20 height=20> [Death rune](https://github.com/Suiticals/Suity-Bot/wiki/Death-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789930194848448582.png width=20 height=20> [Dark rune](https://github.com/Suiticals/Suity-Bot/wiki/Dark-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789924171358404629.png width=20 height=20> [Negative runes](https://github.com/Suiticals/Suity-Bot/wiki/Negative-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Neutral runes](https://github.com/Suiticals/Suity-Bot/wiki/Neutral-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/679064627346407464.png width=20 height=20> [Mage of Zamorak](https://github.com/Suiticals/Suity-Bot/wiki/Mage-of-Zamorak-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Research)) research
+

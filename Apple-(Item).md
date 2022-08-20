@@ -1,5 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/786963136556171274.png width=20 height=20> [Apple](https://github.com/Suiticals/Suity-Bot/wiki/Apple-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787071991156703262.png width=20 height=20> [Fruity gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-gnomebowl-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

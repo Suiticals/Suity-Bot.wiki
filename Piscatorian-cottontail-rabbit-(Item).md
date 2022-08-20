@@ -17,3 +17,8 @@ Time: 2 minutes, 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail bunny](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-bunny-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Elder Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Piscatorian-cottontail-rabbit-(Item))
+

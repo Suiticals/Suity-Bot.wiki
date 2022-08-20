@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/665791335080394758.png width=20 height=20> [Dwellberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-bush-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -1,5 +1,17 @@
 <img src=https://cdn.discordapp.com/emojis/786991804640919612.png width=20 height=20> [Granite](https://github.com/Suiticals/Suity-Bot/wiki/Granite-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786991804582854677.png width=20 height=20> [Granite helm](https://github.com/Suiticals/Suity-Bot/wiki/Granite-helm-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786991804590850058.png width=20 height=20> [Granite body](https://github.com/Suiticals/Suity-Bot/wiki/Granite-body-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786991804531736647.png width=20 height=20> [Granite legs](https://github.com/Suiticals/Suity-Bot/wiki/Granite-legs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786991804553494589.png width=20 height=20> [Granite shield](https://github.com/Suiticals/Suity-Bot/wiki/Granite-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786991804523216976.png width=20 height=20> [Granite longsword](https://github.com/Suiticals/Suity-Bot/wiki/Granite-longsword-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787002106404929589.png width=20 height=20> [Granite boots](https://github.com/Suiticals/Suity-Bot/wiki/Granite-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787002106577682452.png width=20 height=20> [Granite gloves](https://github.com/Suiticals/Suity-Bot/wiki/Granite-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860931756148785153.png width=20 height=20> [Granite mace](https://github.com/Suiticals/Suity-Bot/wiki/Granite-mace-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden City of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-City-of-Menaphos-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

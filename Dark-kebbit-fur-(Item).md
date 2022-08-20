@@ -1,5 +1,17 @@
 <img src=https://cdn.discordapp.com/emojis/679067083891277826.png width=20 height=20> [Dark kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-fur-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/679122233494470676.png width=20 height=20> [Gloves of silence](https://github.com/Suiticals/Suity-Bot/wiki/Gloves-of-silence-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134002531008572.png width=20 height=20> [Darkness hood](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-hood-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134018083487766.png width=20 height=20> [Darkness robe](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134033333977098.png width=20 height=20> [Darkness skirt](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134063679766549.png width=20 height=20> [Darkness gloves](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134087516127232.png width=20 height=20> [Darkness boots](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789949664539574272.png width=20 height=20> [Darkness shield](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140809912351.png width=20 height=20> [Apprentice wand](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140813844520.png width=20 height=20> [Apprentice book](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-book-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

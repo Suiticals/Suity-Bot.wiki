@@ -1,5 +1,15 @@
 <img src=https://cdn.discordapp.com/emojis/663137369813286962.png width=20 height=20> [Grimy dwarf weed](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-dwarf-weed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-crafting-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-agility-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-sailing-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-magic-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-divination-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-woodcutting-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

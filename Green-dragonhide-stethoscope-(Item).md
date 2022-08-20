@@ -29,3 +29,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Blue dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-stethoscope-(Item))
+

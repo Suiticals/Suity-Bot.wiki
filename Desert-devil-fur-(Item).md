@@ -1,5 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/679067020595167232.png width=20 height=20> [Desert devil fur](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-fur-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/680942350628814869.png width=20 height=20> [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top-(Item))
+* <img src=https://cdn.discordapp.com/emojis/680942370119745565.png width=20 height=20> [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Drying runestones](https://github.com/Suiticals/Suity-Bot/wiki/Drying-runestones-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

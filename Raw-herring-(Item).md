@@ -26,6 +26,12 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663805555210453002.png width=20 height=20> [Herring](https://github.com/Suiticals/Suity-Bot/wiki/Herring-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663805189970722847.png width=20 height=20> [Raw lobster](https://github.com/Suiticals/Suity-Bot/wiki/Raw-lobster-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663803111030128670.png width=20 height=20> [Raw swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-swordfish-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

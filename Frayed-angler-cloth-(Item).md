@@ -1,2 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/824710821706858517.png width=20 height=20> [Frayed angler cloth](https://github.com/Suiticals/Suity-Bot/wiki/Frayed-angler-cloth-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/824710823829176330.png width=20 height=20> [Angler hat](https://github.com/Suiticals/Suity-Bot/wiki/Angler-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710823594295316.png width=20 height=20> [Angler top](https://github.com/Suiticals/Suity-Bot/wiki/Angler-top-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710822647300106.png width=20 height=20> [Angler waders](https://github.com/Suiticals/Suity-Bot/wiki/Angler-waders-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710821757190236.png width=20 height=20> [Angler boots](https://github.com/Suiticals/Suity-Bot/wiki/Angler-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Angler gloves](https://github.com/Suiticals/Suity-Bot/wiki/Angler-gloves-(Item))
+

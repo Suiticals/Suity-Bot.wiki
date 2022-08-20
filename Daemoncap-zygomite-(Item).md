@@ -17,3 +17,8 @@ Time: 4 hours, 10 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786971910679429150.png width=20 height=20> [Baby daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-daemoncap-zygomite-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971910679429150.png width=20 height=20> [Elder daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-daemoncap-zygomite-(Item))
+

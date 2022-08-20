@@ -1,5 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/582634804382793749.png width=20 height=20> [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666892554268311573.png width=20 height=20> [Oak shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Oak-shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Oak fire](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fire-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Oak arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Oak-arrow-shaft-(Item))
+* <img src=https://cdn.discordapp.com/emojis/708862862466088993.png width=20 height=20> [Oak plank](https://github.com/Suiticals/Suity-Bot/wiki/Oak-plank-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Oak fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fishing-rod-(Item))
+* <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

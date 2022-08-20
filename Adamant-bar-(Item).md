@@ -18,6 +18,28 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/787003639758716968.png width=20 height=20> [Blast furnace](https://github.com/Suiticals/Suity-Bot/wiki/Blast-furnace-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787453825576992771.png width=20 height=20> [Adamant chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-helm-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665782764859162631.png width=20 height=20> [Adamant full helm](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-full-helm-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678343769887735869.png width=20 height=20> [Adamant chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainbody-(Item))
+* <img src=https://cdn.discordapp.com/emojis/676236717253984286.png width=20 height=20> [Adamant platebody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platebody-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665787062615801906.png width=20 height=20> [Adamant platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platelegs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678343786102784022.png width=20 height=20> [Adamant chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainskirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665787102872731648.png width=20 height=20> [Adamant sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-sq-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665787271747731458.png width=20 height=20> [Adamant kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-kiteshield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665787320728813568.png width=20 height=20> [Adamant boots](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665787341507526666.png width=20 height=20> [Adamant scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-scimitar-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665793134533279774.png width=20 height=20> [Adamant gloves](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674024771234693126.png width=20 height=20> [Adamant arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrowheads-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678356419338043408.png width=20 height=20> [Adamant armour set](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-armour-set-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678343799981735941.png width=20 height=20> [Adamant chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679746044094971946.png width=20 height=20> [Adamant chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750617812533318.png width=20 height=20> [Adamant pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-pickaxe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741247014764554.png width=20 height=20> [Adamant mace](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-mace-(Item))
+* <img src=https://cdn.discordapp.com/emojis/707365135244591164.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

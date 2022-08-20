@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Adamant chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-recipe-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/665782734974746624.png width=20 height=20> [Adamant chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainmail-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

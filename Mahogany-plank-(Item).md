@@ -16,6 +16,15 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/709170713679888384.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden City of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-City-of-Menaphos-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's small pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-small-pen-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/787052384403718236.png width=20 height=20> [Sami's medium pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-medium-pen-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Sami's large pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-large-pen-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/787053054289641493.png width=20 height=20> [Sami's breeding pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-breeding-pen-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

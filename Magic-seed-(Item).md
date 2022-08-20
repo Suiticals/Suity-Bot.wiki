@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/665782351481012235.png width=20 height=20> [Magic seed](https://github.com/Suiticals/Suity-Bot/wiki/Magic-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/660628966192971778.png width=20 height=20> [Magic tree](https://github.com/Suiticals/Suity-Bot/wiki/Magic-tree-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

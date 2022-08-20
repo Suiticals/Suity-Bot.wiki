@@ -1,5 +1,15 @@
 <img src=https://cdn.discordapp.com/emojis/786963137365934110.png width=20 height=20> [Equa leaves](https://github.com/Suiticals/Suity-Bot/wiki/Equa-leaves-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786959340631883816.png width=20 height=20> [Short green guy](https://github.com/Suiticals/Suity-Bot/wiki/Short-green-guy-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340716163093.png width=20 height=20> [Chocolate saturday](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-saturday-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787071991156703262.png width=20 height=20> [Fruity gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-gnomebowl-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787071991177412668.png width=20 height=20> [Tangled toad legs gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-toad-legs-gnomebowl-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787071991151722526>.png width=20 height=20> [Chocolate bomb gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-bomb-gnomebowl-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

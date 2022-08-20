@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/663139260580364315.png width=20 height=20> [Watermelon](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787696466587418695.png width=20 height=20> [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

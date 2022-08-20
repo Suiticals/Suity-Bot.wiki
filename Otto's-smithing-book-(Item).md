@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/786713093924585513.png width=20 height=20> [Otto's smithing book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-smithing-book-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Otto's smithing training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-smithing-training-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

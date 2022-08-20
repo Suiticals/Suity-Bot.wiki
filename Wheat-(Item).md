@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/663809258567106569.png width=20 height=20> [Wheat](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663809048650579972.png width=20 height=20> [Flour](https://github.com/Suiticals/Suity-Bot/wiki/Flour-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

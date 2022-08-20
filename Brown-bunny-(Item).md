@@ -15,6 +15,10 @@ Time: 2 minutes, 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Brown-rabbit-(Item))
+
 ## Tags
 
 `Breeding` 

@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/661749306889601069.png width=20 height=20> [Uncut jade](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-jade-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/661749118732992513.png width=20 height=20> [Jade](https://github.com/Suiticals/Suity-Bot/wiki/Jade-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

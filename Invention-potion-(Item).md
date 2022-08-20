@@ -18,6 +18,10 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

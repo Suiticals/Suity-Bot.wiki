@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/663139236916101125.png width=20 height=20> [Watermelon seed](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663139260580364315.png width=20 height=20> [Watermelon field](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-field-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

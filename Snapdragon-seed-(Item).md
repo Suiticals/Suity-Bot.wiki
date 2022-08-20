@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Snapdragon seed](https://github.com/Suiticals/Suity-Bot/wiki/Snapdragon-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663136755305938954.png width=20 height=20> [Snapdragon plant](https://github.com/Suiticals/Suity-Bot/wiki/Snapdragon-plant-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

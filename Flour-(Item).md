@@ -17,6 +17,10 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/663809048650579972.png width=20 height=20> [Grist mill](https://github.com/Suiticals/Suity-Bot/wiki/Grist-mill-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663808762120896526.png width=20 height=20> [Dough](https://github.com/Suiticals/Suity-Bot/wiki/Dough-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

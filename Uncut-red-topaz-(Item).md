@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/661749546275045411.png width=20 height=20> [Uncut red topaz](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-red-topaz-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/661749216422395909.png width=20 height=20> [Red topaz](https://github.com/Suiticals/Suity-Bot/wiki/Red-topaz-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/712611962504085524.png width=20 height=20> [Sheepskin](https://github.com/Suiticals/Suity-Bot/wiki/Sheepskin-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666413815344267269.png width=20 height=20> [Fine cloth](https://github.com/Suiticals/Suity-Bot/wiki/Fine-cloth-(Item))
+* <img src=https://cdn.discordapp.com/emojis/989984477239476254.png width=20 height=20> [Waterskin](https://github.com/Suiticals/Suity-Bot/wiki/Waterskin-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

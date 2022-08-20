@@ -26,6 +26,11 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663805590711304243.png width=20 height=20> [Mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Mackerel-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663813941570306079.png width=20 height=20> [Raw cod](https://github.com/Suiticals/Suity-Bot/wiki/Raw-cod-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

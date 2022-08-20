@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/665782454358900784.png width=20 height=20> [Nasturtium](https://github.com/Suiticals/Suity-Bot/wiki/Nasturtium-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787700511431720980.png width=20 height=20> [Fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -1,5 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/665782113970421760.png width=20 height=20> [Maple logs](https://github.com/Suiticals/Suity-Bot/wiki/Maple-logs-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Maple shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Maple-shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Maple fire](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fire-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Maple arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Maple-arrow-shaft-(Item))
+* <img src=https://cdn.discordapp.com/emojis/712612172169084939.png width=20 height=20> [Maple blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Maple-blackjack-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Maple fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fishing-rod-(Item))
+* <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

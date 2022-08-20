@@ -16,3 +16,8 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Iron-manufacturing-factory-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item))
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-jugs-(Research)) research
+

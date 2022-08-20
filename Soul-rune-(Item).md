@@ -18,6 +18,18 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Neutral runes](https://github.com/Suiticals/Suity-Bot/wiki/Neutral-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-soul-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/855130952753348608.png width=20 height=20> [Corrupted worker](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-worker-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952983773184.png width=20 height=20> [Salawa akh](https://github.com/Suiticals/Suity-Bot/wiki/Salawa-akh-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952522661921.png width=20 height=20> [Feline akh](https://github.com/Suiticals/Suity-Bot/wiki/Feline-akh-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952375205889.png width=20 height=20> [Scarab akh](https://github.com/Suiticals/Suity-Bot/wiki/Scarab-akh-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952674050108.png width=20 height=20> [Crocodile akh](https://github.com/Suiticals/Suity-Bot/wiki/Crocodile-akh-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952597241866.png width=20 height=20> [Gorilla akh](https://github.com/Suiticals/Suity-Bot/wiki/Gorilla-akh-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952724250684.png width=20 height=20> [Umbral akh](https://github.com/Suiticals/Suity-Bot/wiki/Umbral-akh-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/855130952467873823.png width=20 height=20> [Imperial warrior akh](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-warrior-akh-(Monster))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

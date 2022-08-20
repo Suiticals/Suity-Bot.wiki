@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Marrentill seed](https://github.com/Suiticals/Suity-Bot/wiki/Marrentill-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663135648076529668.png width=20 height=20> [Marrentill plant](https://github.com/Suiticals/Suity-Bot/wiki/Marrentill-plant-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -17,6 +17,11 @@ Time: 5 minutes, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585555578900.png width=20 height=20> [Ports district II](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-II-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fletching-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos regal division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-regal-division-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

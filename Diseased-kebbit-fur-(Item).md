@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/679067370752442391.png width=20 height=20> [Diseased kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Diseased-kebbit-fur-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/679122306043346974.png width=20 height=20> [Davy kebbit hat](https://github.com/Suiticals/Suity-Bot/wiki/Davy-kebbit-hat-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/786713093924585513.png width=20 height=20> [Otto's herblore book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-herblore-book-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Otto's herblore training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-herblore-training-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

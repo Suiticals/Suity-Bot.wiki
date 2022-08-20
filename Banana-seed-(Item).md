@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/786959340619563068.png width=20 height=20> [Banana seed](https://github.com/Suiticals/Suity-Bot/wiki/Banana-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786963136548438086.png width=20 height=20> [Banana tree](https://github.com/Suiticals/Suity-Bot/wiki/Banana-tree-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

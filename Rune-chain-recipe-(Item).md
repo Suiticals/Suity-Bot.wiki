@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Rune chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-recipe-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

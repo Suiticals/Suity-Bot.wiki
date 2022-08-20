@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/663139215768289290.png width=20 height=20> [Tomato](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

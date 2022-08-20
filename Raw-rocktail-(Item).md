@@ -27,6 +27,10 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/838517995902205983.png width=20 height=20> [Rocktail](https://github.com/Suiticals/Suity-Bot/wiki/Rocktail-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

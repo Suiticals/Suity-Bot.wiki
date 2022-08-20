@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/663805068969115724.png width=20 height=20> [Onion seed](https://github.com/Suiticals/Suity-Bot/wiki/Onion-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663139060012810241.png width=20 height=20> [Onion field](https://github.com/Suiticals/Suity-Bot/wiki/Onion-field-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

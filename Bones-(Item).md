@@ -1,5 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/660626058286202922.png width=20 height=20> [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Lawless order](https://github.com/Suiticals/Suity-Bot/wiki/Lawless-order-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Illicit purloining](https://github.com/Suiticals/Suity-Bot/wiki/Illicit-purloining-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/680522608256614504.png width=20 height=20> [Steadfast slayer](https://github.com/Suiticals/Suity-Bot/wiki/Steadfast-slayer-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Kill-a-man-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

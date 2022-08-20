@@ -16,6 +16,14 @@ Time: 1 minute, 25 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district I](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-I-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Acadia fire](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fire-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Acadia arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-arrow-shaft-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Acadia shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855097266515476521.png width=20 height=20> [Acadia funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-funeral-pyre-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Acadia fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fishing-rod-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

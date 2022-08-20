@@ -1,5 +1,9 @@
  [Frog skin](https://github.com/Suiticals/Suity-Bot/wiki/Frog-skin-(Item))
 
+##Uses
+
+*  [Frog leather](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -18,6 +18,31 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Combination runes](https://github.com/Suiticals/Suity-Bot/wiki/Combination-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666407368245903367.png width=20 height=20> [Spider silk boots](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666408603149664256.png width=20 height=20> [Spider silk gloves](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666408675476242432.png width=20 height=20> [Spider silk hood](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-hood-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666408753066672159.png width=20 height=20> [Spider silk skirt](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666408724922892331.png width=20 height=20> [Spider silk robe](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140759711804.png width=20 height=20> [Shaman hat](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140789203034.png width=20 height=20> [Shaman robe](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140662325269.png width=20 height=20> [Shaman skirt](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789944333934788638.png width=20 height=20> [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789944334043971604.png width=20 height=20> [Enchanted robe](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789944334056816660.png width=20 height=20> [Enchanted skirt](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140645679186.png width=20 height=20> [Spider silk shield](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149430353950.png width=20 height=20> [Light mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149178302475.png width=20 height=20> [Light mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149497724978.png width=20 height=20> [Light mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149698920448.png width=20 height=20> [Light mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149564178432.png width=20 height=20> [Light mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140742541392.png width=20 height=20> [Spider silk wand](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140763512894.png width=20 height=20> [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-orb-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140746997800.png width=20 height=20> [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item))
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mist runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mist-runes-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

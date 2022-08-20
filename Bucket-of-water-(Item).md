@@ -13,6 +13,11 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/674023963713863700.png width=20 height=20> [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime-water-(Item))
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some buckets of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-buckets-of-water-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

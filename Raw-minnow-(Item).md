@@ -11,6 +11,11 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663808867452321813.png width=20 height=20> [Minnow](https://github.com/Suiticals/Suity-Bot/wiki/Minnow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Catch-some-minnow-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

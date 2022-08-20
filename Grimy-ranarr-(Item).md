@@ -1,5 +1,15 @@
 <img src=https://cdn.discordapp.com/emojis/663135962636877844.png width=20 height=20> [Grimy ranarr](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-ranarr-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Item))
+*  [Sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Sailing-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Item))
+*  [Dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Dungeoneering-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787708013506723840.png width=20 height=20> [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787688491593105428.png width=20 height=20> [Antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Antifire-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -15,3 +15,13 @@ Time: 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 1
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666892530578882560.png width=20 height=20> [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892554268311573.png width=20 height=20> [Oak shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Oak-shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892580864262155.png width=20 height=20> [Willow shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Willow-shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Maple shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Maple-shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892658723127316.png width=20 height=20> [Yew shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Yew-shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892677887033364.png width=20 height=20> [Magic shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Magic-shortbow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Acadia shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-shortbow-(Item))
+

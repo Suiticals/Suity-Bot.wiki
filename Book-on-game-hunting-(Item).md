@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Book on game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Book-on-game-hunting-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Game-hunting-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

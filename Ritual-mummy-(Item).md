@@ -20,6 +20,12 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585600667708.png width=20 height=20> [Merchant district II](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-II-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/855097266515476521.png width=20 height=20> [Acadia funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-funeral-pyre-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos regal division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-regal-division-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos-(Research)) research
+
 ## Tags
 
 `Menaphos` 

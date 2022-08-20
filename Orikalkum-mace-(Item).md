@@ -26,6 +26,10 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 1,279
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/857741246737809446.png width=20 height=20> [Dragon mace](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-mace-(Item))
+
 ## Tags
 
 `Paladin` `Weapon` 

@@ -22,6 +22,12 @@ Time: 30 seconds
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/985459698658586624.png width=20 height=20> [Tai bwo tribesman](https://github.com/Suiticals/Suity-Bot/wiki/Tai-bwo-tribesman-(Item))
+* <img src=https://cdn.discordapp.com/emojis/712443209451831386.png width=20 height=20> [Brimhaven pirate](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-pirate-(Item))
+* <img src=https://cdn.discordapp.com/emojis/985460399044448326.png width=20 height=20> [Ship yard](https://github.com/Suiticals/Suity-Bot/wiki/Ship-yard-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

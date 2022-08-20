@@ -1,5 +1,16 @@
 <img src=https://cdn.discordapp.com/emojis/663137275160297492.png width=20 height=20> [Grimy lantadyme](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-lantadyme-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fletching-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-slayer-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-herblore-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-ranged-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fishing-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

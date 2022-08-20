@@ -25,6 +25,10 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Aleck's hunter emporium](https://github.com/Suiticals/Suity-Bot/wiki/Aleck's-hunter-emporium-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

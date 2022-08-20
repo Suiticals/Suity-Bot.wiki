@@ -16,6 +16,10 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Iron-manufacturing-factory-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/708474560537952378.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research)) research
+
 ## Tags
 
 `Building` 

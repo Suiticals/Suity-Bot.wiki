@@ -27,6 +27,10 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 1,279
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/860937885469376512.png width=20 height=20> [Dragon longsword](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-longsword-(Item))
+
 ## Tags
 
 `Melee` `Weapon` 

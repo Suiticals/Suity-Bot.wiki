@@ -18,6 +18,28 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mist runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mist-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/679134002531008572.png width=20 height=20> [Darkness hood](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-hood-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134018083487766.png width=20 height=20> [Darkness robe](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134033333977098.png width=20 height=20> [Darkness skirt](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134063679766549.png width=20 height=20> [Darkness gloves](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134087516127232.png width=20 height=20> [Darkness boots](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789949664539574272.png width=20 height=20> [Darkness shield](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679135919521005581.png width=20 height=20> [Xerician hat](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679135934322573326.png width=20 height=20> [Xerician robe](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679135947748802563.png width=20 height=20> [Xerician skirt](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679745346435284996.png width=20 height=20> [Xerician gloves](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679745346611839060.png width=20 height=20> [Xerician boots](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789981929889071134.png width=20 height=20> [Xerician shield](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679136016568680458.png width=20 height=20> [Dagonhai hat](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679136030401626113.png width=20 height=20> [Dagonhai robe](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679136043865341993.png width=20 height=20> [Dagonhai skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140743065640.png width=20 height=20> [Xerician wand](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140519981057.png width=20 height=20> [Xerician book](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-book-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140809912351.png width=20 height=20> [Apprentice wand](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140813844520.png width=20 height=20> [Apprentice book](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-book-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

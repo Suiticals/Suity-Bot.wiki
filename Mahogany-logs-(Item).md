@@ -1,5 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/582634804277805076.png width=20 height=20> [Mahogany logs](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-logs-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Mahogany fire](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-fire-(Item))
+* <img src=https://cdn.discordapp.com/emojis/708862917340037154.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item))
+* <img src=https://cdn.discordapp.com/emojis/836345678719483935.png width=20 height=20> [Overgrown idols](https://github.com/Suiticals/Suity-Bot/wiki/Overgrown-idols-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

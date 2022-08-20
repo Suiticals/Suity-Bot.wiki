@@ -31,3 +31,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item))
+

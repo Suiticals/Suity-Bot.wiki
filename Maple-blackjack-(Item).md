@@ -15,3 +15,7 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 10
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/712441537660977169.png width=20 height=20> [Reldo](https://github.com/Suiticals/Suity-Bot/wiki/Reldo-(Item))
+

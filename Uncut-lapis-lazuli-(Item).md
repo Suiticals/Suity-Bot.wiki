@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/661749136025976838.png width=20 height=20> [Uncut lapis lazuli](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-lapis-lazuli-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/661749321741500427.png width=20 height=20> [Lapis lazuli](https://github.com/Suiticals/Suity-Bot/wiki/Lapis-lazuli-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

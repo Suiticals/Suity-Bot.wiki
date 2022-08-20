@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/663135529151365141.png width=20 height=20> [Seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Seaweed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663135573531426816.png width=20 height=20> [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda-ash-(Item))
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Fish some seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Fish-some-seaweed-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

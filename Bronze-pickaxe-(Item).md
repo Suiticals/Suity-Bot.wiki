@@ -9,3 +9,8 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Pickaxes](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxes-(Research)) research
+

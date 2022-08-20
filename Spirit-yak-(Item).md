@@ -17,3 +17,8 @@ Time: 3 hours, 20 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Spirit calf](https://github.com/Suiticals/Suity-Bot/wiki/Spirit-calf-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Elder spirit yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-spirit-yak-(Item))
+

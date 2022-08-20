@@ -17,6 +17,18 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/787003639758716968.png width=20 height=20> [Blast furnace](https://github.com/Suiticals/Suity-Bot/wiki/Blast-furnace-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663135442769805318.png width=20 height=20> [Vial](https://github.com/Suiticals/Suity-Bot/wiki/Vial-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item))
+* <img src=https://cdn.discordapp.com/emojis/808814341825626142.png width=20 height=20> [Glass bottle](https://github.com/Suiticals/Suity-Bot/wiki/Glass-bottle-(Item))
+* <img src=https://cdn.discordapp.com/emojis/709165375719342151.png width=20 height=20> [Glassblowing](https://github.com/Suiticals/Suity-Bot/wiki/Glassblowing-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/663134982197215262.png width=20 height=20> [Greenhouse](https://github.com/Suiticals/Suity-Bot/wiki/Greenhouse-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> [Wizard's tower](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-tower-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Slayer tower](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-tower-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-glass-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

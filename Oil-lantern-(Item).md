@@ -18,6 +18,10 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district III](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-III-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/855134874968391680.png width=20 height=20> [Pyramid plunder](https://github.com/Suiticals/Suity-Bot/wiki/Pyramid-plunder-(Item))
+
 ## Tags
 
 `Menaphos` 

@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/665792979687964675.png width=20 height=20> [Whiteberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberry-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/665782670890106880.png width=20 height=20> [Whiteberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberry-bush-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

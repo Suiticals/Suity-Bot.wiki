@@ -17,3 +17,8 @@ Time: 4 hours, 10 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Baby gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-gloomshroom-zygomite-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Elder gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-gloomshroom-zygomite-(Item))
+

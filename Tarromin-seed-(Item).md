@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Tarromin seed](https://github.com/Suiticals/Suity-Bot/wiki/Tarromin-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663135714103263262.png width=20 height=20> [Tarromin plant](https://github.com/Suiticals/Suity-Bot/wiki/Tarromin-plant-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

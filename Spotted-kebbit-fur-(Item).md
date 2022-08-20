@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/679067058905808956.png width=20 height=20> [Spotted kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-kebbit-fur-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/679122206319706152.png width=20 height=20> [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberries](https://github.com/Suiticals/Suity-Bot/wiki/Redberries-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

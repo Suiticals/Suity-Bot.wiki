@@ -1,5 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/786963136552239104.png width=20 height=20> [Lime](https://github.com/Suiticals/Suity-Bot/wiki/Lime-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340631883816.png width=20 height=20> [Short green guy](https://github.com/Suiticals/Suity-Bot/wiki/Short-green-guy-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

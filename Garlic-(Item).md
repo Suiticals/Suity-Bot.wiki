@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/786703772138471475.png width=20 height=20> [Garlic](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre slayer](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-slayer-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-(Monster))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -1,5 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=20 height=20> [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787694886988152862.png width=20 height=20> [Super farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-farming-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-runecrafting-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787696466566447106.png width=20 height=20> [Super herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-herblore-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787694450653790239.png width=20 height=20> [Super magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-magic-potion-(Item))
+*  [Super archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-archaeology-potion-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787708013426376754.png width=20 height=20> [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

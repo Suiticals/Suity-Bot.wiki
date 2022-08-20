@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/665782670890106880.png width=20 height=20> [Whiteberries](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberries-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787694450796789760.png width=20 height=20> [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

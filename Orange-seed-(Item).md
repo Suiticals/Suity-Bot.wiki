@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/786959340333957131.png width=20 height=20> [Orange seed](https://github.com/Suiticals/Suity-Bot/wiki/Orange-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/989993298313760819.png width=20 height=20> [Orange tree](https://github.com/Suiticals/Suity-Bot/wiki/Orange-tree-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

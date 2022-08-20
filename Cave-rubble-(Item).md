@@ -1,2 +1,7 @@
 <img src=https://cdn.discordapp.com/emojis/786703772561834004.png width=20 height=20> [Cave rubble](https://github.com/Suiticals/Suity-Bot/wiki/Cave-rubble-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Lumbridge swamp caves](https://github.com/Suiticals/Suity-Bot/wiki/Lumbridge-swamp-caves-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Dwarven mine shaft](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-mine-shaft-(Research)) research
+

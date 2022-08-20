@@ -15,6 +15,10 @@ Time: 25 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-(Item))
+
 ## Tags
 
 `Breeding` 

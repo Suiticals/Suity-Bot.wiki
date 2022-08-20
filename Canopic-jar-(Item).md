@@ -18,6 +18,10 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/855135585600667708.png width=20 height=20> [Merchant district II](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-II-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/857741247007162458.png width=20 height=20> [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-mummy-(Item))
+
 ## Tags
 
 `Menaphos` 

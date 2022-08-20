@@ -18,6 +18,33 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mist runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mist-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666409140477755392.png width=20 height=20> [Splitbark helm](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-helm-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666409185449213973.png width=20 height=20> [Splitbark body](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-body-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666409226935205898.png width=20 height=20> [Splitbark gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-gauntlets-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666413758809243681.png width=20 height=20> [Splitbark legs](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-legs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666413789599498265.png width=20 height=20> [Splitbark boots](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666413843609550848.png width=20 height=20> [Mystic hood](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-hood-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666413863478100021.png width=20 height=20> [Mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666413881542836226.png width=20 height=20> [Mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666413905484185601.png width=20 height=20> [Mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666413928431091735.png width=20 height=20> [Mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789943860104658994.png width=20 height=20> [First tower hat](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789943860141752360.png width=20 height=20> [First tower robe](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789943860209909780.png width=20 height=20> [First tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/First-tower-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134107183218691.png width=20 height=20> [Elder chaos druid hood](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-hood-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134122379182100.png width=20 height=20> [Elder chaos druid robe](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679134147243147275.png width=20 height=20> [Elder chaos druid skirt](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679745784484200503.png width=20 height=20> [Elder chaos druid gloves](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679745783993860226.png width=20 height=20> [Elder chaos druid boots](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789949945624526849.png width=20 height=20> [Splitbark shield](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789947598873952276.png width=20 height=20> [Mystic shield](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789949945562136586.png width=20 height=20> [Splitbark wand](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789949945641566258.png width=20 height=20> [Splitbark orb](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-orb-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789947598978154556.png width=20 height=20> [Mystic wand](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789947598596472893.png width=20 height=20> [Mystic orb](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-orb-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

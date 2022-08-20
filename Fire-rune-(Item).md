@@ -16,6 +16,16 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-air-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666405178202652713.png width=20 height=20> [Smoke rune](https://github.com/Suiticals/Suity-Bot/wiki/Smoke-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666405251821207560.png width=20 height=20> [Steam rune](https://github.com/Suiticals/Suity-Bot/wiki/Steam-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789983462634815528.png width=20 height=20> [Fire strike](https://github.com/Suiticals/Suity-Bot/wiki/Fire-strike-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789984727578705920.png width=20 height=20> [Fire bolt](https://github.com/Suiticals/Suity-Bot/wiki/Fire-bolt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789985704741830667.png width=20 height=20> [Fire blast](https://github.com/Suiticals/Suity-Bot/wiki/Fire-blast-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789986905684574220.png width=20 height=20> [Fire wave](https://github.com/Suiticals/Suity-Bot/wiki/Fire-wave-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

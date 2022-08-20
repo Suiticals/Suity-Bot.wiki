@@ -1,5 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/989993298313760819.png width=20 height=20> [Orange](https://github.com/Suiticals/Suity-Bot/wiki/Orange-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Port Sarim Pirate Ship Heist](https://github.com/Suiticals/Suity-Bot/wiki/Port-Sarim-Pirate-Ship-Heist-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

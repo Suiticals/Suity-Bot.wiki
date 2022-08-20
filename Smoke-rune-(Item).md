@@ -18,6 +18,20 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mist runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mist-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666408914174345226.png width=20 height=20> [Fungal visor](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-visor-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666408940137086986.png width=20 height=20> [Fungal poncho](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-poncho-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666408967093747712.png width=20 height=20> [Fungal leggings](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-leggings-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666408997741527070.png width=20 height=20> [Batwing boots](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666409042972770336.png width=20 height=20> [Batwing hood](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-hood-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666409082181124118.png width=20 height=20> [Batwing legs](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-legs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666409097746186280.png width=20 height=20> [Batwing torso](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-torso-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140944392223.png width=20 height=20> [Batwing gloves](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140789071882.png width=20 height=20> [Batwing shield](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140848054292.png width=20 height=20> [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140789071912.png width=20 height=20> [Batwing book](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-book-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

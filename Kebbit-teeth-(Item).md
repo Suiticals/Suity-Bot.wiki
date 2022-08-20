@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/679067292616622178.png width=20 height=20> [Kebbit teeth](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-teeth-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

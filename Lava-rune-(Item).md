@@ -18,6 +18,40 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mist runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mist-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/789943860221706260.png width=20 height=20> [Second tower hat](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789943860193263636.png width=20 height=20> [Second tower robe](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789943860096139345.png width=20 height=20> [Second tower skirt](https://github.com/Suiticals/Suity-Bot/wiki/Second-tower-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789946836034387998.png width=20 height=20> [Grifolic shield](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679137000842067988.png width=20 height=20> [Dark mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679137017799507980.png width=20 height=20> [Dark mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679137038196539402.png width=20 height=20> [Dark mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679137070962180115.png width=20 height=20> [Dark mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679137089941667841.png width=20 height=20> [Dark mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679137115904409601.png width=20 height=20> [Grifolic visor](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-visor-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679137131481923584.png width=20 height=20> [Grifolic poncho](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-poncho-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679137144337334284.png width=20 height=20> [Grifolic leggings](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-leggings-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789944333934788638.png width=20 height=20> [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789944334043971604.png width=20 height=20> [Enchanted robe](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789944334056816660.png width=20 height=20> [Enchanted skirt](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149476491304.png width=20 height=20> [Dusk mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149170569237.png width=20 height=20> [Dusk mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149602582538.png width=20 height=20> [Dusk mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149455781888.png width=20 height=20> [Dusk mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149023244309.png width=20 height=20> [Dusk mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149430353950.png width=20 height=20> [Light mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149178302475.png width=20 height=20> [Light mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149497724978.png width=20 height=20> [Light mystic skirt](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149698920448.png width=20 height=20> [Light mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789948149564178432.png width=20 height=20> [Light mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Light-mystic-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789946836039237662.png width=20 height=20> [Grifolic wand](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789946836760526878.png width=20 height=20> [Grifolic orb](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-orb-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140759973918.png width=20 height=20> [Teacher wand](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140746997800.png width=20 height=20> [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

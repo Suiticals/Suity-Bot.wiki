@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/661749354121396234.png width=20 height=20> [Uncut ruby](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-ruby-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/661749236265779210.png width=20 height=20> [Ruby](https://github.com/Suiticals/Suity-Bot/wiki/Ruby-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741246546313286.png width=20 height=20> [Crimson marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Crimson-marble-statuette-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

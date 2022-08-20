@@ -18,6 +18,14 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-metalworking-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/712440199661224027.png width=20 height=20> [Castle scout](https://github.com/Suiticals/Suity-Bot/wiki/Castle-scout-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Varrock Library Heist](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-Heist-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-Heist-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-(Item))
+
 ## Tags
 
 `Mute` 

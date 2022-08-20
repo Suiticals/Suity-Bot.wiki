@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Torstol seed](https://github.com/Suiticals/Suity-Bot/wiki/Torstol-seed-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663137524591624254.png width=20 height=20> [Torstol plant](https://github.com/Suiticals/Suity-Bot/wiki/Torstol-plant-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

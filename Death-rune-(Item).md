@@ -17,6 +17,14 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make body runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-body-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666404628765737000.png width=20 height=20> [Nature rune ](https://github.com/Suiticals/Suity-Bot/wiki/Nature-rune--(Item))
+* <img src=https://cdn.discordapp.com/emojis/789986450019450921.png width=20 height=20> [Air wave](https://github.com/Suiticals/Suity-Bot/wiki/Air-wave-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789986450095472640.png width=20 height=20> [Water wave](https://github.com/Suiticals/Suity-Bot/wiki/Water-wave-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789986449759797249.png width=20 height=20> [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789986905684574220.png width=20 height=20> [Fire wave](https://github.com/Suiticals/Suity-Bot/wiki/Fire-wave-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

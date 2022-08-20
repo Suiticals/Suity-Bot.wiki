@@ -18,6 +18,26 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/787004086087450624.png width=20 height=20> [Furnace](https://github.com/Suiticals/Suity-Bot/wiki/Furnace-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787453825690763266.png width=20 height=20> [Bronze chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-helm-(Item))
+* <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678339419333459968.png width=20 height=20> [Bronze chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainbody-(Item))
+* <img src=https://cdn.discordapp.com/emojis/707365220640751636.png width=20 height=20> [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platebody-(Item))
+* <img src=https://cdn.discordapp.com/emojis/707365236587495505.png width=20 height=20> [Bronze platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platelegs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678339438367211573.png width=20 height=20> [Bronze chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainskirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/707365254048251934.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/707365314190377071.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/660630415987703814.png width=20 height=20> [Bronze boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/660630245543510050.png width=20 height=20> [Bronze scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-scimitar-(Item))
+* <img src=https://cdn.discordapp.com/emojis/661749002068557827.png width=20 height=20> [Goblin platebody](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-platebody-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665793026232287242.png width=20 height=20> [Bronze gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674024660274249772.png width=20 height=20> [Bronze arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrowheads-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678356346801750025.png width=20 height=20> [Bronze armour set](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-armour-set-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678339453458055171.png width=20 height=20> [Bronze chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678339468750618624.png width=20 height=20> [Bronze chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741247002574878.png width=20 height=20> [Bronze mace](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-mace-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

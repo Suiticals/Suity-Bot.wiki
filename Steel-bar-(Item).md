@@ -18,6 +18,32 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/787004086087450624.png width=20 height=20> [Furnace](https://github.com/Suiticals/Suity-Bot/wiki/Furnace-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787453826126184449.png width=20 height=20> [Steel chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chain-helm-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665310900026212352.png width=20 height=20> [Steel full helm](https://github.com/Suiticals/Suity-Bot/wiki/Steel-full-helm-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678339749722980355.png width=20 height=20> [Steel chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainbody-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665310945723154434.png width=20 height=20> [Steel platebody](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platebody-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665310969618104356.png width=20 height=20> [Steel platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platelegs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678339780966350849.png width=20 height=20> [Steel chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainskirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665311037221765146.png width=20 height=20> [Steel sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Steel-sq-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665311051897765888.png width=20 height=20> [Steel kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Steel-kiteshield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665311072252854289.png width=20 height=20> [Steel boots](https://github.com/Suiticals/Suity-Bot/wiki/Steel-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665311104171376642.png width=20 height=20> [Steel scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-scimitar-(Item))
+* <img src=https://cdn.discordapp.com/emojis/665793065436315674.png width=20 height=20> [Steel gloves](https://github.com/Suiticals/Suity-Bot/wiki/Steel-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666900968247525376.png width=20 height=20> [Steel studs](https://github.com/Suiticals/Suity-Bot/wiki/Steel-studs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel girder](https://github.com/Suiticals/Suity-Bot/wiki/Steel-girder-(Item))
+* <img src=https://cdn.discordapp.com/emojis/674024719456141322.png width=20 height=20> [Steel arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Steel-arrowheads-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678356390007537684.png width=20 height=20> [Steel armour set](https://github.com/Suiticals/Suity-Bot/wiki/Steel-armour-set-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678339800041783306.png width=20 height=20> [Steel chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chain-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/678339816982708282.png width=20 height=20> [Steel chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chain-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item))
+* <img src=https://cdn.discordapp.com/emojis/857741246994186280.png width=20 height=20> [Steel mace](https://github.com/Suiticals/Suity-Bot/wiki/Steel-mace-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855097266619547678.png width=20 height=20> [Oil lantern](https://github.com/Suiticals/Suity-Bot/wiki/Oil-lantern-(Item))
+* <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Steel-metalworking-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Steel-manufacturing-factory-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

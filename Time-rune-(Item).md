@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/789929463102046208.png width=20 height=20> [Time rune](https://github.com/Suiticals/Suity-Bot/wiki/Time-rune-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666404778170908725.png width=20 height=20> [Astral rune](https://github.com/Suiticals/Suity-Bot/wiki/Astral-rune-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -11,6 +11,11 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663808788813447225.png width=20 height=20> [Crayfish](https://github.com/Suiticals/Suity-Bot/wiki/Crayfish-(Item))
+* <img src=https://cdn.discordapp.com/emojis/663803083570282526.png width=20 height=20> [Raw bass](https://github.com/Suiticals/Suity-Bot/wiki/Raw-bass-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

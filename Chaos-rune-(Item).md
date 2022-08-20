@@ -17,6 +17,14 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make body runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-body-runes-(Research)) research completed.
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666404670029430834.png width=20 height=20> [Law rune](https://github.com/Suiticals/Suity-Bot/wiki/Law-rune-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789984826131218432.png width=20 height=20> [Air bolt](https://github.com/Suiticals/Suity-Bot/wiki/Air-bolt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789984727393763390.png width=20 height=20> [Water bolt](https://github.com/Suiticals/Suity-Bot/wiki/Water-bolt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789984727243030529.png width=20 height=20> [Earth bolt](https://github.com/Suiticals/Suity-Bot/wiki/Earth-bolt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789984727578705920.png width=20 height=20> [Fire bolt](https://github.com/Suiticals/Suity-Bot/wiki/Fire-bolt-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

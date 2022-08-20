@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/679066993277534221.png width=20 height=20> [Feldip weasel fur](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel-fur-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666413815344267269.png width=20 height=20> [Fine cloth](https://github.com/Suiticals/Suity-Bot/wiki/Fine-cloth-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679122021287723029.png width=20 height=20> [Jungle camo top](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-top-(Item))
+* <img src=https://cdn.discordapp.com/emojis/679122096172826674.png width=20 height=20> [Jungle camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-legs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Drying runestones](https://github.com/Suiticals/Suity-Bot/wiki/Drying-runestones-(Research)) research
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

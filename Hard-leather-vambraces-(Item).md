@@ -26,6 +26,10 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 10
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 11
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/666898825767551016.png width=20 height=20> [Studded leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-gloves-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

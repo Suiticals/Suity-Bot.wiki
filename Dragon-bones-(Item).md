@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/982622547432583188.png width=20 height=20> [Dragon bones](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-bones-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/982617311984889856.png width=20 height=20> [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item))
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/989990369670344714.png width=20 height=20> [Jug of wine](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-wine-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

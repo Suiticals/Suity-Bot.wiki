@@ -15,3 +15,19 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 3
 
 
+##Uses
+
+* <img src=https://cdn.discordapp.com/emojis/663135480803754009.png width=20 height=20> [Bucket of sand](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-sand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/675901869884702733.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837329965087.png width=20 height=20> [Kandarin cow](https://github.com/Suiticals/Suity-Bot/wiki/Kandarin-cow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837329965087.png width=20 height=20> [Elder kandarin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-kandarin-cow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837640343572.png width=20 height=20> [Chocolate cow](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-cow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837640343572.png width=20 height=20> [Elder chocolate cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chocolate-cow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Strawberry cow](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-cow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Elder strawberry cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-strawberry-cow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Vanilla cow](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-cow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Elder vanilla cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-vanilla-cow-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-yak-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Elder fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-fremennik-yak-(Item))
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some buckets](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-buckets-(Research)) research
+
