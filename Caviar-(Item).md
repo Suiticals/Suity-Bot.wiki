@@ -1,0 +1,5 @@
+<img src=https://cdn.discordapp.com/emojis/786959340711837706.png width=20 height=20> [Caviar](https://github.com/Suiticals/Suity-Bot/wiki/Caviar-(Item))
+
+### Recipe
+
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))

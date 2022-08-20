@@ -1,0 +1,5 @@
+<img src=https://cdn.discordapp.com/emojis/860931755955060807.png width=20 height=20> [Eagle eye](https://github.com/Suiticals/Suity-Bot/wiki/Eagle-eye-(Item))
+
+### Recipe
+
+<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))

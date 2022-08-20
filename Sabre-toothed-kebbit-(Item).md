@@ -1,0 +1,5 @@
+<img src=https://cdn.discordapp.com/emojis/678358576195960868.png width=20 height=20> [Sabre-toothed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Sabre-toothed-kebbit-(Item))
+
+### Recipe
+
+<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill))

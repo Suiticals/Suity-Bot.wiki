@@ -1,0 +1,2 @@
+<img src=https://cdn.discordapp.com/emojis/679067083891277826.png width=20 height=20> [Panther pelt](https://github.com/Suiticals/Suity-Bot/wiki/Panther-pelt-(Item))
+

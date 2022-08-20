@@ -1,0 +1,5 @@
+<img src=https://cdn.discordapp.com/emojis/663803282572967946.png width=20 height=20> [Raw shark](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shark-(Item))
+
+### Recipe
+
+<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill))

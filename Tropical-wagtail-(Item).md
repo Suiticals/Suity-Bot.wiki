@@ -1,0 +1,5 @@
+<img src=https://cdn.discordapp.com/emojis/678356664935514124.png width=20 height=20> [Tropical wagtail](https://github.com/Suiticals/Suity-Bot/wiki/Tropical-wagtail-(Item))
+
+### Recipe
+
+<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill))

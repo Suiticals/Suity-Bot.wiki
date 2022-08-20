@@ -1,0 +1,5 @@
+<img src=https://cdn.discordapp.com/emojis/663134982197215262.png width=20 height=20> [Guam plant](https://github.com/Suiticals/Suity-Bot/wiki/Guam-plant-(Item))
+
+### Recipe
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))

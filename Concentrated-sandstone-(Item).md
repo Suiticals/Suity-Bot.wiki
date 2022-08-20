@@ -1,0 +1,5 @@
+<img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Concentrated sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated-sandstone-(Item))
+
+### Recipe
+
+<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill))

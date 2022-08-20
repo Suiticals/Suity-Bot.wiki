@@ -1,0 +1,5 @@
+<img src=https://cdn.discordapp.com/emojis/989983319817060403.png width=20 height=20> [Sir Tiffy](https://github.com/Suiticals/Suity-Bot/wiki/Sir-Tiffy-(Item))
+
+### Recipe
+
+<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
