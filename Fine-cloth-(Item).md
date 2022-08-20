@@ -18,4 +18,4 @@ Time: 5 seconds
 
 ## Tags
 
-`cloth` 
+`Cloth` 

@@ -19,4 +19,4 @@ Time: 30 seconds
 
 ## Tags
 
-`chronicle` `menaphos` 
+`Chronicle` `Menaphos` 

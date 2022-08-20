@@ -17,6 +17,14 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research completed.
 
 
+## Disassemble* Chance of receiving junk: 34%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **100%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`leather` 
+`Leather` 

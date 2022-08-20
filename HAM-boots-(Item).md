@@ -9,6 +9,20 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+## Disassemble* Chance of receiving junk: 94%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118647169124.png width=20 height=20> [Padded parts](https://github.com/Suiticals/Suity-Bot/wiki/Padded-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620045393920.png width=20 height=20> [Variable components](https://github.com/Suiticals/Suity-Bot/wiki/Variable-components-(Item))
 ## Tags
 
-`melee` `ranged` `mage` `paladin` `clothing` 
+`Melee` `Ranged` `Mage` `Paladin` `Clothing` 

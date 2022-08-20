@@ -1,2 +1,17 @@
 <img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=20 height=20> [Mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mirror-(Item))
 
+## Disassemble* Chance of receiving junk: 78%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118639173682.png width=20 height=20> [Connector parts](https://github.com/Suiticals/Suity-Bot/wiki/Connector-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620376481812.png width=20 height=20> [Precious components](https://github.com/Suiticals/Suity-Bot/wiki/Precious-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))

@@ -17,4 +17,4 @@ Time: 30 seconds
 
 ## Tags
 
-`agility` 
+`Agility` 

@@ -18,4 +18,4 @@ Time: 1 minute
 
 ## Tags
 
-`ore` `menaphos` 
+`Ore` `Menaphos` 

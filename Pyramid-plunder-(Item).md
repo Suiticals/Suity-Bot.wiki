@@ -21,4 +21,4 @@ Time: 10 minutes, 50 seconds
 
 ## Tags
 
-`menaphos` `heist` 
+`Menaphos` `Heist` 

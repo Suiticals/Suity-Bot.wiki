@@ -20,4 +20,4 @@ Time: 1 minute
 
 ## Tags
 
-`mute` 
+`Mute` 

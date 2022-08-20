@@ -29,4 +29,4 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 52
 ## Tags
 
-`paladin` 
+`Paladin` 

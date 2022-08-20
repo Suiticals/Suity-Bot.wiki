@@ -2,4 +2,4 @@
 
 ## Tags
 
-`currency` 
+`Currency` 

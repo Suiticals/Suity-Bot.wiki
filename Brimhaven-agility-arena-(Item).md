@@ -19,4 +19,4 @@ Time: 1 minute
 
 ## Tags
 
-`agility` 
+`Agility` 

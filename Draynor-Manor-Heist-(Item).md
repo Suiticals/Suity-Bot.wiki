@@ -21,4 +21,4 @@ Time: 2 minutes, 30 seconds
 
 ## Tags
 
-`heist` 
+`Heist` 

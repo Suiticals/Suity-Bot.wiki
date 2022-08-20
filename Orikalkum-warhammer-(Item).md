@@ -29,4 +29,4 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 1,279
 ## Tags
 
-`melee` `weapon` 
+`Melee` `Weapon` 

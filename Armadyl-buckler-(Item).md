@@ -9,6 +9,26 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 189
+## Disassemble* Chance of receiving junk: 23%
+* Component rolls per disassemble: 6
+#### Guaranteed Roll
+
+Disassembling this item will guarantee the following components per disassemble:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620205039636.png width=20 height=20> [Armadyl components](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-components-(Item)): 1
+#### Common Roll
+
+There is a **90%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620116959242.png width=20 height=20> [Strong components](https://github.com/Suiticals/Suity-Bot/wiki/Strong-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
 ## Tags
 
-`ranged` `shield` 
+`Ranged` `Shield` 

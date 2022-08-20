@@ -19,4 +19,4 @@ Time: 5 seconds
 
 ## Tags
 
-`menaphos` 
+`Menaphos` 

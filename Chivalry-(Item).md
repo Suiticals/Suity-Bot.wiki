@@ -25,4 +25,4 @@ This item is equippable in the following slots:
 This item provides the following buffs when equipped:
 ## Tags
 
-`prayer` 
+`Prayer` 

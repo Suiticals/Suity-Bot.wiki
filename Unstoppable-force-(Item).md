@@ -15,4 +15,4 @@ Time: 5 seconds
 
 ## Tags
 
-`prayer` 
+`Prayer` 

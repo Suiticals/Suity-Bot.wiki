@@ -26,6 +26,21 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 540
+## Disassemble* Chance of receiving junk: 78%
+* Component rolls per disassemble: 2
+* Quantity required per disassemble: 5 per roll
+#### Common Roll
+
+There is a **90%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118832242759.png width=20 height=20> [Stave parts](https://github.com/Suiticals/Suity-Bot/wiki/Stave-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118647169114.png width=20 height=20> [Head parts](https://github.com/Suiticals/Suity-Bot/wiki/Head-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619789803532.png width=20 height=20> [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise-components-(Item))
 ## Tags
 
-`ranged` `arrow` 
+`Ranged` `Arrow` 

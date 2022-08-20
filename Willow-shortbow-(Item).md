@@ -28,6 +28,21 @@ This item prevents the following slots from being equipped:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 232
+## Disassemble* Chance of receiving junk: 78%
+* Component rolls per disassemble: 12
+#### Common Roll
+
+There is a **90%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118832242759.png width=20 height=20> [Stave parts](https://github.com/Suiticals/Suity-Bot/wiki/Stave-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118931857438.png width=20 height=20> [Tensile parts](https://github.com/Suiticals/Suity-Bot/wiki/Tensile-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914619852455947.png width=20 height=20> [Flexible parts](https://github.com/Suiticals/Suity-Bot/wiki/Flexible-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619789803532.png width=20 height=20> [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620071084082.png width=20 height=20> [Dextrous components](https://github.com/Suiticals/Suity-Bot/wiki/Dextrous-components-(Item))
 ## Tags
 
-`ranged` `bow` `weapon` 
+`Ranged` `Bow` `Weapon` 

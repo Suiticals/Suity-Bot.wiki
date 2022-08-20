@@ -19,4 +19,4 @@ Time: 20 seconds
 
 ## Tags
 
-`bar` 
+`Bar` 

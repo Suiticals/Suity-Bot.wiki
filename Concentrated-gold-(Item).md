@@ -18,4 +18,4 @@ Time: 2 minutes
 
 ## Tags
 
-`ore` 
+`Ore` 

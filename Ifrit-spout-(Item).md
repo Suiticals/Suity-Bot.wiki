@@ -2,4 +2,4 @@
 
 ## Tags
 
-`lamp` 
+`Lamp` 

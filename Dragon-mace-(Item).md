@@ -30,4 +30,4 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 1,322
 ## Tags
 
-`paladin` `weapon` 
+`Paladin` `Weapon` 

@@ -2,4 +2,4 @@
 
 ## Tags
 
-`ore` 
+`Ore` 

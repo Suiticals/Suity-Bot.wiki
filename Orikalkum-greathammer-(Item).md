@@ -31,4 +31,4 @@ This item prevents the following slots from being equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 1,839
 ## Tags
 
-`melee` `weapon` 
+`Melee` `Weapon` 

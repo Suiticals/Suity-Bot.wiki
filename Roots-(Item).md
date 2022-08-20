@@ -1,5 +1,24 @@
 <img src=https://cdn.discordapp.com/emojis/786959340686540860.png width=20 height=20> [Roots](https://github.com/Suiticals/Suity-Bot/wiki/Roots-(Item))
 
+## Disassemble* Chance of receiving junk: 91%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **60%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item))
+#### Uncommon Roll
+
+There is a **30%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from this table:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
-`cook` 
+`Cook` 

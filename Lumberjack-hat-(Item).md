@@ -11,4 +11,4 @@ This item is equippable in the following slots:
 This item provides the following buffs when equipped:
 ## Tags
 
-`melee` `ranged` `mage` `clothing` `paladin` 
+`Melee` `Ranged` `Mage` `Clothing` `Paladin` 

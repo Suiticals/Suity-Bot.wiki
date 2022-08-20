@@ -2,4 +2,4 @@
 
 ## Tags
 
-`fruit` 
+`Fruit` 
