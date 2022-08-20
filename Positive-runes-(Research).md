@@ -1,0 +1,15 @@
+<img src=https://cdn.discordapp.com/emojis/789924171287101480.png width=20 height=20> [Positive runes](https://github.com/Suiticals/Suity-Bot/wiki/Positive-runes-(Research))
+
+The wizards at the tower have learned that by harnessing positive energy, positive runes can be created.
+
+<img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> Killerwatts drop positive energy.
+
+## Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)): 31
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-air-runes-(Research)) research completed.
+
+
+## Items Required
+
+* <img src=https://cdn.discordapp.com/emojis/789924171287101480.png width=20 height=20> [Positive energy](https://github.com/Suiticals/Suity-Bot/wiki/Positive-energy-(Item)): 100

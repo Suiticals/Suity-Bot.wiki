@@ -1,0 +1,14 @@
+<img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler-(Research))
+
+<img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> This research unlocks the Fishing trawler.
+
+## Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 55
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-planning-(Research)) research completed.
+
+
+## Items Required
+
+* <img src=https://cdn.discordapp.com/emojis/824710823628243044.png width=20 height=20> [Angler fishing net](https://github.com/Suiticals/Suity-Bot/wiki/Angler-fishing-net-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/708862917340037154.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)): 5,000

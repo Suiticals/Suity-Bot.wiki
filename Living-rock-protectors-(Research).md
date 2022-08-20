@@ -1,0 +1,13 @@
+<img src=https://cdn.discordapp.com/emojis/838517291011801128.png width=20 height=20> [Living rock protectors](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-protectors-(Research))
+
+<img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> This research unlocks the ability to fight Living rock protectors.
+
+## Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> [Melee](https://github.com/Suiticals/Suity-Bot/wiki/Melee-(Skill)): 69
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Dwarven mine shaft](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-mine-shaft-(Research)) research completed.
+
+
+## Items Required
+
+* <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 2,000

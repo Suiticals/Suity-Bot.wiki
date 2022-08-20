@@ -1,0 +1,15 @@
+<img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Precious metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Precious-metallurgy-(Research))
+
+Interesting, some metals are rarer than others and require extra care. The extra precautions yield valuable results though. We can use these precious metals to enrich our lives further.
+
+<img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> This research unlocks the ability to smelt silver and gold bars.
+
+## Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 28
+* <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-metalworking-(Research)) research completed.
+
+
+## Items Required
+
+* <img src=https://cdn.discordapp.com/emojis/972835239648964637.png width=20 height=20> [Silver ore](https://github.com/Suiticals/Suity-Bot/wiki/Silver-ore-(Item)): 100
