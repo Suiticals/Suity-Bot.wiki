@@ -30,3 +30,4 @@ This item is equippable in the following slots:
 *  [Hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Hatchet-(Slot))
 #### Equipment Stats
 
+* This item provides no stats.

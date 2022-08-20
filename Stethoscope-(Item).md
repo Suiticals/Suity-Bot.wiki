@@ -8,3 +8,4 @@ This item is equippable in the following slots:
 *  [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Slot))
 #### Equipment Stats
 
+* This item provides no stats.

@@ -29,3 +29,4 @@ This item is equippable in the following slots:
 *  [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot))
 #### Equipment Stats
 
+* This item provides no stats.

@@ -27,3 +27,4 @@ This item is equippable in the following slots:
 *  [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod-(Slot))
 #### Equipment Stats
 
+* This item provides no stats.
