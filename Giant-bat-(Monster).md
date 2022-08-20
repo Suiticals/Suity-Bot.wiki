@@ -6,15 +6,22 @@
 * <img src=https://cdn.discordapp.com/emojis/786599107183247370.png width=20 height=20> [Taverley dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Taverley-dungeon-(Research)) research completed.
 
 
-##Loot
+## Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 750
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 39
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 600
+* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 56
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> style experience: 150
+## Loot
 
 #### Loot
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 ((50%))
 * No item ((49%))
-* <img src=https://cdn.discordapp.com/emojis/679132205708214294.png width=20 height=20> [Occultist robe bottom](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-bottom-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/679132205708214294.png width=20 height=20> [Occultist robe bottom](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-bottom-(Item)): 1 ((1%))
 ## Skinning
 
 Every kill will grant you special skinning loot and additional hunter experience. Skinning loot is in additional to regular loot.

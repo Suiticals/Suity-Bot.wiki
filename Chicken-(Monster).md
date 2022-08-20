@@ -5,15 +5,22 @@
 * <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)): 2
 
 
-##Loot
+## Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 300
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 10
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 100
+* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 22
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> style experience: 60
+## Loot
 
 #### Loot
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (49.75%)
 * No item ((50%))
-* <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [White chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/White-chicken-egg-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [White chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/White-chicken-egg-(Item)): 1 (0.25%)
 ## Skinning
 
 Every kill will grant you special skinning loot and additional hunter experience. Skinning loot is in additional to regular loot.

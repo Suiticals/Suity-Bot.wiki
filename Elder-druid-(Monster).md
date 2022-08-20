@@ -6,7 +6,14 @@
 * <img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Slayer tower](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-tower-(Research)) research completed.
 
 
-##Loot
+## Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 1,090
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 60
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 765
+* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 81
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> style experience: 218
+## Loot
 
 #### Guaranteed loot
 
@@ -17,9 +24,9 @@ These drops are guaranteed every kill.
 
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1 ((30%))
 * No item ((40%))
-* <img src=https://cdn.discordapp.com/emojis/789927087371845682.png width=20 height=20> [Chaos druidic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-druidic-cloth-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/789927087371845682.png width=20 height=20> [Chaos druidic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-druidic-cloth-(Item)): 1 ((30%))
 #### Pickpocketing
 
 
