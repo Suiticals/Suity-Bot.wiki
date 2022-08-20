@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 2 minutes
+
 <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/824750617804275712.png width=20 height=20> [Orikalkum warhammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-warhammer-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855130952702623744.png width=20 height=20> [Ruined dragon slice](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-slice-(Item)): 1

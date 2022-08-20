@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 5 seconds
+
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/666404477175201813.png width=20 height=20> [Body rune](https://github.com/Suiticals/Suity-Bot/wiki/Body-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666404389329698818.png width=20 height=20> [Fire rune](https://github.com/Suiticals/Suity-Bot/wiki/Fire-rune-(Item)): 10

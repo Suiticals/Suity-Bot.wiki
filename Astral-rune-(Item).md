@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 5 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/789929462741205053.png width=20 height=20> [Space rune](https://github.com/Suiticals/Suity-Bot/wiki/Space-rune-(Item)): 1

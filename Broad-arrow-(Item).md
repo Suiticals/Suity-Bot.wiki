@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 10 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/797619677001154570.png width=20 height=20> [Broad arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrowheads-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Arrow-shaft-(Item)): 1

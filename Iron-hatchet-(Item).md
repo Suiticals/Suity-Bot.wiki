@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 2 minutes
+
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1

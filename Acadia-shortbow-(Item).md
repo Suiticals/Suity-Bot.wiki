@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 1 minute
+
 <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/855097266515476521.png width=20 height=20> [Acadia logs](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-logs-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/666895700659011614.png width=20 height=20> [Bowstring](https://github.com/Suiticals/Suity-Bot/wiki/Bowstring-(Item)): 1

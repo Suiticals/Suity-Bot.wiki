@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 3 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item)): 1

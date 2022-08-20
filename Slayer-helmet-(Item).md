@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 30 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Black mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-mask-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/787000993291436083.png width=20 height=20> [Hexcrest](https://github.com/Suiticals/Suity-Bot/wiki/Hexcrest-(Item)): 1

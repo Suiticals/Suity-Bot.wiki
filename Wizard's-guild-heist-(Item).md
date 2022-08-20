@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 9 minutes, 10 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/808814341906366464.png width=20 height=20> [Wizard's guild safe codes](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-safe-codes-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2

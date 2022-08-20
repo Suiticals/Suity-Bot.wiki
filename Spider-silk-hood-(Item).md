@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 2 minutes
+
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/666407347735887872.png width=20 height=20> [Spider silk](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 20

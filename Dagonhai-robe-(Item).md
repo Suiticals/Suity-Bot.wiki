@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 5 minutes
+
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/789927086822654014.png width=20 height=20> [Dagonhai fabric](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-fabric-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/789932842771415080.png width=20 height=20> [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune-(Item)): 50

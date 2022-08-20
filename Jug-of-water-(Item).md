@@ -3,5 +3,6 @@
 ### Recipe
 
 Time: 3 seconds
+
 <img src=https://cdn.discordapp.com/emojis/665729080125030405.png width=20 height=20> [Overall](https://github.com/Suiticals/Suity-Bot/wiki/Overall-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/663809112588419083.png width=20 height=20> [Jug](https://github.com/Suiticals/Suity-Bot/wiki/Jug-(Item)): 1

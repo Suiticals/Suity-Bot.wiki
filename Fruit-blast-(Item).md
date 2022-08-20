@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 20 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786963136438730773.png width=20 height=20> [Pineapple](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-(Item)): 1

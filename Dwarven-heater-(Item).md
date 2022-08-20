@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 30 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item)): 15
 * <img src=https://cdn.discordapp.com/emojis/802910118681247794.png width=20 height=20> [Plated parts](https://github.com/Suiticals/Suity-Bot/wiki/Plated-parts-(Item)): 5

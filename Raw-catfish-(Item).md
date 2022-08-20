@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 1 minute
+
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/663812701159555115.png width=20 height=20> [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/660625993727475722.png width=20 height=20> [Raw anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Raw-anchovies-(Item)): 1

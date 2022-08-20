@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 30 seconds
+
 <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/857741246885920809.png width=20 height=20> [Canopic jar](https://github.com/Suiticals/Suity-Bot/wiki/Canopic-jar-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/860931755682037761.png width=20 height=20> [Cedar oil](https://github.com/Suiticals/Suity-Bot/wiki/Cedar-oil-(Item)): 20

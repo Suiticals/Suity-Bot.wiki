@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 5 minutes
+
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/789924171365875732.png width=20 height=20> [Dawn cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dawn-cloth-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/789929462518644777.png width=20 height=20> [Life rune](https://github.com/Suiticals/Suity-Bot/wiki/Life-rune-(Item)): 50

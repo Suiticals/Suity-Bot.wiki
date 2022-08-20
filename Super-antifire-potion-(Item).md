@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 3 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/787688491593105428.png width=20 height=20> [Antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Antifire-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136755305938954.png width=20 height=20> [Grimy snapdragon](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-snapdragon-(Item)): 1

@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 25 minutes
+
 <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-chicken-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786971910679429130.png width=20 height=20> [Seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Seedy-mush-(Item)): 3

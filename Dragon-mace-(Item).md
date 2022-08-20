@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 2 minutes
+
 <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/857741246999167006.png width=20 height=20> [Orikalkum mace](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-mace-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885523771462.png width=20 height=20> [Ruined dragon shard](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-shard-(Item)): 1

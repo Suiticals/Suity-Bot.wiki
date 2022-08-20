@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 4 minutes
+
 <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/802914620053913620.png width=20 height=20> [Sharp components](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-components-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item)): 5

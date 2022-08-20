@@ -3,6 +3,7 @@
 ### Recipe
 
 Time: 7 minutes, 30 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/712616862071914599.png width=20 height=20> [Wrench](https://github.com/Suiticals/Suity-Bot/wiki/Wrench-(Item)): 1

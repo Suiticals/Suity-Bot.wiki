@@ -3,5 +3,6 @@
 ### Recipe
 
 Time: 3 seconds
+
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/786959340752863232.png width=20 height=20> [Leaping salmon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-salmon-(Item)): 1

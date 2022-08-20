@@ -3,5 +3,6 @@
 ### Recipe
 
 Time: 1 minute
+
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill))
 * <img src=https://cdn.discordapp.com/emojis/663805189970722847.png width=20 height=20> [Raw lobster](https://github.com/Suiticals/Suity-Bot/wiki/Raw-lobster-(Item)): 1
