@@ -3,3 +3,8 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill))
+Time: 3 minutes, 20 seconds
+<img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum-(Item)): 200
+<img src=https://cdn.discordapp.com/emojis/680942350628814869.png width=20 height=20> [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/680942370119745565.png width=20 height=20> [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1

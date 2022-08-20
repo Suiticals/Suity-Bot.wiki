@@ -3,3 +3,9 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))
+Time: 30 seconds
+<img src=https://cdn.discordapp.com/emojis/857741246885920809.png width=20 height=20> [Canopic jar](https://github.com/Suiticals/Suity-Bot/wiki/Canopic-jar-(Item)): 5
+<img src=https://cdn.discordapp.com/emojis/860931755682037761.png width=20 height=20> [Cedar oil](https://github.com/Suiticals/Suity-Bot/wiki/Cedar-oil-(Item)): 20
+<img src=https://cdn.discordapp.com/emojis/855130952492908635.png width=20 height=20> [Linen](https://github.com/Suiticals/Suity-Bot/wiki/Linen-(Item)): 5
+<img src=https://cdn.discordapp.com/emojis/857741247027085323.png width=20 height=20> [Aloe](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1

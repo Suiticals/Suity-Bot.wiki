@@ -3,3 +3,6 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
+Time: 20 seconds
+<img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/786703772536799242.png width=20 height=20> [Autumn sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-(Item)): 1

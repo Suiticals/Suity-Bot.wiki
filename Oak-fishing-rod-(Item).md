@@ -3,3 +3,7 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
+Time: 2 minutes
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/582634804382793749.png width=20 height=20> [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs-(Item)): 2,000

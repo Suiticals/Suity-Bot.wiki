@@ -3,3 +3,6 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
+Time: 35 seconds
+<img src=https://cdn.discordapp.com/emojis/663805217338556428.png width=20 height=20> [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 80

@@ -3,3 +3,7 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+Time: 3 seconds
+<img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/663136161992146963.png width=20 height=20> [Grimy toadflax](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-toadflax-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries-(Item)): 1

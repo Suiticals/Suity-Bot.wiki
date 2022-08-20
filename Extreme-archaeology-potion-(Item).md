@@ -3,3 +3,7 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+Time: 3 seconds
+<img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item)): 1
+ [Super archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-archaeology-potion-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/663137524591624254.png width=20 height=20> [Grimy torstol](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-torstol-(Item)): 1

@@ -3,3 +3,8 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+Time: 3 seconds
+<img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/663136161992146963.png width=20 height=20> [Grimy toadflax](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-toadflax-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/787002906183336006.png width=20 height=20> [Burning ember](https://github.com/Suiticals/Suity-Bot/wiki/Burning-ember-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1

@@ -3,3 +3,6 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill))
+Time: 5 seconds
+<img src=https://cdn.discordapp.com/emojis/663135480803754009.png width=20 height=20> [Bucket of sand](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-sand-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/663135573531426816.png width=20 height=20> [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda-ash-(Item)): 1

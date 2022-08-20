@@ -3,3 +3,8 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+Time: 3 seconds
+<img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/663136755305938954.png width=20 height=20> [Grimy snapdragon](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-snapdragon-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/786985712620273676.png width=20 height=20> [Lizard skull](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-skull-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1

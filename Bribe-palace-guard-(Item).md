@@ -3,3 +3,6 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
+Time: 40 seconds
+<img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 30
+<img src=https://cdn.discordapp.com/emojis/712612008905932810.png width=20 height=20> [Kebab](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-(Item)): 1

@@ -3,3 +3,6 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+Time: 5 seconds
+<img src=https://cdn.discordapp.com/emojis/789930194848448582.png width=20 height=20> [Dark rune](https://github.com/Suiticals/Suity-Bot/wiki/Dark-rune-(Item)): 10
+<img src=https://cdn.discordapp.com/emojis/666404413048356880.png width=20 height=20> [Earth rune](https://github.com/Suiticals/Suity-Bot/wiki/Earth-rune-(Item)): 10
