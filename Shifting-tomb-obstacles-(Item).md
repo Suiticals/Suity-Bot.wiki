@@ -2,6 +2,6 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill))
 Time: 6 minutes
-<img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 2
+<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 2

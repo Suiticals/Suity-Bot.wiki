@@ -2,7 +2,7 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 Time: 5 seconds
-<img src=https://cdn.discordapp.com/emojis/789930194848448582.png width=20 height=20> [Dark rune](https://github.com/Suiticals/Suity-Bot/wiki/Dark-rune-(Item)): 10
-<img src=https://cdn.discordapp.com/emojis/666404389329698818.png width=20 height=20> [Fire rune](https://github.com/Suiticals/Suity-Bot/wiki/Fire-rune-(Item)): 10
+<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/789930194848448582.png width=20 height=20> [Dark rune](https://github.com/Suiticals/Suity-Bot/wiki/Dark-rune-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/666404389329698818.png width=20 height=20> [Fire rune](https://github.com/Suiticals/Suity-Bot/wiki/Fire-rune-(Item)): 10

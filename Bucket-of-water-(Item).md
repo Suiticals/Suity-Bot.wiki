@@ -2,6 +2,6 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/665729080125030405.png width=20 height=20> [Overall](https://github.com/Suiticals/Suity-Bot/wiki/Overall-(Skill))
 Time: 5 seconds
-<img src=https://cdn.discordapp.com/emojis/663809066296016909.png width=20 height=20> [Bucket](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/665729080125030405.png width=20 height=20> [Overall](https://github.com/Suiticals/Suity-Bot/wiki/Overall-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/663809066296016909.png width=20 height=20> [Bucket](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-(Item)): 1

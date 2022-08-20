@@ -2,6 +2,6 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
 Time: 3 seconds
-<img src=https://cdn.discordapp.com/emojis/786959340938199080.png width=20 height=20> [Leaping sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-sturgeon-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/786959340938199080.png width=20 height=20> [Leaping sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-sturgeon-(Item)): 1

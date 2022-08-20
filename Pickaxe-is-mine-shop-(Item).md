@@ -2,6 +2,6 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
 Time: 2 minutes, 30 seconds
-<img src=https://cdn.discordapp.com/emojis/808817057884930058.png width=20 height=20> [Mouth-watering specialty](https://github.com/Suiticals/Suity-Bot/wiki/Mouth-watering-specialty-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/808817057884930058.png width=20 height=20> [Mouth-watering specialty](https://github.com/Suiticals/Suity-Bot/wiki/Mouth-watering-specialty-(Item)): 1

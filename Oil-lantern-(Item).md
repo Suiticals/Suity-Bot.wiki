@@ -2,8 +2,8 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill))
 Time: 30 seconds
-<img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel bar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-bar-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/860931755682037761.png width=20 height=20> [Cedar oil](https://github.com/Suiticals/Suity-Bot/wiki/Cedar-oil-(Item)): 5
-<img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel bar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-bar-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/860931755682037761.png width=20 height=20> [Cedar oil](https://github.com/Suiticals/Suity-Bot/wiki/Cedar-oil-(Item)): 5
+* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1

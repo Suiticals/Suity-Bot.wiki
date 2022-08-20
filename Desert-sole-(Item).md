@@ -2,8 +2,8 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
 Time: 46 seconds
-<img src=https://cdn.discordapp.com/emojis/663803343000436769.png width=20 height=20> [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw-desert-sole-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 165
-<img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/663803343000436769.png width=20 height=20> [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw-desert-sole-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 165
+* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1

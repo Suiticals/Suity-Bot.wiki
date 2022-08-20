@@ -2,6 +2,6 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill))
 Time: 5 seconds
-<img src=https://cdn.discordapp.com/emojis/789921787931525140.png width=20 height=20> [Rune essence](https://github.com/Suiticals/Suity-Bot/wiki/Rune-essence-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/789921787931525140.png width=20 height=20> [Rune essence](https://github.com/Suiticals/Suity-Bot/wiki/Rune-essence-(Item)): 1

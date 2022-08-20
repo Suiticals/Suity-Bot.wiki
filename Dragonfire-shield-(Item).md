@@ -2,8 +2,8 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
 Time: 5 minutes
-<img src=https://cdn.discordapp.com/emojis/824710829504856115.png width=20 height=20> [Anti-dragon shield](https://github.com/Suiticals/Suity-Bot/wiki/Anti-dragon-shield-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/824710822818218084.png width=20 height=20> [Draconic visage](https://github.com/Suiticals/Suity-Bot/wiki/Draconic-visage-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 200
+<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/824710829504856115.png width=20 height=20> [Anti-dragon shield](https://github.com/Suiticals/Suity-Bot/wiki/Anti-dragon-shield-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/824710822818218084.png width=20 height=20> [Draconic visage](https://github.com/Suiticals/Suity-Bot/wiki/Draconic-visage-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 200

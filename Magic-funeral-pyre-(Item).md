@@ -2,7 +2,7 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill))
 Time: 30 seconds
-<img src=https://cdn.discordapp.com/emojis/660628966192971778.png width=20 height=20> [Magic logs](https://github.com/Suiticals/Suity-Bot/wiki/Magic-logs-(Item)): 10
-<img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Chewed bones](https://github.com/Suiticals/Suity-Bot/wiki/Chewed-bones-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/660628966192971778.png width=20 height=20> [Magic logs](https://github.com/Suiticals/Suity-Bot/wiki/Magic-logs-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Chewed bones](https://github.com/Suiticals/Suity-Bot/wiki/Chewed-bones-(Item)): 1

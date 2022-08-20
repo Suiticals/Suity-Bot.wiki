@@ -2,6 +2,6 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
 Time: 13 minutes, 20 seconds
-<img src=https://cdn.discordapp.com/emojis/787681337645465630.png width=20 height=20> [Lime seed](https://github.com/Suiticals/Suity-Bot/wiki/Lime-seed-(Item)): 5
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/787681337645465630.png width=20 height=20> [Lime seed](https://github.com/Suiticals/Suity-Bot/wiki/Lime-seed-(Item)): 5

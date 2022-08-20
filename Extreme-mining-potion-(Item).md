@@ -2,9 +2,9 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
 Time: 3 seconds
-<img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/663137524591624254.png width=20 height=20> [Grimy torstol](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-torstol-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/860931756114575390.png width=20 height=20> [Camel head](https://github.com/Suiticals/Suity-Bot/wiki/Camel-head-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/663137524591624254.png width=20 height=20> [Grimy torstol](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-torstol-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/860931756114575390.png width=20 height=20> [Camel head](https://github.com/Suiticals/Suity-Bot/wiki/Camel-head-(Item)): 1

@@ -2,9 +2,9 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
 Time: 2 minutes
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Yak hide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-stethoscope-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/666901192466759682.png width=20 height=20> [Carapace](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-(Item)): 2,000
-<img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 2,000
+<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Yak hide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-stethoscope-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/666901192466759682.png width=20 height=20> [Carapace](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-(Item)): 2,000
+* <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 2,000

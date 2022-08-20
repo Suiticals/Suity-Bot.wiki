@@ -2,9 +2,9 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/665729080125030405.png width=20 height=20> [Overall](https://github.com/Suiticals/Suity-Bot/wiki/Overall-(Skill))
 Time: 20 seconds
-<img src=https://cdn.discordapp.com/emojis/855097266741182504.png width=20 height=20> [Vetal handle](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-handle-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/855097266477334558.png width=20 height=20> [Vetal pot](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-pot-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/855097266498699264.png width=20 height=20> [Vetal spout](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-spout-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 5
+<img src=https://cdn.discordapp.com/emojis/665729080125030405.png width=20 height=20> [Overall](https://github.com/Suiticals/Suity-Bot/wiki/Overall-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/855097266741182504.png width=20 height=20> [Vetal handle](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-handle-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/855097266477334558.png width=20 height=20> [Vetal pot](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-pot-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/855097266498699264.png width=20 height=20> [Vetal spout](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-spout-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 5

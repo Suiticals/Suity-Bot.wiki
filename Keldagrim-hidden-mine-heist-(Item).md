@@ -2,9 +2,9 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
 Time: 10 minutes
-<img src=https://cdn.discordapp.com/emojis/808817057969078272.png width=20 height=20> [Rusty pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-pickaxe-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/808817057537851433.png width=20 height=20> [Secrets of the mine](https://github.com/Suiticals/Suity-Bot/wiki/Secrets-of-the-mine-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
-<img src=https://cdn.discordapp.com/emojis/989986943616028672.png width=20 height=20> [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-grapple-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/808817057969078272.png width=20 height=20> [Rusty pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-pickaxe-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/808817057537851433.png width=20 height=20> [Secrets of the mine](https://github.com/Suiticals/Suity-Bot/wiki/Secrets-of-the-mine-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/989986943616028672.png width=20 height=20> [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-grapple-(Item)): 1

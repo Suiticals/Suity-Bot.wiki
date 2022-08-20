@@ -2,11 +2,11 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
 Time: 7 minutes, 30 seconds
-<img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
-<img src=https://cdn.discordapp.com/emojis/712616862071914599.png width=20 height=20> [Wrench](https://github.com/Suiticals/Suity-Bot/wiki/Wrench-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/712616882187796491.png width=20 height=20> [Knight's crest](https://github.com/Suiticals/Suity-Bot/wiki/Knight's-crest-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/712616901351571486.png width=20 height=20> [Hero's crest](https://github.com/Suiticals/Suity-Bot/wiki/Hero's-crest-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/712617969833869333.png width=20 height=20> [Paladin's crest](https://github.com/Suiticals/Suity-Bot/wiki/Paladin's-crest-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/989986943616028672.png width=20 height=20> [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-grapple-(Item)): 1
+<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/712616862071914599.png width=20 height=20> [Wrench](https://github.com/Suiticals/Suity-Bot/wiki/Wrench-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/712616882187796491.png width=20 height=20> [Knight's crest](https://github.com/Suiticals/Suity-Bot/wiki/Knight's-crest-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/712616901351571486.png width=20 height=20> [Hero's crest](https://github.com/Suiticals/Suity-Bot/wiki/Hero's-crest-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/712617969833869333.png width=20 height=20> [Paladin's crest](https://github.com/Suiticals/Suity-Bot/wiki/Paladin's-crest-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/989986943616028672.png width=20 height=20> [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-grapple-(Item)): 1

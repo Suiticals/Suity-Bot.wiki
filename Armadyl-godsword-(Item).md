@@ -3,7 +3,7 @@
 ### Recipe
 
 <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
-<img src=https://cdn.discordapp.com/emojis/805468014186987520.png width=20 height=20> [Armadyl hilt](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-hilt-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/805468013822345249.png width=20 height=20> [Godsword shard 1](https://github.com/Suiticals/Suity-Bot/wiki/Godsword-shard-1-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/805468014212415498.png width=20 height=20> [Godsword shard 2](https://github.com/Suiticals/Suity-Bot/wiki/Godsword-shard-2-(Item)): 1
-<img src=https://cdn.discordapp.com/emojis/805468014090256395.png width=20 height=20> [Godsword shard 3](https://github.com/Suiticals/Suity-Bot/wiki/Godsword-shard-3-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/805468014186987520.png width=20 height=20> [Armadyl hilt](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-hilt-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/805468013822345249.png width=20 height=20> [Godsword shard 1](https://github.com/Suiticals/Suity-Bot/wiki/Godsword-shard-1-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/805468014212415498.png width=20 height=20> [Godsword shard 2](https://github.com/Suiticals/Suity-Bot/wiki/Godsword-shard-2-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/805468014090256395.png width=20 height=20> [Godsword shard 3](https://github.com/Suiticals/Suity-Bot/wiki/Godsword-shard-3-(Item)): 1

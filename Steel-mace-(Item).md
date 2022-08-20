@@ -2,7 +2,7 @@
 
 ### Recipe
 
-<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))
 Time: 2 minutes
-<img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel bar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-bar-(Item)): 2
-<img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 8
+<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))
+* <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel bar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-bar-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 8
