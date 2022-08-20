@@ -1,0 +1,45 @@
+<img src=https://cdn.discordapp.com/emojis/786703772645982248.png width=20 height=20> [Autumn sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-juice-(Item))
+
+## Recipe
+
+Time: 20 seconds
+
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 24
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786703772536799242.png width=20 height=20> [Autumn sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 22
+* <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Sorcerer's garden](https://github.com/Suiticals/Suity-Bot/wiki/Sorcerer's-garden-(Research)) research completed.
+
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786703772645982248.png width=20 height=20> [Fallfaced sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sq'irk-juice-(Item)) recipe
+
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 75%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **60%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item))
+#### Uncommon Roll
+
+There is a **30%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))

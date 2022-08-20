@@ -1,0 +1,29 @@
+<img src=https://cdn.discordapp.com/emojis/661749354121396234.png width=20 height=20> [Uncut ruby](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-ruby-(Item))
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/661749236265779210.png width=20 height=20> [Ruby](https://github.com/Suiticals/Suity-Bot/wiki/Ruby-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246546313286.png width=20 height=20> [Crimson marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Crimson-marble-statuette-(Item)) recipe
+
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 62%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620376481812.png width=20 height=20> [Precious components](https://github.com/Suiticals/Suity-Bot/wiki/Precious-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620041592912.png width=20 height=20> [Light components](https://github.com/Suiticals/Suity-Bot/wiki/Light-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802916993966538776.png width=20 height=20> [Faceted components](https://github.com/Suiticals/Suity-Bot/wiki/Faceted-components-(Item))
+## Tags
+
+`Gem` 

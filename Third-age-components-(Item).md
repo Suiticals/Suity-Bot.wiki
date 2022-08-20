@@ -1,0 +1,2 @@
+<img src=https://cdn.discordapp.com/emojis/802914620188786708.png width=20 height=20> [Third age components](https://github.com/Suiticals/Suity-Bot/wiki/Third-age-components-(Item))
+

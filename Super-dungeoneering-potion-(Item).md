@@ -1,0 +1,44 @@
+ [Super dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-dungeoneering-potion-(Item))
+
+## Recipe
+
+Time: 3 seconds
+
+<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 44
+
+#### Ingredients
+*  [Dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Dungeoneering-potion-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/663136755305938954.png width=20 height=20> [Grimy snapdragon](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-snapdragon-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 59
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon-(Research)) research completed.
+
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-dungeoneering-potion-(Item)) recipe
+
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 35%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
+## Tags
+
+`Potion` 

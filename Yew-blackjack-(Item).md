@@ -1,0 +1,21 @@
+<img src=https://cdn.discordapp.com/emojis/712612190649319495.png width=20 height=20> [Yew blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Yew-blackjack-(Item))
+
+## Recipe
+
+Time: 30 seconds
+
+<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 140
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/660628986199539722.png width=20 height=20> [Yew logs](https://github.com/Suiticals/Suity-Bot/wiki/Yew-logs-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 15
+
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/712441666874638487.png width=20 height=20> [Gnome pilot](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-pilot-(Item)) recipe
+

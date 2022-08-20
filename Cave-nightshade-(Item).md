@@ -1,0 +1,6 @@
+<img src=https://cdn.discordapp.com/emojis/808814341654183938.png width=20 height=20> [Cave nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade-(Item))
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/808814341788270614.png width=20 height=20> [Bottle of poison](https://github.com/Suiticals/Suity-Bot/wiki/Bottle-of-poison-(Item)) recipe
+
