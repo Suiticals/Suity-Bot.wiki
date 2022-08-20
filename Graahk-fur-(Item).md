@@ -1,9 +1,0 @@
-<img src=https://cdn.discordapp.com/emojis/824710829998997524.png width=20 height=20> [Graahk fur](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-fur-(Item))
-
-## Uses
-
-* <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-enchanting-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/824710823687356527.png width=20 height=20> [Graahk headdress](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-headdress-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/824710829937131581.png width=20 height=20> [Graahk top](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-top-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/824710828296634428.png width=20 height=20> [Graahk legs](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-legs-(Item)) recipe
-

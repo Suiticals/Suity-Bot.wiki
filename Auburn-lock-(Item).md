@@ -1,2 +1,0 @@
-<img src=https://cdn.discordapp.com/emojis/805449563703738368.png width=20 height=20> [Auburn lock](https://github.com/Suiticals/Suity-Bot/wiki/Auburn-lock-(Item))
-
