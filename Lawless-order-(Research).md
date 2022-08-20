@@ -12,3 +12,6 @@ Our squabbles descended into chaos, people began to loot each other.
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/660626058286202922.png width=20 height=20> [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) skill
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Illicit purloining](https://github.com/Suiticals/Suity-Bot/wiki/Illicit-purloining-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Research)) research

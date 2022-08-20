@@ -11,3 +11,10 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Adamant chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-recipe-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/787453825576992771.png width=20 height=20> [Adamant chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-helm-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678343769887735869.png width=20 height=20> [Adamant chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainbody-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678343786102784022.png width=20 height=20> [Adamant chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainskirt-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678343799981735941.png width=20 height=20> [Adamant chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-boots-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/679746044094971946.png width=20 height=20> [Adamant chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-gloves-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/787453825576992771.png width=20 height=20> [Adamant chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainmail-(Collection))

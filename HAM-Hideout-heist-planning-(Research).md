@@ -14,3 +14,7 @@ Plan a heist on the HAM hideout.
 
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 200
 * <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 250
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [HAM Hideout Heist](https://github.com/Suiticals/Suity-Bot/wiki/HAM-Hideout-Heist-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-heist-planning-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Lumbridge swamp caves](https://github.com/Suiticals/Suity-Bot/wiki/Lumbridge-swamp-caves-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/712443271338786818.png width=20 height=20> [Culinaromancer's chest](https://github.com/Suiticals/Suity-Bot/wiki/Culinaromancer's-chest-(Research)) research

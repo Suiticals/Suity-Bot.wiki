@@ -15,3 +15,7 @@ Plan a heist on White Knight's Castle.
 * <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Pirate loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-loot-bag-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 5,000
 * <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 50,000
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Falador White Knight's Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Falador-White-Knight's-Castle-Heist-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Varrock Library heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-heist-planning-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/786599107183247370.png width=20 height=20> [Taverley dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Taverley-dungeon-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709170689080557629.png width=20 height=20> [Chemistry](https://github.com/Suiticals/Suity-Bot/wiki/Chemistry-(Research)) research

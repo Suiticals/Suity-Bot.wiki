@@ -13,3 +13,4 @@
 
 * <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/855134874686717953.png width=20 height=20> [Icthlarin's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Icthlarin's-sceptre-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item))

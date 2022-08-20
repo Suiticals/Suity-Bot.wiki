@@ -11,3 +11,10 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/679066971270283314.png width=20 height=20> [Snow leopard pelt](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-pelt-(Item)): 50
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-farming-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-runecrafting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-herblore-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Item)) recipe

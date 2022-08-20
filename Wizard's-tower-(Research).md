@@ -14,3 +14,7 @@ The Wise Old Man's diary spoke about a bank robbery in Draynor sometime in the f
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)): 250
 * <img src=https://cdn.discordapp.com/emojis/582634804651229196.png width=20 height=20> [Bricks](https://github.com/Suiticals/Suity-Bot/wiki/Bricks-(Item)): 500
+* <img src=https://cdn.discordapp.com/emojis/666404259767779416.png width=20 height=20> [Pure essence](https://github.com/Suiticals/Suity-Bot/wiki/Pure-essence-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789921787931525140.png width=20 height=20> [Rune essence](https://github.com/Suiticals/Suity-Bot/wiki/Rune-essence-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789924170992451645.png width=20 height=20> [Dense essence](https://github.com/Suiticals/Suity-Bot/wiki/Dense-essence-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runestone mine](https://github.com/Suiticals/Suity-Bot/wiki/Runestone-mine-(Research)) research

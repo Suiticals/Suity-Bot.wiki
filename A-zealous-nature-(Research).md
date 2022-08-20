@@ -10,3 +10,5 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 250,000
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> [Zeal](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-(Skill)) skill
+* <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert pantheon](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pantheon-(Research)) research

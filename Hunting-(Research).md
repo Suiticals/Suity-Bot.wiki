@@ -13,3 +13,6 @@ By studying natural predators, we begin to mimic the art of stalking, tracking, 
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/661749192162672652.png width=20 height=20> [Raw meat](https://github.com/Suiticals/Suity-Bot/wiki/Raw-meat-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/709165907846365274.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Agriculture](https://github.com/Suiticals/Suity-Bot/wiki/Agriculture-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Game-hunting-(Research)) research

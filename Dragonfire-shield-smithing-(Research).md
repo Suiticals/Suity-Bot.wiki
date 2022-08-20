@@ -11,3 +11,4 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Forcae's lost journal](https://github.com/Suiticals/Suity-Bot/wiki/Forcae's-lost-journal-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/824710827780603966.png width=20 height=20> [Dragonfire shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield-(Item)) recipe

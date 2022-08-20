@@ -12,3 +12,6 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786706363816476672.png width=20 height=20> [Mystical mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mystical-mirror-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 200
+* <img src=https://cdn.discordapp.com/emojis/679063987517784070.png width=20 height=20> [Pyrefiend](https://github.com/Suiticals/Suity-Bot/wiki/Pyrefiend-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/786599107053617213.png width=20 height=20> [Basilisk](https://github.com/Suiticals/Suity-Bot/wiki/Basilisk-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/786599106998960159.png width=20 height=20> [Dust devil](https://github.com/Suiticals/Suity-Bot/wiki/Dust-devil-(Monster))

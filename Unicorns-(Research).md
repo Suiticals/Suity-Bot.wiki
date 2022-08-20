@@ -11,3 +11,4 @@
 
 * <img src=https://cdn.discordapp.com/emojis/825808057598083104.png width=20 height=20> [Tower of life pamphlet](https://github.com/Suiticals/Suity-Bot/wiki/Tower-of-life-pamphlet-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 500
+* <img src=https://cdn.discordapp.com/emojis/824750617594429451.png width=20 height=20> [Unicorn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-(Monster))

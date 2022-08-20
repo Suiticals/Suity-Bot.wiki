@@ -10,3 +10,10 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Bronze chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-recipe-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/787453825690763266.png width=20 height=20> [Bronze chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-helm-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678339419333459968.png width=20 height=20> [Bronze chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainbody-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678339438367211573.png width=20 height=20> [Bronze chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainskirt-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678339453458055171.png width=20 height=20> [Bronze chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-boots-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678339468750618624.png width=20 height=20> [Bronze chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-gloves-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665309697623982090.png width=20 height=20> [Iron chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainmail-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/787453825690763266.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Collection))

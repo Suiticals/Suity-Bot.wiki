@@ -12,3 +12,5 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786711165559636028.png width=20 height=20> [Glarial's urn](https://github.com/Suiticals/Suity-Bot/wiki/Glarial's-urn-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 400
+* <img src=https://cdn.discordapp.com/emojis/786599107337650207.png width=20 height=20> [Fire giant](https://github.com/Suiticals/Suity-Bot/wiki/Fire-giant-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/786599107183247370.png width=20 height=20> [Hellhound](https://github.com/Suiticals/Suity-Bot/wiki/Hellhound-(Monster))

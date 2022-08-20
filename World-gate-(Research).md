@@ -2,3 +2,5 @@
 
 Guthix brought us to Gielinor through the World Gate.
 
+* <img src=https://cdn.discordapp.com/emojis/709166184381153371.png width=20 height=20> [Homicide](https://github.com/Suiticals/Suity-Bot/wiki/Homicide-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709166005020131358.png width=20 height=20> [Rudimentary tools](https://github.com/Suiticals/Suity-Bot/wiki/Rudimentary-tools-(Research)) research

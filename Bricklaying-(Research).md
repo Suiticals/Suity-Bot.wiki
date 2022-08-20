@@ -9,3 +9,5 @@ We can take our water source and apply it to every aspect of our lives. We can u
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-soft-clay-(Research)) research completed.
 
 
+* <img src=https://cdn.discordapp.com/emojis/582634804651229196.png width=20 height=20> [Bricks](https://github.com/Suiticals/Suity-Bot/wiki/Bricks-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some bricks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-bricks-(Research)) research

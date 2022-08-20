@@ -15,3 +15,8 @@ Plan a heist on a pirate ship docked in Port Sarim.
 * <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 2,000
 * <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 10,000
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Port Sarim Pirate Ship Heist](https://github.com/Suiticals/Suity-Bot/wiki/Port-Sarim-Pirate-Ship-Heist-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Falador White Knight's Castle heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Falador-White-Knight's-Castle-heist-planning-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/786599107312484352.png width=20 height=20> [Asgarnian ice dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Asgarnian-ice-dungeon-(Research)) research
+*  [Song from the depths](https://github.com/Suiticals/Suity-Bot/wiki/Song-from-the-depths-(Research)) research
+*  [Blurite equipment](https://github.com/Suiticals/Suity-Bot/wiki/Blurite-equipment-(Research)) research

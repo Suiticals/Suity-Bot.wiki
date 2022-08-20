@@ -11,3 +11,5 @@ Towns and cities begin to grow, creating the need for easily accessible water. A
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)): 5
+* <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709166154161062162.png width=20 height=20> [Irrigation](https://github.com/Suiticals/Suity-Bot/wiki/Irrigation-(Research)) research

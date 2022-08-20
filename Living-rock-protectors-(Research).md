@@ -11,3 +11,6 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 2,000
+* <img src=https://cdn.discordapp.com/emojis/582634804609024008.png width=20 height=20> [Living rock caverns: Concentrated ore veins](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-caverns:-Concentrated-ore-veins-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/838517995932352532.png width=20 height=20> [Living rock caverns: Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-caverns:-Fishing-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/838517291011801128.png width=20 height=20> [Living rock protector](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-protector-(Monster))

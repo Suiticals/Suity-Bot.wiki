@@ -14,3 +14,4 @@
 
 * <img src=https://cdn.discordapp.com/emojis/789924171663540254.png width=20 height=20> [Fungal flake](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-flake-(Item)): 50
 * <img src=https://cdn.discordapp.com/emojis/796492632268341279.png width=20 height=20> [Bittercap mushroom spore](https://github.com/Suiticals/Suity-Bot/wiki/Bittercap-mushroom-spore-(Item)): 20
+* <img src=https://cdn.discordapp.com/emojis/675521806240579614.png width=20 height=20> [Mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Mushroom-(Patch)) farming patch

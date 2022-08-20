@@ -12,3 +12,5 @@ We have discovered that digging pits, into the ground, and igniting a fire that 
 
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 100
+* <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787004086087450624.png width=20 height=20> [Furnace](https://github.com/Suiticals/Suity-Bot/wiki/Furnace-(Research)) research

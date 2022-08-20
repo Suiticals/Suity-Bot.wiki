@@ -16,3 +16,5 @@ The wizards at the tower have managed to enchant materials using runes to create
 * <img src=https://cdn.discordapp.com/emojis/582634804651229196.png width=20 height=20> [Bricks](https://github.com/Suiticals/Suity-Bot/wiki/Bricks-(Item)): 400
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel girder](https://github.com/Suiticals/Suity-Bot/wiki/Steel-girder-(Item)): 300
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)): 150
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)) skill
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Enchant-imphide-(Research)) research

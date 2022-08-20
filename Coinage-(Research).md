@@ -10,3 +10,5 @@ Our precious metals begin to be used as symbols to represent value.
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Gold bar](https://github.com/Suiticals/Suity-Bot/wiki/Gold-bar-(Item)): 100
+* <img src=https://cdn.discordapp.com/emojis/708474560537952378.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/708475024310272041.png width=20 height=20> [Grand exchange](https://github.com/Suiticals/Suity-Bot/wiki/Grand-exchange-(Research)) research

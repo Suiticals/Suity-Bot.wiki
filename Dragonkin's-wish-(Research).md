@@ -11,3 +11,5 @@
 
 * <img src=https://cdn.discordapp.com/emojis/860937885523771462.png width=20 height=20> [Ruined dragon shard](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-shard-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855130952702623744.png width=20 height=20> [Ruined dragon slice](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-slice-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/857741246737809446.png width=20 height=20> [Dragon mace](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-mace-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885469376512.png width=20 height=20> [Dragon longsword](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-longsword-(Item)) recipe

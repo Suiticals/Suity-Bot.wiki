@@ -14,3 +14,7 @@ We have cut down the trees and have learned to use the timber for building, but 
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/582613493077901364.png width=20 height=20> [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs-(Item)): 20
+* <img src=https://cdn.discordapp.com/emojis/708862830660681728.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/708862862466088993.png width=20 height=20> [Oak plank](https://github.com/Suiticals/Suity-Bot/wiki/Oak-plank-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/708862886851772436.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/708862917340037154.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)) recipe

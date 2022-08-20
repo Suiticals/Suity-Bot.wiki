@@ -11,3 +11,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/855097266585993276.png width=20 height=20> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab-(Item)): 50
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-divination-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-archaeology-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fishing-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-woodcutting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Item)) recipe
