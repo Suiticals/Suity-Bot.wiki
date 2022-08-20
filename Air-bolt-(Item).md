@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789984826131218432.png width=20 height=20> [Air bolt](https://github.com/Suiticals/Suity-Bot/wiki/Air-bolt-(Item))
 
-### Recipe
+## Recipe
 
 Time: 5 seconds
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/666404571211497494.png width=20 height=20> [Chaos rune](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-rune-(Item)): 10
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 5
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/666404571211497494.png width=20 height=20> [Chaos rune](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 10

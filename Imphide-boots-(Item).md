@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/666407312239362048.png width=20 height=20> [Imphide boots](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-boots-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/666407332036476951.png width=20 height=20> [Imphide](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 30
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/666407332036476951.png width=20 height=20> [Imphide](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 10

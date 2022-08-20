@@ -1,8 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Mahogany fire](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-fire-(Item))
 
-### Recipe
+## Recipe
 
 Time: 5 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/582634804277805076.png width=20 height=20> [Mahogany logs](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-logs-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill)): 22.5
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/582634804277805076.png width=20 height=20> [Mahogany logs](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-logs-(Item)): 1

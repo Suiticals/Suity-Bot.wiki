@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666906552376229906.png width=20 height=20> [Green dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-vambraces-(Item))
 
-### Recipe
+## Recipe
 
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/666895656354578433.png width=20 height=20> [Green dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-leather-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 250
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/666895656354578433.png width=20 height=20> [Green dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-leather-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1

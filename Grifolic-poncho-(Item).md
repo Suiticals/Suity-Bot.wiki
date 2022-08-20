@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/679137131481923584.png width=20 height=20> [Grifolic poncho](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-poncho-(Item))
 
-### Recipe
+## Recipe
 
 Time: 5 minutes
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/789924171407687700.png width=20 height=20> [Grifolic flake](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-flake-(Item)): 5
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 1,500
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/789924171407687700.png width=20 height=20> [Grifolic flake](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-flake-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/789929462467657739.png width=20 height=20> [Light rune](https://github.com/Suiticals/Suity-Bot/wiki/Light-rune-(Item)): 50
 * <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item)): 50

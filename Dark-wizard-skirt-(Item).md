@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/789981238563700776.png width=20 height=20> [Dark wizard skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-skirt-(Item))
 
-### Recipe
+## Recipe
 
 Time: 4 minutes
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/786985712741384212.png width=20 height=20> [Black wool](https://github.com/Suiticals/Suity-Bot/wiki/Black-wool-(Item)): 4
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 160
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/786985712741384212.png width=20 height=20> [Black wool](https://github.com/Suiticals/Suity-Bot/wiki/Black-wool-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 40
 * <img src=https://cdn.discordapp.com/emojis/666404349752246282.png width=20 height=20> [Water rune](https://github.com/Suiticals/Suity-Bot/wiki/Water-rune-(Item)): 40

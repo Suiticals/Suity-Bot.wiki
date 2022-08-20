@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/824710830079344691.png width=20 height=20> [Kyatt hat](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-hat-(Item))
 
-### Recipe
+## Recipe
 
 Time: 40 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/824710828061229096.png width=20 height=20> [Kyatt fur](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-fur-(Item)): 4
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 40
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/824710828061229096.png width=20 height=20> [Kyatt fur](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-fur-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1

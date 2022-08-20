@@ -1,8 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/786959340938199080.png width=20 height=20> [Leaping sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-sturgeon-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute, 10 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/786959340778684466.png width=20 height=20> [Fish offcuts](https://github.com/Suiticals/Suity-Bot/wiki/Fish-offcuts-(Item)): 2
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 200
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/786959340778684466.png width=20 height=20> [Fish offcuts](https://github.com/Suiticals/Suity-Bot/wiki/Fish-offcuts-(Item)): 2

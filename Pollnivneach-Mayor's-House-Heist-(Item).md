@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Pollnivneach Mayor's House Heist](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-Mayor's-House-Heist-(Item))
 
-### Recipe
+## Recipe
 
 Time: 4 minutes, 10 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 250
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/712612069072961588.png width=20 height=20> [Kharidian headpiece](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-headpiece-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/712618163967098931.png width=20 height=20> [Menaphite tax purse](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-tax-purse-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/975340502037717092.png width=20 height=20> [Fake beard](https://github.com/Suiticals/Suity-Bot/wiki/Fake-beard-(Item)): 1

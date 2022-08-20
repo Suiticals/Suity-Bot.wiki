@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/666407129896321056.png width=20 height=20> [Mycelium leggings](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-leggings-(Item))
 
-### Recipe
+## Recipe
 
 Time: 4 minutes
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/789924171358535720.png width=20 height=20> [Mycelium flake](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-flake-(Item)): 4
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 120
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/789924171358535720.png width=20 height=20> [Mycelium flake](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-flake-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 40
 * <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 40

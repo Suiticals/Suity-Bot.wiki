@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666901405000400916.png width=20 height=20> [Snakeskin boots](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-boots-(Item))
 
-### Recipe
+## Recipe
 
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/678347574742351889.png width=20 height=20> [Snake leather](https://github.com/Suiticals/Suity-Bot/wiki/Snake-leather-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 125
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/678347574742351889.png width=20 height=20> [Snake leather](https://github.com/Suiticals/Suity-Bot/wiki/Snake-leather-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1

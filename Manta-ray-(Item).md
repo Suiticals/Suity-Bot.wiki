@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/824710829039157309.png width=20 height=20> [Manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute, 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 425
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 3

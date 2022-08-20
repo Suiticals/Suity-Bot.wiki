@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Item))
 
-### Recipe
+## Recipe
 
 Time: 3 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 355
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-enchanting-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663137524591624254.png width=20 height=20> [Grimy torstol](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-torstol-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/679067020595167232.png width=20 height=20> [Tiger pelt](https://github.com/Suiticals/Suity-Bot/wiki/Tiger-pelt-(Item)): 1

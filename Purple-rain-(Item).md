@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item))
 
-### Recipe
+## Recipe
 
 Time: 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 210
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786703772503506944.png width=20 height=20> [Winter sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/786963136464420916.png width=20 height=20> [Vodka](https://github.com/Suiticals/Suity-Bot/wiki/Vodka-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut-(Item)): 1

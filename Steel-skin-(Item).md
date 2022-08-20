@@ -1,8 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/860931755863048232.png width=20 height=20> [Steel skin](https://github.com/Suiticals/Suity-Bot/wiki/Steel-skin-(Item))
 
-### Recipe
+## Recipe
 
 Time: 5 seconds
 
 <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 5
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 5

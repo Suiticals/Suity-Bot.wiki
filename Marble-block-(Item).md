@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/855097266603294740.png width=20 height=20> [Marble block](https://github.com/Suiticals/Suity-Bot/wiki/Marble-block-(Item))
 
-### Recipe
+## Recipe
 
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/855097266545491989.png width=20 height=20> [Marble](https://github.com/Suiticals/Suity-Bot/wiki/Marble-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 135
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/855097266545491989.png width=20 height=20> [Marble](https://github.com/Suiticals/Suity-Bot/wiki/Marble-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1

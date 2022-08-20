@@ -1,8 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/712612156880977970.png width=20 height=20> [Willow blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Willow-blackjack-(Item))
 
-### Recipe
+## Recipe
 
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/660629008228286496.png width=20 height=20> [Willow logs](https://github.com/Suiticals/Suity-Bot/wiki/Willow-logs-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 80
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/660629008228286496.png width=20 height=20> [Willow logs](https://github.com/Suiticals/Suity-Bot/wiki/Willow-logs-(Item)): 1

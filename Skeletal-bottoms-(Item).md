@@ -1,9 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/805449563708063744.png width=20 height=20> [Skeletal bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-bottoms-(Item))
 
-### Recipe
+## Recipe
 
 Time: 4 minutes
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/805449537786478643.png width=20 height=20> [Dagannoth hide](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-hide-(Item)): 4
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/805449537786478643.png width=20 height=20> [Dagannoth hide](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-hide-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/805449563670446130.png width=20 height=20> [Dagannoth egg](https://github.com/Suiticals/Suity-Bot/wiki/Dagannoth-egg-(Item)): 4

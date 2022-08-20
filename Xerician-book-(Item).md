@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/789940140519981057.png width=20 height=20> [Xerician book](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-book-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute, 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/789924171408474112.png width=20 height=20> [Xerician fabric](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-fabric-(Item)): 2
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 200
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/789924171408474112.png width=20 height=20> [Xerician fabric](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-fabric-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/789932842771415080.png width=20 height=20> [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666405151162105883.png width=20 height=20> [Mud rune](https://github.com/Suiticals/Suity-Bot/wiki/Mud-rune-(Item)): 20

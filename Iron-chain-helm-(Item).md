@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/787453825715666945.png width=20 height=20> [Iron chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-helm-(Item))
 
-### Recipe
+## Recipe
 
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron bar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-bar-(Item)): 2
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 80
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron bar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-bar-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 150

@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666892530578882560.png width=20 height=20> [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/582613493077901364.png width=20 height=20> [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs-(Item)): 4
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 120
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/582613493077901364.png width=20 height=20> [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/666895700659011614.png width=20 height=20> [Bowstring](https://github.com/Suiticals/Suity-Bot/wiki/Bowstring-(Item)): 1

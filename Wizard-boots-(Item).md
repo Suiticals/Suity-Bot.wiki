@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/679130836737589259.png width=20 height=20> [Wizard boots](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-boots-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 40
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666404349752246282.png width=20 height=20> [Water rune](https://github.com/Suiticals/Suity-Bot/wiki/Water-rune-(Item)): 10

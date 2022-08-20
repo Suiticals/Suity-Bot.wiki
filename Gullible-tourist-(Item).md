@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/989983674667774043.png width=20 height=20> [Gullible tourist](https://github.com/Suiticals/Suity-Bot/wiki/Gullible-tourist-(Item))
 
-### Recipe
+## Recipe
 
 Time: 2 minutes, 55 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/855097266641043456.png width=20 height=20> [Scam scarab](https://github.com/Suiticals/Suity-Bot/wiki/Scam-scarab-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 56
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/855097266641043456.png width=20 height=20> [Scam scarab](https://github.com/Suiticals/Suity-Bot/wiki/Scam-scarab-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 5

@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/836345678447771720.png width=20 height=20> [Charred kindling](https://github.com/Suiticals/Suity-Bot/wiki/Charred-kindling-(Item))
 
-### Recipe
+## Recipe
 
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/836345678820671554.png width=20 height=20> [Kindling](https://github.com/Suiticals/Suity-Bot/wiki/Kindling-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill)): 675
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/836345678820671554.png width=20 height=20> [Kindling](https://github.com/Suiticals/Suity-Bot/wiki/Kindling-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/802910118441648199.png width=20 height=20> [Blade parts](https://github.com/Suiticals/Suity-Bot/wiki/Blade-parts-(Item)): 1

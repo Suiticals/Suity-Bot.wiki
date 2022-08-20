@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope-(Item))
 
-### Recipe
+## Recipe
 
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 100
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/674024028935028751.png width=20 height=20> [Hard leather](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-(Item)): 2,000
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 2,000

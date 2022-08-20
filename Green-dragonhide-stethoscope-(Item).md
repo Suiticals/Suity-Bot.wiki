@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Green dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-stethoscope-(Item))
 
-### Recipe
+## Recipe
 
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-stethoscope-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 1,000
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-stethoscope-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666895656354578433.png width=20 height=20> [Green dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-leather-(Item)): 2,000
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 2,000

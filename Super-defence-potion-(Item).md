@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/787695173861638204.png width=20 height=20> [Super defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-defence-potion-(Item))
 
-### Recipe
+## Recipe
 
 Time: 3 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/787695173730828318.png width=20 height=20> [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence-potion-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 36
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/787695173730828318.png width=20 height=20> [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136225464549377.png width=20 height=20> [Grimy irit](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-irit-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786985712473997313.png width=20 height=20> [Vanilla milk](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-milk-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1

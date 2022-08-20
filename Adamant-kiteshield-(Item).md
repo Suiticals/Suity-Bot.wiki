@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/665787271747731458.png width=20 height=20> [Adamant kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-kiteshield-(Item))
 
-### Recipe
+## Recipe
 
 Time: 3 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/985463912176705536.png width=20 height=20> [Adamant bar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-bar-(Item)): 3
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 375
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/985463912176705536.png width=20 height=20> [Adamant bar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-bar-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 600

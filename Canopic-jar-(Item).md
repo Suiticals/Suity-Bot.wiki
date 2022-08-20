@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/857741246885920809.png width=20 height=20> [Canopic jar](https://github.com/Suiticals/Suity-Bot/wiki/Canopic-jar-(Item))
 
-### Recipe
+## Recipe
 
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 25
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/674023948912033820.png width=20 height=20> [Limestone](https://github.com/Suiticals/Suity-Bot/wiki/Limestone-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1

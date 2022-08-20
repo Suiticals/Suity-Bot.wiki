@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666895676717793300.png width=20 height=20> [Blue dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-leather-(Item))
 
-### Recipe
+## Recipe
 
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/674023997817487361.png width=20 height=20> [Blue dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 35
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/674023997817487361.png width=20 height=20> [Blue dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/674023963713863700.png width=20 height=20> [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime-water-(Item)): 1

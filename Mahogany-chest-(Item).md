@@ -1,8 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/712441597937057802.png width=20 height=20> [Mahogany chest](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/712616783303147590.png width=20 height=20> [Mahogany chest key](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest-key-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 25
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/712616783303147590.png width=20 height=20> [Mahogany chest key](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest-key-(Item)): 1

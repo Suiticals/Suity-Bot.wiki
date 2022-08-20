@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/824750617867845653.png width=20 height=20> [Orikalkum platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-platelegs-(Item))
 
-### Recipe
+## Recipe
 
 Time: 4 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/824710822952697938.png width=20 height=20> [Orikalkum bar](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-bar-(Item)): 4
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 2,000
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/824710822952697938.png width=20 height=20> [Orikalkum bar](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-bar-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 60

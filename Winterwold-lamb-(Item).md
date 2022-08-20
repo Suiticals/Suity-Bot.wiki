@@ -1,9 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold lamb](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-lamb-(Item))
 
-### Recipe
+## Recipe
 
 Time: 50 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold sheep](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-sheep-(Item)): 2
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold sheep](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-sheep-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/786971910504185896.png width=20 height=20> [Fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-mush-(Item)): 5

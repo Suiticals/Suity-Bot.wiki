@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/824710823829176330.png width=20 height=20> [Angler hat](https://github.com/Suiticals/Suity-Bot/wiki/Angler-hat-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/824710821706858517.png width=20 height=20> [Frayed angler cloth](https://github.com/Suiticals/Suity-Bot/wiki/Frayed-angler-cloth-(Item)): 2
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 200
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/824710821706858517.png width=20 height=20> [Frayed angler cloth](https://github.com/Suiticals/Suity-Bot/wiki/Frayed-angler-cloth-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/824710828468076564.png width=20 height=20> [Unicorn hide](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-hide-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1

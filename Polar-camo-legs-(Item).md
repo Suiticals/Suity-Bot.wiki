@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/680942326306046062.png width=20 height=20> [Polar camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-legs-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute, 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/679066971270283314.png width=20 height=20> [Polar kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-fur-(Item)): 8
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 80
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/679066971270283314.png width=20 height=20> [Polar kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-fur-(Item)): 8
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1

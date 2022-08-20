@@ -1,11 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/855097266535530516.png width=20 height=20> [Marid lamp](https://github.com/Suiticals/Suity-Bot/wiki/Marid-lamp-(Item))
 
-### Recipe
+## Recipe
 
 Time: 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/665729080125030405.png width=20 height=20> [Overall](https://github.com/Suiticals/Suity-Bot/wiki/Overall-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/855097266398691358.png width=20 height=20> [Marid handle](https://github.com/Suiticals/Suity-Bot/wiki/Marid-handle-(Item)): 1
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/855097266398691358.png width=20 height=20> [Marid handle](https://github.com/Suiticals/Suity-Bot/wiki/Marid-handle-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855097266464751626.png width=20 height=20> [Marid pot](https://github.com/Suiticals/Suity-Bot/wiki/Marid-pot-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855097266019893260.png width=20 height=20> [Marid spout](https://github.com/Suiticals/Suity-Bot/wiki/Marid-spout-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 5

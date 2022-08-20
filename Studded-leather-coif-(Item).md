@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/666898764543295525.png width=20 height=20> [Studded leather coif](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-coif-(Item))
 
-### Recipe
+## Recipe
 
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/666898194738970626.png width=20 height=20> [Hard leather cowl](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-cowl-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 60
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/666898194738970626.png width=20 height=20> [Hard leather cowl](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-cowl-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666900968247525376.png width=20 height=20> [Steel studs](https://github.com/Suiticals/Suity-Bot/wiki/Steel-studs-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1

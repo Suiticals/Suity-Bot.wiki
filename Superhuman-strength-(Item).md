@@ -1,8 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/860931755989139476.png width=20 height=20> [Superhuman strength](https://github.com/Suiticals/Suity-Bot/wiki/Superhuman-strength-(Item))
 
-### Recipe
+## Recipe
 
 Time: 5 seconds
 
 <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 2
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 2

@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winter sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-juice-(Item))
 
-### Recipe
+## Recipe
 
 Time: 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 23
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786703772503506944.png width=20 height=20> [Winter sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-(Item)): 1

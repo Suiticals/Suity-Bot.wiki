@@ -1,11 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item))
 
-### Recipe
+## Recipe
 
 Time: 30 seconds
 
 <img src=https://cdn.discordapp.com/emojis/665729080125030405.png width=20 height=20> [Overall](https://github.com/Suiticals/Suity-Bot/wiki/Overall-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/855097266459901962.png width=20 height=20> [Parchment](https://github.com/Suiticals/Suity-Bot/wiki/Parchment-(Item)): 3
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/855097266459901962.png width=20 height=20> [Parchment](https://github.com/Suiticals/Suity-Bot/wiki/Parchment-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/855130952455946306.png width=20 height=20> [Plover feather](https://github.com/Suiticals/Suity-Bot/wiki/Plover-feather-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 10

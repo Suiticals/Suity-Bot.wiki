@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item))
 
-### Recipe
+## Recipe
 
 Time: 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 110
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786963136464420916.png width=20 height=20> [Vodka](https://github.com/Suiticals/Suity-Bot/wiki/Vodka-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786963136472285205.png width=20 height=20> [Brandy](https://github.com/Suiticals/Suity-Bot/wiki/Brandy-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786963136217088052.png width=20 height=20> [Gin](https://github.com/Suiticals/Suity-Bot/wiki/Gin-(Item)): 1

@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Gold bar](https://github.com/Suiticals/Suity-Bot/wiki/Gold-bar-(Item))
 
-### Recipe
+## Recipe
 
 Time: 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/972835239791571024.png width=20 height=20> [Gold ore](https://github.com/Suiticals/Suity-Bot/wiki/Gold-ore-(Item)): 2
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 28
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/972835239791571024.png width=20 height=20> [Gold ore](https://github.com/Suiticals/Suity-Bot/wiki/Gold-ore-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 225

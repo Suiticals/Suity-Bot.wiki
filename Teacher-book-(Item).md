@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute, 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/789924171022991361.png width=20 height=20> [Dusk cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-cloth-(Item)): 2
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 750
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/789924171022991361.png width=20 height=20> [Dusk cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-cloth-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/789929462467657739.png width=20 height=20> [Light rune](https://github.com/Suiticals/Suity-Bot/wiki/Light-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item)): 20

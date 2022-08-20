@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/857741247015157791.png width=20 height=20> [Robust sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Robust-sandstone-(Item))
 
-### Recipe
+## Recipe
 
 Time: 15 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Sandstone-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)): 30
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Sandstone-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1

@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/787696466566447106.png width=20 height=20> [Super herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-herblore-potion-(Item))
 
-### Recipe
+## Recipe
 
 Time: 3 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/787696466587418695.png width=20 height=20> [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-potion-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 33
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/787696466587418695.png width=20 height=20> [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=20 height=20> [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786985712477143082.png width=20 height=20> [Mycelial webbing](https://github.com/Suiticals/Suity-Bot/wiki/Mycelial-webbing-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1

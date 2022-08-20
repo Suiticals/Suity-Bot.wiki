@@ -1,9 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789985704980512778.png width=20 height=20> [Air blast](https://github.com/Suiticals/Suity-Bot/wiki/Air-blast-(Item))
 
-### Recipe
+## Recipe
 
 Time: 5 seconds
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/789930194848448582.png width=20 height=20> [Dark rune](https://github.com/Suiticals/Suity-Bot/wiki/Dark-rune-(Item)): 10
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 9
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/789930194848448582.png width=20 height=20> [Dark rune](https://github.com/Suiticals/Suity-Bot/wiki/Dark-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 10

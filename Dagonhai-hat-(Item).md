@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/679136016568680458.png width=20 height=20> [Dagonhai hat](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-hat-(Item))
 
-### Recipe
+## Recipe
 
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/789927086822654014.png width=20 height=20> [Dagonhai fabric](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-fabric-(Item)): 2
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 250
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/789927086822654014.png width=20 height=20> [Dagonhai fabric](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-fabric-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/789932842771415080.png width=20 height=20> [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666405151162105883.png width=20 height=20> [Mud rune](https://github.com/Suiticals/Suity-Bot/wiki/Mud-rune-(Item)): 20

@@ -1,11 +1,14 @@
 <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Karamja Skull Temple Heist](https://github.com/Suiticals/Suity-Bot/wiki/Karamja-Skull-Temple-Heist-(Item))
 
-### Recipe
+## Recipe
 
 Time: 8 minutes, 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 1,000
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/712618004432814117.png width=20 height=20> [Machete](https://github.com/Suiticals/Suity-Bot/wiki/Machete-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/712618029539655711.png width=20 height=20> [Pirate hook](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-hook-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/982622172826710047.png width=20 height=20> [Dragonkin register](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin-register-(Item)): 1

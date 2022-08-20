@@ -1,10 +1,13 @@
 <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [HAM Hideout Heist](https://github.com/Suiticals/Suity-Bot/wiki/HAM-Hideout-Heist-(Item))
 
-### Recipe
+## Recipe
 
 Time: 1 minute, 40 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 1
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 40
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/712444649800859708.png width=20 height=20> [Hideout plans](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-plans-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/712618141913710713.png width=20 height=20> [Hideout key](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-key-(Item)): 1

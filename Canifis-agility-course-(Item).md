@@ -1,8 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Canifis agility course](https://github.com/Suiticals/Suity-Bot/wiki/Canifis-agility-course-(Item))
 
-### Recipe
+## Recipe
 
 Time: 44 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill))
-* <img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum-(Item)): 35
+## Experience
+* <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill)): 110
+
+## Ingredients* <img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum-(Item)): 35
