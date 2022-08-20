@@ -1,0 +1,36 @@
+<img src=https://cdn.discordapp.com/emojis/679064154426048514.png width=20 height=20> [Lizardman](https://github.com/Suiticals/Suity-Bot/wiki/Lizardman-(Monster))
+
+## Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)): 27
+
+
+##Loot
+
+#### Guaranteed loot
+
+These drops are guaranteed every kill.
+
+* <img src=https://cdn.discordapp.com/emojis/660626058286202922.png width=20 height=20> [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones-(Item)): 1
+#### Loot
+
+These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
+
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item)): 1
+* No item ((50%))
+## Skinning
+
+Every kill will grant you special skinning loot and additional hunter experience. Skinning loot is in additional to regular loot.
+
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill)) level required to skin: 27
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill)) experience per kill: 1
+#### Skinning loot
+
+These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
+
+* <img src=https://cdn.discordapp.com/emojis/786985712620273676.png width=20 height=20> [Lizard skull](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-skull-(Item)): 1
+* No item ((40%))
+* <img src=https://cdn.discordapp.com/emojis/789924171408474112.png width=20 height=20> [Xerician fabric](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-fabric-(Item)): 1
+## Tags
+
+`Humanoid` 

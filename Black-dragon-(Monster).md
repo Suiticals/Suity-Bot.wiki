@@ -1,0 +1,37 @@
+<img src=https://cdn.discordapp.com/emojis/786601279602032642.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Monster))
+
+## Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)): 60
+* <img src=https://cdn.discordapp.com/emojis/786599107183247370.png width=20 height=20> [Taverley dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Taverley-dungeon-(Research)) research completed.
+
+
+##Loot
+
+#### Loot
+
+These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
+
+* <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Item)): 1
+* No item ((50%))
+* <img src=https://cdn.discordapp.com/emojis/786975825140383754.png width=20 height=20> [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg-(Item)): 1
+## Skinning
+
+Every kill will grant you special skinning loot and additional hunter experience. Skinning loot is in additional to regular loot.
+
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill)) level required to skin: 60
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill)) experience per kill: 1
+#### Guaranteed Skinning loot
+
+These drops are guaranteed every kill.
+
+* <img src=https://cdn.discordapp.com/emojis/982622547432583188.png width=20 height=20> [Dragon bones](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-bones-(Item)): 1
+#### Skinning loot
+
+These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
+
+* <img src=https://cdn.discordapp.com/emojis/786959340555993101.png width=20 height=20> [Black dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-(Item)): 1
+* No item ((60%))
+## Tags
+
+`Dragon` 
