@@ -5,18 +5,26 @@
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 1,500
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Green dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-stethoscope-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666895676717793300.png width=20 height=20> [Blue dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-leather-(Item)): 2,000
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 2,000
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 40
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 40
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscopes](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscopes-(Research)) research completed.
 
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+*  [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Slot))
+#### Equipment Stats
 

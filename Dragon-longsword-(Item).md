@@ -5,15 +5,25 @@
 Time: 2 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 1,000
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/824750617804275712.png width=20 height=20> [Orikalkum warhammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-warhammer-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855130952702623744.png width=20 height=20> [Ruined dragon slice](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-slice-(Item)): 1
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 60
 * <img src=https://cdn.discordapp.com/emojis/860937885469376512.png width=20 height=20> [Dragonkin's wish](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin's-wish-(Research)) research completed.
 
 
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897394939592705.png width=20 height=20> [Mainhand](https://github.com/Suiticals/Suity-Bot/wiki/Mainhand-(Slot))
+* <img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 1,322

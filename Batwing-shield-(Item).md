@@ -5,15 +5,24 @@
 Time: 3 minutes
 
 <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 255
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/666408806103777281.png width=20 height=20> [Batwing](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/789932842771415080.png width=20 height=20> [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune-(Item)): 30
 * <img src=https://cdn.discordapp.com/emojis/666405178202652713.png width=20 height=20> [Smoke rune](https://github.com/Suiticals/Suity-Bot/wiki/Smoke-rune-(Item)): 30
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 20
 
 
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 72

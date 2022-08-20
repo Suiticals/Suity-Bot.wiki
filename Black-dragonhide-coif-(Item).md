@@ -5,14 +5,24 @@
 Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 1,000
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786959340795068426.png width=20 height=20> [Black dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-leather-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 2
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 60
 
 
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 163
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 51

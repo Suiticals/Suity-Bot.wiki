@@ -5,12 +5,12 @@
 Time: 5 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill)): 17.5
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/582634804558692393.png width=20 height=20> [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item)): 1
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill)): 25
 

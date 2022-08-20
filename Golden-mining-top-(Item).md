@@ -5,15 +5,23 @@
 Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 500
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Golden nugget](https://github.com/Suiticals/Suity-Bot/wiki/Golden-nugget-(Item)): 40
 * <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 5
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 55
 * <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Research)) research completed.
 
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897467551252516.png width=20 height=20> [Body](https://github.com/Suiticals/Suity-Bot/wiki/Body-(Slot))
+#### Equipment Stats
 

@@ -5,13 +5,13 @@
 Time: 15 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)): 30
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Sandstone-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)): 69
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos lower upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-lower-upper-division-(Research)) research completed.

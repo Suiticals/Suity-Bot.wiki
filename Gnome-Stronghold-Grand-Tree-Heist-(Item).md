@@ -5,14 +5,14 @@
 Time: 6 minutes, 40 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 600
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/712441666874638487.png width=20 height=20> [Gnome glider](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-glider-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/712616825967345676.png width=20 height=20> [Squad sigil](https://github.com/Suiticals/Suity-Bot/wiki/Squad-sigil-(Item)): 1
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 40
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Gnome Stronghold Grand Tree heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-Stronghold-Grand-Tree-heist-planning-(Research)) research completed.

@@ -5,15 +5,15 @@
 Time: 3 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 47
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136420822515755.png width=20 height=20> [Grimy avantoe](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-avantoe-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786985712808362045.png width=20 height=20> [Neem drupe](https://github.com/Suiticals/Suity-Bot/wiki/Neem-drupe-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 62
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Otto's herblore training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-herblore-training-(Research)) research completed.

@@ -5,14 +5,22 @@
 Time: 1 minute, 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 80
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/679066971270283314.png width=20 height=20> [Polar kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-fur-(Item)): 8
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 17
 
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897376325271552.png width=20 height=20> [Legs](https://github.com/Suiticals/Suity-Bot/wiki/Legs-(Slot))
+#### Equipment Stats
 

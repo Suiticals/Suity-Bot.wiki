@@ -5,14 +5,25 @@
 Time: 3 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 525
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/824710827650318367.png width=20 height=20> [Sea turtle bait](https://github.com/Suiticals/Suity-Bot/wiki/Sea-turtle-bait-(Item)): 1
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 78
 * <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler-(Research)) research completed.
 
 
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 1](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-1-(Slot))
+* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 2](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-2-(Slot))
+* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 3](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-3-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1

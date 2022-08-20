@@ -5,14 +5,25 @@
 Time: 20 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
-### Experience
+#### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 25
 
-### Ingredients
+#### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663805354768990219.png width=20 height=20> [Raw trout](https://github.com/Suiticals/Suity-Bot/wiki/Raw-trout-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 30
-### Recipe Requirements
+#### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 20
 
 
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 1](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-1-(Slot))
+* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 2](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-2-(Slot))
+* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 3](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-3-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 7
