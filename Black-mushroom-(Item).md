@@ -17,7 +17,10 @@ Time: 3 minutes
 * <img src=https://cdn.discordapp.com/emojis/855135585555578900.png width=20 height=20> [Ports district II](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-II-(Research)) research completed.
 
 
-## Disassemble* Chance of receiving junk: 18%
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 18%
 * Component rolls per disassemble: 2
 #### Guaranteed Roll
 
@@ -26,17 +29,17 @@ Disassembling this item will guarantee the following components per disassemble:
 * <img src=https://cdn.discordapp.com/emojis/786971910683623434.png width=20 height=20> [Mushy mush](https://github.com/Suiticals/Suity-Bot/wiki/Mushy-mush-(Item)): 1
 #### Common Roll
 
-There is a **60%** chance to roll a random component from this table:
+There is a **60%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item))
 #### Uncommon Roll
 
-There is a **30%** chance to roll a random component from this table:
+There is a **30%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 #### Rare Roll
 
-There is a **10%** chance to roll a random component from this table:
+There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))

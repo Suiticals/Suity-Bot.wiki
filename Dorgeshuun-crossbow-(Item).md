@@ -10,18 +10,21 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 206
-## Disassemble* Chance of receiving junk: 69%
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 69%
 * Component rolls per disassemble: 6
 #### Common Roll
 
-There is a **90%** chance to roll a random component from this table:
+There is a **90%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118639173682.png width=20 height=20> [Connector parts](https://github.com/Suiticals/Suity-Bot/wiki/Connector-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118931857438.png width=20 height=20> [Tensile parts](https://github.com/Suiticals/Suity-Bot/wiki/Tensile-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118735380490.png width=20 height=20> [Spiked parts](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-parts-(Item))
 #### Rare Roll
 
-There is a **10%** chance to roll a random component from this table:
+There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914620426682368.png width=20 height=20> [Stunning components](https://github.com/Suiticals/Suity-Bot/wiki/Stunning-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620071084082.png width=20 height=20> [Dextrous components](https://github.com/Suiticals/Suity-Bot/wiki/Dextrous-components-(Item))

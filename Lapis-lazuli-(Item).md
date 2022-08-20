@@ -17,18 +17,21 @@ Time: 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon-(Research)) research completed.
 
 
-## Disassemble* Chance of receiving junk: 47%
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 47%
 * Component rolls per disassemble: 2
 #### Common Roll
 
-There is a **90%** chance to roll a random component from this table:
+There is a **90%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item))
 #### Rare Roll
 
-There is a **10%** chance to roll a random component from this table:
+There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914620376481812.png width=20 height=20> [Precious components](https://github.com/Suiticals/Suity-Bot/wiki/Precious-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620041592912.png width=20 height=20> [Light components](https://github.com/Suiticals/Suity-Bot/wiki/Light-components-(Item))

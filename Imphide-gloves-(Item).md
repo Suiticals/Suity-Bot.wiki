@@ -27,18 +27,21 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 8
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 11
-## Disassemble* Chance of receiving junk: 98%
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 98%
 * Component rolls per disassemble: 2
 #### Common Roll
 
-There is a **90%** chance to roll a random component from this table:
+There is a **90%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118701170698.png width=20 height=20> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
 #### Rare Roll
 
-There is a **10%** chance to roll a random component from this table:
+There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914620402040832.png width=20 height=20> [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))

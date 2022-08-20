@@ -18,22 +18,25 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Neutral runes](https://github.com/Suiticals/Suity-Bot/wiki/Neutral-runes-(Research)) research completed.
 
 
-## Disassemble* Chance of receiving junk: 89%
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 89%
 * Component rolls per disassemble: 2
 * Quantity required per disassemble: 40 per roll
 #### Common Roll
 
-There is a **60%** chance to roll a random component from this table:
+There is a **60%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118701170698.png width=20 height=20> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts-(Item))
 #### Uncommon Roll
 
-There is a **30%** chance to roll a random component from this table:
+There is a **30%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 #### Rare Roll
 
-There is a **10%** chance to roll a random component from this table:
+There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914620402040832.png width=20 height=20> [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components-(Item))
 ## Tags
