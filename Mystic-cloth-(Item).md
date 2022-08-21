@@ -18,6 +18,11 @@ Item level: 40
 * <img src=https://cdn.discordapp.com/emojis/789947598978154556.png width=20 height=20> [Mystic wand](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789947598596472893.png width=20 height=20> [Mystic orb](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-orb-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107337650207.png width=20 height=20> [Fire giant](https://github.com/Suiticals/Suity-Bot/wiki/Fire-giant-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

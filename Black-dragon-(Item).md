@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/786975825140383754.png width=20 height=20> [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Elder black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-black-dragon-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786975825140383754.png width=20 height=20> [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg-(Item)) recipe
+
+

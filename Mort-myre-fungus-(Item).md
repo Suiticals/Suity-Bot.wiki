@@ -9,3 +9,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787690193926619138.png width=20 height=20> [Super woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-woodcutting-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Gloomshroom-zygomite-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Elder gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-gloomshroom-zygomite-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Magical-zygomite-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Elder magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-magical-zygomite-(Item)) recipe
+
+

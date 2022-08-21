@@ -11,6 +11,11 @@ Item level: 20
 
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Ardougne Castle loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

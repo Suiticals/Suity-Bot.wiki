@@ -11,6 +11,11 @@ Item level: 20
 
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Ancient cavern](https://github.com/Suiticals/Suity-Bot/wiki/Ancient-cavern-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Ardougne Castle loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

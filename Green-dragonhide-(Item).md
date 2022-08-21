@@ -11,6 +11,13 @@ Item level: 40
 
 * <img src=https://cdn.discordapp.com/emojis/666895656354578433.png width=20 height=20> [Green dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-leather-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Elder green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-green-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/679064569527926785.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Monster)) kills (skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

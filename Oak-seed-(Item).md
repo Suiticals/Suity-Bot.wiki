@@ -11,6 +11,11 @@ Item level: 15
 
 * <img src=https://cdn.discordapp.com/emojis/665782065270095872.png width=20 height=20> [Oak tree](https://github.com/Suiticals/Suity-Bot/wiki/Oak-tree-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

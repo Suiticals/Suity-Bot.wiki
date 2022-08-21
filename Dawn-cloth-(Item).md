@@ -18,6 +18,11 @@ Item level: 60
 * <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden City of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-City-of-Menaphos-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107136323634.png width=20 height=20> [Black demon](https://github.com/Suiticals/Suity-Bot/wiki/Black-demon-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

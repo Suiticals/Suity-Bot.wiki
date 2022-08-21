@@ -9,3 +9,9 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Springsheared sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sq'irk-juice-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Springsheared sheep](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sheep-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Elder springsheared sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-springsheared-sheep-(Item)) recipe
+
+

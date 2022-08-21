@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Falador White Knight's Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Falador-White-Knight's-Castle-Heist-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/989983319817060403.png width=20 height=20> [Sir Tiffy](https://github.com/Suiticals/Suity-Bot/wiki/Sir-Tiffy-(Item)) recipe
+
+

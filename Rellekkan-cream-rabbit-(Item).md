@@ -36,3 +36,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 * <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream bunny](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-bunny-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Elder Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Rellekkan-cream-rabbit-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream bunny](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-bunny-(Item)) recipe
+
+

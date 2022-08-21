@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/808817057884930058.png width=20 height=20> [Mouth-watering specialty](https://github.com/Suiticals/Suity-Bot/wiki/Mouth-watering-specialty-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786959340749586472.png width=20 height=20> [Keldagrim's best bread store](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim's-best-bread-store-(Item)) recipe
+
+

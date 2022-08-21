@@ -13,6 +13,11 @@ Item level: 10
 * <img src=https://cdn.discordapp.com/emojis/789940140789203034.png width=20 height=20> [Shaman robe](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-robe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140662325269.png width=20 height=20> [Shaman skirt](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-skirt-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064001203798028.png width=20 height=20> [Ogre shaman](https://github.com/Suiticals/Suity-Bot/wiki/Ogre-shaman-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

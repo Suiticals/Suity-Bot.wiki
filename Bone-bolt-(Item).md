@@ -16,6 +16,11 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 689
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107154149407.png width=20 height=20> [Cave goblin](https://github.com/Suiticals/Suity-Bot/wiki/Cave-goblin-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

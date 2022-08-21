@@ -11,6 +11,11 @@ Item level: 74
 
 * <img src=https://cdn.discordapp.com/emojis/663137369813286962.png width=20 height=20> [Dwarf weed plant](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-weed-plant-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

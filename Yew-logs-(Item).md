@@ -18,6 +18,11 @@ Item level: 40
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Yew fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fishing-rod-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665782136359354378.png width=20 height=20> [Yew tree](https://github.com/Suiticals/Suity-Bot/wiki/Yew-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

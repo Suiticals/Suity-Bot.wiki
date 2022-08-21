@@ -11,3 +11,8 @@
 * <img src=https://cdn.discordapp.com/emojis/860937885469376512.png width=20 height=20> [Dragonkin's wish](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin's-wish-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert artisan potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-artisan-potions-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (regular loot)
+
+

@@ -19,3 +19,24 @@
 * <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broad arrow](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broader fletching](https://github.com/Suiticals/Suity-Bot/wiki/Broader-fletching-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678356487483162655.png width=20 height=20> [Copper longtail](https://github.com/Suiticals/Suity-Bot/wiki/Copper-longtail-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678356552104673300.png width=20 height=20> [Cerulian twitch](https://github.com/Suiticals/Suity-Bot/wiki/Cerulian-twitch-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678356590402994186.png width=20 height=20> [Crimson swift](https://github.com/Suiticals/Suity-Bot/wiki/Crimson-swift-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678356623810625551.png width=20 height=20> [Golden warbler](https://github.com/Suiticals/Suity-Bot/wiki/Golden-warbler-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678356664935514124.png width=20 height=20> [Tropical wagtail](https://github.com/Suiticals/Suity-Bot/wiki/Tropical-wagtail-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/678356680567816251.png width=20 height=20> [Wimpy bird](https://github.com/Suiticals/Suity-Bot/wiki/Wimpy-bird-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [White chicken](https://github.com/Suiticals/Suity-Bot/wiki/White-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Elder white chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-white-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837753589760.png width=20 height=20> [Bandosian bantam chicken](https://github.com/Suiticals/Suity-Bot/wiki/Bandosian-bantam-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837753589760.png width=20 height=20> [Elder Bandosian bantam chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Bandosian-bantam-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971838054924310.png width=20 height=20> [Varrockian red chicken](https://github.com/Suiticals/Suity-Bot/wiki/Varrockian-red-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971838054924310.png width=20 height=20> [Elder Varrockian red chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Varrockian-red-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-oomlie-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Elder lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-lizard-chicken-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/679062802668978206.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Monster)) kills (skinning loot)
+
+

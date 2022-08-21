@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Baby gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-gloomshroom-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Elder gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-gloomshroom-zygomite-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Baby gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-gloomshroom-zygomite-(Item)) recipe
+
+

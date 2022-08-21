@@ -16,6 +16,11 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 163
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107254288414.png width=20 height=20> [Mithril dragon](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-dragon-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

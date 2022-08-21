@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 * <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [White chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/White-chicken-egg-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Elder white chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-white-chicken-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [White chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/White-chicken-egg-(Item)) recipe
+
+

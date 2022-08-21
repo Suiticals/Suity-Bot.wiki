@@ -15,6 +15,11 @@ Item level: 50
 * <img src=https://cdn.discordapp.com/emojis/679137070962180115.png width=20 height=20> [Dark mystic gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/679137089941667841.png width=20 height=20> [Dark mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-boots-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107246424074.png width=20 height=20> [Lesser demon](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-demon-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

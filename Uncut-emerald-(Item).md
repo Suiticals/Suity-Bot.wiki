@@ -12,6 +12,11 @@ Item level: 27
 * <img src=https://cdn.discordapp.com/emojis/661749086957076482.png width=20 height=20> [Emerald](https://github.com/Suiticals/Suity-Bot/wiki/Emerald-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246654578729.png width=20 height=20> [Viridescent marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Viridescent-marble-statuette-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133231743016.png width=20 height=20> [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-gembox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

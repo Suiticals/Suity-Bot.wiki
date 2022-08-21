@@ -11,6 +11,11 @@ Item level: 51
 
 * <img src=https://cdn.discordapp.com/emojis/663139320005263381.png width=20 height=20> [Snape grass field](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-field-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

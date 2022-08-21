@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/808817057969078272.png width=20 height=20> [Pickaxe-is-mine shop](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-is-mine-shop-(Item)) recipe
+
+

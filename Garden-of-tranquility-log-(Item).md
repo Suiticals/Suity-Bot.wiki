@@ -11,6 +11,11 @@ Item level: 20
 
 * <img src=https://cdn.discordapp.com/emojis/786711165148856401.png width=20 height=20> [Garden of tranquility](https://github.com/Suiticals/Suity-Bot/wiki/Garden-of-tranquility-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Varrock Library loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

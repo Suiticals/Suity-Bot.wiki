@@ -11,6 +11,11 @@ Item level: 5
 
 * <img src=https://cdn.discordapp.com/emojis/663139060012810241.png width=20 height=20> [Onion field](https://github.com/Suiticals/Suity-Bot/wiki/Onion-field-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

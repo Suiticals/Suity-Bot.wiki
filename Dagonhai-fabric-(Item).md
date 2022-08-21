@@ -13,6 +13,11 @@ Item level: 30
 * <img src=https://cdn.discordapp.com/emojis/679136030401626113.png width=20 height=20> [Dagonhai robe](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-robe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/679136043865341993.png width=20 height=20> [Dagonhai skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-skirt-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064536598446091.png width=20 height=20> [Dagonhai monk](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-monk-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

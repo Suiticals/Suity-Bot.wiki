@@ -11,6 +11,11 @@ Item level: 37
 
 * <img src=https://cdn.discordapp.com/emojis/787696466587418695.png width=20 height=20> [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663139260580364315.png width=20 height=20> [Watermelon field](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-field-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

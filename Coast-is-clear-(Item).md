@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Varrock Library Heist](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-Heist-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712441537660977169.png width=20 height=20> [Reldo](https://github.com/Suiticals/Suity-Bot/wiki/Reldo-(Item)) recipe
+
+

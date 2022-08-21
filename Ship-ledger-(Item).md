@@ -11,3 +11,8 @@
 * <img src=https://cdn.discordapp.com/emojis/985460399044448326.png width=20 height=20> [Ship yard](https://github.com/Suiticals/Suity-Bot/wiki/Ship-yard-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Port Sarim Pirate Ship Heist](https://github.com/Suiticals/Suity-Bot/wiki/Port-Sarim-Pirate-Ship-Heist-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712440255609045002.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item)) recipe
+
+

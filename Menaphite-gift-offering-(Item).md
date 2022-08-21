@@ -9,6 +9,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/855134874968391680.png width=20 height=20> [Pyramid plunder](https://github.com/Suiticals/Suity-Bot/wiki/Pyramid-plunder-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/989983674667774043.png width=20 height=20> [Gullible tourist](https://github.com/Suiticals/Suity-Bot/wiki/Gullible-tourist-(Item)) recipe
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

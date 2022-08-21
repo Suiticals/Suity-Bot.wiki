@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824710823628243044.png width=20 height=20> [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler-(Item)) recipe
+
+

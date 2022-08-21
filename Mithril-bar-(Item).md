@@ -51,6 +51,11 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/857741246943461406.png width=20 height=20> [Mithril mace](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-mace-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-metalworking-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107254288414.png width=20 height=20> [Mithril dragon](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-dragon-(Monster)) kills (guaranteed loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

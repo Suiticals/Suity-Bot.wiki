@@ -11,6 +11,11 @@ Item level: 30
 
 * <img src=https://cdn.discordapp.com/emojis/678347574742351889.png width=20 height=20> [Snake leather](https://github.com/Suiticals/Suity-Bot/wiki/Snake-leather-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/681160726731030537.png width=20 height=20> [Giant snake](https://github.com/Suiticals/Suity-Bot/wiki/Giant-snake-(Monster)) kills (skinning loot)
+
+
 ## Tags
 
 `Hide` 

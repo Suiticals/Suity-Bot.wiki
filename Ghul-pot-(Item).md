@@ -8,6 +8,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/855097266390302720.png width=20 height=20> [Ghul lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-lamp-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb grapple](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-grapple-(Item)) recipe
+
+
 ## Tags
 
 `Lamp` 

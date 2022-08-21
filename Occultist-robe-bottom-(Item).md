@@ -18,6 +18,11 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 27
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 36
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 43
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064081982029834.png width=20 height=20> [Giant bat](https://github.com/Suiticals/Suity-Bot/wiki/Giant-bat-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

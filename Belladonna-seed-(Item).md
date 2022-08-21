@@ -11,3 +11,8 @@ Item level: 50
 
 * <img src=https://cdn.discordapp.com/emojis/808814341654183938.png width=20 height=20> [Cave nightshade plant](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade-plant-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/808814341704122440.png width=20 height=20> [Skavid caves](https://github.com/Suiticals/Suity-Bot/wiki/Skavid-caves-(Item)) recipe
+
+

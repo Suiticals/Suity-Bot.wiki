@@ -18,6 +18,11 @@ Item level: 25
 * <img src=https://cdn.discordapp.com/emojis/789940140743065640.png width=20 height=20> [Xerician wand](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140519981057.png width=20 height=20> [Xerician book](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-book-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064154426048514.png width=20 height=20> [Lizardman](https://github.com/Suiticals/Suity-Bot/wiki/Lizardman-(Monster)) kills (skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

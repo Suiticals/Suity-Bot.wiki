@@ -11,6 +11,11 @@ Item level: 28
 
 * <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358576195960868.png width=20 height=20> [Sabre-toothed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Sabre-toothed-kebbit-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -11,6 +11,11 @@ Item level: 11
 
 * <img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665791170231664690.png width=20 height=20> [Marigold plant](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

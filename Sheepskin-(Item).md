@@ -12,6 +12,11 @@ Item level: 15
 * <img src=https://cdn.discordapp.com/emojis/666413815344267269.png width=20 height=20> [Fine cloth](https://github.com/Suiticals/Suity-Bot/wiki/Fine-cloth-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/989984477239476254.png width=20 height=20> [Waterskin](https://github.com/Suiticals/Suity-Bot/wiki/Waterskin-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712437918681006181.png width=20 height=20> [Sheepskin merchant](https://github.com/Suiticals/Suity-Bot/wiki/Sheepskin-merchant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

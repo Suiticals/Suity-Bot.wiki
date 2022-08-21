@@ -11,6 +11,11 @@ Item level: 56
 
 * <img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome spice](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-spice-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786963136515276820.png width=20 height=20> [Curry tree](https://github.com/Suiticals/Suity-Bot/wiki/Curry-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -15,6 +15,12 @@ Item level: 10
 * <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune bar](https://github.com/Suiticals/Suity-Bot/wiki/Rune-bar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/582634804609024008.png width=20 height=20> [Concentrated coal](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated-coal-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
+
+
 ## Tags
 
 `Ore` 

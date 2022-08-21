@@ -14,6 +14,11 @@ Item level: 21
 * <img src=https://cdn.discordapp.com/emojis/679122096172826674.png width=20 height=20> [Jungle camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-legs-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Drying runestones](https://github.com/Suiticals/Suity-Bot/wiki/Drying-runestones-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358621389717516.png width=20 height=20> [Feldip weasel](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

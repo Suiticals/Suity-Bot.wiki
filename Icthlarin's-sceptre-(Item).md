@@ -23,6 +23,11 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Ritual Torches](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-Torches-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
+
+
 ## Tags
 
 `Melee` `Weapon` `Mage` `Paladin` `Ranged` 

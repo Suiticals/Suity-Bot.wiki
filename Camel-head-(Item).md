@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/860931756114575390.png width=20 height=20> [Ugthanki camel](https://github.com/Suiticals/Suity-Bot/wiki/Ugthanki-camel-(Item)) recipe
+
+

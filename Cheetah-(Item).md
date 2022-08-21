@@ -34,3 +34,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Cheetah cub](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-cub-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Elder-cheetah-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Cheetah cub](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-cub-(Item)) recipe
+
+

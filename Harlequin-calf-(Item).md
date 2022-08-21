@@ -9,3 +9,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Harlequin-cow-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837329965087.png width=20 height=20> [Kandarin calf](https://github.com/Suiticals/Suity-Bot/wiki/Kandarin-calf-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837640343572.png width=20 height=20> [Chocolate calf](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-calf-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Strawberry calf](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-calf-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Vanilla calf](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-calf-(Item)) recipe
+
+

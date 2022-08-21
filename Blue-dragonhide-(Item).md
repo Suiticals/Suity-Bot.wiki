@@ -11,6 +11,13 @@ Item level: 50
 
 * <img src=https://cdn.discordapp.com/emojis/666895676717793300.png width=20 height=20> [Blue dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-leather-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Elder blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-blue-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/679064712658550786.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Monster)) kills (skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -12,6 +12,11 @@ Item level: 31
 * <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-crafting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991156703262.png width=20 height=20> [Fruity gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-gnomebowl-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786963136548438086.png width=20 height=20> [Banana tree](https://github.com/Suiticals/Suity-Bot/wiki/Banana-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

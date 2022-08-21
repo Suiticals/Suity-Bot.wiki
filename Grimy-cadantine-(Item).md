@@ -18,6 +18,11 @@ Item level: 64
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-dungeoneering-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-overkill-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663136988521693233.png width=20 height=20> [Cadantine plant](https://github.com/Suiticals/Suity-Bot/wiki/Cadantine-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

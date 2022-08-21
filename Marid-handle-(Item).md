@@ -8,6 +8,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/855097266535530516.png width=20 height=20> [Marid lamp](https://github.com/Suiticals/Suity-Bot/wiki/Marid-lamp-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb reeds](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-reeds-(Item)) recipe
+
+
 ## Tags
 
 `Lamp` 

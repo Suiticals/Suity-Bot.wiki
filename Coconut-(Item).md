@@ -16,6 +16,11 @@ Item level: 78
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

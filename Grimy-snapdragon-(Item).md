@@ -16,6 +16,11 @@ Item level: 59
 *  [Super dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-dungeoneering-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787688491475533874.png width=20 height=20> [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663136755305938954.png width=20 height=20> [Snapdragon plant](https://github.com/Suiticals/Suity-Bot/wiki/Snapdragon-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

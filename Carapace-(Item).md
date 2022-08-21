@@ -17,6 +17,11 @@ Item level: 25
 * <img src=https://cdn.discordapp.com/emojis/678347743642648616.png width=20 height=20> [Carapace shield](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-shield-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-stethoscope-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/681160726563651691.png width=20 height=20> [Cockroach soldier](https://github.com/Suiticals/Suity-Bot/wiki/Cockroach-soldier-(Monster)) kills (skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

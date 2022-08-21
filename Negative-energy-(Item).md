@@ -16,3 +16,8 @@
 * <img src=https://cdn.discordapp.com/emojis/679064627346407464.png width=20 height=20> [Mage of Zamorak](https://github.com/Suiticals/Suity-Bot/wiki/Mage-of-Zamorak-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/789934594073559050.png width=20 height=20> [Killerwatt](https://github.com/Suiticals/Suity-Bot/wiki/Killerwatt-(Monster)) kills (regular loot)
+
+

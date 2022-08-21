@@ -15,6 +15,11 @@ Item level: 35
 * <img src=https://cdn.discordapp.com/emojis/679745784484200503.png width=20 height=20> [Elder chaos druid gloves](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/679745783993860226.png width=20 height=20> [Elder chaos druid boots](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-boots-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064627346407464.png width=20 height=20> [Elder druid](https://github.com/Suiticals/Suity-Bot/wiki/Elder-druid-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

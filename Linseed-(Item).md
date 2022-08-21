@@ -11,6 +11,12 @@ Item level: 1
 
 * <img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

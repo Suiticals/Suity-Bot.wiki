@@ -11,6 +11,11 @@ Item level: 1
 
 * <img src=https://cdn.discordapp.com/emojis/661749172998897675.png width=20 height=20> [Opal](https://github.com/Suiticals/Suity-Bot/wiki/Opal-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

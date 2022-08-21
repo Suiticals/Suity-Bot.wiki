@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786599107154149407.png width=20 height=20> [Cave goblins](https://github.com/Suiticals/Suity-Bot/wiki/Cave-goblins-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag-(Lootbox)) lootbox.
+
+

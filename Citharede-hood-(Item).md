@@ -41,6 +41,11 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (regular loot)
+
+
 ## Tags
 
 `Paladin` 

@@ -9,3 +9,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837329965087.png width=20 height=20> [Kandarin cow](https://github.com/Suiticals/Suity-Bot/wiki/Kandarin-cow-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837329965087.png width=20 height=20> [Elder kandarin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-kandarin-cow-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Harlequin-cow-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Elder harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-harlequin-cow-(Item)) recipe
+
+

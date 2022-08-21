@@ -11,6 +11,11 @@ Item level: 40
 
 * <img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064603170308096.png width=20 height=20> [Nechryael](https://github.com/Suiticals/Suity-Bot/wiki/Nechryael-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -36,3 +36,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Spirit calf](https://github.com/Suiticals/Suity-Bot/wiki/Spirit-calf-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Elder spirit yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-spirit-yak-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Spirit calf](https://github.com/Suiticals/Suity-Bot/wiki/Spirit-calf-(Item)) recipe
+
+

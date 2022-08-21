@@ -13,3 +13,8 @@
 * <img src=https://cdn.discordapp.com/emojis/824710821757190236.png width=20 height=20> [Angler boots](https://github.com/Suiticals/Suity-Bot/wiki/Angler-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Angler gloves](https://github.com/Suiticals/Suity-Bot/wiki/Angler-gloves-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824750617594429451.png width=20 height=20> [Unicorn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-(Monster)) kills (skinning loot)
+
+

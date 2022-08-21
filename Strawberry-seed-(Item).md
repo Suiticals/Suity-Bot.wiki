@@ -11,6 +11,11 @@ Item level: 18
 
 * <img src=https://cdn.discordapp.com/emojis/663810573175357460.png width=20 height=20> [Strawberry field](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-field-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -12,3 +12,8 @@
 * <img src=https://cdn.discordapp.com/emojis/787071991177412668.png width=20 height=20> [Tangled toad legs gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-toad-legs-gnomebowl-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991151722526.png width=20 height=20> [Chocolate bomb gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-bomb-gnomebowl-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107280109578.png width=20 height=20> [Warped tortoise](https://github.com/Suiticals/Suity-Bot/wiki/Warped-tortoise-(Monster)) kills (guaranteed loot)
+
+

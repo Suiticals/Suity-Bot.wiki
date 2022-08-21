@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787708298928586802.png width=20 height=20> [Melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Melee-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-(Monster)) kills (regular loot)
+
+

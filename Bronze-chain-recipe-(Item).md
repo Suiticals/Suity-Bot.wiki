@@ -11,6 +11,11 @@ Item level: 1
 
 * <img src=https://cdn.discordapp.com/emojis/707365169168384000.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679062872952668170.png width=20 height=20> [Cave crawler](https://github.com/Suiticals/Suity-Bot/wiki/Cave-crawler-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

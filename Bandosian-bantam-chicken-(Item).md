@@ -36,3 +36,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 * <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [Bandosian bantam chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Bandosian-bantam-chicken-egg-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837753589760.png width=20 height=20> [Elder Bandosian bantam chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Bandosian-bantam-chicken-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [Bandosian bantam chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Bandosian-bantam-chicken-egg-(Item)) recipe
+
+

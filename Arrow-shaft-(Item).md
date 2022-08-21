@@ -38,6 +38,16 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-arrow-shafts-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch oak arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-oak-arrow-shafts-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Oak arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Oak-arrow-shaft-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Willow arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Willow-arrow-shaft-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Maple arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Maple-arrow-shaft-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Yew arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Yew-arrow-shaft-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Magic arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Magic-arrow-shaft-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Acadia arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-arrow-shaft-(Item)) recipe
+
+
 ## Tags
 
 `Arrow` 

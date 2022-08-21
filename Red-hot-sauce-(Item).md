@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag-(Lootbox)) lootbox.
+
+

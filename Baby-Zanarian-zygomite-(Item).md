@@ -39,6 +39,14 @@ One of the following items will be rolled:
 
 * <img src=https://cdn.discordapp.com/emojis/786975773104799764.png width=20 height=20> [Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Zanarian-zygomite-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Baby gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-gloomshroom-zygomite-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975773104799764.png width=20 height=20> [Baby Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-Zanarian-zygomite-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910679429150.png width=20 height=20> [Baby daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-daemoncap-zygomite-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975773059711047.png width=20 height=20> [Baby arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-arcspore-zygomite-(Item)) recipe
+
+
 ## Tags
 
 `Breeding` 

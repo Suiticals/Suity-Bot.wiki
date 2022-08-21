@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741246977277962.png width=20 height=20> [Elder tiger](https://github.com/Suiticals/Suity-Bot/wiki/Elder-tiger-(Item)) recipe
+
+

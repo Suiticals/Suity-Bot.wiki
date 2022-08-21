@@ -5,6 +5,28 @@
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the shop for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/681160726563651691.png width=20 height=20> [Cockroach soldier](https://github.com/Suiticals/Suity-Bot/wiki/Cockroach-soldier-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107338174484.png width=20 height=20> [Ice giant](https://github.com/Suiticals/Suity-Bot/wiki/Ice-giant-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064154426048514.png width=20 height=20> [Lizardman](https://github.com/Suiticals/Suity-Bot/wiki/Lizardman-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107154149407.png width=20 height=20> [Cave goblin](https://github.com/Suiticals/Suity-Bot/wiki/Cave-goblin-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/681160726731030537.png width=20 height=20> [Giant snake](https://github.com/Suiticals/Suity-Bot/wiki/Giant-snake-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Banshee](https://github.com/Suiticals/Suity-Bot/wiki/Banshee-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064536598446091.png width=20 height=20> [Dagonhai monk](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-monk-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599106956230707.png width=20 height=20> [Moss giant](https://github.com/Suiticals/Suity-Bot/wiki/Moss-giant-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107053617213.png width=20 height=20> [Basilisk](https://github.com/Suiticals/Suity-Bot/wiki/Basilisk-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064569527926785.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064603170308096.png width=20 height=20> [Nechryael](https://github.com/Suiticals/Suity-Bot/wiki/Nechryael-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064627346407464.png width=20 height=20> [Elder druid](https://github.com/Suiticals/Suity-Bot/wiki/Elder-druid-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064674599174163.png width=20 height=20> [Ent](https://github.com/Suiticals/Suity-Bot/wiki/Ent-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107330179132.png width=20 height=20> [Warped terrorbird](https://github.com/Suiticals/Suity-Bot/wiki/Warped-terrorbird-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107337650207.png width=20 height=20> [Fire giant](https://github.com/Suiticals/Suity-Bot/wiki/Fire-giant-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifalopine](https://github.com/Suiticals/Suity-Bot/wiki/Grifalopine-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107355475988.png width=20 height=20> [Gargoyle](https://github.com/Suiticals/Suity-Bot/wiki/Gargoyle-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

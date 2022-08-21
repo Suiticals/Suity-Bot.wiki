@@ -33,3 +33,26 @@
 * <img src=https://cdn.discordapp.com/emojis/860938991532638289.png width=20 height=20> [Menaphite silk](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-silk-(Item))  sold in the shop for  4 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
 * <img src=https://cdn.discordapp.com/emojis/860937884591980564.png width=20 height=20> [Citharede silk](https://github.com/Suiticals/Suity-Bot/wiki/Citharede-silk-(Item))  sold in the shop for  5 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb reeds](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-reeds-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb enchanted doors](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-enchanted-doors-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb obstacles](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-obstacles-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-nightshade-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb overgrown vines](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-overgrown-vines-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb anti-curse potion](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-anti-curse-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb magical barrier](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-magical-barrier-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb vine rope](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-vine-rope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb rubble](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rubble-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb rations](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rations-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb ladder](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-ladder-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb torch](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-torch-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb protective gear](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-protective-gear-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb grapple](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-grapple-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb bats](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-bats-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/855097266352291851.png width=20 height=20> [Agility pyramid](https://github.com/Suiticals/Suity-Bot/wiki/Agility-pyramid-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/989983674667774043.png width=20 height=20> [Gullible tourist](https://github.com/Suiticals/Suity-Bot/wiki/Gullible-tourist-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/855134874968391680.png width=20 height=20> [Pyramid plunder](https://github.com/Suiticals/Suity-Bot/wiki/Pyramid-plunder-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (guaranteed loot)
+
+

@@ -16,6 +16,11 @@ Item level: 20
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Willow fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fishing-rod-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665782084882923520.png width=20 height=20> [Willow tree](https://github.com/Suiticals/Suity-Bot/wiki/Willow-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

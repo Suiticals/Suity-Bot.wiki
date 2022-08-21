@@ -18,6 +18,11 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 44
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 65
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 49
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107338174484.png width=20 height=20> [Ice giant](https://github.com/Suiticals/Suity-Bot/wiki/Ice-giant-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

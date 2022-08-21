@@ -11,6 +11,11 @@ Item level: 61
 
 * <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon tree](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-tree-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Grand Tree loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Grand-Tree-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

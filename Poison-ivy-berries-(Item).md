@@ -11,6 +11,11 @@ Item level: 10
 
 * <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berry-bush-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

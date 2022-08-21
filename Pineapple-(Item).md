@@ -15,6 +15,11 @@ Item level: 57
 * <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786963136438730773.png width=20 height=20> [Pineapple bush](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-bush-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

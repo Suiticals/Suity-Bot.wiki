@@ -13,3 +13,9 @@
 * <img src=https://cdn.discordapp.com/emojis/789981238618357760.png width=20 height=20> [Dark wizard gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789981238534340648.png width=20 height=20> [Dark wizard boots](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-boots-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Black-sheep-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Elder black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-black-sheep-(Item)) recipe
+
+

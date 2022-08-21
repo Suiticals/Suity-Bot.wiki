@@ -11,6 +11,11 @@ Item level: 52
 
 * <img src=https://cdn.discordapp.com/emojis/679122306043346974.png width=20 height=20> [Davy kebbit hat](https://github.com/Suiticals/Suity-Bot/wiki/Davy-kebbit-hat-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358707746242560.png width=20 height=20> [Diseased kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Diseased-kebbit-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

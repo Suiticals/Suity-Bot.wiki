@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Toolbelt](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag-(Lootbox)) lootbox.
+
+

@@ -11,6 +11,11 @@ Item level: 27
 
 * <img src=https://cdn.discordapp.com/emojis/989993298313760819.png width=20 height=20> [Orange tree](https://github.com/Suiticals/Suity-Bot/wiki/Orange-tree-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

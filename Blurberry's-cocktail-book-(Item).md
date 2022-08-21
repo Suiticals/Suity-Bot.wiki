@@ -11,6 +11,11 @@ Item level: 20
 
 * <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Gnome cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-cocktails-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Grand Tree loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Grand-Tree-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

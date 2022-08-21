@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [Elder white sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-white-sheep-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White-lamb-(Item)) recipe
+
+

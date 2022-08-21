@@ -11,6 +11,11 @@ Item level: 20
 
 * <img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=20 height=20> [Mirrors](https://github.com/Suiticals/Suity-Bot/wiki/Mirrors-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

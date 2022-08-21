@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786599107183247370.png width=20 height=20> [Taverley dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Taverley-dungeon-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [White Knight loot bag](https://github.com/Suiticals/Suity-Bot/wiki/White-Knight-loot-bag-(Lootbox)) lootbox.
+
+

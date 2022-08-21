@@ -8,6 +8,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-planning-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-(Item)) recipe
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

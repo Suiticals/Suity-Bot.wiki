@@ -11,6 +11,11 @@ Item level: 20
 
 * <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Game-hunting-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Wizard's guild loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

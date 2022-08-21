@@ -11,6 +11,11 @@ Item level: 19
 
 * <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665791247763374080.png width=20 height=20> [Woad plant](https://github.com/Suiticals/Suity-Bot/wiki/Woad-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

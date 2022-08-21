@@ -16,3 +16,8 @@
 * <img src=https://cdn.discordapp.com/emojis/787002106577682452.png width=20 height=20> [Granite gloves](https://github.com/Suiticals/Suity-Bot/wiki/Granite-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931756148785153.png width=20 height=20> [Granite mace](https://github.com/Suiticals/Suity-Bot/wiki/Granite-mace-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107355475988.png width=20 height=20> [Gargoyle](https://github.com/Suiticals/Suity-Bot/wiki/Gargoyle-(Monster)) kills (guaranteed loot)
+
+

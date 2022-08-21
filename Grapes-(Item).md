@@ -11,6 +11,12 @@ Item level: 23
 
 * <img src=https://cdn.discordapp.com/emojis/989990369670344714.png width=20 height=20> [Jug of wine](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-wine-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapevine](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Pirate loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

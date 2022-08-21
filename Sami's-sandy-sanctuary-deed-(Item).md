@@ -13,3 +13,8 @@
 * <img src=https://cdn.discordapp.com/emojis/787053054289641493.png width=20 height=20> [Sami's breeding pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-breeding-pen-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
+
+

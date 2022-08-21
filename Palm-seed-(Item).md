@@ -11,6 +11,11 @@ Item level: 78
 
 * <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm-tree-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

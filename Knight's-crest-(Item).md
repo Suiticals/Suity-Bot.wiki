@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-Heist-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712443095190601788.png width=20 height=20> [Knight of Ardougne](https://github.com/Suiticals/Suity-Bot/wiki/Knight-of-Ardougne-(Item)) recipe
+
+

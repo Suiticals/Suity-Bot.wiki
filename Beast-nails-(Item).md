@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787695173730828318.png width=20 height=20> [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107355344917.png width=20 height=20> [Wall beast](https://github.com/Suiticals/Suity-Bot/wiki/Wall-beast-(Monster)) kills (regular loot)
+
+

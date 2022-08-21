@@ -18,6 +18,11 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 74
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 125
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 61
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107183247370.png width=20 height=20> [Hellhound](https://github.com/Suiticals/Suity-Bot/wiki/Hellhound-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

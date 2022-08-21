@@ -5,6 +5,24 @@
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the shop for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Al Kharid loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Al-Kharid-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Pirate loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [White Knight loot bag](https://github.com/Suiticals/Suity-Bot/wiki/White-Knight-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Varrock Library loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Grand Tree loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Grand-Tree-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Ardougne Castle loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Skull Temple loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Skull-Temple-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Wizard's guild loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=20 height=20> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering-(Lootbox)) lootbox.
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

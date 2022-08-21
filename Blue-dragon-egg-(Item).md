@@ -32,6 +32,11 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png
 
 * <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064712658550786.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Monster)) kills (regular loot)
+
+
 ## Tags
 
 `Breeding` 

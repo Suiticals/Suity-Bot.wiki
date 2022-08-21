@@ -36,6 +36,11 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 42
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678356371179044895.png width=20 height=20> [Iron armour set](https://github.com/Suiticals/Suity-Bot/wiki/Iron-armour-set-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

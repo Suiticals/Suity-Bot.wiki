@@ -11,6 +11,11 @@ Item level: 44
 
 * <img src=https://cdn.discordapp.com/emojis/663136225464549377.png width=20 height=20> [Irit plant](https://github.com/Suiticals/Suity-Bot/wiki/Irit-plant-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

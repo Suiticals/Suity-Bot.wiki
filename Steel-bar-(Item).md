@@ -54,6 +54,11 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Steel-metalworking-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Steel-manufacturing-factory-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107178266654.png width=20 height=20> [Steel dragon](https://github.com/Suiticals/Suity-Bot/wiki/Steel-dragon-(Monster)) kills (guaranteed loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

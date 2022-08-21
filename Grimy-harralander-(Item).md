@@ -16,6 +16,11 @@ Item level: 24
 *  [Archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Archaeology-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663135789424574507.png width=20 height=20> [Harralander plant](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

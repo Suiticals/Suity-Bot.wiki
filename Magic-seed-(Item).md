@@ -11,6 +11,11 @@ Item level: 55
 
 * <img src=https://cdn.discordapp.com/emojis/660628966192971778.png width=20 height=20> [Magic tree](https://github.com/Suiticals/Suity-Bot/wiki/Magic-tree-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

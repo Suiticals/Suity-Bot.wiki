@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786975773059711047.png width=20 height=20> [Baby arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-arcspore-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975773059711047.png width=20 height=20> [Elder arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-arcspore-zygomite-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786975773059711047.png width=20 height=20> [Baby arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-arcspore-zygomite-(Item)) recipe
+
+

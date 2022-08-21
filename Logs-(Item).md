@@ -20,6 +20,11 @@ Item level: 1
 * <img src=https://cdn.discordapp.com/emojis/709170713679888384.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Chop-some-logs-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665782046458773544.png width=20 height=20> [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

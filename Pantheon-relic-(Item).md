@@ -16,3 +16,10 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Strength relic of Het](https://github.com/Suiticals/Suity-Bot/wiki/Strength-relic-of-Het-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Wisdom relic of Scabaras](https://github.com/Suiticals/Suity-Bot/wiki/Wisdom-relic-of-Scabaras-(Item)) recipe
 
+## Sources
+
+* `.daily` after <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert pantheon](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pantheon-(Research)) research completed.
+* `.daily` after <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert Pantheon II](https://github.com/Suiticals/Suity-Bot/wiki/Desert-Pantheon-II-(Research)) research completed.
+* `.daily` after <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert Pantheon III](https://github.com/Suiticals/Suity-Bot/wiki/Desert-Pantheon-III-(Research)) research completed.
+
+

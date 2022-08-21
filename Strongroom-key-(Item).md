@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/712441626135625750.png width=20 height=20> [Strongroom](https://github.com/Suiticals/Suity-Bot/wiki/Strongroom-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712441597937057802.png width=20 height=20> [Mahogany chest](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest-(Item)) recipe
+
+

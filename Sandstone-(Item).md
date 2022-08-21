@@ -13,6 +13,11 @@ Item level: 35
 * <img src=https://cdn.discordapp.com/emojis/857741247015157791.png width=20 height=20> [Robust sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Robust-sandstone-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-sandstone-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Concentrated sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated-sandstone-(Item)) recipe
+
+
 ## Tags
 
 `Ore` 

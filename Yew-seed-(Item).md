@@ -11,6 +11,11 @@ Item level: 45
 
 * <img src=https://cdn.discordapp.com/emojis/665782136359354378.png width=20 height=20> [Yew tree](https://github.com/Suiticals/Suity-Bot/wiki/Yew-tree-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

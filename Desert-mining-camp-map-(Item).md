@@ -11,6 +11,11 @@ Item level: 20
 
 * <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Desert mining camp](https://github.com/Suiticals/Suity-Bot/wiki/Desert-mining-camp-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

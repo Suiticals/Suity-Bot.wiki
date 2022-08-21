@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786975825140383754.png width=20 height=20> [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg-(Item)) recipe
+
+

@@ -16,6 +16,11 @@
 * <img src=https://cdn.discordapp.com/emojis/789940140848054292.png width=20 height=20> [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140789071912.png width=20 height=20> [Batwing book](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-book-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064081982029834.png width=20 height=20> [Giant bat](https://github.com/Suiticals/Suity-Bot/wiki/Giant-bat-(Monster)) kills (skinning loot)
+
+
 ## Tags
 
 `Cloth` 

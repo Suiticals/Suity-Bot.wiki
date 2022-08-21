@@ -16,6 +16,11 @@
 * <img src=https://cdn.discordapp.com/emojis/789940140742541392.png width=20 height=20> [Spider silk wand](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140763512894.png width=20 height=20> [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-orb-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679063207591018507.png width=20 height=20> [Samite spider](https://github.com/Suiticals/Suity-Bot/wiki/Samite-spider-(Monster)) kills (skinning loot)
+
+
 ## Tags
 
 `Cloth` 

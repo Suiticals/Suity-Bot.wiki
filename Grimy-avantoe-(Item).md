@@ -16,6 +16,11 @@ Item level: 49
 *  [Super divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-divination-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663136420822515755.png width=20 height=20> [Avantoe plant](https://github.com/Suiticals/Suity-Bot/wiki/Avantoe-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

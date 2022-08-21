@@ -16,6 +16,11 @@ Item level: 29
 * <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787689698126069810.png width=20 height=20> [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663135648076529668.png width=20 height=20> [Marrentill plant](https://github.com/Suiticals/Suity-Bot/wiki/Marrentill-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

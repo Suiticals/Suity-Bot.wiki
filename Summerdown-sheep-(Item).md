@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Summerdown lamb](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Elder summerdown sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-summerdown-sheep-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Summerdown lamb](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-lamb-(Item)) recipe
+
+

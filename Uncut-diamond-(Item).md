@@ -12,6 +12,11 @@ Item level: 43
 * <img src=https://cdn.discordapp.com/emojis/661749172998897675.png width=20 height=20> [Diamond](https://github.com/Suiticals/Suity-Bot/wiki/Diamond-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246541856768.png width=20 height=20> [Diamond marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Diamond-marble-statuette-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133231743016.png width=20 height=20> [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-gembox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

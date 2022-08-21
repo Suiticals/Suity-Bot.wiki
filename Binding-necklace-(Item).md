@@ -21,3 +21,8 @@
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Neutral runes](https://github.com/Suiticals/Suity-Bot/wiki/Neutral-runes-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Combination runes](https://github.com/Suiticals/Suity-Bot/wiki/Combination-runes-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679062958428520460.png width=20 height=20> [Imp](https://github.com/Suiticals/Suity-Bot/wiki/Imp-(Monster)) kills (regular loot)
+
+

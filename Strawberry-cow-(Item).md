@@ -36,3 +36,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Strawberry calf](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-calf-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Elder strawberry cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-strawberry-cow-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Strawberry calf](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-calf-(Item)) recipe
+
+

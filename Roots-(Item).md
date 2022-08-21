@@ -11,6 +11,16 @@ Item level: 8
 
 * <img src=https://cdn.discordapp.com/emojis/787694886979502080.png width=20 height=20> [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665782046458773544.png width=20 height=20> [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782065270095872.png width=20 height=20> [Oak tree](https://github.com/Suiticals/Suity-Bot/wiki/Oak-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782084882923520.png width=20 height=20> [Willow tree](https://github.com/Suiticals/Suity-Bot/wiki/Willow-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782113970421760.png width=20 height=20> [Maple tree](https://github.com/Suiticals/Suity-Bot/wiki/Maple-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782136359354378.png width=20 height=20> [Yew tree](https://github.com/Suiticals/Suity-Bot/wiki/Yew-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/660628966192971778.png width=20 height=20> [Magic tree](https://github.com/Suiticals/Suity-Bot/wiki/Magic-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

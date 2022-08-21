@@ -13,3 +13,8 @@
 * <img src=https://cdn.discordapp.com/emojis/824710829319389185.png width=20 height=20> [Golden mining boots](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710827562238022.png width=20 height=20> [Golden mining gloves](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-gloves-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Item)) recipe
+
+

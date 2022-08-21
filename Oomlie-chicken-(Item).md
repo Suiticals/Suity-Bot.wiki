@@ -36,3 +36,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 * <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [Oomlie chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-egg-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-oomlie-chicken-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837723836455.png width=20 height=20> [Oomlie chicken egg](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-egg-(Item)) recipe
+
+

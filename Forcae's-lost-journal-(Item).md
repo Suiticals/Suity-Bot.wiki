@@ -10,3 +10,8 @@
 * <img src=https://cdn.discordapp.com/emojis/824710822952697938.png width=20 height=20> [Orikalkum metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-metalworking-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/824710827780603966.png width=20 height=20> [Dragonfire shield smithing](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield-smithing-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag-(Lootbox)) lootbox.
+
+

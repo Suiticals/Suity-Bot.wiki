@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Springsheared lamb](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Elder springsheared sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-springsheared-sheep-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Springsheared lamb](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-lamb-(Item)) recipe
+
+

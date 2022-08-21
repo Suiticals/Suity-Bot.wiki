@@ -11,3 +11,8 @@ Item level: 51
 
 * <img src=https://cdn.discordapp.com/emojis/808814341704122440.png width=20 height=20> [Skavid caves](https://github.com/Suiticals/Suity-Bot/wiki/Skavid-caves-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Aleck's hunter emporium](https://github.com/Suiticals/Suity-Bot/wiki/Aleck's-hunter-emporium-(Item)) recipe
+
+

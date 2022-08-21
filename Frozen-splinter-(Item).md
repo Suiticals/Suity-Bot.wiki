@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786599107312484352.png width=20 height=20> [Asgarnian ice dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Asgarnian-ice-dungeon-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Pirate loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-loot-bag-(Lootbox)) lootbox.
+
+

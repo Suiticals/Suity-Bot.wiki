@@ -36,3 +36,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 * <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Elder brown rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-brown-rabbit-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny-(Item)) recipe
+
+

@@ -11,3 +11,8 @@
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Soul obelisk upgrade II](https://github.com/Suiticals/Suity-Bot/wiki/Soul-obelisk-upgrade-II-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert combat potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-combat-potions-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (regular loot)
+
+

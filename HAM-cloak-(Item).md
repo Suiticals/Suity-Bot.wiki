@@ -17,6 +17,11 @@ This item is equippable in the following slots:
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> Bonus pickpocket rolls: **1**
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

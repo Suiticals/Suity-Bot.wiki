@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/679063987517784070.png width=20 height=20> [Smoke dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Smoke-dungeon-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag-(Lootbox)) lootbox.
+
+

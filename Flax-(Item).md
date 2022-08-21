@@ -12,6 +12,11 @@ Item level: 1
 * <img src=https://cdn.discordapp.com/emojis/666895700659011614.png width=20 height=20> [Bowstring](https://github.com/Suiticals/Suity-Bot/wiki/Bowstring-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

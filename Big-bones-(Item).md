@@ -11,6 +11,20 @@ Item level: 15
 
 * <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Spined larupia](https://github.com/Suiticals/Suity-Bot/wiki/Spined-larupia-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824710823687356527.png width=20 height=20> [Horned graahk](https://github.com/Suiticals/Suity-Bot/wiki/Horned-graahk-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824710830079344691.png width=20 height=20> [Sabre-toothed kyatt](https://github.com/Suiticals/Suity-Bot/wiki/Sabre-toothed-kyatt-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786599107404759040.png width=20 height=20> [Hill giant](https://github.com/Suiticals/Suity-Bot/wiki/Hill-giant-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107338174484.png width=20 height=20> [Ice giant](https://github.com/Suiticals/Suity-Bot/wiki/Ice-giant-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/786599106956230707.png width=20 height=20> [Moss giant](https://github.com/Suiticals/Suity-Bot/wiki/Moss-giant-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107337650207.png width=20 height=20> [Fire giant](https://github.com/Suiticals/Suity-Bot/wiki/Fire-giant-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Big frog](https://github.com/Suiticals/Suity-Bot/wiki/Big-frog-(Monster)) kills (guaranteed skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679064081982029834.png width=20 height=20> [Giant bat](https://github.com/Suiticals/Suity-Bot/wiki/Giant-bat-(Monster)) kills (guaranteed skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/681160726731030537.png width=20 height=20> [Giant snake](https://github.com/Suiticals/Suity-Bot/wiki/Giant-snake-(Monster)) kills (guaranteed skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

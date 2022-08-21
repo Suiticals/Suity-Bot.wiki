@@ -7,6 +7,11 @@ Item level: 41
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the shop for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358380196134913.png width=20 height=20> [Razor-backed kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Razor-backed-kebbit-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

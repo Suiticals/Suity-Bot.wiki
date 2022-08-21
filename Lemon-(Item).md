@@ -16,6 +16,11 @@ Item level: 58
 * <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon tree](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

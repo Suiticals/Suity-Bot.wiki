@@ -12,6 +12,11 @@ Item level: 1
 * <img src=https://cdn.discordapp.com/emojis/674024015471575059.png width=20 height=20> [Leather](https://github.com/Suiticals/Suity-Bot/wiki/Leather-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/674024028935028751.png width=20 height=20> [Hard leather](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679062831890432020.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Monster)) kills (skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

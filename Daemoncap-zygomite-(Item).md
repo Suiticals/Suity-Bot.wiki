@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971910679429150.png width=20 height=20> [Baby daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-daemoncap-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910679429150.png width=20 height=20> [Elder daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-daemoncap-zygomite-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910679429150.png width=20 height=20> [Baby daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-daemoncap-zygomite-(Item)) recipe
+
+

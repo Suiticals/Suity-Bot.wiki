@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold lamb](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Elder winterwold sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-winterwold-sheep-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold lamb](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-lamb-(Item)) recipe
+
+

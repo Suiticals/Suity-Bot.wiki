@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/989983674667774043.png width=20 height=20> [Gullible tourist](https://github.com/Suiticals/Suity-Bot/wiki/Gullible-tourist-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/985460910246207488.png width=20 height=20> [Simon templeton](https://github.com/Suiticals/Suity-Bot/wiki/Simon-templeton-(Item)) recipe
+
+

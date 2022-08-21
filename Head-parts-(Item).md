@@ -8,3 +8,9 @@
 
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Imperial soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-soul-obelisk-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741247287263252.png width=20 height=20> [Genie's wish](https://github.com/Suiticals/Suity-Bot/wiki/Genie's-wish-(Lootbox)) lootbox.
+
+

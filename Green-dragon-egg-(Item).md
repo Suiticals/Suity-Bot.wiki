@@ -32,6 +32,11 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png
 
 * <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064569527926785.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Monster)) kills (regular loot)
+
+
 ## Tags
 
 `Breeding` 

@@ -16,6 +16,11 @@ Item level: 10
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Oak fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fishing-rod-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665782065270095872.png width=20 height=20> [Oak tree](https://github.com/Suiticals/Suity-Bot/wiki/Oak-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -19,3 +19,8 @@
 * <img src=https://cdn.discordapp.com/emojis/855130952467873823.png width=20 height=20> [Imperial warrior akh](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-warrior-akh-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) (2,000) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item))
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
+
+

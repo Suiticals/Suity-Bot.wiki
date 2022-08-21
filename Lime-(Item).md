@@ -15,6 +15,11 @@ Item level: 61
 * <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786963136552239104.png width=20 height=20> [Lime tree](https://github.com/Suiticals/Suity-Bot/wiki/Lime-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

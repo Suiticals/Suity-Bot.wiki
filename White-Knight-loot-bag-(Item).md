@@ -8,6 +8,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Varrock Library heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-heist-planning-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Falador White Knight's Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Falador-White-Knight's-Castle-Heist-(Item)) recipe
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

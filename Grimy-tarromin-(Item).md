@@ -17,6 +17,11 @@ Item level: 19
 * <img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663135714103263262.png width=20 height=20> [Tarromin plant](https://github.com/Suiticals/Suity-Bot/wiki/Tarromin-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

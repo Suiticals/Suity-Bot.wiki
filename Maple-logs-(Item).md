@@ -16,6 +16,11 @@ Item level: 30
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Maple fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fishing-rod-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665782113970421760.png width=20 height=20> [Maple tree](https://github.com/Suiticals/Suity-Bot/wiki/Maple-tree-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

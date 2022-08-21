@@ -11,3 +11,8 @@
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Pollnivneach Mayor's House Heist](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-Mayor's-House-Heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/808817058035793960.png width=20 height=20> [Keldagrim consortium](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-consortium-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712437805451706428.png width=20 height=20> [Ali Morrisane](https://github.com/Suiticals/Suity-Bot/wiki/Ali-Morrisane-(Item)) recipe
+
+

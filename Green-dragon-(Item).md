@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/786975825290723338.png width=20 height=20> [Green dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-egg-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Elder green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-green-dragon-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786975825290723338.png width=20 height=20> [Green dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-egg-(Item)) recipe
+
+

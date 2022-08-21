@@ -11,6 +11,12 @@ Item level: 65
 
 * <img src=https://cdn.discordapp.com/emojis/786975824884400179.png width=20 height=20> [Royal dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-leather-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Elder royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-royal-dragon-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

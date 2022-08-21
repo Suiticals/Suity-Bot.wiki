@@ -13,6 +13,11 @@ Item level: 17
 * <img src=https://cdn.discordapp.com/emojis/680942326306046062.png width=20 height=20> [Polar camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-legs-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Drying runestones](https://github.com/Suiticals/Suity-Bot/wiki/Drying-runestones-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358548761280545.png width=20 height=20> [Polar kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

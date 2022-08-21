@@ -36,3 +36,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 * <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail bunny](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-bunny-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Elder Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Piscatorian-cottontail-rabbit-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail bunny](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-bunny-(Item)) recipe
+
+

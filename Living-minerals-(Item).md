@@ -14,3 +14,9 @@
 * <img src=https://cdn.discordapp.com/emojis/582634804609024008.png width=20 height=20> [Living rock caverns: Concentrated ore veins](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-caverns:-Concentrated-ore-veins-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/838517995932352532.png width=20 height=20> [Living rock caverns: Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-caverns:-Fishing-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/838517291011801128.png width=20 height=20> [Living rock protector](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-protector-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/838517291011801128.png width=20 height=20> [Living rock protector](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-protector-(Monster)) kills (regular loot)
+
+

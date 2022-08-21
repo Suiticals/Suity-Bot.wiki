@@ -16,6 +16,11 @@
 * <img src=https://cdn.discordapp.com/emojis/789949945562136586.png width=20 height=20> [Splitbark wand](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789949945641566258.png width=20 height=20> [Splitbark orb](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-orb-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064674599174163.png width=20 height=20> [Ent](https://github.com/Suiticals/Suity-Bot/wiki/Ent-(Monster)) kills (regular loot)
+
+
 ## Tags
 
 `Cloth` 

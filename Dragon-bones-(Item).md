@@ -11,6 +11,23 @@ Item level: 35
 
 * <img src=https://cdn.discordapp.com/emojis/982617311984889856.png width=20 height=20> [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Elder green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-green-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Elder blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-blue-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910571032646.png width=20 height=20> [Elder red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-red-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Elder black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-black-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Elder royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-royal-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786599106965405698.png width=20 height=20> [Bronze dragon](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-dragon-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107229253643.png width=20 height=20> [Iron dragon](https://github.com/Suiticals/Suity-Bot/wiki/Iron-dragon-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107178266654.png width=20 height=20> [Steel dragon](https://github.com/Suiticals/Suity-Bot/wiki/Steel-dragon-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107254288414.png width=20 height=20> [Mithril dragon](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-dragon-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/679064569527926785.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Monster)) kills (guaranteed skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679064712658550786.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Monster)) kills (guaranteed skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107236986931.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Monster)) kills (guaranteed skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/786601279602032642.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Monster)) kills (guaranteed skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

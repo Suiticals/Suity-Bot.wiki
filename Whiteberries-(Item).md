@@ -11,6 +11,11 @@ Item level: 16
 
 * <img src=https://cdn.discordapp.com/emojis/787694450796789760.png width=20 height=20> [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665782670890106880.png width=20 height=20> [Whiteberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberry-bush-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

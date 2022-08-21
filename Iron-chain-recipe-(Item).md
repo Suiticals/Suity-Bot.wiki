@@ -11,6 +11,11 @@ Item level: 5
 
 * <img src=https://cdn.discordapp.com/emojis/665309697623982090.png width=20 height=20> [Iron chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainmail-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679063003387265042.png width=20 height=20> [Cave slime](https://github.com/Suiticals/Suity-Bot/wiki/Cave-slime-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

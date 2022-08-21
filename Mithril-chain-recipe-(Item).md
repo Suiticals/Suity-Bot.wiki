@@ -11,6 +11,11 @@ Item level: 20
 
 * <img src=https://cdn.discordapp.com/emojis/665311673027919883.png width=20 height=20> [Mithril chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chainmail-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064099119824948.png width=20 height=20> [Jelly](https://github.com/Suiticals/Suity-Bot/wiki/Jelly-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

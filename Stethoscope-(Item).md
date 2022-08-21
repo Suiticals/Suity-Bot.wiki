@@ -22,3 +22,8 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscopes](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscopes-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
+
+

@@ -32,6 +32,11 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png
 
 * <img src=https://cdn.discordapp.com/emojis/786971910571032646.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107236986931.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Monster)) kills (regular loot)
+
+
 ## Tags
 
 `Breeding` 

@@ -11,6 +11,11 @@ Item level: 74
 
 * <img src=https://cdn.discordapp.com/emojis/855130952563687505.png width=20 height=20> [Black mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

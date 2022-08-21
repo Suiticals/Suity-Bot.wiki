@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/808817057537851433.png width=20 height=20> [Keldagrim library](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-library-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/808817058035793960.png width=20 height=20> [Keldagrim consortium](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-consortium-(Item)) recipe
+
+

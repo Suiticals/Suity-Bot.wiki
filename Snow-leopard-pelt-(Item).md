@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert naturalist potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-naturalist-potions-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Elder snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Elder-snow-leopard-(Item)) recipe
+
+

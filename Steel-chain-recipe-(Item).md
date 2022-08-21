@@ -11,6 +11,11 @@ Item level: 10
 
 * <img src=https://cdn.discordapp.com/emojis/665310879587500033.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679063987517784070.png width=20 height=20> [Pyrefiend](https://github.com/Suiticals/Suity-Bot/wiki/Pyrefiend-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

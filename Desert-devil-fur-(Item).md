@@ -13,6 +13,11 @@ Item level: 24
 * <img src=https://cdn.discordapp.com/emojis/680942370119745565.png width=20 height=20> [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Drying runestones](https://github.com/Suiticals/Suity-Bot/wiki/Drying-runestones-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358732261949440.png width=20 height=20> [Desert devil](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

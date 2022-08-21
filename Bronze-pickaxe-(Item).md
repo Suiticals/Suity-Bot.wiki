@@ -20,3 +20,8 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Pickaxes](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxes-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag-(Lootbox)) lootbox.
+
+

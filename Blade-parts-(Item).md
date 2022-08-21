@@ -8,3 +8,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/836345678447771720.png width=20 height=20> [Charred kindling](https://github.com/Suiticals/Suity-Bot/wiki/Charred-kindling-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741247287263252.png width=20 height=20> [Genie's wish](https://github.com/Suiticals/Suity-Bot/wiki/Genie's-wish-(Lootbox)) lootbox.
+
+

@@ -9,3 +9,9 @@
 
 * <img src=https://cdn.discordapp.com/emojis/855097266599755807.png width=20 height=20> [Squeck juice](https://github.com/Suiticals/Suity-Bot/wiki/Squeck-juice-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Golden-sheep-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Elder golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-golden-sheep-(Item)) recipe
+
+

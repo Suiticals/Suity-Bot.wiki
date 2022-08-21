@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/857741246565842974.png width=20 height=20> [Kharidian slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-slayer-helmet-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952467873823.png width=20 height=20> [Imperial warrior akh](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-warrior-akh-(Monster)) kills (regular loot)
+
+

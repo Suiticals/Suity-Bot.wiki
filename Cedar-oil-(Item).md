@@ -11,3 +11,8 @@
 * <img src=https://cdn.discordapp.com/emojis/855097266619547678.png width=20 height=20> [Oil lantern](https://github.com/Suiticals/Suity-Bot/wiki/Oil-lantern-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-firemaking-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/660629008228286496.png width=20 height=20> [Cedarwood tree](https://github.com/Suiticals/Suity-Bot/wiki/Cedarwood-tree-(Item)) recipe
+
+

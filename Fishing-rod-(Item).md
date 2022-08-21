@@ -20,3 +20,8 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Oak fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fishing-rod-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Fishing rods](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rods-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Wizard's guild loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-loot-bag-(Lootbox)) lootbox.
+
+

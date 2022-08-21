@@ -8,6 +8,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Gnome Stronghold Grand Tree heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-Stronghold-Grand-Tree-heist-planning-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Varrock Library Heist](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-Heist-(Item)) recipe
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

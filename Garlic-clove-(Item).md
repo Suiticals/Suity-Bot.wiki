@@ -11,6 +11,11 @@ Item level: 17
 
 * <img src=https://cdn.discordapp.com/emojis/786703772138471475.png width=20 height=20> [Garlic bulb](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-bulb-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

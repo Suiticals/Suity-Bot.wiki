@@ -17,6 +17,11 @@ Item level: 55
 * <img src=https://cdn.discordapp.com/emojis/789940140759973918.png width=20 height=20> [Teacher wand](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107187441704.png width=20 height=20> [Skeletal wyvern](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-wyvern-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

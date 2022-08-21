@@ -16,6 +16,11 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 158
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107229253643.png width=20 height=20> [Iron dragon](https://github.com/Suiticals/Suity-Bot/wiki/Iron-dragon-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

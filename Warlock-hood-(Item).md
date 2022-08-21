@@ -18,6 +18,11 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 35
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 50
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 40
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107312484352.png width=20 height=20> [Ice warrior](https://github.com/Suiticals/Suity-Bot/wiki/Ice-warrior-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

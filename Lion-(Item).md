@@ -34,3 +34,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Lion cub](https://github.com/Suiticals/Suity-Bot/wiki/Lion-cub-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Elder lion](https://github.com/Suiticals/Suity-Bot/wiki/Elder-lion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Lion cub](https://github.com/Suiticals/Suity-Bot/wiki/Lion-cub-(Item)) recipe
+
+

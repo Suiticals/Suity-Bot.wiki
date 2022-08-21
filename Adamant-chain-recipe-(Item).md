@@ -11,6 +11,11 @@ Item level: 30
 
 * <img src=https://cdn.discordapp.com/emojis/665782734974746624.png width=20 height=20> [Adamant chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainmail-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599106956230707.png width=20 height=20> [Moss giant](https://github.com/Suiticals/Suity-Bot/wiki/Moss-giant-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

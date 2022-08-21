@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Black lamb](https://github.com/Suiticals/Suity-Bot/wiki/Black-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Elder black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-black-sheep-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Black lamb](https://github.com/Suiticals/Suity-Bot/wiki/Black-lamb-(Item)) recipe
+
+

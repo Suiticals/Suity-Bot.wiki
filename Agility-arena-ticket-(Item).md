@@ -13,3 +13,8 @@
 * <img src=https://cdn.discordapp.com/emojis/824710829504856115.png width=20 height=20> [Anti-dragon shield](https://github.com/Suiticals/Suity-Bot/wiki/Anti-dragon-shield-(Item))  sold in the shop for  1,200 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
 * <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-(Item)) (100) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Brimhaven agility arena](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-agility-arena-(Item)) recipe
+
+

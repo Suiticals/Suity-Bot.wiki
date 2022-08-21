@@ -12,6 +12,11 @@ Item level: 20
 * <img src=https://cdn.discordapp.com/emojis/661749250643722240.png width=20 height=20> [Sapphire](https://github.com/Suiticals/Suity-Bot/wiki/Sapphire-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246536613948.png width=20 height=20> [Azure marble statuette](https://github.com/Suiticals/Suity-Bot/wiki/Azure-marble-statuette-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133231743016.png width=20 height=20> [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-gembox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

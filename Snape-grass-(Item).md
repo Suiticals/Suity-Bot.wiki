@@ -11,6 +11,11 @@ Item level: 51
 
 *  [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663139320005263381.png width=20 height=20> [Snape grass field](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-field-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

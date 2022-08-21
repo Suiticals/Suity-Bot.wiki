@@ -37,6 +37,11 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 28
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 15
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678356434655772682.png width=20 height=20> [Rune armour set](https://github.com/Suiticals/Suity-Bot/wiki/Rune-armour-set-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

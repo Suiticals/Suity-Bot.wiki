@@ -152,3 +152,16 @@
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make a fire](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-a-fire-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/824750620439216139.png width=20 height=20> [Dwarven furnace](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-furnace-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Oak fire](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Willow fire](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Maple fire](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Yew fire](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Magic fire](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Teak fire](https://github.com/Suiticals/Suity-Bot/wiki/Teak-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Mahogany fire](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Acadia fire](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fire-(Item)) recipe
+
+

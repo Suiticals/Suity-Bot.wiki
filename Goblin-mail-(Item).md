@@ -11,6 +11,11 @@ Item level: 3
 
 * <img src=https://cdn.discordapp.com/emojis/661749002068557827.png width=20 height=20> [Goblin platebody](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-platebody-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679062923146035240.png width=20 height=20> [Goblin](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -11,6 +11,11 @@ Item level: 34
 
 * <img src=https://cdn.discordapp.com/emojis/663135962636877844.png width=20 height=20> [Ranarr plant](https://github.com/Suiticals/Suity-Bot/wiki/Ranarr-plant-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

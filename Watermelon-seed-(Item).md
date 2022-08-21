@@ -11,6 +11,11 @@ Item level: 37
 
 * <img src=https://cdn.discordapp.com/emojis/663139260580364315.png width=20 height=20> [Watermelon field](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-field-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

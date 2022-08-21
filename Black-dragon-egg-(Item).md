@@ -36,6 +36,12 @@ One of the following items will be rolled:
 
 * <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786975825140383754.png width=20 height=20> [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786601279602032642.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Monster)) kills (regular loot)
+
+
 ## Tags
 
 `Breeding` 

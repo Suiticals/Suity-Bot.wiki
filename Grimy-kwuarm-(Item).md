@@ -16,6 +16,11 @@ Item level: 54
 *  [Super archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-archaeology-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787708013426376754.png width=20 height=20> [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=20 height=20> [Kwuarm plant](https://github.com/Suiticals/Suity-Bot/wiki/Kwuarm-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

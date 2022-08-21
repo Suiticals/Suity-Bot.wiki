@@ -11,6 +11,11 @@ Item level: 20
 
 *  [Frog leather](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Big frog](https://github.com/Suiticals/Suity-Bot/wiki/Big-frog-(Monster)) kills (skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

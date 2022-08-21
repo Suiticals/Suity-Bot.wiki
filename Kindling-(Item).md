@@ -11,3 +11,8 @@ Item level: 65
 
 * <img src=https://cdn.discordapp.com/emojis/836345678447771720.png width=20 height=20> [Charred kindling](https://github.com/Suiticals/Suity-Bot/wiki/Charred-kindling-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/836345678719483935.png width=20 height=20> [Overgrown idol](https://github.com/Suiticals/Suity-Bot/wiki/Overgrown-idol-(Item)) recipe
+
+

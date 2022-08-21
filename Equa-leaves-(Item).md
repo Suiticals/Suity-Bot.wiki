@@ -17,6 +17,11 @@ Item level: 60
 * <img src=https://cdn.discordapp.com/emojis/787071991177412668.png width=20 height=20> [Tangled toad legs gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-toad-legs-gnomebowl-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991151722526.png width=20 height=20> [Chocolate bomb gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-bomb-gnomebowl-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786963137365934110.png width=20 height=20> [Equa bush](https://github.com/Suiticals/Suity-Bot/wiki/Equa-bush-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

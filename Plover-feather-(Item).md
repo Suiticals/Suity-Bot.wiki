@@ -22,3 +22,8 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (hard)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(hard)-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952707604481.png width=20 height=20> [Plover bird](https://github.com/Suiticals/Suity-Bot/wiki/Plover-bird-(Item)) recipe
+
+

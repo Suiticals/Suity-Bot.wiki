@@ -15,6 +15,11 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/857741246889721867.png width=20 height=20> [Uzerian djinn amulet](https://github.com/Suiticals/Suity-Bot/wiki/Uzerian-djinn-amulet-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag-(Lootbox)) lootbox.
+
+
 ## Tags
 
 `Melee` `Ranged` `Mage` `Paladin` 

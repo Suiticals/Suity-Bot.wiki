@@ -35,3 +35,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786975773104799764.png width=20 height=20> [Baby Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-Zanarian-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975773104799764.png width=20 height=20> [Elder Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Zanarian-zygomite-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786975773104799764.png width=20 height=20> [Baby Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-Zanarian-zygomite-(Item)) recipe
+
+

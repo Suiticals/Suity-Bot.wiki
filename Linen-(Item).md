@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/857741247007162458.png width=20 height=20> [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-mummy-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855132226886041619.png width=20 height=20> [Mummy](https://github.com/Suiticals/Suity-Bot/wiki/Mummy-(Monster)) kills (regular loot)
+
+

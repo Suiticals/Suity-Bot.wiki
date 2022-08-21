@@ -25,6 +25,11 @@ This item provides the following buffs when equipped:
 
 * <img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107238166579.png width=20 height=20> [Cave horror](https://github.com/Suiticals/Suity-Bot/wiki/Cave-horror-(Monster)) kills (regular loot)
+
+
 ## Tags
 
 `Melee` 

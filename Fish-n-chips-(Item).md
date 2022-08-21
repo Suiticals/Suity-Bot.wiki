@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/989983319817060403.png width=20 height=20> [Sir Tiffy](https://github.com/Suiticals/Suity-Bot/wiki/Sir-Tiffy-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/989982826294280212.png width=20 height=20> [Wydin's food store](https://github.com/Suiticals/Suity-Bot/wiki/Wydin's-food-store-(Item)) recipe
+
+

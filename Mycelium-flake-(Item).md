@@ -11,3 +11,8 @@
 * <img src=https://cdn.discordapp.com/emojis/666407105527283723.png width=20 height=20> [Mycelium poncho](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-poncho-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/666407129896321056.png width=20 height=20> [Mycelium leggings](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-leggings-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Fungal rodent](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-rodent-(Monster)) kills (regular loot)
+
+

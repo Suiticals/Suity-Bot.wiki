@@ -14,3 +14,8 @@ Item level: 56
 * <img src=https://cdn.discordapp.com/emojis/824710829944471652.png width=20 height=20> [Kyatt top](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-top-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710828904153108.png width=20 height=20> [Kyatt legs](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-legs-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824710830079344691.png width=20 height=20> [Sabre-toothed kyatt](https://github.com/Suiticals/Suity-Bot/wiki/Sabre-toothed-kyatt-(Item)) recipe
+
+

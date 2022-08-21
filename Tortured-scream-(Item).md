@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Banshee](https://github.com/Suiticals/Suity-Bot/wiki/Banshee-(Monster)) kills (regular loot)
+
+

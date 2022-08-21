@@ -9,3 +9,10 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Jackalope-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream bunny](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-bunny-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail bunny](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-bunny-(Item)) recipe
+
+

@@ -11,6 +11,11 @@ Item level: 11
 
 * <img src=https://cdn.discordapp.com/emojis/665791170231664690.png width=20 height=20> [Marigold plant](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-plant-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

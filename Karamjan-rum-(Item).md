@@ -11,3 +11,8 @@
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Port Sarim Pirate Ship Heist](https://github.com/Suiticals/Suity-Bot/wiki/Port-Sarim-Pirate-Ship-Heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Dwarven mine shaft](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-mine-shaft-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712440290538946631.png width=20 height=20> [Trader crew ship](https://github.com/Suiticals/Suity-Bot/wiki/Trader-crew-ship-(Item)) recipe
+
+

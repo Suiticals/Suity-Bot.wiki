@@ -14,3 +14,8 @@
 * <img src=https://cdn.discordapp.com/emojis/789946836039237662.png width=20 height=20> [Grifolic wand](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789946836760526878.png width=20 height=20> [Grifolic orb](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-orb-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifalopine](https://github.com/Suiticals/Suity-Bot/wiki/Grifalopine-(Monster)) kills (regular loot)
+
+

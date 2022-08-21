@@ -37,3 +37,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik calf](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-calf-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Elder fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-fremennik-yak-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik calf](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-calf-(Item)) recipe
+
+

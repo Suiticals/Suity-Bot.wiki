@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787689029617451029.png width=20 height=20> [Super firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-firemaking-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679063987517784070.png width=20 height=20> [Pyrefiend](https://github.com/Suiticals/Suity-Bot/wiki/Pyrefiend-(Monster)) kills (regular loot)
+
+

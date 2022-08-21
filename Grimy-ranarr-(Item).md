@@ -17,6 +17,11 @@ Item level: 34
 * <img src=https://cdn.discordapp.com/emojis/787708013506723840.png width=20 height=20> [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787688491593105428.png width=20 height=20> [Antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Antifire-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663135962636877844.png width=20 height=20> [Ranarr plant](https://github.com/Suiticals/Suity-Bot/wiki/Ranarr-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

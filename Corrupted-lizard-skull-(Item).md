@@ -9,3 +9,10 @@
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952724250684.png width=20 height=20> [Umbral akh](https://github.com/Suiticals/Suity-Bot/wiki/Umbral-akh-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952689778732.png width=20 height=20> [Corrupted lizard](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-lizard-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952674050108.png width=20 height=20> [Crocodile akh](https://github.com/Suiticals/Suity-Bot/wiki/Crocodile-akh-(Monster)) kills (regular loot)
+
+

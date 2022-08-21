@@ -9,3 +9,9 @@
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952724250684.png width=20 height=20> [Umbral akh](https://github.com/Suiticals/Suity-Bot/wiki/Umbral-akh-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952703279124.png width=20 height=20> [Corrupted kalphite](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-kalphite-(Monster)) kills (regular loot)
+
+

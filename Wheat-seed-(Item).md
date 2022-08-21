@@ -11,6 +11,11 @@ Item level: 2
 
 * <img src=https://cdn.discordapp.com/emojis/663809258567106569.png width=20 height=20> [Wheat field](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-field-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -13,6 +13,11 @@ Item level: 15
 * <img src=https://cdn.discordapp.com/emojis/679122038375317523.png width=20 height=20> [Woodland camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-legs-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Drying runestones](https://github.com/Suiticals/Suity-Bot/wiki/Drying-runestones-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678356698787741706.png width=20 height=20> [Common kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Common-kebbit-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

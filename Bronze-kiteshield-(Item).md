@@ -36,6 +36,11 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 34
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678356346801750025.png width=20 height=20> [Bronze armour set](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-armour-set-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

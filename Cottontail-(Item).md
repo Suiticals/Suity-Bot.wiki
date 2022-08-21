@@ -9,3 +9,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-rabbit-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Elder Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Piscatorian-cottontail-rabbit-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Jackalope-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Elder Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Jackalope-(Item)) recipe
+
+

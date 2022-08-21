@@ -14,3 +14,8 @@ Item level: 69
 * <img src=https://cdn.discordapp.com/emojis/824710830054309908.png width=20 height=20> [Larupia top](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-top-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710823099760721.png width=20 height=20> [Larupia legs](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-legs-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Spined larupia](https://github.com/Suiticals/Suity-Bot/wiki/Spined-larupia-(Item)) recipe
+
+

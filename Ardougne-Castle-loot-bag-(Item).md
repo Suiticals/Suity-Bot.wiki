@@ -8,6 +8,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Karamja Skull Temple heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Karamja-Skull-Temple-heist-planning-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-Heist-(Item)) recipe
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

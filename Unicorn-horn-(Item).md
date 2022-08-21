@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824750617594429451.png width=20 height=20> [Unicorn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-(Monster)) kills (skinning loot)
+
+

@@ -10,3 +10,9 @@
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor Heist](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-Heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre slayer](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-slayer-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712437879615389747.png width=20 height=20> [Farmer's fence](https://github.com/Suiticals/Suity-Bot/wiki/Farmer's-fence-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag-(Lootbox)) lootbox.
+
+

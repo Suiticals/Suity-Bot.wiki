@@ -58,3 +58,116 @@
 * <img src=https://cdn.discordapp.com/emojis/852661378799763497.png width=20 height=20> [Orange flame stock](https://github.com/Suiticals/Suity-Bot/wiki/Orange-flame-stock-(Item))  sold in the shop for  500,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 * <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Item))  sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 400 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/679062774768467979.png width=20 height=20> [Human](https://github.com/Suiticals/Suity-Bot/wiki/Human-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/957375079350673479.png width=20 height=20> [Rat](https://github.com/Suiticals/Suity-Bot/wiki/Rat-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679062802668978206.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679062831890432020.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679062872952668170.png width=20 height=20> [Cave crawler](https://github.com/Suiticals/Suity-Bot/wiki/Cave-crawler-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679062923146035240.png width=20 height=20> [Goblin](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679062958428520460.png width=20 height=20> [Imp](https://github.com/Suiticals/Suity-Bot/wiki/Imp-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679063003387265042.png width=20 height=20> [Cave slime](https://github.com/Suiticals/Suity-Bot/wiki/Cave-slime-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107355344917.png width=20 height=20> [Wall beast](https://github.com/Suiticals/Suity-Bot/wiki/Wall-beast-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679063066729775124.png width=20 height=20> [Mutated zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Mutated-zygomite-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Fungal rodent](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-rodent-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679063207591018507.png width=20 height=20> [Samite spider](https://github.com/Suiticals/Suity-Bot/wiki/Samite-spider-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679063987517784070.png width=20 height=20> [Pyrefiend](https://github.com/Suiticals/Suity-Bot/wiki/Pyrefiend-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064001203798028.png width=20 height=20> [Ogre shaman](https://github.com/Suiticals/Suity-Bot/wiki/Ogre-shaman-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064028219179023.png width=20 height=20> [Yak](https://github.com/Suiticals/Suity-Bot/wiki/Yak-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107404759040.png width=20 height=20> [Hill giant](https://github.com/Suiticals/Suity-Bot/wiki/Hill-giant-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Big frog](https://github.com/Suiticals/Suity-Bot/wiki/Big-frog-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064081982029834.png width=20 height=20> [Giant bat](https://github.com/Suiticals/Suity-Bot/wiki/Giant-bat-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064099119824948.png width=20 height=20> [Jelly](https://github.com/Suiticals/Suity-Bot/wiki/Jelly-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/789934593930690611.png width=20 height=20> [Fungal mage](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-mage-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107312484352.png width=20 height=20> [Ice warrior](https://github.com/Suiticals/Suity-Bot/wiki/Ice-warrior-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/681160726563651691.png width=20 height=20> [Cockroach soldier](https://github.com/Suiticals/Suity-Bot/wiki/Cockroach-soldier-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107338174484.png width=20 height=20> [Ice giant](https://github.com/Suiticals/Suity-Bot/wiki/Ice-giant-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064154426048514.png width=20 height=20> [Lizardman](https://github.com/Suiticals/Suity-Bot/wiki/Lizardman-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107154149407.png width=20 height=20> [Cave goblin](https://github.com/Suiticals/Suity-Bot/wiki/Cave-goblin-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/681160726731030537.png width=20 height=20> [Giant snake](https://github.com/Suiticals/Suity-Bot/wiki/Giant-snake-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/789934594073559050.png width=20 height=20> [Killerwatt](https://github.com/Suiticals/Suity-Bot/wiki/Killerwatt-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Banshee](https://github.com/Suiticals/Suity-Bot/wiki/Banshee-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064536598446091.png width=20 height=20> [Dagonhai monk](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-monk-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599106956230707.png width=20 height=20> [Moss giant](https://github.com/Suiticals/Suity-Bot/wiki/Moss-giant-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107053617213.png width=20 height=20> [Basilisk](https://github.com/Suiticals/Suity-Bot/wiki/Basilisk-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064569527926785.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064603170308096.png width=20 height=20> [Nechryael](https://github.com/Suiticals/Suity-Bot/wiki/Nechryael-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064627346407464.png width=20 height=20> [Elder druid](https://github.com/Suiticals/Suity-Bot/wiki/Elder-druid-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064674599174163.png width=20 height=20> [Ent](https://github.com/Suiticals/Suity-Bot/wiki/Ent-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107330179132.png width=20 height=20> [Warped terrorbird](https://github.com/Suiticals/Suity-Bot/wiki/Warped-terrorbird-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107337650207.png width=20 height=20> [Fire giant](https://github.com/Suiticals/Suity-Bot/wiki/Fire-giant-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifalopine](https://github.com/Suiticals/Suity-Bot/wiki/Grifalopine-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107355475988.png width=20 height=20> [Gargoyle](https://github.com/Suiticals/Suity-Bot/wiki/Gargoyle-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679064712658550786.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599106889777175.png width=20 height=20> [Jungle strykewyrm](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-strykewyrm-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107246424074.png width=20 height=20> [Lesser demon](https://github.com/Suiticals/Suity-Bot/wiki/Lesser-demon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107280109578.png width=20 height=20> [Warped tortoise](https://github.com/Suiticals/Suity-Bot/wiki/Warped-tortoise-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107238166579.png width=20 height=20> [Cave horror](https://github.com/Suiticals/Suity-Bot/wiki/Cave-horror-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107236986931.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107195174982.png width=20 height=20> [Greater demon](https://github.com/Suiticals/Suity-Bot/wiki/Greater-demon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599106965405698.png width=20 height=20> [Bronze dragon](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-dragon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599106868936705.png width=20 height=20> [Tzhaar](https://github.com/Suiticals/Suity-Bot/wiki/Tzhaar-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107187441704.png width=20 height=20> [Skeletal wyvern](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-wyvern-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786601279602032642.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107149561857.png width=20 height=20> [Desert strykewyrm](https://github.com/Suiticals/Suity-Bot/wiki/Desert-strykewyrm-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107229253643.png width=20 height=20> [Iron dragon](https://github.com/Suiticals/Suity-Bot/wiki/Iron-dragon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107136323634.png width=20 height=20> [Black demon](https://github.com/Suiticals/Suity-Bot/wiki/Black-demon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107178266654.png width=20 height=20> [Steel dragon](https://github.com/Suiticals/Suity-Bot/wiki/Steel-dragon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107183247370.png width=20 height=20> [Hellhound](https://github.com/Suiticals/Suity-Bot/wiki/Hellhound-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599106998960159.png width=20 height=20> [Dust devil](https://github.com/Suiticals/Suity-Bot/wiki/Dust-devil-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/786599106897248288.png width=20 height=20> [Spiritual mage](https://github.com/Suiticals/Suity-Bot/wiki/Spiritual-mage-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/824750617594429451.png width=20 height=20> [Unicorn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/838517291011801128.png width=20 height=20> [Living rock protector](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-protector-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952770256946.png width=20 height=20> [Corrupted scorpion](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-scorpion-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952483995679.png width=20 height=20> [Corrupted scarab](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-scarab-(Monster)) kills (regular loot)
+*  [Ice strykewyrm](https://github.com/Suiticals/Suity-Bot/wiki/Ice-strykewyrm-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952689778732.png width=20 height=20> [Corrupted lizard](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-lizard-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952703279124.png width=20 height=20> [Corrupted kalphite](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-kalphite-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952694104145.png width=20 height=20> [Tormented demon](https://github.com/Suiticals/Suity-Bot/wiki/Tormented-demon-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952720056390.png width=20 height=20> [Corrupted dust devil](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-dust-devil-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855132226886041619.png width=20 height=20> [Mummy](https://github.com/Suiticals/Suity-Bot/wiki/Mummy-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952983773184.png width=20 height=20> [Salawa akh](https://github.com/Suiticals/Suity-Bot/wiki/Salawa-akh-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855132226865332255.png width=20 height=20> [Corrupted pit scabarite](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-pit-scabarite-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952522661921.png width=20 height=20> [Feline akh](https://github.com/Suiticals/Suity-Bot/wiki/Feline-akh-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952375205889.png width=20 height=20> [Scarab akh](https://github.com/Suiticals/Suity-Bot/wiki/Scarab-akh-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952674050108.png width=20 height=20> [Crocodile akh](https://github.com/Suiticals/Suity-Bot/wiki/Crocodile-akh-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952597241866.png width=20 height=20> [Gorilla akh](https://github.com/Suiticals/Suity-Bot/wiki/Gorilla-akh-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952724250684.png width=20 height=20> [Umbral akh](https://github.com/Suiticals/Suity-Bot/wiki/Umbral-akh-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/679062802668978206.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679062831890432020.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679062958428520460.png width=20 height=20> [Imp](https://github.com/Suiticals/Suity-Bot/wiki/Imp-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679063207591018507.png width=20 height=20> [Samite spider](https://github.com/Suiticals/Suity-Bot/wiki/Samite-spider-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679064028219179023.png width=20 height=20> [Yak](https://github.com/Suiticals/Suity-Bot/wiki/Yak-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Big frog](https://github.com/Suiticals/Suity-Bot/wiki/Big-frog-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679064081982029834.png width=20 height=20> [Giant bat](https://github.com/Suiticals/Suity-Bot/wiki/Giant-bat-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/681160726563651691.png width=20 height=20> [Cockroach soldier](https://github.com/Suiticals/Suity-Bot/wiki/Cockroach-soldier-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679064154426048514.png width=20 height=20> [Lizardman](https://github.com/Suiticals/Suity-Bot/wiki/Lizardman-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/681160726731030537.png width=20 height=20> [Giant snake](https://github.com/Suiticals/Suity-Bot/wiki/Giant-snake-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679064569527926785.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679064712658550786.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/786599107236986931.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/786601279602032642.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Monster)) kills (skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/824750617594429451.png width=20 height=20> [Unicorn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-(Monster)) kills (skinning loot)
+* `.daily` after <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [World gate](https://github.com/Suiticals/Suity-Bot/wiki/World-gate-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Al Kharid loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Al-Kharid-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Pollnivneach loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Pirate loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [White Knight loot bag](https://github.com/Suiticals/Suity-Bot/wiki/White-Knight-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Varrock Library loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Grand Tree loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Grand-Tree-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Ardougne Castle loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Skull Temple loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Skull-Temple-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Wizard's guild loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=20 height=20> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering-(Lootbox)) lootbox.
+
+

@@ -36,3 +36,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Vanilla calf](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-calf-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Elder vanilla cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-vanilla-cow-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Vanilla calf](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-calf-(Item)) recipe
+
+

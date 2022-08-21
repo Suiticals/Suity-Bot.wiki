@@ -11,6 +11,11 @@ Item level: 39
 
 * <img src=https://cdn.discordapp.com/emojis/663136161992146963.png width=20 height=20> [Toadflax plant](https://github.com/Suiticals/Suity-Bot/wiki/Toadflax-plant-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

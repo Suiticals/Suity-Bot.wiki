@@ -35,3 +35,11 @@
 * <img src=https://cdn.discordapp.com/emojis/860931756181815326.png width=20 height=20> [Fennec fox](https://github.com/Suiticals/Suity-Bot/wiki/Fennec-fox-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Master baiter](https://github.com/Suiticals/Suity-Bot/wiki/Master-baiter-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (regular loot)
+* `.daily` after <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Master baiter](https://github.com/Suiticals/Suity-Bot/wiki/Master-baiter-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=20 height=20> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering-(Lootbox)) lootbox.
+
+

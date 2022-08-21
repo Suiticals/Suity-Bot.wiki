@@ -37,6 +37,12 @@ One of the following items will be rolled:
 
 * <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Spirit yak](https://github.com/Suiticals/Suity-Bot/wiki/Spirit-yak-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik calf](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-calf-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Spirit calf](https://github.com/Suiticals/Suity-Bot/wiki/Spirit-calf-(Item)) recipe
+
+
 ## Tags
 
 `Breeding` 

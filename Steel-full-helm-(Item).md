@@ -37,6 +37,11 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 52
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 30
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678356390007537684.png width=20 height=20> [Steel armour set](https://github.com/Suiticals/Suity-Bot/wiki/Steel-armour-set-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

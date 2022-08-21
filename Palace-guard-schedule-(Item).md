@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Al Kharid Palace Heist](https://github.com/Suiticals/Suity-Bot/wiki/Al-Kharid-Palace-Heist-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712439050925113344.png width=20 height=20> [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard-(Item)) recipe
+
+

@@ -10,3 +10,8 @@
 * <img src=https://cdn.discordapp.com/emojis/712443271338786818.png width=20 height=20> [Cairn isle chest](https://github.com/Suiticals/Suity-Bot/wiki/Cairn-isle-chest-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Karamja Skull Temple Heist](https://github.com/Suiticals/Suity-Bot/wiki/Karamja-Skull-Temple-Heist-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712443209451831386.png width=20 height=20> [Brimhaven pirate](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-pirate-(Item)) recipe
+
+

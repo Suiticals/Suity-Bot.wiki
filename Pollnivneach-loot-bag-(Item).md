@@ -8,6 +8,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Port Sarim Pirate Ship heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Port-Sarim-Pirate-Ship-heist-planning-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Pollnivneach Mayor's House Heist](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-Mayor's-House-Heist-(Item)) recipe
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

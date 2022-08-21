@@ -16,6 +16,11 @@
 * <img src=https://cdn.discordapp.com/emojis/789940140621037578.png width=20 height=20> [Imp horn wand](https://github.com/Suiticals/Suity-Bot/wiki/Imp-horn-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140788678706.png width=20 height=20> [Imphide book](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-book-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/679062958428520460.png width=20 height=20> [Imp](https://github.com/Suiticals/Suity-Bot/wiki/Imp-(Monster)) kills (skinning loot)
+
+
 ## Tags
 
 `Cloth` 

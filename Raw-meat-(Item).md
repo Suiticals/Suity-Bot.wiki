@@ -40,6 +40,13 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/709165907846365274.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Skin a rat](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Skin-a-rat-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/957375079350673479.png width=20 height=20> [Rat](https://github.com/Suiticals/Suity-Bot/wiki/Rat-(Monster)) kills (guaranteed skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679062802668978206.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Monster)) kills (guaranteed skinning loot)
+* <img src=https://cdn.discordapp.com/emojis/679062831890432020.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Monster)) kills (guaranteed skinning loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Engineering](https://github.com/Suiticals/Suity-Bot/wiki/Engineering-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/808817057537851433.png width=20 height=20> [Keldagrim library](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-library-(Item)) recipe
+
+

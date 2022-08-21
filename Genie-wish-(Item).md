@@ -4,6 +4,11 @@
 
 * [ ] This item cannot be traded on the Grand Exchange.
 * [ ] This item cannot be sold to the Shop.
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (guaranteed loot)
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

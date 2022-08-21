@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/712441597937057802.png width=20 height=20> [Mahogany chest](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-chest-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/712441559983063051.png width=20 height=20> [Gnome](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-(Item)) recipe
+
+

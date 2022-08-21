@@ -15,6 +15,11 @@ Item level: 14
 * <img src=https://cdn.discordapp.com/emojis/787708298928586802.png width=20 height=20> [Melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Melee-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/663134982197215262.png width=20 height=20> [Guam plant](https://github.com/Suiticals/Suity-Bot/wiki/Guam-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/857741246889721867.png width=20 height=20> [Uzerian djinn amulet](https://github.com/Suiticals/Suity-Bot/wiki/Uzerian-djinn-amulet-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (regular loot)
+
+

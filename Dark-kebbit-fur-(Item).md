@@ -19,6 +19,11 @@ Item level: 32
 * <img src=https://cdn.discordapp.com/emojis/789940140809912351.png width=20 height=20> [Apprentice wand](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140813844520.png width=20 height=20> [Apprentice book](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-book-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358476338102292.png width=20 height=20> [Dark kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

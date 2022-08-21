@@ -18,3 +18,9 @@ Item level: 5
 * <img src=https://cdn.discordapp.com/emojis/789940140893929512.png width=20 height=20> [Wizard wand](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140755779614.png width=20 height=20> [Wizard book](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-book-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White sheep](https://github.com/Suiticals/Suity-Bot/wiki/White-sheep-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [Elder white sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-white-sheep-(Item)) recipe
+
+

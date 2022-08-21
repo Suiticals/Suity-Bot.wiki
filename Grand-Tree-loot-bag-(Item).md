@@ -8,6 +8,11 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-heist-planning-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Gnome Stronghold Grand Tree Heist](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-Stronghold-Grand-Tree-Heist-(Item)) recipe
+
+
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.

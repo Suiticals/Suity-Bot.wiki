@@ -11,6 +11,11 @@ Item level: 68
 
 * <img src=https://cdn.discordapp.com/emojis/679122206319706152.png width=20 height=20> [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358423171235860.png width=20 height=20> [Spotted kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-kebbit-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

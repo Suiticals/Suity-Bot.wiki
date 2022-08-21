@@ -11,6 +11,11 @@ Item level: 17
 
 * <img src=https://cdn.discordapp.com/emojis/787700511431720980.png width=20 height=20> [Fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-potion-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/665791210576805908.png width=20 height=20> [Nasturtium plant](https://github.com/Suiticals/Suity-Bot/wiki/Nasturtium-plant-(Item)) recipe
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

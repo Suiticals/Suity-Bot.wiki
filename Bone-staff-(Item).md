@@ -7,6 +7,11 @@ Item level: 28
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the shop for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 200
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599107154149407.png width=20 height=20> [Cave goblin](https://github.com/Suiticals/Suity-Bot/wiki/Cave-goblin-(Monster)) kills (regular loot)
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

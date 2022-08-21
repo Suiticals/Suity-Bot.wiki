@@ -23,3 +23,8 @@
 * <img src=https://cdn.discordapp.com/emojis/836357580614795295.png width=20 height=20> [Lumberjack boots](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-boots-(Item))  sold in the shop for  630 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 * <img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Lumberjack gloves](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-gloves-(Item))  sold in the shop for  630 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Skull Temple loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Skull-Temple-loot-bag-(Lootbox)) lootbox.
+
+

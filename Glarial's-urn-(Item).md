@@ -9,3 +9,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786599107337650207.png width=20 height=20> [Waterfall dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Waterfall-dungeon-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Ardougne Castle loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-loot-bag-(Lootbox)) lootbox.
+
+
