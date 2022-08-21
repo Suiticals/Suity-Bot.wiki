@@ -21,3 +21,8 @@
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Harboured soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Harboured-soul-obelisk-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos upper lower division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-upper-lower-division-(Research)) research
 
+## Daily
+
+This research adds the following to your `.daily` command:
+
+* <img src=https://cdn.discordapp.com/emojis/857741247116869673.png width=20 height=20> [Fragmented soul](https://github.com/Suiticals/Suity-Bot/wiki/Fragmented-soul-(Item)): 20

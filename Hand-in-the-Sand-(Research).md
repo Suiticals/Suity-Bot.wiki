@@ -13,3 +13,8 @@ Bert the sandman in Yanille is in a spot of bother. A mysterious severed hand ha
 
 * <img src=https://cdn.discordapp.com/emojis/824710829190414357.png width=20 height=20> [Sandy hand](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-hand-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663135480803754009.png width=20 height=20> [Bucket of sand](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-sand-(Item)): 250
+## Daily
+
+This research adds the following to your `.daily` command:
+
+* <img src=https://cdn.discordapp.com/emojis/663135480803754009.png width=20 height=20> [Bucket of sand](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-sand-(Item)): 80

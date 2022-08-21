@@ -12,3 +12,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item)): 15,000
 * <img src=https://cdn.discordapp.com/emojis/857741247116869673.png width=20 height=20> [Fractured soul](https://github.com/Suiticals/Suity-Bot/wiki/Fractured-soul-(Item)): 1
+## Daily
+
+This research adds the following to your `.daily` command:
+
+* <img src=https://cdn.discordapp.com/emojis/857741247116869673.png width=20 height=20> [Fragmented soul](https://github.com/Suiticals/Suity-Bot/wiki/Fragmented-soul-(Item)): 20

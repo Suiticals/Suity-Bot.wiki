@@ -11,3 +11,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/860931755817435197.png width=20 height=20> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark-(Item)): 50
+## Daily
+
+This research adds the following to your `.daily` command:
+
+* <img src=https://cdn.discordapp.com/emojis/860931755817435197.png width=20 height=20> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark-(Item)): 50

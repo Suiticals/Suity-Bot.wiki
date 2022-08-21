@@ -12,3 +12,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 300,000
+## Daily
+
+This research adds the following to your `.daily` command:
+
+* <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Pantheon relic](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-relic-(Item)): 100

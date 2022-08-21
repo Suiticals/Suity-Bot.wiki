@@ -11,3 +11,8 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item)): 10,000
+## Daily
+
+This research adds the following to your `.daily` command:
+
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract fragment](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-fragment-(Item)): 100

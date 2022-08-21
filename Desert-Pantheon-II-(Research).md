@@ -16,3 +16,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert Pantheon III](https://github.com/Suiticals/Suity-Bot/wiki/Desert-Pantheon-III-(Research)) research
 
+## Daily
+
+This research adds the following to your `.daily` command:
+
+* <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Pantheon relic](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-relic-(Item)): 100

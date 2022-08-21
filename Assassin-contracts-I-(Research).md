@@ -15,3 +15,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassin contracts II](https://github.com/Suiticals/Suity-Bot/wiki/Assassin-contracts-II-(Research)) research
 
+## Daily
+
+This research adds the following to your `.daily` command:
+
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract fragment](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-fragment-(Item)): 100
