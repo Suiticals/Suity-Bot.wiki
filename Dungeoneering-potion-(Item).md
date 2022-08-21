@@ -31,6 +31,10 @@ Time: 3 seconds
 
 *  [Super dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-dungeoneering-potion-(Item)) recipe
 
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

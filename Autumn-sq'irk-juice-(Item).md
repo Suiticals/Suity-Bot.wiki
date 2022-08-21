@@ -31,6 +31,10 @@ Time: 20 seconds
 
 * <img src=https://cdn.discordapp.com/emojis/786703772645982248.png width=20 height=20> [Fallfaced sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sq'irk-juice-(Item)) recipe
 
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

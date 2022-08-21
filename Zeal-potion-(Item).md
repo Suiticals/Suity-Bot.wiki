@@ -32,6 +32,10 @@ Time: 3 seconds
 
 * <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item)) recipe
 
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

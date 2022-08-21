@@ -8,3 +8,19 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-heist-planning-(Research)) research
 
+## Lootbox
+
+This item is a lootbox and can be rolled using the `.use` command.
+
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 3,000 (10%)
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 3,500 (10%)
+* <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Item)): 1 (20%)
+* <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Item)): 2 (10%)
+* <img src=https://cdn.discordapp.com/emojis/787679133231743016.png width=20 height=20> [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-gembox-(Item)): 1 (10%)
+* <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Gianne's cook book](https://github.com/Suiticals/Suity-Bot/wiki/Gianne's-cook-book-(Item)): 1 (1%)
+* <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Blurberry's cocktail book](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry's-cocktail-book-(Item)): 1 (1%)
+* <img src=https://cdn.discordapp.com/emojis/787681337645465630.png width=20 height=20> [Lime seed](https://github.com/Suiticals/Suity-Bot/wiki/Lime-seed-(Item)): 10 (10%)
+* <img src=https://cdn.discordapp.com/emojis/787681514363027476.png width=20 height=20> [Lemon seed](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-seed-(Item)): 10 (10%)
+* <img src=https://cdn.discordapp.com/emojis/663139293941989447.png width=20 height=20> [Equa leaf seed](https://github.com/Suiticals/Suity-Bot/wiki/Equa-leaf-seed-(Item)): 10 (10%)
+* <img src=https://cdn.discordapp.com/emojis/786711165266690139.png width=20 height=20> [Crystal chime](https://github.com/Suiticals/Suity-Bot/wiki/Crystal-chime-(Item)): 1 (6%)
+* <img src=https://cdn.discordapp.com/emojis/786711165506027550.png width=20 height=20> [Toad's legs](https://github.com/Suiticals/Suity-Bot/wiki/Toad's-legs-(Item)): 1 (2%)

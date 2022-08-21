@@ -31,6 +31,10 @@ Time: 3 seconds
 
 * <img src=https://cdn.discordapp.com/emojis/787695173861638204.png width=20 height=20> [Super defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-defence-potion-(Item)) recipe
 
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

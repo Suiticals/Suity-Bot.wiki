@@ -31,6 +31,10 @@ Time: 20 seconds
 
 * <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winterwold sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-sq'irk-juice-(Item)) recipe
 
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

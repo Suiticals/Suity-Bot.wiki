@@ -16,3 +16,7 @@
 * <img src=https://cdn.discordapp.com/emojis/855130952724250684.png width=20 height=20> [Umbral akh](https://github.com/Suiticals/Suity-Bot/wiki/Umbral-akh-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855130952467873823.png width=20 height=20> [Imperial warrior akh](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-warrior-akh-(Monster)) kills
 
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+

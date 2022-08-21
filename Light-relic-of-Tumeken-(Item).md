@@ -23,3 +23,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert pantheon](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pantheon-(Research)) research completed.
 
 
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+
