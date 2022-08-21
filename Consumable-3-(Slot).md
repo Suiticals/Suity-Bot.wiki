@@ -14,7 +14,8 @@
 The following items are equippable in this slot:
 
 Item|Stats|Buff
--|-|-<img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp-(Item))|* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> 2<br>|
+-|-|-
+<img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp-(Item))|* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> 2<br>|
 <img src=https://cdn.discordapp.com/emojis/661749192162672652.png width=20 height=20> [Raw meat](https://github.com/Suiticals/Suity-Bot/wiki/Raw-meat-(Item))|* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> 1<br>|
 <img src=https://cdn.discordapp.com/emojis/661749024914800689.png width=20 height=20> [Meat](https://github.com/Suiticals/Suity-Bot/wiki/Meat-(Item))|* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> 2<br>|
 <img src=https://cdn.discordapp.com/emojis/663808814105231372.png width=20 height=20> [Raw crayfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-crayfish-(Item))|* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> 1<br>|

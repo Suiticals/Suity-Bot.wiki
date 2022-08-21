@@ -10,7 +10,8 @@
 The following items are equippable in this slot:
 
 Item|Stats|Buff
--|-|-<img src=https://cdn.discordapp.com/emojis/797290614902226944.png width=20 height=20> [Slice](https://github.com/Suiticals/Suity-Bot/wiki/Slice-(Item))||
+-|-|-
+<img src=https://cdn.discordapp.com/emojis/797290614902226944.png width=20 height=20> [Slice](https://github.com/Suiticals/Suity-Bot/wiki/Slice-(Item))||
 <img src=https://cdn.discordapp.com/emojis/797290614911533106.png width=20 height=20> [Kick](https://github.com/Suiticals/Suity-Bot/wiki/Kick-(Item))||
 <img src=https://cdn.discordapp.com/emojis/797290614751494155.png width=20 height=20> [Backhand](https://github.com/Suiticals/Suity-Bot/wiki/Backhand-(Item))||
 <img src=https://cdn.discordapp.com/emojis/797290614860414976.png width=20 height=20> [Berserk](https://github.com/Suiticals/Suity-Bot/wiki/Berserk-(Item))||
