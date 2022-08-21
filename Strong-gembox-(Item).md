@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the shop for the following:
+* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Sources
 
@@ -18,7 +18,7 @@
 * <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag-(Lootbox)) lootbox.
 * <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
 * <img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=20 height=20> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering-(Lootbox)) lootbox.
-*  [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-gembox-(Item))  sold in the shop for  5,000 x <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item))
+*  [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-gembox-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  5,000 x <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item))
 
 
 ## Lootbox

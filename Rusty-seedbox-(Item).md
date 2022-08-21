@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the shop for the following:
+* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
@@ -35,7 +35,7 @@
 * <img src=https://cdn.discordapp.com/emojis/786599107312484352.png width=20 height=20> [Ice warrior](https://github.com/Suiticals/Suity-Bot/wiki/Ice-warrior-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag-(Lootbox)) lootbox.
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
-*  [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item))  sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
+*  [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  1 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
 
 
 ## Lootbox

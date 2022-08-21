@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [ ] This item cannot be sold to the Shop.
+* [ ] This item cannot be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md).
 ## Sources
 
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993313194061.png width=20 height=20> [Bone bolt](https://github.com/Suiticals/Suity-Bot/wiki/Bone-bolt-(Item)) (common)

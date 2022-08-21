@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [ ] This item cannot be sold to the Shop.
+* [ ] This item cannot be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md).
 ## Sources
 
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/666408914174345226.png width=20 height=20> [Fungal visor](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-visor-(Item)) (guaranteed)

@@ -46,7 +46,7 @@ One of the following items will be rolled:
 * <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Strawberry calf](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-calf-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Vanilla calf](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-calf-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/679062831890432020.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Monster)) kills (regular loot)
-*  [Kandarin calf](https://github.com/Suiticals/Suity-Bot/wiki/Kandarin-calf-(Item))  sold in the shop for  25,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Kandarin calf](https://github.com/Suiticals/Suity-Bot/wiki/Kandarin-calf-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  25,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Tags

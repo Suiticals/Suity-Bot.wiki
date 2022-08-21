@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the shop for the following:
+* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
@@ -28,7 +28,7 @@ Time: 30 seconds
 
 ## Sources
 
-*  [Assassination contract (medium)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(medium)-(Item))  sold in the shop for  100 x <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract fragment](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-fragment-(Item))
+*  [Assassination contract (medium)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(medium)-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  100 x <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract fragment](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-fragment-(Item))
 
 
 ## Tags

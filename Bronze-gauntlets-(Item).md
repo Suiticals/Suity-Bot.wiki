@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the shop for the following:
+* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 200
 ## Equipment
 
@@ -20,11 +20,11 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 13
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/787101533530488853.png width=20 height=20> [Iron gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Iron-gauntlets-(Item))  sold in the shop for  5,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533656711169.png width=20 height=20> [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787101533530488853.png width=20 height=20> [Iron gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Iron-gauntlets-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  5,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533656711169.png width=20 height=20> [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets-(Item))
 
 ## Sources
 
-*  [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets-(Item))  sold in the shop for  2,500 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=20 height=20> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))
+*  [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  2,500 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=20 height=20> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))
 
 
 ## Tags

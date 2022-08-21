@@ -21,5 +21,5 @@
 * <img src=https://cdn.discordapp.com/emojis/836345678447771720.png width=20 height=20> [Charred kindling](https://github.com/Suiticals/Suity-Bot/wiki/Charred-kindling-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Hatchets](https://github.com/Suiticals/Suity-Bot/wiki/Hatchets-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/836357580531826738.png width=20 height=20> [To be a Lumberjack](https://github.com/Suiticals/Suity-Bot/wiki/To-be-a-Lumberjack-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item))  sold in the shop for  4,500 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  4,500 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 

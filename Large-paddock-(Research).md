@@ -17,5 +17,5 @@
 * <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=20 height=20> [Yak](https://github.com/Suiticals/Suity-Bot/wiki/Yak-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Dragon](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-(Collection)) collection
-* <img src=https://cdn.discordapp.com/emojis/786971837329965087.png width=20 height=20> [Kandarin calf](https://github.com/Suiticals/Suity-Bot/wiki/Kandarin-calf-(Item))  sold in the shop for  25,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837329965087.png width=20 height=20> [Kandarin calf](https://github.com/Suiticals/Suity-Bot/wiki/Kandarin-calf-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  25,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 

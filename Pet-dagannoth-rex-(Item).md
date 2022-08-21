@@ -3,4 +3,4 @@
 ## Details
 
 * [ ] This item cannot be traded on the Grand Exchange.
-* [ ] This item cannot be sold to the Shop.
+* [ ] This item cannot be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md).

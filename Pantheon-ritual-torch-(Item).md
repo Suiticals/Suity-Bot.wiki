@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the shop for the following:
+* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
@@ -17,14 +17,14 @@
 * <img src=https://cdn.discordapp.com/emojis/855130952753348608.png width=20 height=20> [Corrupted worker](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-worker-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855130952724250684.png width=20 height=20> [Umbral akh](https://github.com/Suiticals/Suity-Bot/wiki/Umbral-akh-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855130952467873823.png width=20 height=20> [Imperial warrior akh](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-warrior-akh-(Monster)) kills
-* <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) (2,000) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) (2,000) sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  1 x <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item))
 
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
 #### Shop
 
-The following items can be sold to the Shop for <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)):
+The following items can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)):
 
 * <img src=https://cdn.discordapp.com/emojis/786706363631403049.png width=20 height=20> [Racing boots](https://github.com/Suiticals/Suity-Bot/wiki/Racing-boots-(Item)): <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> 1
 * <img src=https://cdn.discordapp.com/emojis/857741246906236929.png width=20 height=20> [Black ibis mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-mask-(Item)): <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> 1

@@ -3,11 +3,11 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the shop for the following:
+* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Sources
 
-*  [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Item))  sold in the shop for  5 x <img src=https://cdn.discordapp.com/emojis/855097266585993276.png width=20 height=20> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab-(Item))
+*  [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  5 x <img src=https://cdn.discordapp.com/emojis/855097266585993276.png width=20 height=20> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab-(Item))
 
 
 ## Lootbox

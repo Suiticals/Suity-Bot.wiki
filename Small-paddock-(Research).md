@@ -17,5 +17,5 @@
 * <img src=https://cdn.discordapp.com/emojis/787052384403718236.png width=20 height=20> [Medium paddock](https://github.com/Suiticals/Suity-Bot/wiki/Medium-paddock-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Collection)) collection
-* <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny-(Item))  sold in the shop for  5,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+* <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  5,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 

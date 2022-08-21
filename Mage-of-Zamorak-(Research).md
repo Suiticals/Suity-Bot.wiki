@@ -17,5 +17,5 @@ A mysterious mage claims to hold knowledge of the abyss and makes you an offer t
 * <img src=https://cdn.discordapp.com/emojis/789924171358404629.png width=20 height=20> [Negative energy](https://github.com/Suiticals/Suity-Bot/wiki/Negative-energy-(Item)): 1,000
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item))  sold in the shop for  25 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  25 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
