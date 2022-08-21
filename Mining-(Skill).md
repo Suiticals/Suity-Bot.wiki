@@ -38,7 +38,7 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 80|<img src=https://cdn.discordapp.com/emojis/789924171295358976.png width=20 height=20> [Daeyalt essence](https://github.com/Suiticals/Suity-Bot/wiki/Daeyalt-essence-(Item))||0||
 ## Equipment
 
-Requirements|Item|Slot|Stats|Buff
+Skill<br>Requirements|Item|Slot|Stats|Buff
 -|-|-|-|-
 <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> 5<br>|<img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item))| [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)) speed: **60%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> 10<br>|<img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Item))| [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)) speed: **90%**<br>

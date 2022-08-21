@@ -1,0 +1,37 @@
+<img src=https://cdn.discordapp.com/emojis/582634804558692393.png width=20 height=20> [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item))
+
+## Details
+
+Item level: 45
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 30
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Teak fire](https://github.com/Suiticals/Suity-Bot/wiki/Teak-fire-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/708862886851772436.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item)) recipe
+
+## Sources
+
+*  [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item)) (10) sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+
+
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 50%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
+## Tags
+
+`Logs` 

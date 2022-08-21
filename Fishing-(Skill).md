@@ -41,7 +41,7 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 81|<img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 712.0<br>|225|11,392|<img src=https://cdn.discordapp.com/emojis/824710828207898652.png width=20 height=20> [Manta ray bait](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-bait-(Item)): 1<br>
 ## Equipment
 
-Requirements|Item|Slot|Stats|Buff
+Skill<br>Requirements|Item|Slot|Stats|Buff
 -|-|-|-|-
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 10<br>|<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Oak fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fishing-rod-(Item))| [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **60%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 20<br>|<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Willow fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fishing-rod-(Item))| [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **90%**<br>

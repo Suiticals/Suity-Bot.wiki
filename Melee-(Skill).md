@@ -7,7 +7,7 @@
 
 ## Equipment
 
-Requirements|Item|Slot|Stats|Buff
+Skill<br>Requirements|Item|Slot|Stats|Buff
 -|-|-|-|-
 <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 56<br>|<img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Black mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-mask-(Item))|<img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 69<br><img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> 153<br><img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> 48<br>|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) bonus experience: **5%**<br><img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) speed: **5%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 50<br>|<img src=https://cdn.discordapp.com/emojis/824710829504856115.png width=20 height=20> [Anti-dragon shield](https://github.com/Suiticals/Suity-Bot/wiki/Anti-dragon-shield-(Item))|<img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> 139<br>|**10%** `Dragon` damage reduction<br>

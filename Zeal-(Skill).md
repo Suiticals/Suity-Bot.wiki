@@ -7,7 +7,7 @@
 
 ## Equipment
 
-Requirements|Item|Slot|Stats|Buff
+Skill<br>Requirements|Item|Slot|Stats|Buff
 -|-|-|-|-
 <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 1<br>|<img src=https://cdn.discordapp.com/emojis/860937884387377182.png width=20 height=20> [Monk hood](https://github.com/Suiticals/Suity-Bot/wiki/Monk-hood-(Item))|<img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 11<br><img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> 1<br><img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> 35<br>|
 <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 1<br>|<img src=https://cdn.discordapp.com/emojis/860937885410263060.png width=20 height=20> [Monk robe top](https://github.com/Suiticals/Suity-Bot/wiki/Monk-robe-top-(Item))|<img src=https://cdn.discordapp.com/emojis/666897467551252516.png width=20 height=20> [Body](https://github.com/Suiticals/Suity-Bot/wiki/Body-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 13<br><img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> 2<br><img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> 44<br>|

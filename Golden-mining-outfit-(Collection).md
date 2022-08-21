@@ -1,0 +1,9 @@
+<img src=https://cdn.discordapp.com/emojis/824710829961510943.png width=20 height=20> Golden mining outfit
+
+## Collection
+
+* <img src=https://cdn.discordapp.com/emojis/824710829961510943.png width=20 height=20> [Golden mining helmet](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-helmet-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710823598751784.png width=20 height=20> [Golden mining top](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-top-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710821791268874.png width=20 height=20> [Golden mining trousers](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-trousers-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710829319389185.png width=20 height=20> [Golden mining boots](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/824710827562238022.png width=20 height=20> [Golden mining gloves](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-gloves-(Item))

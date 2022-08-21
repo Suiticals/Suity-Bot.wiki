@@ -23,7 +23,7 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 68|<img src=https://cdn.discordapp.com/emojis/786711165148856401.png width=20 height=20> [Ivy](https://github.com/Suiticals/Suity-Bot/wiki/Ivy-(Item))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 400.0<br>|100|14,400|
 ## Equipment
 
-Requirements|Item|Slot|Stats|Buff
+Skill<br>Requirements|Item|Slot|Stats|Buff
 -|-|-|-|-
 <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 5<br>|<img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item))| [Hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Hatchet-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) speed: **60%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 10<br>|<img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item))| [Hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Hatchet-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) speed: **90%**<br>

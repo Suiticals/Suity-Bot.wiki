@@ -7,7 +7,7 @@
 
 ## Equipment
 
-Requirements|Item|Slot|Stats|Buff
+Skill<br>Requirements|Item|Slot|Stats|Buff
 -|-|-|-|-
 <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 56<br>|<img src=https://cdn.discordapp.com/emojis/787000993560789053.png width=20 height=20> [Focus sight](https://github.com/Suiticals/Suity-Bot/wiki/Focus-sight-(Item))|<img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 69<br><img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> 153<br><img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> 48<br>|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) bonus experience: **5%**<br><img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) speed: **5%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 1<br>|<img src=https://cdn.discordapp.com/emojis/666892530578882560.png width=20 height=20> [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow-(Item))|<img src=https://cdn.discordapp.com/emojis/666897394939592705.png width=20 height=20> [Mainhand](https://github.com/Suiticals/Suity-Bot/wiki/Mainhand-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 84<br>|
