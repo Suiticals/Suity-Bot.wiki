@@ -5,7 +5,7 @@
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos upper division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-upper-division-(Research)) research completed.
 
 
-## Level Up Table
+## Recipes
 
 Level|Item|Experience|Time (s)|XP/h|Ingredients
 -|-|-|-|-|-

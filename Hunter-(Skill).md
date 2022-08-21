@@ -5,7 +5,7 @@
 * <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research completed.
 
 
-## Level Up Table
+## Recipes
 
 Level|Item|Experience|Time (s)|XP/h|Ingredients
 -|-|-|-|-|-

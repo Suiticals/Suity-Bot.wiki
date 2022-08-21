@@ -5,7 +5,7 @@
 * <img src=https://cdn.discordapp.com/emojis/709170689080557629.png width=20 height=20> [Apothecary](https://github.com/Suiticals/Suity-Bot/wiki/Apothecary-(Research)) research completed.
 
 
-## Level Up Table
+## Recipes
 
 Level|Item|Experience|Time (s)|XP/h|Ingredients
 -|-|-|-|-|-
