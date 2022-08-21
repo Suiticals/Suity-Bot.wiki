@@ -17,5 +17,5 @@ Our structures need to become stronger. The weather constantly blows and damages
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Construct some stone blocks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Construct-some-stone-blocks-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Construct some stone blocks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Construct-some-stone-blocks-(Research)) research
 

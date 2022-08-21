@@ -28,7 +28,7 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 196
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Fletch-bronze-arrows-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-bronze-arrows-(Research)) research
 
 ## Disassemble
 

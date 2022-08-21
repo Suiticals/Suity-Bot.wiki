@@ -19,5 +19,5 @@
 * <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Elder-cheetah-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Elder snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Elder-snow-leopard-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make meaty mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-meaty-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make meaty mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-meaty-mush-(Research)) research
 

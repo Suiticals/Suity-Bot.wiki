@@ -16,7 +16,7 @@
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Gnome Stronghold Grand Tree heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-Stronghold-Grand-Tree-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Karamja Skull Temple heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Karamja-Skull-Temple-heist-planning-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Notorious-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Notorious-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district III](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-III-(Research)) research

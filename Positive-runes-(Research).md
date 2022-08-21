@@ -16,5 +16,5 @@ The wizards at the tower have learned that by harnessing positive energy, positi
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mind runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mind-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make mind runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-mind-runes-(Research)) research
 

@@ -24,7 +24,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789983462438076426.png width=20 height=20> [Water strike](https://github.com/Suiticals/Suity-Bot/wiki/Water-strike-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789983462652248094.png width=20 height=20> [Earth strike](https://github.com/Suiticals/Suity-Bot/wiki/Earth-strike-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789983462634815528.png width=20 height=20> [Fire strike](https://github.com/Suiticals/Suity-Bot/wiki/Fire-strike-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make body runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-body-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make body runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-body-runes-(Research)) research
 
 ## Disassemble
 

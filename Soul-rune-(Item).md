@@ -20,7 +20,7 @@ Time: 5 seconds
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-soul-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-soul-runes-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855130952753348608.png width=20 height=20> [Corrupted worker](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-worker-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855130952983773184.png width=20 height=20> [Salawa akh](https://github.com/Suiticals/Suity-Bot/wiki/Salawa-akh-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855130952522661921.png width=20 height=20> [Feline akh](https://github.com/Suiticals/Suity-Bot/wiki/Feline-akh-(Monster)) kills

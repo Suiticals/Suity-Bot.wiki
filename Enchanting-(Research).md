@@ -19,5 +19,5 @@ The wizards at the tower have managed to enchant materials using runes to create
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)) skill
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Enchant-imphide-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Enchant-imphide-(Research)) research
 

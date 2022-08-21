@@ -28,6 +28,6 @@ We are nearly at our peak, but there is still work to be done. We have exerted d
 * <img src=https://cdn.discordapp.com/emojis/824750617812533318.png width=20 height=20> [Adamant pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665782734974746624.png width=20 height=20> [Adamant chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainmail-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip adamant equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-adamant-equipment-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip adamant equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-adamant-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665782764859162631.png width=20 height=20> [Adamant platemail](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platemail-(Collection)) collection
 

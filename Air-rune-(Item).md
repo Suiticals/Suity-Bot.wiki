@@ -35,7 +35,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789940140776226896.png width=20 height=20> [Imphide shield](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-shield-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140621037578.png width=20 height=20> [Imp horn wand](https://github.com/Suiticals/Suity-Bot/wiki/Imp-horn-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140788678706.png width=20 height=20> [Imphide book](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-book-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-air-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-air-runes-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Combination runes](https://github.com/Suiticals/Suity-Bot/wiki/Combination-runes-(Research)) research
 
 ## Disassemble

@@ -22,5 +22,5 @@
 * <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Elder fallfaced sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-fallfaced-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Golden-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Elder golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-golden-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-fruity-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fruity-mush-(Research)) research
 

@@ -30,7 +30,7 @@ This item is equippable in the following slots:
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663812701159555115.png width=20 height=20> [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Cook some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Cook-some-minnow-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-minnow-(Research)) research
 
 ## Disassemble
 

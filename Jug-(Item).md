@@ -19,5 +19,5 @@ Time: 5 seconds
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-jugs-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-(Research)) research
 

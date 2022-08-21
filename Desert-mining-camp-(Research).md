@@ -24,5 +24,5 @@
 * <img src=https://cdn.discordapp.com/emojis/787002106404929589.png width=20 height=20> [Granite boots](https://github.com/Suiticals/Suity-Bot/wiki/Granite-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787002106577682452.png width=20 height=20> [Granite gloves](https://github.com/Suiticals/Suity-Bot/wiki/Granite-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Mine sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Mine-sandstone-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-sandstone-(Research)) research
 

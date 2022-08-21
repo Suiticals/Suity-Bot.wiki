@@ -33,5 +33,5 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/786975824884400179.png width=20 height=20> [Royal dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-leather-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Imbuing runestones, again](https://github.com/Suiticals/Suity-Bot/wiki/Imbuing-runestones,-again-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-lime-water-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-lime-water-(Research)) research
 

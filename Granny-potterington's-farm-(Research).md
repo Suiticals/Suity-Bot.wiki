@@ -113,7 +113,7 @@
 * <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winterwold sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772645982248.png width=20 height=20> [Fallfaced sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Small paddock](https://github.com/Suiticals/Suity-Bot/wiki/Small-paddock-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-seedy-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-seedy-mush-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Collection)) collection

@@ -15,5 +15,5 @@ It is only natural for us to become more nimble and adept at traversing the terr
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill)) skill
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Run laps](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Run-laps-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Run laps](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Run-laps-(Research)) research
 

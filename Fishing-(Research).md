@@ -13,5 +13,5 @@ Why exhaust ourselves chasing after our food when the it can come to us. By sett
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) skill
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Catch-some-minnow-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-minnow-(Research)) research
 

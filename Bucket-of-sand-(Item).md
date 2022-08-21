@@ -21,6 +21,6 @@ Time: 5 seconds
 
 * <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663135480803754009.png width=20 height=20> [Hand in the Sand](https://github.com/Suiticals/Suity-Bot/wiki/Hand-in-the-Sand-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make buckets of sand](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-buckets-of-sand-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make buckets of sand](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-buckets-of-sand-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden City of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-City-of-Menaphos-(Research)) research
 

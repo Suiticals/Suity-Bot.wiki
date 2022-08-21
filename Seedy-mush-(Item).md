@@ -27,5 +27,5 @@
 * <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-oomlie-chicken-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-chicken-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Elder lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-lizard-chicken-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-seedy-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-seedy-mush-(Research)) research
 

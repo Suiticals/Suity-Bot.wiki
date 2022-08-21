@@ -14,7 +14,7 @@ This item is equippable in the following slots:
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663808867452321813.png width=20 height=20> [Minnow](https://github.com/Suiticals/Suity-Bot/wiki/Minnow-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Catch-some-minnow-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-minnow-(Research)) research
 
 ## Disassemble
 

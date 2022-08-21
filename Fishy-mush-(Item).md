@@ -16,5 +16,5 @@
 * <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Elder black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-black-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Elder royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-royal-dragon-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-fishy-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fishy-mush-(Research)) research
 

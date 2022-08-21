@@ -14,5 +14,5 @@ By differentiating rocks, we have discovered limestone! It seems to have natural
 
 * <img src=https://cdn.discordapp.com/emojis/674023948912033820.png width=20 height=20> [Limestone](https://github.com/Suiticals/Suity-Bot/wiki/Limestone-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/674023963713863700.png width=20 height=20> [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime-water-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Mine some limestone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Mine-some-limestone-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some limestone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-limestone-(Research)) research
 

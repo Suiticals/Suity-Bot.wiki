@@ -16,5 +16,5 @@
 * <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Elder vanilla cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-vanilla-cow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Harlequin-cow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Elder harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-harlequin-cow-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-veggie-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-veggie-mush-(Research)) research
 

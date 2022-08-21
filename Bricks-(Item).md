@@ -23,7 +23,7 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Polypore dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Polypore-dungeon-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some bricks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-bricks-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some bricks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-bricks-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/808817057843642368.png width=20 height=20> [Keldagrim consortium](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-consortium-(Research)) research
 
 ## Tags

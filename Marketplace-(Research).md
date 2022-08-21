@@ -17,6 +17,6 @@ Establishing a marketplace will facilitate the exchange of goods. Merchants from
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron girder](https://github.com/Suiticals/Suity-Bot/wiki/Iron-girder-(Item)): 300
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Notorious-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Notorious-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broader fletching](https://github.com/Suiticals/Suity-Bot/wiki/Broader-fletching-(Research)) research
 

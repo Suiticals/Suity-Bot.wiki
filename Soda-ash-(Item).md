@@ -20,7 +20,7 @@ Time: 5 seconds
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Cook-some-soda-ash-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-soda-ash-(Research)) research
 
 ## Disassemble
 

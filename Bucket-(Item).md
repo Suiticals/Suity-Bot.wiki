@@ -29,5 +29,5 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Elder vanilla cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-vanilla-cow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-yak-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Elder fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-fremennik-yak-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some buckets](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-buckets-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some buckets](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-buckets-(Research)) research
 

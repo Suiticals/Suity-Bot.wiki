@@ -28,6 +28,6 @@ We are the masters of efficiency now. Once we were bound to limitations, but tho
 * <img src=https://cdn.discordapp.com/emojis/824750617406734387.png width=20 height=20> [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip rune equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-rune-equipment-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip rune equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-rune-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665787381667987456.png width=20 height=20> [Rune platemail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-platemail-(Collection)) collection
 

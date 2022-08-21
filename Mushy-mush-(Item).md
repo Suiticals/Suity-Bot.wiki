@@ -16,5 +16,5 @@
 * <img src=https://cdn.discordapp.com/emojis/786975773059711047.png width=20 height=20> [Elder arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-arcspore-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Magical-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Elder magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-magical-zygomite-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mushy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mushy-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make mushy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-mushy-mush-(Research)) research
 

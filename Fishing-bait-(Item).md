@@ -26,7 +26,7 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/663803477159444544.png width=20 height=20> [Raw catfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-catfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340643811340.png width=20 height=20> [Leaping trout](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-trout-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-fishing-bait-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research)) research
 
 ## Disassemble
 

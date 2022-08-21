@@ -25,5 +25,5 @@ While mining, we have noticed that some rocks are much different. Some rocks hav
 * <img src=https://cdn.discordapp.com/emojis/972835239791571024.png width=20 height=20> [Gold ore](https://github.com/Suiticals/Suity-Bot/wiki/Gold-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710827713626112.png width=20 height=20> [Orichalcite ore](https://github.com/Suiticals/Suity-Bot/wiki/Orichalcite-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617917390888.png width=20 height=20> [Drakolith](https://github.com/Suiticals/Suity-Bot/wiki/Drakolith-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Mine-some-ore-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-ore-(Research)) research
 

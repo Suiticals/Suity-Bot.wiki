@@ -26,7 +26,7 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/708474560537952378.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/708475024310272041.png width=20 height=20> [Grand exchange](https://github.com/Suiticals/Suity-Bot/wiki/Grand-exchange-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Construct some stone blocks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Construct-some-stone-blocks-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Construct some stone blocks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Construct-some-stone-blocks-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> [Wizard's tower](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-tower-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Slayer tower](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-tower-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Polypore dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Polypore-dungeon-(Research)) research

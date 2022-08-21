@@ -23,7 +23,7 @@ We have begun extracting the newly discovered rare metals and we have discovered
 * <img src=https://cdn.discordapp.com/emojis/674024660274249772.png width=20 height=20> [Bronze arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrowheads-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678356346801750025.png width=20 height=20> [Bronze armour set](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-armour-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707365169168384000.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Fletch-bronze-arrows-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip bronze equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-bronze-equipment-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-bronze-arrows-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip bronze equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-bronze-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze platemail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platemail-(Collection)) collection
 
