@@ -7,6 +7,6 @@
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 100,000
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/852661378489253949.png width=20 height=20> [Green gemstone stock](https://github.com/Suiticals/Suity-Bot/wiki/Green-gemstone-stock-(Item))  sold in the shop for  100,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Green gemstone stock](https://github.com/Suiticals/Suity-Bot/wiki/Green-gemstone-stock-(Item))  sold in the shop for  100,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 

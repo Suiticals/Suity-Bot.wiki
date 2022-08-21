@@ -13,7 +13,7 @@ Item level: 50
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/797619677001154570.png width=20 height=20> [Broad arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrowheads-(Item))  sold in the shop for  85 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Broad arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrowheads-(Item))  sold in the shop for  85 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Disassemble

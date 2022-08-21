@@ -15,7 +15,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786963136464420916.png width=20 height=20> [Vodka](https://github.com/Suiticals/Suity-Bot/wiki/Vodka-(Item))  sold in the shop for  1,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Vodka](https://github.com/Suiticals/Suity-Bot/wiki/Vodka-(Item))  sold in the shop for  1,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Tags

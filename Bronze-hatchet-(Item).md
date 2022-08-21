@@ -24,6 +24,6 @@ This item provides the following buffs when equipped:
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item))  sold in the shop for  4,500 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+*  [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item))  sold in the shop for  4,500 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
 

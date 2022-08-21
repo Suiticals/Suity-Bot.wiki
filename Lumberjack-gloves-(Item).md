@@ -18,7 +18,7 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) speed: **2%**
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Lumberjack gloves](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-gloves-(Item))  sold in the shop for  630 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+*  [Lumberjack gloves](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-gloves-(Item))  sold in the shop for  630 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
 
 ## Tags

@@ -7,6 +7,6 @@
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 10,000
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/852661378542993429.png width=20 height=20> [Silver cog stock](https://github.com/Suiticals/Suity-Bot/wiki/Silver-cog-stock-(Item))  sold in the shop for  10,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Silver cog stock](https://github.com/Suiticals/Suity-Bot/wiki/Silver-cog-stock-(Item))  sold in the shop for  10,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 

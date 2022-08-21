@@ -34,7 +34,7 @@ Time: 3 seconds
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)) (50) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 500 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)) (50) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 500 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Disassemble

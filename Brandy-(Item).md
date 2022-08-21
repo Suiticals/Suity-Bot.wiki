@@ -12,7 +12,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786963136472285205.png width=20 height=20> [Brandy](https://github.com/Suiticals/Suity-Bot/wiki/Brandy-(Item))  sold in the shop for  1,400 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Brandy](https://github.com/Suiticals/Suity-Bot/wiki/Brandy-(Item))  sold in the shop for  1,400 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Tags

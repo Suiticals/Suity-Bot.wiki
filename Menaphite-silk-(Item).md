@@ -15,6 +15,6 @@ Item level: 50
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/860938991532638289.png width=20 height=20> [Menaphite silk](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-silk-(Item))  sold in the shop for  4 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
+*  [Menaphite silk pack](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-silk-pack-(Item))  sold in the shop for  4 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
 
 

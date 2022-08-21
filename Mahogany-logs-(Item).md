@@ -15,7 +15,7 @@ Item level: 55
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/582634804277805076.png width=20 height=20> [Mahogany logs](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-logs-(Item)) (10) sold in the shop for  2 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+*  [Mahogany logs](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-logs-(Item)) (10) sold in the shop for  2 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
 
 ## Disassemble

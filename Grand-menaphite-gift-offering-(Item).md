@@ -7,7 +7,7 @@
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Item))  sold in the shop for  5 x <img src=https://cdn.discordapp.com/emojis/855097266585993276.png width=20 height=20> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab-(Item))
+*  [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Item))  sold in the shop for  5 x <img src=https://cdn.discordapp.com/emojis/855097266585993276.png width=20 height=20> [Golden scarab](https://github.com/Suiticals/Suity-Bot/wiki/Golden-scarab-(Item))
 
 
 ## Lootbox

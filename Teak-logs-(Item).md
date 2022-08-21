@@ -14,7 +14,7 @@ Item level: 45
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/582634804558692393.png width=20 height=20> [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item)) (10) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+*  [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item)) (10) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
 
 ## Disassemble

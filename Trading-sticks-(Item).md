@@ -26,5 +26,11 @@
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [Skull Temple loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Skull-Temple-loot-bag-(Lootbox)) lootbox.
+#### Shop
+
+The following items can be sold to the Shop for <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item)):
+
+* <img src=https://cdn.discordapp.com/emojis/836345678820671554.png width=20 height=20> [Kindling](https://github.com/Suiticals/Suity-Bot/wiki/Kindling-(Item)): <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> 3
+* <img src=https://cdn.discordapp.com/emojis/836345678447771720.png width=20 height=20> [Charred kindling](https://github.com/Suiticals/Suity-Bot/wiki/Charred-kindling-(Item)): <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> 7
 
 

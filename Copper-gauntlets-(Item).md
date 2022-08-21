@@ -24,7 +24,7 @@ This item is equippable in the following slots:
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=20 height=20> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))  sold in the shop for  1,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))  sold in the shop for  1,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Tags

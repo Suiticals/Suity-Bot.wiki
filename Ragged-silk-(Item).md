@@ -15,6 +15,6 @@ Item level: 1
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/860937885242097664.png width=20 height=20> [Ragged silk](https://github.com/Suiticals/Suity-Bot/wiki/Ragged-silk-(Item))  sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
+*  [Ragged silk pack](https://github.com/Suiticals/Suity-Bot/wiki/Ragged-silk-pack-(Item))  sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
 
 

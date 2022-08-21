@@ -28,7 +28,12 @@ Time: 30 seconds
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item))  sold in the shop for  100 x <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract fragment](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-fragment-(Item))
+*  [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item))  sold in the shop for  100 x <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract fragment](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-fragment-(Item))
+#### Shop
+
+The following items can be sold to the Shop for <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item)):
+
+* <img src=https://cdn.discordapp.com/emojis/982663572071010305.png width=20 height=20> [Shibuichi ring of the lotus](https://github.com/Suiticals/Suity-Bot/wiki/Shibuichi-ring-of-the-lotus-(Item)): <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> 50
 
 
 ## Tags

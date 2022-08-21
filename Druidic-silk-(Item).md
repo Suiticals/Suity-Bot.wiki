@@ -15,6 +15,6 @@ Item level: 10
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/860937884651094057.png width=20 height=20> [Druidic silk](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk-(Item))  sold in the shop for  2 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
+*  [Druidic silk pack](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk-pack-(Item))  sold in the shop for  2 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
 
 

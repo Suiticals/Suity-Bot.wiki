@@ -24,7 +24,7 @@ This item provides the following buffs when equipped:
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/824710829504856115.png width=20 height=20> [Anti-dragon shield](https://github.com/Suiticals/Suity-Bot/wiki/Anti-dragon-shield-(Item))  sold in the shop for  1,200 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
+*  [Anti-dragon shield](https://github.com/Suiticals/Suity-Bot/wiki/Anti-dragon-shield-(Item))  sold in the shop for  1,200 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
 
 
 ## Tags

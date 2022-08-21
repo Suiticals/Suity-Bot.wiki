@@ -25,7 +25,7 @@ This item is equippable in the following slots:
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/787101533472030731.png width=20 height=20> [Adamant gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-gauntlets-(Item))  sold in the shop for  100,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533887135814.png width=20 height=20> [Mithril gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-gauntlets-(Item))
+*  [Adamant gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-gauntlets-(Item))  sold in the shop for  100,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533887135814.png width=20 height=20> [Mithril gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-gauntlets-(Item))
 
 
 ## Tags

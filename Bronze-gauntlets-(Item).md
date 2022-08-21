@@ -24,7 +24,7 @@ This item is equippable in the following slots:
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/787101533656711169.png width=20 height=20> [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets-(Item))  sold in the shop for  2,500 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=20 height=20> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))
+*  [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets-(Item))  sold in the shop for  2,500 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=20 height=20> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))
 
 
 ## Tags

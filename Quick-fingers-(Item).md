@@ -7,7 +7,7 @@
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/860931755963449354.png width=20 height=20> [Quick fingers](https://github.com/Suiticals/Suity-Bot/wiki/Quick-fingers-(Item))  sold in the shop for  10 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
+*  [Quick fingers](https://github.com/Suiticals/Suity-Bot/wiki/Quick-fingers-(Item))  sold in the shop for  10 x <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
 
 
 ## Consumable Buff

@@ -21,7 +21,7 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 27
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/787101533892116490.png width=20 height=20> [Barrows gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Barrows-gauntlets-(Item))  sold in the shop for  1,000,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533887791114.png width=20 height=20> [Dragon gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gauntlets-(Item))
+*  [Barrows gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Barrows-gauntlets-(Item))  sold in the shop for  1,000,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533887791114.png width=20 height=20> [Dragon gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gauntlets-(Item))
 
 
 ## Tags

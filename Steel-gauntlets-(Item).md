@@ -25,7 +25,7 @@ This item is equippable in the following slots:
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/787101533807443969.png width=20 height=20> [Steel gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Steel-gauntlets-(Item))  sold in the shop for  10,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533530488853.png width=20 height=20> [Iron gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Iron-gauntlets-(Item))
+*  [Steel gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Steel-gauntlets-(Item))  sold in the shop for  10,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533530488853.png width=20 height=20> [Iron gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Iron-gauntlets-(Item))
 
 
 ## Tags

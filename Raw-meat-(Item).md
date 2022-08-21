@@ -45,7 +45,7 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/957375079350673479.png width=20 height=20> [Rat](https://github.com/Suiticals/Suity-Bot/wiki/Rat-(Monster)) kills (guaranteed skinning loot)
 * <img src=https://cdn.discordapp.com/emojis/679062802668978206.png width=20 height=20> [Chicken](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-(Monster)) kills (guaranteed skinning loot)
 * <img src=https://cdn.discordapp.com/emojis/679062831890432020.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Monster)) kills (guaranteed skinning loot)
-* <img src=https://cdn.discordapp.com/emojis/661749192162672652.png width=20 height=20> [Raw meat](https://github.com/Suiticals/Suity-Bot/wiki/Raw-meat-(Item)) (50) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 150 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Raw meat](https://github.com/Suiticals/Suity-Bot/wiki/Raw-meat-(Item)) (50) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 150 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Disassemble
