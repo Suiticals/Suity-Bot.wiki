@@ -151,9 +151,9 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 65|<img src=https://cdn.discordapp.com/emojis/789986450095472640.png width=20 height=20> [Water wave](https://github.com/Suiticals/Suity-Bot/wiki/Water-wave-(Item))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> 14.0<br>|5|10,080|<img src=https://cdn.discordapp.com/emojis/666404727218503691.png width=20 height=20> [Death rune](https://github.com/Suiticals/Suity-Bot/wiki/Death-rune-(Item)): 10<br><img src=https://cdn.discordapp.com/emojis/666404349752246282.png width=20 height=20> [Water rune](https://github.com/Suiticals/Suity-Bot/wiki/Water-rune-(Item)): 10<br>
 70|<img src=https://cdn.discordapp.com/emojis/789986449759797249.png width=20 height=20> [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave-(Item))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> 15.0<br>|5|10,800|<img src=https://cdn.discordapp.com/emojis/666404727218503691.png width=20 height=20> [Death rune](https://github.com/Suiticals/Suity-Bot/wiki/Death-rune-(Item)): 10<br><img src=https://cdn.discordapp.com/emojis/666404413048356880.png width=20 height=20> [Earth rune](https://github.com/Suiticals/Suity-Bot/wiki/Earth-rune-(Item)): 10<br>
 75|<img src=https://cdn.discordapp.com/emojis/789986905684574220.png width=20 height=20> [Fire wave](https://github.com/Suiticals/Suity-Bot/wiki/Fire-wave-(Item))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> 16.0<br>|5|11,520|<img src=https://cdn.discordapp.com/emojis/666404727218503691.png width=20 height=20> [Death rune](https://github.com/Suiticals/Suity-Bot/wiki/Death-rune-(Item)): 10<br><img src=https://cdn.discordapp.com/emojis/666404389329698818.png width=20 height=20> [Fire rune](https://github.com/Suiticals/Suity-Bot/wiki/Fire-rune-(Item)): 10<br>
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Enchant-imphide-(Research))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> 2<br>
 

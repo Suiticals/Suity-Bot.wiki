@@ -5,9 +5,9 @@
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Research)) research completed.
 
 
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/680522608256614504.png width=20 height=20> [Steadfast slayer](https://github.com/Suiticals/Suity-Bot/wiki/Steadfast-slayer-(Research))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> 10<br>
 <img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Cave horrors](https://github.com/Suiticals/Suity-Bot/wiki/Cave-horrors-(Research))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> 54<br>

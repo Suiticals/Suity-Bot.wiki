@@ -85,9 +85,9 @@ Requirements|Item|Slot|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 50<br>|<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Red dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-stethoscope-(Item))| [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) speed: **180%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 60<br>|<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Black dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-stethoscope-(Item))| [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) speed: **210%**<br>
 
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [HAM Hideout heist planning](https://github.com/Suiticals/Suity-Bot/wiki/HAM-Hideout-heist-planning-(Research))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 10<br>
 <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-heist-planning-(Research))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 13<br>

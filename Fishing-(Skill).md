@@ -55,9 +55,9 @@ Requirements|Item|Slot|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 55<br>|<img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Angler gloves](https://github.com/Suiticals/Suity-Bot/wiki/Angler-gloves-(Item))|<img src=https://cdn.discordapp.com/emojis/666897340501721108.png width=20 height=20> [Hands](https://github.com/Suiticals/Suity-Bot/wiki/Hands-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **2%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 60<br>|<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Acadia fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fishing-rod-(Item))| [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **210%**<br>
 
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Otto's fishing training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-fishing-training-(Research))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 31<br>
 <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler-(Research))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 55<br>

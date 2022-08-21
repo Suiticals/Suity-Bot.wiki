@@ -36,9 +36,9 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 80|<img src=https://cdn.discordapp.com/emojis/789929463102046208.png width=20 height=20> [Time rune](https://github.com/Suiticals/Suity-Bot/wiki/Time-rune-(Item))||5|0|
 90|<img src=https://cdn.discordapp.com/emojis/666404778170908725.png width=20 height=20> [Astral rune](https://github.com/Suiticals/Suity-Bot/wiki/Astral-rune-(Item))||5|0|<img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/789929462741205053.png width=20 height=20> [Space rune](https://github.com/Suiticals/Suity-Bot/wiki/Space-rune-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/789929463102046208.png width=20 height=20> [Time rune](https://github.com/Suiticals/Suity-Bot/wiki/Time-rune-(Item)): 1<br>
 99|<img src=https://cdn.discordapp.com/emojis/666404927656165386.png width=20 height=20> [Blood rune](https://github.com/Suiticals/Suity-Bot/wiki/Blood-rune-(Item))||5|0|
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Neutral runes](https://github.com/Suiticals/Suity-Bot/wiki/Neutral-runes-(Research))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> 10<br>
 <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Combination runes](https://github.com/Suiticals/Suity-Bot/wiki/Combination-runes-(Research))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> 7<br>

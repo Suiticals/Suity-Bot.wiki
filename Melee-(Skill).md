@@ -150,9 +150,9 @@ Requirements|Item|Slot|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 70<br>|<img src=https://cdn.discordapp.com/emojis/824710827780603966.png width=20 height=20> [Dragonfire shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield-(Item))|<img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> 189<br>|**30%** `Dragon` damage reduction<br>
 <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 73<br>|<img src=https://cdn.discordapp.com/emojis/805468014354628628.png width=20 height=20> [Saradomin sword](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-sword-(Item))|<img src=https://cdn.discordapp.com/emojis/666897394939592705.png width=20 height=20> [Mainhand](https://github.com/Suiticals/Suity-Bot/wiki/Mainhand-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 2,323<br>|
 
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/838517291011801128.png width=20 height=20> [Living rock protectors](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-protectors-(Research))|<img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 69<br>
 

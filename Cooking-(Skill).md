@@ -71,9 +71,9 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 78|<img src=https://cdn.discordapp.com/emojis/824710831064744006.png width=20 height=20> [Sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Sea-turtle-(Item))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> 400.0<br>|85|16,941|<img src=https://cdn.discordapp.com/emojis/824710827730665473.png width=20 height=20> [Raw sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Raw-sea-turtle-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 2<br>
 80|<img src=https://cdn.discordapp.com/emojis/838517995902205983.png width=20 height=20> [Rocktail](https://github.com/Suiticals/Suity-Bot/wiki/Rocktail-(Item))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> 415.0<br>|88|16,977|<img src=https://cdn.discordapp.com/emojis/838517995491164232.png width=20 height=20> [Raw rocktail](https://github.com/Suiticals/Suity-Bot/wiki/Raw-rocktail-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 2<br>
 81|<img src=https://cdn.discordapp.com/emojis/824710829039157309.png width=20 height=20> [Manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-(Item))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> 425.0<br>|90|17,000|<img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 3<br>
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-soda-ash-(Research))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> 35<br>
 

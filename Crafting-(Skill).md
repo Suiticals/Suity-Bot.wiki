@@ -148,9 +148,9 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 70|<img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item))|<img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> 100.0<br>|5|72,000|<img src=https://cdn.discordapp.com/emojis/857741247015157791.png width=20 height=20> [Robust sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Robust-sandstone-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/786959340711837706.png width=20 height=20> [Caviar](https://github.com/Suiticals/Suity-Bot/wiki/Caviar-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1<br>
 72|<img src=https://cdn.discordapp.com/emojis/661749156658020401.png width=20 height=20> [Onyx](https://github.com/Suiticals/Suity-Bot/wiki/Onyx-(Item))|<img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> 167.5<br>|10|60,300|<img src=https://cdn.discordapp.com/emojis/661749485940113438.png width=20 height=20> [Uncut onyx](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-onyx-(Item)): 1<br>
 72|<img src=https://cdn.discordapp.com/emojis/679122277769412659.png width=20 height=20> [Spottier cape](https://github.com/Suiticals/Suity-Bot/wiki/Spottier-cape-(Item))|<img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> 80.0<br>|30|9,600|<img src=https://cdn.discordapp.com/emojis/679067102950457365.png width=20 height=20> [Dashing kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dashing-kebbit-fur-(Item)): 3<br><img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1<br>
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Research))|<img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> 58<br><img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> 61<br>
 

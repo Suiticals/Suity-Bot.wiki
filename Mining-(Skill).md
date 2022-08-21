@@ -52,9 +52,9 @@ Requirements|Item|Slot|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> 50<br>|<img src=https://cdn.discordapp.com/emojis/824710827562238022.png width=20 height=20> [Golden mining gloves](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-gloves-(Item))|<img src=https://cdn.discordapp.com/emojis/666897340501721108.png width=20 height=20> [Hands](https://github.com/Suiticals/Suity-Bot/wiki/Hands-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)) speed: **2%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> 50<br>|<img src=https://cdn.discordapp.com/emojis/824750617914245210.png width=20 height=20> [Orikalkum pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-pickaxe-(Item))| [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)) speed: **210%**<br>
 
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/663809030950617109.png width=20 height=20> [Pottery](https://github.com/Suiticals/Suity-Bot/wiki/Pottery-(Research))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> 5<br>
 <img src=https://cdn.discordapp.com/emojis/674023948912033820.png width=20 height=20> [Quarry](https://github.com/Suiticals/Suity-Bot/wiki/Quarry-(Research))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> 25<br>

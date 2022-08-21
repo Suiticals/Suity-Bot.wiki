@@ -162,9 +162,9 @@ Requirements|Item|Slot|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 70<br>|<img src=https://cdn.discordapp.com/emojis/789986449759797249.png width=20 height=20> [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave-(Item))|<img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 1,557<br>|
 <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 75<br>|<img src=https://cdn.discordapp.com/emojis/789986905684574220.png width=20 height=20> [Fire wave](https://github.com/Suiticals/Suity-Bot/wiki/Fire-wave-(Item))|<img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 1,674<br>|
 
-## Researches
+## Research
 
-Research|Skill Requirements
+Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Learn to use magic](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Learn-to-use-magic-(Research))|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 2<br>
 
