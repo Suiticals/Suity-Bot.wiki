@@ -31,6 +31,9 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **5%**
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)) speed: **5%**
+* <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) speed: **5%**
 ## Tags
 
 `Prayer` 

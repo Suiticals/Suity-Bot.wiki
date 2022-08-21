@@ -17,3 +17,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill)) bonus experience: **300%**
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) bonus experience: **300%**
+* <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **50%**
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) speed: **9000%**

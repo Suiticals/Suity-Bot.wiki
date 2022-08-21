@@ -45,6 +45,8 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) bonus experience: **10%**
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) speed: **10%**
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/857741246565842974.png width=20 height=20> [Kharidian slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-slayer-helmet-(Item)) recipe

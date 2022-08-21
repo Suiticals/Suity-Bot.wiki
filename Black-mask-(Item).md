@@ -19,6 +19,8 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) bonus experience: **5%**
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) speed: **5%**
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Item)) recipe

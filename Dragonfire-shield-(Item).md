@@ -40,6 +40,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* **30%** `Dragon` damage reduction
 ## Tags
 
 `Melee` `Ranged` `Mage` `Paladin` 

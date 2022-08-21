@@ -32,6 +32,9 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **50%**
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **-10%**
+* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Healing boost: **-20%**
 ## Tags
 
 `Prayer` 

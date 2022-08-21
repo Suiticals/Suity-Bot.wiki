@@ -41,6 +41,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) speed: **60%**
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item)) recipe

@@ -16,6 +16,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> Bonus drop rolls: **1**
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos regal division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-regal-division-(Research)) research

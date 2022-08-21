@@ -31,6 +31,8 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> Bonus drop rolls: **1**
+* <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> Bonus skinning rolls: **1**
 ## Tags
 
 `Prayer` 

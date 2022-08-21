@@ -31,6 +31,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> Bonus pickpocket rolls: **1**
 ## Tags
 
 `Prayer` 

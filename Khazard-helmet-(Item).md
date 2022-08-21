@@ -21,6 +21,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* **12%** `Humanoid` damage boost
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

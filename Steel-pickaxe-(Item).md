@@ -40,6 +40,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)) speed: **90%**
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/824750617813581834.png width=20 height=20> [Mithril pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-pickaxe-(Item)) recipe

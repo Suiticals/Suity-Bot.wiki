@@ -38,6 +38,9 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* **80%** `Akh` damage boost
+* **80%** `Corrupted` damage boost
+* **10%** `Menaphos` output bonus
 ## Tags
 
 `Melee` `Mage` `Ranged` `Paladin` 

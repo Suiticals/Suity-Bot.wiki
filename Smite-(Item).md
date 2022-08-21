@@ -32,6 +32,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* **50%** `Demon` damage boost
 ## Tags
 
 `Prayer` 

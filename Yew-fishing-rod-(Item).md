@@ -38,6 +38,7 @@ This item is equippable in the following slots:
 ### Equipment Buffs
 
 This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **150%**
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Magic fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fishing-rod-(Item)) recipe
