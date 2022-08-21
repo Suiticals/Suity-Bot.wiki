@@ -4,9 +4,8 @@
 
 Item level: 22
 
-* [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the shop for the following:
-* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+This is an item object recipe and is not an obtainable item.
+
 ## Recipe
 
 Time: 2 minutes, 30 seconds
@@ -21,7 +20,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-rabbit-(Item)): 2
-##### Tertiary roll
+#### Tertiary roll
 
 One of the following items will be rolled:
 
