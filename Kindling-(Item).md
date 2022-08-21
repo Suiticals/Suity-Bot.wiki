@@ -5,7 +5,7 @@
 Item level: 65
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
+* [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item)): 3
 ## Uses
 

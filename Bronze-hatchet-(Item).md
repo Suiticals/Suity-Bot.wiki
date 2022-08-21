@@ -5,7 +5,7 @@
 Item level: 1
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
+* [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Equipment
 
@@ -24,6 +24,6 @@ This item provides the following buffs when equipped:
 
 ## Sources
 
-*  [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  4,500 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+*  [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item))  sold in the [[Shop]] for  4,500 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
 

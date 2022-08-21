@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
+* [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
@@ -15,7 +15,7 @@
 
 ## Sources
 
-*  [Gin](https://github.com/Suiticals/Suity-Bot/wiki/Gin-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  1,200 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Gin](https://github.com/Suiticals/Suity-Bot/wiki/Gin-(Item))  sold in the [[Shop]] for  1,200 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Tags

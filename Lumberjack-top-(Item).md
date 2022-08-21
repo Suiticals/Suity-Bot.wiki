@@ -5,7 +5,7 @@
 Item level: 55
 
 * [ ] This item cannot be traded on the Grand Exchange.
-* [ ] This item cannot be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md).
+* [ ] This item cannot be sold to the [[Shop]].
 ## Equipment
 
 #### Equipment Slots
@@ -18,7 +18,7 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) speed: **10%**
 ## Sources
 
-*  [Lumberjack top](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-top-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  3,150 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+*  [Lumberjack top](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-top-(Item))  sold in the [[Shop]] for  3,150 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
 
 ## Tags

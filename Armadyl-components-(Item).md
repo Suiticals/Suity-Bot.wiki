@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [ ] This item cannot be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md).
+* [ ] This item cannot be sold to the [[Shop]].
 ## Sources
 
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014027472906.png width=20 height=20> [Armadyl helmet](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-helmet-(Item)) (guaranteed)

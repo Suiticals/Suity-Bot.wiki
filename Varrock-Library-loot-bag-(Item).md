@@ -3,7 +3,7 @@
 ## Details
 
 * [ ] This item cannot be traded on the Grand Exchange.
-* [ ] This item cannot be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md).
+* [ ] This item cannot be sold to the [[Shop]].
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Gnome Stronghold Grand Tree heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-Stronghold-Grand-Tree-heist-planning-(Research)) research

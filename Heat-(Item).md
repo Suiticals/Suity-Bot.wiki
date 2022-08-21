@@ -3,7 +3,7 @@
 ## Details
 
 * [ ] This item cannot be traded on the Grand Exchange.
-* [ ] This item cannot be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md).
+* [ ] This item cannot be sold to the [[Shop]].
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Bronze bar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-bar-(Item)) recipe

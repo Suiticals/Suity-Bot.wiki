@@ -5,7 +5,7 @@
 Item level: 1
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
+* [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
@@ -15,7 +15,7 @@ Item level: 1
 
 * <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Lootbox)) lootbox.
 * <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack-(Lootbox)) lootbox.
-*  [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack-(Item)) (100) sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  1 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
+*  [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack-(Item)) (100) sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
 
 
 ## Disassemble

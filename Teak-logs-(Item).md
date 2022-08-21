@@ -5,7 +5,7 @@
 Item level: 45
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
+* [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 30
 ## Uses
 
@@ -14,7 +14,7 @@ Item level: 45
 
 ## Sources
 
-*  [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item)) (10) sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  1 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+*  [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item)) (10) sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
 
 
 ## Disassemble

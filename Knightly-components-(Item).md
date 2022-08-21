@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [ ] This item cannot be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md).
+* [ ] This item cannot be sold to the [[Shop]].
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/857741246624563240.png width=20 height=20> [Blessed plate](https://github.com/Suiticals/Suity-Bot/wiki/Blessed-plate-(Item)) recipe

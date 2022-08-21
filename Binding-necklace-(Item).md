@@ -3,7 +3,7 @@
 ## Details
 
 * [x] This item can be traded on the Grand Exchange.
-* [x] This item can be sold to the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for the following:
+* [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 10
 ## Uses
 
@@ -24,6 +24,6 @@
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/679062958428520460.png width=20 height=20> [Imp](https://github.com/Suiticals/Suity-Bot/wiki/Imp-(Monster)) kills (regular loot)
-*  [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item))  sold in the [Shop](https://github.com/Suiticals/Suity-Bot/wiki/Shop.md) for  25 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item))  sold in the [[Shop]] for  25 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
