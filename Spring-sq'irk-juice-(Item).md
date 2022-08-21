@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Spring sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-juice-(Item))
 
+## Details
+
+Item level: 18
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 20 seconds
@@ -11,6 +18,9 @@ Time: 20 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786703772570746940.png width=20 height=20> [Spring sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Spring sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-juice-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 18

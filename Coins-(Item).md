@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
+## Details
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/712439050925113344.png width=20 height=20> [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard-(Item)) recipe

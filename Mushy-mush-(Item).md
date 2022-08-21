@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/786971910683623434.png width=20 height=20> [Mushy mush](https://github.com/Suiticals/Suity-Bot/wiki/Mushy-mush-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Baby gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-gloomshroom-zygomite-(Item)) recipe

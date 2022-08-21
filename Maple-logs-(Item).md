@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/665782113970421760.png width=20 height=20> [Maple logs](https://github.com/Suiticals/Suity-Bot/wiki/Maple-logs-(Item))
 
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 80
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Maple shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Maple-shortbow-(Item)) recipe

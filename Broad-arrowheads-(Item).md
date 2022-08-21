@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/797619677001154570.png width=20 height=20> [Broad arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrowheads-(Item))
 
+## Details
+
+Item level: 50
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 65
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broad arrow](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrow-(Item)) recipe

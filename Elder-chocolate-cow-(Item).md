@@ -1,10 +1,19 @@
 <img src=https://cdn.discordapp.com/emojis/786971837640343572.png width=20 height=20> [Elder chocolate cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chocolate-cow-(Item))
 
+## Details
+
+Item level: 40
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 2 hours, 30 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+
+Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Large paddock](https://github.com/Suiticals/Suity-Bot/wiki/Large-paddock-(Patch))
 #### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 2,800
 
@@ -12,6 +21,9 @@ Time: 2 hours, 30 minutes
 * <img src=https://cdn.discordapp.com/emojis/786971837640343572.png width=20 height=20> [Chocolate cow](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-cow-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786971910478495754.png width=20 height=20> [Veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Veggie-mush-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/663809066296016909.png width=20 height=20> [Bucket](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-(Item)): 10
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786985712905879592.png width=20 height=20> [Chocolate milk](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-milk-(Item)): 10
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 40

@@ -1,5 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/786985712670081055.png width=20 height=20> [Magic funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Magic-funeral-pyre-(Item))
 
+## Details
+
+Item level: 59
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Recipe
 
 Time: 30 seconds
@@ -11,6 +17,9 @@ Time: 30 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/660628966192971778.png width=20 height=20> [Magic logs](https://github.com/Suiticals/Suity-Bot/wiki/Magic-logs-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Chewed bones](https://github.com/Suiticals/Suity-Bot/wiki/Chewed-bones-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786985712670081055.png width=20 height=20> [Magic funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Magic-funeral-pyre-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill)): 59

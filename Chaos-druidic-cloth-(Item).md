@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789927087371845682.png width=20 height=20> [Chaos druidic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-druidic-cloth-(Item))
 
+## Details
+
+Item level: 35
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/679134107183218691.png width=20 height=20> [Elder chaos druid hood](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-hood-(Item)) recipe

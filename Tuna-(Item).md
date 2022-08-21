@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663805249500348416.png width=20 height=20> [Tuna](https://github.com/Suiticals/Suity-Bot/wiki/Tuna-(Item))
 
+## Details
+
+Item level: 37
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 20
 ## Recipe
 
 Time: 35 seconds
@@ -11,6 +18,9 @@ Time: 35 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663805217338556428.png width=20 height=20> [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 80
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663805249500348416.png width=20 height=20> [Tuna](https://github.com/Suiticals/Suity-Bot/wiki/Tuna-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 37

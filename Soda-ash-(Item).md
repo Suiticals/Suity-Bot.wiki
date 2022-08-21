@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663135573531426816.png width=20 height=20> [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda-ash-(Item))
 
+## Details
+
+Item level: 35
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 6
 ## Recipe
 
 Time: 5 seconds
@@ -11,6 +18,9 @@ Time: 5 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663135529151365141.png width=20 height=20> [Seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Seaweed-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 100
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663135573531426816.png width=20 height=20> [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda-ash-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 35

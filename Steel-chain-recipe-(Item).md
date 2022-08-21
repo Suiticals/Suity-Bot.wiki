@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Steel chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chain-recipe-(Item))
 
+## Details
+
+Item level: 10
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 600
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/665310879587500033.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Research)) research

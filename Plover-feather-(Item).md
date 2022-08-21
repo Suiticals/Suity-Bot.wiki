@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/855130952455946306.png width=20 height=20> [Plover feather](https://github.com/Suiticals/Suity-Bot/wiki/Plover-feather-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Concoction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Concoction-chronicle-(Item)) recipe

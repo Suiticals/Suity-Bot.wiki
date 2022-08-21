@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666898847439519747.png width=20 height=20> [Studded leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-chaps-(Item))
 
+## Details
+
+Item level: 10
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 480
 ## Recipe
 
 Time: 4 minutes
@@ -12,6 +19,9 @@ Time: 4 minutes
 * <img src=https://cdn.discordapp.com/emojis/666898348640567304.png width=20 height=20> [Hard leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-chaps-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666900968247525376.png width=20 height=20> [Steel studs](https://github.com/Suiticals/Suity-Bot/wiki/Steel-studs-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/666898847439519747.png width=20 height=20> [Studded leather chaps](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-chaps-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 10

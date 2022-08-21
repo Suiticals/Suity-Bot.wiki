@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/665782303099715600.png width=20 height=20> [Maple seed](https://github.com/Suiticals/Suity-Bot/wiki/Maple-seed-(Item))
 
+## Details
+
+Item level: 35
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/665782113970421760.png width=20 height=20> [Maple tree](https://github.com/Suiticals/Suity-Bot/wiki/Maple-tree-(Item)) recipe

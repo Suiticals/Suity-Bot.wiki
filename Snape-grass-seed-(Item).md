@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/787675185700405277.png width=20 height=20> [Snape grass seed](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-seed-(Item))
 
+## Details
+
+Item level: 51
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663139320005263381.png width=20 height=20> [Snape grass field](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-field-(Item)) recipe

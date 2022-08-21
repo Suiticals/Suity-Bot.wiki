@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789940140809912351.png width=20 height=20> [Apprentice wand](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-wand-(Item))
 
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 600
 ## Recipe
 
 Time: 1 minute, 20 seconds
@@ -12,6 +19,9 @@ Time: 1 minute, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/679067083891277826.png width=20 height=20> [Dark kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-fur-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/789932842771415080.png width=20 height=20> [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666405151162105883.png width=20 height=20> [Mud rune](https://github.com/Suiticals/Suity-Bot/wiki/Mud-rune-(Item)): 20
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/789940140809912351.png width=20 height=20> [Apprentice wand](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-wand-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 30

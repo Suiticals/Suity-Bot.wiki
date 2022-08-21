@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-overkill-potion-(Item))
 
+## Details
+
+Item level: 94
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 20
 ## Recipe
 
 Time: 3 seconds
@@ -13,6 +20,9 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/787708013426376754.png width=20 height=20> [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136988521693233.png width=20 height=20> [Grimy cadantine](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-cadantine-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860931756181815326.png width=20 height=20> [Fennec fox pelt](https://github.com/Suiticals/Suity-Bot/wiki/Fennec-fox-pelt-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-overkill-potion-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 94

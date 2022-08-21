@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/787003258441957477.png width=20 height=20> [Granny potterington's will](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-will-(Item))
 
+## Details
+
+Item level: 20
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research

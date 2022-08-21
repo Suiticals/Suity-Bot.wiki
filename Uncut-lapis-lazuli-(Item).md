@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/661749136025976838.png width=20 height=20> [Uncut lapis lazuli](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-lapis-lazuli-(Item))
 
+## Details
+
+Item level: 48
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/661749321741500427.png width=20 height=20> [Lapis lazuli](https://github.com/Suiticals/Suity-Bot/wiki/Lapis-lazuli-(Item)) recipe

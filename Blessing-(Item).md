@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item))
 
+## Details
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/860937884387377182.png width=20 height=20> [Monk hood](https://github.com/Suiticals/Suity-Bot/wiki/Monk-hood-(Item)) recipe

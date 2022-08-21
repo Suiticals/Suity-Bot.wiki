@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/787694886988152862.png width=20 height=20> [Super farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-farming-potion-(Item))
 
+## Details
+
+Item level: 38
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 20
 ## Recipe
 
 Time: 3 seconds
@@ -13,6 +20,9 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=20 height=20> [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786985712741253130.png width=20 height=20> [Zygomite fruit](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-fruit-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/787694886988152862.png width=20 height=20> [Super farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-farming-potion-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 38

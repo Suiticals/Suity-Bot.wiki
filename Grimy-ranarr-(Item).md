@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663135962636877844.png width=20 height=20> [Grimy ranarr](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-ranarr-(Item))
 
+## Details
+
+Item level: 34
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Item)) recipe

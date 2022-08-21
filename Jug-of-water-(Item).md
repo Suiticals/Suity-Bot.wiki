@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item))
 
+## Details
+
+Item level: 1
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 2
 ## Recipe
 
 Time: 3 seconds
@@ -8,6 +15,9 @@ Time: 3 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663809112588419083.png width=20 height=20> [Jug](https://github.com/Suiticals/Suity-Bot/wiki/Jug-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Iron-manufacturing-factory-(Research)) research completed.

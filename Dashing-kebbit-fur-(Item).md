@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/679067102950457365.png width=20 height=20> [Dashing kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dashing-kebbit-fur-(Item))
 
+## Details
+
+Item level: 72
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/679122277769412659.png width=20 height=20> [Spottier cape](https://github.com/Suiticals/Suity-Bot/wiki/Spottier-cape-(Item)) recipe

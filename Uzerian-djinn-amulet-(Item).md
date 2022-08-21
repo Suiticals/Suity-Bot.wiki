@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/857741246889721867.png width=20 height=20> [Uzerian djinn amulet](https://github.com/Suiticals/Suity-Bot/wiki/Uzerian-djinn-amulet-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)): 2
 ## Recipe
 
 Time: 1 hour
@@ -9,6 +14,9 @@ Time: 1 hour
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/860923763813777499.png width=20 height=20> [Uzer rift](https://github.com/Suiticals/Suity-Bot/wiki/Uzer-rift-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786706363812282398.png width=20 height=20> [Mayoral jewels](https://github.com/Suiticals/Suity-Bot/wiki/Mayoral-jewels-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/857741246889721867.png width=20 height=20> [Uzerian djinn amulet](https://github.com/Suiticals/Suity-Bot/wiki/Uzerian-djinn-amulet-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [A whole new world](https://github.com/Suiticals/Suity-Bot/wiki/A-whole-new-world-(Research)) research completed.

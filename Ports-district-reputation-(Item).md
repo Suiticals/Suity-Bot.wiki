@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=20 height=20> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item))
 
+## Details
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855135585555578900.png width=20 height=20> [Ports district II](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-II-(Research)) research

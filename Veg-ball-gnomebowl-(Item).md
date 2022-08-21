@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item))
 
+## Details
+
+Item level: 59
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 150
 ## Recipe
 
 Time: 50 seconds
@@ -15,6 +22,9 @@ Time: 50 seconds
 * <img src=https://cdn.discordapp.com/emojis/786963137365934110.png width=20 height=20> [Equa leaves](https://github.com/Suiticals/Suity-Bot/wiki/Equa-leaves-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663139215768289290.png width=20 height=20> [Tomato](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663139060012810241.png width=20 height=20> [Onion](https://github.com/Suiticals/Suity-Bot/wiki/Onion-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 59

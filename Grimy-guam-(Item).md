@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663134982197215262.png width=20 height=20> [Grimy guam](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-guam-(Item))
 
+## Details
+
+Item level: 14
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Item)) recipe

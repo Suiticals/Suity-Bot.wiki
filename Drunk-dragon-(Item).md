@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item))
 
+## Details
+
+Item level: 44
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 20 seconds
@@ -15,6 +22,9 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/786963136438730773.png width=20 height=20> [Pineapple](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786991804503293962.png width=20 height=20> [Cream](https://github.com/Suiticals/Suity-Bot/wiki/Cream-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberries](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberries-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 44

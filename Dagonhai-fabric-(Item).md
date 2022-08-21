@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789927086822654014.png width=20 height=20> [Dagonhai fabric](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-fabric-(Item))
 
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/679136016568680458.png width=20 height=20> [Dagonhai hat](https://github.com/Suiticals/Suity-Bot/wiki/Dagonhai-hat-(Item)) recipe

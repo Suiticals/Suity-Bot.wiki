@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786959340643811340.png width=20 height=20> [Leaping trout](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-trout-(Item))
 
+## Details
+
+Item level: 31
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 10
 ## Recipe
 
 Time: 30 seconds
@@ -11,6 +18,9 @@ Time: 30 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663812701159555115.png width=20 height=20> [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786959340643811340.png width=20 height=20> [Leaping trout](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-trout-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 31

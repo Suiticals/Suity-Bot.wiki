@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/860937885469376512.png width=20 height=20> [Dragon longsword](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-longsword-(Item))
 
+## Details
+
+Item level: 60
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1,800
 ## Recipe
 
 Time: 2 minutes
@@ -11,6 +18,9 @@ Time: 2 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/824750617804275712.png width=20 height=20> [Orikalkum warhammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-warhammer-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855130952702623744.png width=20 height=20> [Ruined dragon slice](https://github.com/Suiticals/Suity-Bot/wiki/Ruined-dragon-slice-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/860937885469376512.png width=20 height=20> [Dragon longsword](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-longsword-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 60

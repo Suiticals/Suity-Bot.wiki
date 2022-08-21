@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/679066993277534221.png width=20 height=20> [Feldip weasel fur](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel-fur-(Item))
 
+## Details
+
+Item level: 21
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/666413815344267269.png width=20 height=20> [Fine cloth](https://github.com/Suiticals/Suity-Bot/wiki/Fine-cloth-(Item)) recipe

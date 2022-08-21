@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666413863478100021.png width=20 height=20> [Mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-robe-(Item))
 
+## Details
+
+Item level: 40
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 2,500
 ## Recipe
 
 Time: 5 minutes
@@ -12,6 +19,9 @@ Time: 5 minutes
 * <img src=https://cdn.discordapp.com/emojis/789924171538759710.png width=20 height=20> [Mystic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-cloth-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/789929462467657739.png width=20 height=20> [Light rune](https://github.com/Suiticals/Suity-Bot/wiki/Light-rune-(Item)): 50
 * <img src=https://cdn.discordapp.com/emojis/666405251821207560.png width=20 height=20> [Steam rune](https://github.com/Suiticals/Suity-Bot/wiki/Steam-rune-(Item)): 50
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/666413863478100021.png width=20 height=20> [Mystic robe](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-robe-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 40

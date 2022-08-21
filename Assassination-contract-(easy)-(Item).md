@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 30 seconds
@@ -13,6 +18,9 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> [Slayer points](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-points-(Item)): 50
 * <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 1,000
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contracts](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contracts-(Research)) research completed.

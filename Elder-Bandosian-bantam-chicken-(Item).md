@@ -1,16 +1,29 @@
 <img src=https://cdn.discordapp.com/emojis/786971837753589760.png width=20 height=20> [Elder Bandosian bantam chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Bandosian-bantam-chicken-(Item))
 
+## Details
+
+Item level: 28
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 25 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+
+Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Small paddock](https://github.com/Suiticals/Suity-Bot/wiki/Small-paddock-(Patch))
 #### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 250
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786971837753589760.png width=20 height=20> [Bandosian bantam chicken](https://github.com/Suiticals/Suity-Bot/wiki/Bandosian-bantam-chicken-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786971910679429130.png width=20 height=20> [Seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Seedy-mush-(Item)): 3
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/786985712683057203.png width=20 height=20> [Chicken leg](https://github.com/Suiticals/Suity-Bot/wiki/Chicken-leg-(Item)): 10
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 28

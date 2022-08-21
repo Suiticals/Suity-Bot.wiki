@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663135648076529668.png width=20 height=20> [Grimy marrentill](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-marrentill-(Item))
 
+## Details
+
+Item level: 29
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Item)) recipe

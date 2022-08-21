@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/679130648593825833.png width=20 height=20> [Wizard robe](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-robe-(Item))
 
+## Details
+
+Item level: 5
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 275
 ## Recipe
 
 Time: 5 minutes
@@ -12,6 +19,9 @@ Time: 5 minutes
 * <img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 50
 * <img src=https://cdn.discordapp.com/emojis/666404349752246282.png width=20 height=20> [Water rune](https://github.com/Suiticals/Suity-Bot/wiki/Water-rune-(Item)): 50
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/679130648593825833.png width=20 height=20> [Wizard robe](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-robe-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 5

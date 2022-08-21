@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item))
 
+## Details
+
+Item level: 62
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 20 seconds
@@ -16,6 +23,9 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberries](https://github.com/Suiticals/Suity-Bot/wiki/Redberries-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/665782410293542966.png width=20 height=20> [Rosemary](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 62

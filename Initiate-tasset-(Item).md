@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/857741247002312784.png width=20 height=20> [Initiate tasset](https://github.com/Suiticals/Suity-Bot/wiki/Initiate-tasset-(Item))
 
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1,200
 ## Recipe
 
 Time: 4 minutes
@@ -11,6 +18,9 @@ Time: 4 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/857741246624563240.png width=20 height=20> [Blessed plate](https://github.com/Suiticals/Suity-Bot/wiki/Blessed-plate-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/860943041429635082.png width=20 height=20> [Blessing](https://github.com/Suiticals/Suity-Bot/wiki/Blessing-(Item)): 8
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/857741247002312784.png width=20 height=20> [Initiate tasset](https://github.com/Suiticals/Suity-Bot/wiki/Initiate-tasset-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)): 30

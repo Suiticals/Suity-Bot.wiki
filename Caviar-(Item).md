@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786959340711837706.png width=20 height=20> [Caviar](https://github.com/Suiticals/Suity-Bot/wiki/Caviar-(Item))
 
+## Details
+
+Item level: 71
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 3 seconds
@@ -10,6 +17,9 @@ Time: 3 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786959340938199080.png width=20 height=20> [Leaping sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-sturgeon-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786959340711837706.png width=20 height=20> [Caviar](https://github.com/Suiticals/Suity-Bot/wiki/Caviar-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 71

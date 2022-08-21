@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663805268165001236.png width=20 height=20> [Salmon](https://github.com/Suiticals/Suity-Bot/wiki/Salmon-(Item))
 
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 18
 ## Recipe
 
 Time: 27 seconds
@@ -11,6 +18,9 @@ Time: 27 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663805321420210206.png width=20 height=20> [Raw salmon](https://github.com/Suiticals/Suity-Bot/wiki/Raw-salmon-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 60
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663805268165001236.png width=20 height=20> [Salmon](https://github.com/Suiticals/Suity-Bot/wiki/Salmon-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 30

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/665793005357236224.png width=20 height=20> [Poison ivy seed](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-seed-(Item))
 
+## Details
+
+Item level: 10
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berry-bush-(Item)) recipe

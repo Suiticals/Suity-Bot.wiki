@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663803302743375932.png width=20 height=20> [Shark](https://github.com/Suiticals/Suity-Bot/wiki/Shark-(Item))
 
+## Details
+
+Item level: 76
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 180
 ## Recipe
 
 Time: 1 minute, 20 seconds
@@ -11,6 +18,9 @@ Time: 1 minute, 20 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663803282572967946.png width=20 height=20> [Raw shark](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shark-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 300
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663803302743375932.png width=20 height=20> [Shark](https://github.com/Suiticals/Suity-Bot/wiki/Shark-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 76

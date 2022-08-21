@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item))
 
+## Details
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663803343000436769.png width=20 height=20> [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw-desert-sole-(Item)) recipe

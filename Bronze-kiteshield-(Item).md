@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/707365314190377071.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item))
 
+## Details
+
+Item level: 1
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 45
 ## Recipe
 
 Time: 3 minutes
@@ -11,6 +18,9 @@ Time: 3 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Bronze bar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-bar-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 120
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/707365314190377071.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 1

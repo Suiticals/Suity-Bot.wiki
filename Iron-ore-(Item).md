@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/583006412666306560.png width=20 height=20> [Iron ore](https://github.com/Suiticals/Suity-Bot/wiki/Iron-ore-(Item))
 
+## Details
+
+Item level: 5
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 17
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron bar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-bar-(Item)) recipe

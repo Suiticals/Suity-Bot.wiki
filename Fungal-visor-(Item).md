@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666408914174345226.png width=20 height=20> [Fungal visor](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-visor-(Item))
 
+## Details
+
+Item level: 20
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 400
 ## Recipe
 
 Time: 2 minutes
@@ -12,6 +19,9 @@ Time: 2 minutes
 * <img src=https://cdn.discordapp.com/emojis/789924171663540254.png width=20 height=20> [Fungal flake](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-flake-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/789932842771415080.png width=20 height=20> [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666405178202652713.png width=20 height=20> [Smoke rune](https://github.com/Suiticals/Suity-Bot/wiki/Smoke-rune-(Item)): 20
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/666408914174345226.png width=20 height=20> [Fungal visor](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-visor-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 20

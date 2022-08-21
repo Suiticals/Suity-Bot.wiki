@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Lantadyme seed](https://github.com/Suiticals/Suity-Bot/wiki/Lantadyme-seed-(Item))
 
+## Details
+
+Item level: 69
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663137275160297492.png width=20 height=20> [Lantadyme plant](https://github.com/Suiticals/Suity-Bot/wiki/Lantadyme-plant-(Item)) recipe

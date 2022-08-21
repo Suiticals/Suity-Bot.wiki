@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663812701159555115.png width=20 height=20> [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait-(Item))
 
+## Details
+
+Item level: 1
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 3 seconds
@@ -10,6 +17,9 @@ Time: 3 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663808867452321813.png width=20 height=20> [Minnow](https://github.com/Suiticals/Suity-Bot/wiki/Minnow-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663812701159555115.png width=20 height=20> [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait-(Item)): 3
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 1

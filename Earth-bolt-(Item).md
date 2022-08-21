@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789984727243030529.png width=20 height=20> [Earth bolt](https://github.com/Suiticals/Suity-Bot/wiki/Earth-bolt-(Item))
 
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 7
 ## Recipe
 
 Time: 5 seconds
@@ -11,6 +18,9 @@ Time: 5 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/666404571211497494.png width=20 height=20> [Chaos rune](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666404413048356880.png width=20 height=20> [Earth rune](https://github.com/Suiticals/Suity-Bot/wiki/Earth-rune-(Item)): 10
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/789984727243030529.png width=20 height=20> [Earth bolt](https://github.com/Suiticals/Suity-Bot/wiki/Earth-bolt-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 30

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789940140621037578.png width=20 height=20> [Imp horn wand](https://github.com/Suiticals/Suity-Bot/wiki/Imp-horn-wand-(Item))
 
+## Details
+
+Item level: 1
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 30
 ## Recipe
 
 Time: 1 minute, 20 seconds
@@ -12,6 +19,9 @@ Time: 1 minute, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/666407332036476951.png width=20 height=20> [Imphide](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 20
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/789940140621037578.png width=20 height=20> [Imp horn wand](https://github.com/Suiticals/Suity-Bot/wiki/Imp-horn-wand-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 1

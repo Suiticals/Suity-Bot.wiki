@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/824750617821708320.png width=20 height=20> [Orikalkum boots](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-boots-(Item))
 
+## Details
+
+Item level: 60
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 900
 ## Recipe
 
 Time: 1 minute
@@ -11,6 +18,9 @@ Time: 1 minute
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/824710822952697938.png width=20 height=20> [Orikalkum bar](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-bar-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 15
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/824750617821708320.png width=20 height=20> [Orikalkum boots](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-boots-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 60

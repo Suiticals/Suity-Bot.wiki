@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/824710831064744006.png width=20 height=20> [Sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Sea-turtle-(Item))
 
+## Details
+
+Item level: 78
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 200
 ## Recipe
 
 Time: 1 minute, 25 seconds
@@ -11,6 +18,9 @@ Time: 1 minute, 25 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/824710827730665473.png width=20 height=20> [Raw sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Raw-sea-turtle-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)): 2
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/824710831064744006.png width=20 height=20> [Sea turtle](https://github.com/Suiticals/Suity-Bot/wiki/Sea-turtle-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 78

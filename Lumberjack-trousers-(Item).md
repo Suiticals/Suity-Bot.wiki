@@ -1,5 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/836357580128780349.png width=20 height=20> [Lumberjack trousers](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-trousers-(Item))
 
+## Details
+
+Item level: 55
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Equipment
 
 #### Equipment Slots

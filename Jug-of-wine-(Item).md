@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/989990369670344714.png width=20 height=20> [Jug of wine](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-wine-(Item))
 
+## Details
+
+Item level: 21
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 5 seconds
@@ -11,6 +18,9 @@ Time: 5 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/989990369670344714.png width=20 height=20> [Jug of wine](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-wine-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 21

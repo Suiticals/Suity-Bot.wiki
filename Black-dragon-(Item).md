@@ -1,16 +1,29 @@
 <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Item))
 
+## Details
+
+Item level: 70
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 8 hours, 20 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+
+Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Large paddock](https://github.com/Suiticals/Suity-Bot/wiki/Large-paddock-(Patch))
 #### Experience
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 19,000
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786975825140383754.png width=20 height=20> [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786971910697254922.png width=20 height=20> [Fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Fishy-mush-(Item)): 30
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786959340555993101.png width=20 height=20> [Black dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 70

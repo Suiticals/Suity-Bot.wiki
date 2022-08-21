@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item))
 
+## Details
+
+Item level: 63
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 20 seconds
@@ -14,6 +21,9 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/786963136217088052.png width=20 height=20> [Gin](https://github.com/Suiticals/Suity-Bot/wiki/Gin-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-(Item)): 4
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 63

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Rune chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-recipe-(Item))
 
+## Details
+
+Item level: 40
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 2,500
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Research)) research

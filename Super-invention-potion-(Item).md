@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item))
 
+## Details
+
+Item level: 55
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 20
 ## Recipe
 
 Time: 3 seconds
@@ -12,6 +19,9 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136161992146963.png width=20 height=20> [Grimy toadflax](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-toadflax-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 55

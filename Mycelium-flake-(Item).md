@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/789924171358535720.png width=20 height=20> [Mycelium flake](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-flake-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/666407043221028894.png width=20 height=20> [Mycelium visor](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-visor-(Item)) recipe

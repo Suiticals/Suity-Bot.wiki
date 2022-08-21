@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789940140789203034.png width=20 height=20> [Shaman robe](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-robe-(Item))
 
+## Details
+
+Item level: 10
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 600
 ## Recipe
 
 Time: 5 minutes
@@ -12,6 +19,9 @@ Time: 5 minutes
 * <img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=20 height=20> [Tattered shaman cloth](https://github.com/Suiticals/Suity-Bot/wiki/Tattered-shaman-cloth-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 50
 * <img src=https://cdn.discordapp.com/emojis/666405102428618762.png width=20 height=20> [Mist rune](https://github.com/Suiticals/Suity-Bot/wiki/Mist-rune-(Item)): 50
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/789940140789203034.png width=20 height=20> [Shaman robe](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-robe-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 10

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/661749280691716145.png width=20 height=20> [Uncut diamond](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-diamond-(Item))
 
+## Details
+
+Item level: 43
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/661749172998897675.png width=20 height=20> [Diamond](https://github.com/Suiticals/Suity-Bot/wiki/Diamond-(Item)) recipe

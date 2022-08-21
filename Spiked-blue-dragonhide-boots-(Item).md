@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/679135730160631839.png width=20 height=20> [Spiked blue dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-blue-dragonhide-boots-(Item))
 
+## Details
+
+Item level: 50
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Equipment
 
 #### Equipment Slots

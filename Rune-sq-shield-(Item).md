@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/665787493073027072.png width=20 height=20> [Rune sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Rune-sq-shield-(Item))
 
+## Details
+
+Item level: 40
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1,000
 ## Recipe
 
 Time: 2 minutes
@@ -11,6 +18,9 @@ Time: 2 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune bar](https://github.com/Suiticals/Suity-Bot/wiki/Rune-bar-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 500
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/665787493073027072.png width=20 height=20> [Rune sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Rune-sq-shield-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 40

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summerdown sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sq'irk-juice-(Item))
 
+## Details
+
+Item level: 51
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 20 seconds
@@ -11,6 +18,9 @@ Time: 20 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summer sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-juice-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/786985712750297108.png width=20 height=20> [Summerdown wool](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-wool-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summerdown sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sq'irk-juice-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 51

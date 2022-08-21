@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786991804523216976.png width=20 height=20> [Granite longsword](https://github.com/Suiticals/Suity-Bot/wiki/Granite-longsword-(Item))
 
+## Details
+
+Item level: 50
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1,300
 ## Recipe
 
 Time: 2 minutes
@@ -11,6 +18,9 @@ Time: 2 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786991804640919612.png width=20 height=20> [Granite](https://github.com/Suiticals/Suity-Bot/wiki/Granite-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/786991804531867678.png width=20 height=20> [Granite dust](https://github.com/Suiticals/Suity-Bot/wiki/Granite-dust-(Item)): 20
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786991804523216976.png width=20 height=20> [Granite longsword](https://github.com/Suiticals/Suity-Bot/wiki/Granite-longsword-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 50

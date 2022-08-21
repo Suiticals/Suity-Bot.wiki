@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/708862862466088993.png width=20 height=20> [Oak plank](https://github.com/Suiticals/Suity-Bot/wiki/Oak-plank-(Item))
 
+## Details
+
+Item level: 10
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 25
 ## Recipe
 
 Time: 30 seconds
@@ -10,6 +17,9 @@ Time: 30 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/582634804382793749.png width=20 height=20> [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs-(Item)): 3
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/708862862466088993.png width=20 height=20> [Oak plank](https://github.com/Suiticals/Suity-Bot/wiki/Oak-plank-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 10

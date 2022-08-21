@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786713093924585513.png width=20 height=20> [Otto's ancient cavern book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-ancient-cavern-book-(Item))
 
+## Details
+
+Item level: 20
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Ancient cavern](https://github.com/Suiticals/Suity-Bot/wiki/Ancient-cavern-(Research)) research

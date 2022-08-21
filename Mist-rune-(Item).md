@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666405102428618762.png width=20 height=20> [Mist rune](https://github.com/Suiticals/Suity-Bot/wiki/Mist-rune-(Item))
 
+## Details
+
+Item level: 7
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 5 seconds
@@ -12,6 +19,9 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666404349752246282.png width=20 height=20> [Water rune](https://github.com/Suiticals/Suity-Bot/wiki/Water-rune-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/666405102428618762.png width=20 height=20> [Mist rune](https://github.com/Suiticals/Suity-Bot/wiki/Mist-rune-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)): 7

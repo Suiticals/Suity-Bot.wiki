@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
 
+## Details
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855135585592016916.png width=20 height=20> [Worker district I](https://github.com/Suiticals/Suity-Bot/wiki/Worker-district-I-(Research)) research

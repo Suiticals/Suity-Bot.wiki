@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789948149023244309.png width=20 height=20> [Dusk mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-boots-(Item))
 
+## Details
+
+Item level: 55
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 725
 ## Recipe
 
 Time: 1 minute
@@ -12,6 +19,9 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/789924171022991361.png width=20 height=20> [Dusk cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-cloth-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/789929462467657739.png width=20 height=20> [Light rune](https://github.com/Suiticals/Suity-Bot/wiki/Light-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item)): 10
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/789948149023244309.png width=20 height=20> [Dusk mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-boots-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 55

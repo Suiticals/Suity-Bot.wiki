@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666407105527283723.png width=20 height=20> [Mycelium poncho](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-poncho-(Item))
 
+## Details
+
+Item level: 1
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 75
 ## Recipe
 
 Time: 5 minutes
@@ -12,6 +19,9 @@ Time: 5 minutes
 * <img src=https://cdn.discordapp.com/emojis/789924171358535720.png width=20 height=20> [Mycelium flake](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-flake-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 50
 * <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 50
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/666407105527283723.png width=20 height=20> [Mycelium poncho](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-poncho-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 1

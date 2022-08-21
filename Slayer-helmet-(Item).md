@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Item))
 
+## Details
+
+Item level: 58
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 10,000
 ## Recipe
 
 Time: 30 seconds
@@ -12,6 +19,9 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Black mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-mask-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/787000993291436083.png width=20 height=20> [Hexcrest](https://github.com/Suiticals/Suity-Bot/wiki/Hexcrest-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/787000993560789053.png width=20 height=20> [Focus sight](https://github.com/Suiticals/Suity-Bot/wiki/Focus-sight-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 58

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663805217338556428.png width=20 height=20> [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna-(Item))
 
+## Details
+
+Item level: 37
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 10
 ## Recipe
 
 Time: 1 minute
@@ -11,6 +18,9 @@ Time: 1 minute
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663805321420210206.png width=20 height=20> [Raw salmon](https://github.com/Suiticals/Suity-Bot/wiki/Raw-salmon-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663805354768990219.png width=20 height=20> [Raw trout](https://github.com/Suiticals/Suity-Bot/wiki/Raw-trout-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663805217338556428.png width=20 height=20> [Raw tuna](https://github.com/Suiticals/Suity-Bot/wiki/Raw-tuna-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 37

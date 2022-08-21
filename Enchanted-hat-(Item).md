@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789944333934788638.png width=20 height=20> [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-hat-(Item))
 
+## Details
+
+Item level: 60
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1,800
 ## Recipe
 
 Time: 2 minutes
@@ -13,6 +20,9 @@ Time: 2 minutes
 * <img src=https://cdn.discordapp.com/emojis/789929462518644777.png width=20 height=20> [Life rune](https://github.com/Suiticals/Suity-Bot/wiki/Life-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666405102428618762.png width=20 height=20> [Mist rune](https://github.com/Suiticals/Suity-Bot/wiki/Mist-rune-(Item)): 20
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/789944333934788638.png width=20 height=20> [Enchanted hat](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-hat-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 60

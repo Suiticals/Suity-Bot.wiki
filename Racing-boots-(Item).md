@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/786706363631403049.png width=20 height=20> [Racing boots](https://github.com/Suiticals/Suity-Bot/wiki/Racing-boots-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)): 1
 ## Equipment
 
 #### Equipment Slots

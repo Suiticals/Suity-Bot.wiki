@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item))
 
+## Details
+
+Item level: 81
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 225
 ## Recipe
 
 Time: 3 minutes, 45 seconds
@@ -10,6 +17,9 @@ Time: 3 minutes, 45 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/824710828207898652.png width=20 height=20> [Manta ray bait](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-bait-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 81

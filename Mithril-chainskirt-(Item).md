@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/678343673167085599.png width=20 height=20> [Mithril chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chainskirt-(Item))
 
+## Details
+
+Item level: 20
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 800
 ## Recipe
 
 Time: 4 minutes
@@ -11,6 +18,9 @@ Time: 4 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril bar](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-bar-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 600
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/678343673167085599.png width=20 height=20> [Mithril chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chainskirt-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 20

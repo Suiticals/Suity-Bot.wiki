@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/660629008228286496.png width=20 height=20> [Willow logs](https://github.com/Suiticals/Suity-Bot/wiki/Willow-logs-(Item))
 
+## Details
+
+Item level: 20
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 40
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/666892580864262155.png width=20 height=20> [Willow shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Willow-shortbow-(Item)) recipe

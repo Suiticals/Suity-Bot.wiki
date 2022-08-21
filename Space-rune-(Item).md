@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789929462741205053.png width=20 height=20> [Space rune](https://github.com/Suiticals/Suity-Bot/wiki/Space-rune-(Item))
 
+## Details
+
+Item level: 80
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/666404778170908725.png width=20 height=20> [Astral rune](https://github.com/Suiticals/Suity-Bot/wiki/Astral-rune-(Item)) recipe

@@ -1,5 +1,12 @@
  [Super sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-sailing-potion-(Item))
 
+## Details
+
+Item level: 49
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 20
 ## Recipe
 
 Time: 3 seconds
@@ -11,6 +18,9 @@ Time: 3 seconds
 #### Ingredients
 *  [Sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Sailing-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136755305938954.png width=20 height=20> [Grimy snapdragon](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-snapdragon-(Item)): 1
+
+#### Output
+*  [Super sailing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-sailing-potion-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 49

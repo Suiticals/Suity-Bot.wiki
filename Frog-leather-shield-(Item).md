@@ -1,5 +1,12 @@
  [Frog leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-shield-(Item))
 
+## Details
+
+Item level: 20
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 600
 ## Recipe
 
 Time: 1 minute, 30 seconds
@@ -11,6 +18,9 @@ Time: 1 minute, 30 seconds
 #### Ingredients
 *  [Frog leather](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1
+
+#### Output
+*  [Frog leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-shield-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 20

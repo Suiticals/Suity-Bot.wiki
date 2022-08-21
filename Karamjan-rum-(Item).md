@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/712614738663571526.png width=20 height=20> [Karamjan rum](https://github.com/Suiticals/Suity-Bot/wiki/Karamjan-rum-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 150
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/712443209451831386.png width=20 height=20> [Brimhaven pirate](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-pirate-(Item)) recipe

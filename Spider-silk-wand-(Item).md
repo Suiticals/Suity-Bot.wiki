@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/789940140742541392.png width=20 height=20> [Spider silk wand](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-wand-(Item))
 
+## Details
+
+Item level: 10
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 240
 ## Recipe
 
 Time: 1 minute, 20 seconds
@@ -12,6 +19,9 @@ Time: 1 minute, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/666407347735887872.png width=20 height=20> [Spider silk](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/666404439560683544.png width=20 height=20> [Mind rune](https://github.com/Suiticals/Suity-Bot/wiki/Mind-rune-(Item)): 20
 * <img src=https://cdn.discordapp.com/emojis/666405102428618762.png width=20 height=20> [Mist rune](https://github.com/Suiticals/Suity-Bot/wiki/Mist-rune-(Item)): 20
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/789940140742541392.png width=20 height=20> [Spider silk wand](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-wand-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 10

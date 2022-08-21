@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666892554268311573.png width=20 height=20> [Oak shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Oak-shortbow-(Item))
 
+## Details
+
+Item level: 10
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 480
 ## Recipe
 
 Time: 1 minute
@@ -11,6 +18,9 @@ Time: 1 minute
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/582634804382793749.png width=20 height=20> [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs-(Item)): 4
 * <img src=https://cdn.discordapp.com/emojis/666895700659011614.png width=20 height=20> [Bowstring](https://github.com/Suiticals/Suity-Bot/wiki/Bowstring-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/666892554268311573.png width=20 height=20> [Oak shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Oak-shortbow-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 10

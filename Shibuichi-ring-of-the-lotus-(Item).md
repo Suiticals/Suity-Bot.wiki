@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/982663572071010305.png width=20 height=20> [Shibuichi ring of the lotus](https://github.com/Suiticals/Suity-Bot/wiki/Shibuichi-ring-of-the-lotus-(Item))
 
+## Details
+
+Item level: 50
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item)): 50
 ## Equipment
 
 #### Equipment Slots

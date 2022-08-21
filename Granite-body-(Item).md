@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786991804590850058.png width=20 height=20> [Granite body](https://github.com/Suiticals/Suity-Bot/wiki/Granite-body-(Item))
 
+## Details
+
+Item level: 50
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 3,250
 ## Recipe
 
 Time: 5 minutes
@@ -11,6 +18,9 @@ Time: 5 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786991804640919612.png width=20 height=20> [Granite](https://github.com/Suiticals/Suity-Bot/wiki/Granite-(Item)): 50
 * <img src=https://cdn.discordapp.com/emojis/786991804531867678.png width=20 height=20> [Granite dust](https://github.com/Suiticals/Suity-Bot/wiki/Granite-dust-(Item)): 50
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786991804590850058.png width=20 height=20> [Granite body](https://github.com/Suiticals/Suity-Bot/wiki/Granite-body-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 50

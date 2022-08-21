@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/982616797545136189.png width=20 height=20> [Chef's hat](https://github.com/Suiticals/Suity-Bot/wiki/Chef's-hat-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 200
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/712440393379348481.png width=20 height=20> [Cook's guild](https://github.com/Suiticals/Suity-Bot/wiki/Cook's-guild-(Item)) recipe

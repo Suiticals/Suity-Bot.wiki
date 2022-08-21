@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/661749002068557827.png width=20 height=20> [Goblin platebody](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-platebody-(Item))
 
+## Details
+
+Item level: 3
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 100
 ## Recipe
 
 Time: 1 minute
@@ -12,6 +19,9 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/661749102853357589.png width=20 height=20> [Goblin mail](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-mail-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Bronze bar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-bar-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 120
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/661749002068557827.png width=20 height=20> [Goblin platebody](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-platebody-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 3

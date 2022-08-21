@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/679134087516127232.png width=20 height=20> [Darkness boots](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-boots-(Item))
 
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 300
 ## Recipe
 
 Time: 1 minute
@@ -12,6 +19,9 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/679067083891277826.png width=20 height=20> [Dark kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-fur-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/789932842771415080.png width=20 height=20> [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/666405151162105883.png width=20 height=20> [Mud rune](https://github.com/Suiticals/Suity-Bot/wiki/Mud-rune-(Item)): 10
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/679134087516127232.png width=20 height=20> [Darkness boots](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-boots-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 30

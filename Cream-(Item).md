@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786991804503293962.png width=20 height=20> [Cream](https://github.com/Suiticals/Suity-Bot/wiki/Cream-(Item))
 
+## Details
+
+Item level: 20
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 10 seconds
@@ -10,6 +17,9 @@ Time: 10 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786985712707698718.png width=20 height=20> [Milk](https://github.com/Suiticals/Suity-Bot/wiki/Milk-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786991804503293962.png width=20 height=20> [Cream](https://github.com/Suiticals/Suity-Bot/wiki/Cream-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 20

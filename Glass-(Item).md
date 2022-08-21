@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item))
 
+## Details
+
+Item level: 35
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 55
 ## Recipe
 
 Time: 5 seconds
@@ -11,6 +18,9 @@ Time: 5 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663135480803754009.png width=20 height=20> [Bucket of sand](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-sand-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663135573531426816.png width=20 height=20> [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda-ash-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 35

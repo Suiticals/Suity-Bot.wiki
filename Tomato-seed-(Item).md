@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663139199679201302.png width=20 height=20> [Tomato seed](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-seed-(Item))
 
+## Details
+
+Item level: 4
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663139215768289290.png width=20 height=20> [Tomato field](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-field-(Item)) recipe

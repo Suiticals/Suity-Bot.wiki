@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/665787271747731458.png width=20 height=20> [Adamant kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-kiteshield-(Item))
 
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 900
 ## Recipe
 
 Time: 3 minutes
@@ -11,6 +18,9 @@ Time: 3 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/985463912176705536.png width=20 height=20> [Adamant bar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-bar-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 600
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/665787271747731458.png width=20 height=20> [Adamant kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-kiteshield-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 30

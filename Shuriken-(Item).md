@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item))
 
+## Details
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscopes](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscopes-(Research)) research

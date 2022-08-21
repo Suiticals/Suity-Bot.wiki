@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberries](https://github.com/Suiticals/Suity-Bot/wiki/Redberries-(Item))
 
+## Details
+
+Item level: 7
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item)) recipe

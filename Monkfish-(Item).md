@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663803262138318872.png width=20 height=20> [Monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Monkfish-(Item))
 
+## Details
+
+Item level: 62
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 40
 ## Recipe
 
 Time: 1 minute
@@ -11,6 +18,9 @@ Time: 1 minute
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663803237899436054.png width=20 height=20> [Raw monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-monkfish-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 185
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663803262138318872.png width=20 height=20> [Monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Monkfish-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 62

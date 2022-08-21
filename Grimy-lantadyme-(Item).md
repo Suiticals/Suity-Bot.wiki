@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663137275160297492.png width=20 height=20> [Grimy lantadyme](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-lantadyme-(Item))
 
+## Details
+
+Item level: 69
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Item)) recipe

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/824710823099760721.png width=20 height=20> [Larupia legs](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-legs-(Item))
 
+## Details
+
+Item level: 69
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 40
 ## Recipe
 
 Time: 1 minute, 20 seconds
@@ -11,6 +18,9 @@ Time: 1 minute, 20 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/824710828569657375.png width=20 height=20> [Larupia fur](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-fur-(Item)): 8
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/824710823099760721.png width=20 height=20> [Larupia legs](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-legs-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 69

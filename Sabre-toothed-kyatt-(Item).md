@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/824710830079344691.png width=20 height=20> [Sabre-toothed kyatt](https://github.com/Suiticals/Suity-Bot/wiki/Sabre-toothed-kyatt-(Item))
 
+## Details
+
+Item level: 56
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Recipe
 
 Time: 2 minutes, 30 seconds
@@ -14,6 +21,10 @@ Time: 2 minutes, 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/825799879086571611.png width=20 height=20> [Rabbit meat](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-meat-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum-(Item)): 200
 * <img src=https://cdn.discordapp.com/emojis/860931755817435197.png width=20 height=20> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/824710828061229096.png width=20 height=20> [Kyatt fur](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-fur-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/989987613547036773.png width=20 height=20> [Big bones](https://github.com/Suiticals/Suity-Bot/wiki/Big-bones-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill)): 56

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/972835239648964637.png width=20 height=20> [Silver ore](https://github.com/Suiticals/Suity-Bot/wiki/Silver-ore-(Item))
 
+## Details
+
+Item level: 28
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 105
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/708473302301016106.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item)) recipe

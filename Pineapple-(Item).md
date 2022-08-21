@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786963136438730773.png width=20 height=20> [Pineapple](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-(Item))
 
+## Details
+
+Item level: 57
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Item)) recipe

@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/855135585596604467.png width=20 height=20> [Imperial district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-reputation-(Item))
 
+## Details
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district II](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-II-(Research)) research

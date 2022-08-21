@@ -1,5 +1,9 @@
 <img src=https://cdn.discordapp.com/emojis/855097266498699264.png width=20 height=20> [Vetal spout](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-spout-(Item))
 
+## Details
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855097266616533022.png width=20 height=20> [Vetal lamp](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-lamp-(Item)) recipe

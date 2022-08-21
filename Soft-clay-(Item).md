@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item))
 
+## Details
+
+Item level: 1
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 11
 ## Recipe
 
 Time: 5 seconds
@@ -11,6 +18,9 @@ Time: 5 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663808774204817462.png width=20 height=20> [Clay](https://github.com/Suiticals/Suity-Bot/wiki/Clay-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663809086453841953.png width=20 height=20> [Soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Soft-clay-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 1

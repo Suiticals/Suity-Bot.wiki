@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663805555210453002.png width=20 height=20> [Herring](https://github.com/Suiticals/Suity-Bot/wiki/Herring-(Item))
 
+## Details
+
+Item level: 10
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 6
 ## Recipe
 
 Time: 8 seconds
@@ -11,6 +18,9 @@ Time: 8 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663805614404665377.png width=20 height=20> [Raw herring](https://github.com/Suiticals/Suity-Bot/wiki/Raw-herring-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 18
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663805555210453002.png width=20 height=20> [Herring](https://github.com/Suiticals/Suity-Bot/wiki/Herring-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 10

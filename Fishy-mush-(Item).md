@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/786971910697254922.png width=20 height=20> [Fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Fishy-mush-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786975825290723338.png width=20 height=20> [Green dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-egg-(Item)) recipe

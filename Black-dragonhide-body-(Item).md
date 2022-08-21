@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/787470062851981393.png width=20 height=20> [Black dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-body-(Item))
 
+## Details
+
+Item level: 60
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 4,500
 ## Recipe
 
 Time: 2 minutes, 30 seconds
@@ -11,6 +18,9 @@ Time: 2 minutes, 30 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786959340795068426.png width=20 height=20> [Black dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-leather-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 2
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/787470062851981393.png width=20 height=20> [Black dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-body-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 60

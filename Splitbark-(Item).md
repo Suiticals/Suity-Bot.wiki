@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/666408861866917888.png width=20 height=20> [Splitbark](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/666409140477755392.png width=20 height=20> [Splitbark helm](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-helm-(Item)) recipe

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663803388957294638.png width=20 height=20> [Desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Desert-sole-(Item))
 
+## Details
+
+Item level: 52
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 28
 ## Recipe
 
 Time: 46 seconds
@@ -12,6 +19,10 @@ Time: 46 seconds
 * <img src=https://cdn.discordapp.com/emojis/663803343000436769.png width=20 height=20> [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw-desert-sole-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 165
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663803388957294638.png width=20 height=20> [Desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Desert-sole-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=20 height=20> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item)): 12
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 52

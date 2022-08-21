@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/665791335080394758.png width=20 height=20> [Dwellberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-seed-(Item))
 
+## Details
+
+Item level: 52
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-bush-(Item)) recipe

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663813978857668609.png width=20 height=20> [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw-pike-(Item))
 
+## Details
+
+Item level: 25
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 8
 ## Recipe
 
 Time: 1 minute
@@ -10,6 +17,9 @@ Time: 1 minute
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663812701159555115.png width=20 height=20> [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663813978857668609.png width=20 height=20> [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw-pike-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 25

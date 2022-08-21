@@ -1,5 +1,11 @@
 <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Rebirth relic of Amascut](https://github.com/Suiticals/Suity-Bot/wiki/Rebirth-relic-of-Amascut-(Item))
 
+## Details
+
+Item level: 70
+
+* [ ] This item cannot be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the Shop.
 ## Recipe
 
 Time: 5 seconds
@@ -8,6 +14,9 @@ Time: 5 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Pantheon relic](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-relic-(Item)): 300
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Rebirth relic of Amascut](https://github.com/Suiticals/Suity-Bot/wiki/Rebirth-relic-of-Amascut-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)): 70

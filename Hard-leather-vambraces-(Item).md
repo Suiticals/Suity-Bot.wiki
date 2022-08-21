@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/666898302075404291.png width=20 height=20> [Hard leather vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-vambraces-(Item))
 
+## Details
+
+Item level: 5
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 55
 ## Recipe
 
 Time: 30 seconds
@@ -11,6 +18,9 @@ Time: 30 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/674024028935028751.png width=20 height=20> [Hard leather](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/666898302075404291.png width=20 height=20> [Hard leather vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-vambraces-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 5

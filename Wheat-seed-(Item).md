@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663809220193419265.png width=20 height=20> [Wheat seed](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-seed-(Item))
 
+## Details
+
+Item level: 2
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663809258567106569.png width=20 height=20> [Wheat field](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-field-(Item)) recipe

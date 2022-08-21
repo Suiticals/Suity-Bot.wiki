@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663803083570282526.png width=20 height=20> [Raw bass](https://github.com/Suiticals/Suity-Bot/wiki/Raw-bass-(Item))
 
+## Details
+
+Item level: 46
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 12
 ## Recipe
 
 Time: 1 minute
@@ -10,6 +17,9 @@ Time: 1 minute
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663808814105231372.png width=20 height=20> [Raw crayfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-crayfish-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663803083570282526.png width=20 height=20> [Raw bass](https://github.com/Suiticals/Suity-Bot/wiki/Raw-bass-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 46

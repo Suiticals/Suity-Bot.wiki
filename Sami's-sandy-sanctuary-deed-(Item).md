@@ -1,5 +1,10 @@
 <img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=20 height=20> [Sami's sandy sanctuary deed](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-sandy-sanctuary-deed-(Item))
 
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's small pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-small-pen-(Research)) research

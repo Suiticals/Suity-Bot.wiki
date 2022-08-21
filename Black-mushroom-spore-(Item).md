@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/855130952614412298.png width=20 height=20> [Black mushroom spore](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-spore-(Item))
 
+## Details
+
+Item level: 74
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/855130952563687505.png width=20 height=20> [Black mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-(Item)) recipe

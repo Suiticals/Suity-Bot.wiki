@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/663813993344794672.png width=20 height=20> [Pike](https://github.com/Suiticals/Suity-Bot/wiki/Pike-(Item))
 
+## Details
+
+Item level: 25
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 16
 ## Recipe
 
 Time: 25 seconds
@@ -11,6 +18,9 @@ Time: 25 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663813978857668609.png width=20 height=20> [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw-pike-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 50
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663813993344794672.png width=20 height=20> [Pike](https://github.com/Suiticals/Suity-Bot/wiki/Pike-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 25

@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item))
 
+## Details
+
+Item level: 5
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/679130628943380502.png width=20 height=20> [Wizard hat](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-hat-(Item)) recipe

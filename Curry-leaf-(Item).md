@@ -1,5 +1,12 @@
 <img src=https://cdn.discordapp.com/emojis/786963136515276820.png width=20 height=20> [Curry leaf](https://github.com/Suiticals/Suity-Bot/wiki/Curry-leaf-(Item))
 
+## Details
+
+Item level: 56
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the shop for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome spice](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-spice-(Item)) recipe
