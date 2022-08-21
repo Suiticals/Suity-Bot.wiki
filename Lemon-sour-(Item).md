@@ -35,8 +35,8 @@ Time: 20 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 12 hours
-* <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) bonus experience **20%**
-* <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) speed **20%**
+* <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) bonus experience: **20%**
+* <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) speed: **20%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

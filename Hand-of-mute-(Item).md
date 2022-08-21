@@ -10,4 +10,4 @@
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 1 hour
-**50%** `Mute` output bonus
+* **50%** `Mute` output bonus

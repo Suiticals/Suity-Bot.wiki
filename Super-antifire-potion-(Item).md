@@ -34,7 +34,7 @@ Time: 3 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 20 minutes
-**30%** `Dragon` damage reduction
+* **30%** `Dragon` damage reduction
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

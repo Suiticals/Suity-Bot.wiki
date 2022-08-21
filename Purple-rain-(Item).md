@@ -36,8 +36,8 @@ Time: 20 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 12 hours
-* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) bonus experience **20%**
-* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) speed **20%**
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) bonus experience: **20%**
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) speed: **20%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

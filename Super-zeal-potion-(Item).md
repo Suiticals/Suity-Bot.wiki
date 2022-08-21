@@ -38,7 +38,7 @@ This item grants a temporary buff using the `.use` command.
 
 * Duration: 30 minutes
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **60%**
-* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> [Zeal](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-(Skill)) level boost **5**
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> [Zeal](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-(Skill)) level boost: **5**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
