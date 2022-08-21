@@ -33,6 +33,9 @@ Time: 3 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 1 hour
+* <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) level boost **10**
+* <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) speed **80%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

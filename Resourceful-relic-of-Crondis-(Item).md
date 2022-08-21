@@ -27,3 +27,6 @@ Time: 5 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 12 hours
+**10%** `Ore` output bonus
+**10%** `Logs` output bonus

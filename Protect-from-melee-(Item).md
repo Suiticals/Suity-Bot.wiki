@@ -8,6 +8,7 @@
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 1 minute, 40 seconds
 ## Tags
 
 `Prayer` 

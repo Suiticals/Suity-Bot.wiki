@@ -37,6 +37,9 @@ Time: 3 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 30 minutes
+* <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) level boost **5**
+* <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) speed **40%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

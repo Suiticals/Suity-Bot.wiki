@@ -35,6 +35,11 @@ Time: 30 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 1 hour, 20 minutes
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage boost: **70%**
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage boost: **70%**
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage boost: **70%**
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **70%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

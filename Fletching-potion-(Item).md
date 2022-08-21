@@ -35,6 +35,9 @@ Time: 3 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 10 minutes
+* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)) level boost **3**
+* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)) speed **20%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -29,6 +29,8 @@ Time: 30 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 6 hours
+**10%** `Potion` output bonus
 ## Tags
 
 `Chronicle` `Menaphos` 

@@ -33,6 +33,9 @@ Time: 3 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 1 hour
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)) level boost **10**
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)) speed **80%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

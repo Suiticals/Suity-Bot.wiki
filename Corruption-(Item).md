@@ -20,3 +20,6 @@
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 10 minutes
+**50%** `Akh` damage reduction
+**50%** `Corrupted` damage reduction

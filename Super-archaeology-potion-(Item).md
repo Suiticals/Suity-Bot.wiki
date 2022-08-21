@@ -35,6 +35,7 @@ Time: 3 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 30 minutes
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

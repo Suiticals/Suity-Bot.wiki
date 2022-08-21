@@ -27,3 +27,5 @@ Time: 5 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 12 hours
+**10%** `Chronicle` output bonus

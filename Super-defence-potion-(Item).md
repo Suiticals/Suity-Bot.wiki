@@ -37,6 +37,8 @@ Time: 3 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 30 minutes
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **60%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

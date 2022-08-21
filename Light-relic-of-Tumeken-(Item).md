@@ -27,3 +27,5 @@ Time: 5 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 12 hours
+* <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)) speed **80%**

@@ -26,6 +26,8 @@ Time: 5 seconds
 
 This item grants a temporary buff using the `.use` command.
 
+* Duration: 1 minute, 40 seconds
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage boost: **30%**
 ## Tags
 
 `Prayer` 
