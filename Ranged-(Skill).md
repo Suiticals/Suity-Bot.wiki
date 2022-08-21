@@ -8,7 +8,7 @@
 ## Equipment
 
 Requirements|Item|Slot|Stats|Buff
--|-|-|-
+-|-|-|-|-
 <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 1<br>|<img src=https://cdn.discordapp.com/emojis/666892530578882560.png width=20 height=20> [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow-(Item))|<img src=https://cdn.discordapp.com/emojis/666897394939592705.png width=20 height=20> [Mainhand](https://github.com/Suiticals/Suity-Bot/wiki/Mainhand-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 84<br>|
 <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 10<br>|<img src=https://cdn.discordapp.com/emojis/666892554268311573.png width=20 height=20> [Oak shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Oak-shortbow-(Item))|<img src=https://cdn.discordapp.com/emojis/666897394939592705.png width=20 height=20> [Mainhand](https://github.com/Suiticals/Suity-Bot/wiki/Mainhand-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 154<br>|
 <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 20<br>|<img src=https://cdn.discordapp.com/emojis/666892580864262155.png width=20 height=20> [Willow shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Willow-shortbow-(Item))|<img src=https://cdn.discordapp.com/emojis/666897394939592705.png width=20 height=20> [Mainhand](https://github.com/Suiticals/Suity-Bot/wiki/Mainhand-(Slot))<br>|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 232<br>|

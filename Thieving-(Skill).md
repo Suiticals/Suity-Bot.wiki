@@ -69,7 +69,7 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 ## Equipment
 
 Requirements|Item|Slot|Stats|Buff
--|-|-|-
+-|-|-|-|-
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 10<br>|<img src=https://cdn.discordapp.com/emojis/673880734288838666.png width=20 height=20> [HAM hood](https://github.com/Suiticals/Suity-Bot/wiki/HAM-hood-(Item))|<img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> Bonus pickpocket rolls: **1**<br>
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 10<br>|<img src=https://cdn.discordapp.com/emojis/673880755792904192.png width=20 height=20> [HAM shirt](https://github.com/Suiticals/Suity-Bot/wiki/HAM-shirt-(Item))|<img src=https://cdn.discordapp.com/emojis/666897467551252516.png width=20 height=20> [Body](https://github.com/Suiticals/Suity-Bot/wiki/Body-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> Bonus pickpocket rolls: **1**<br>
 <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 10<br>|<img src=https://cdn.discordapp.com/emojis/673880770850455552.png width=20 height=20> [HAM robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/HAM-robe-bottoms-(Item))|<img src=https://cdn.discordapp.com/emojis/666897376325271552.png width=20 height=20> [Legs](https://github.com/Suiticals/Suity-Bot/wiki/Legs-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> Bonus pickpocket rolls: **1**<br>
