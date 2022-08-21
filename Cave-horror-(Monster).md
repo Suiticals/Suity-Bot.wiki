@@ -13,6 +13,12 @@
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 875
 * <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 94
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 252
+## Slayer
+
+* [ ] This monster cannot be killed using the `.fight` command.
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) experience per kill while on a Slayer task: 201
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 54
+<img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Cave horrors](https://github.com/Suiticals/Suity-Bot/wiki/Cave-horrors-(Research)) research completed.
 ## Loot
 
 #### Loot
