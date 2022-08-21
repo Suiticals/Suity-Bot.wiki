@@ -1,0 +1,33 @@
+<img src=https://cdn.discordapp.com/emojis/679134183221886979.png width=20 height=20> [Spiked green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-green-dragonhide-coif-(Item))
+
+## Details
+
+Item level: 40
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 56%
+* Component rolls per disassemble: 4
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118931857438.png width=20 height=20> [Tensile parts](https://github.com/Suiticals/Suity-Bot/wiki/Tensile-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118647169124.png width=20 height=20> [Padded parts](https://github.com/Suiticals/Suity-Bot/wiki/Padded-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620384739378.png width=20 height=20> [Evasive components](https://github.com/Suiticals/Suity-Bot/wiki/Evasive-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))

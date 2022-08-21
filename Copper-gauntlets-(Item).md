@@ -1,0 +1,32 @@
+<img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=20 height=20> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))
+
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 100
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897340501721108.png width=20 height=20> [Hands](https://github.com/Suiticals/Suity-Bot/wiki/Hands-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 1
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 1
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 1
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 1
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 13
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787101533656711169.png width=20 height=20> [Bronze gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gauntlets-(Item))  sold in the [[Shop]] for  2,500 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533607034901.png width=20 height=20> [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))
+
+## Sources
+
+*  [Copper gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Copper-gauntlets-(Item))  sold in the [[Shop]] for  1,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+
+
+## Tags
+
+`Melee` `Ranged` `Mage` `Paladin` 
