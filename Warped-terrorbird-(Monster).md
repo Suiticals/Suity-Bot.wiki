@@ -19,7 +19,10 @@
 ## Slayer
 
 * [x] This monster can be killed using the `.fight` command.
+
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) experience per kill while on a Slayer task: 184
+#### Slayer Requirements
+
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 45
 <img src=https://cdn.discordapp.com/emojis/786711165266690139.png width=20 height=20> [Poison waste dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Poison-waste-dungeon-(Research)) research completed.
 ## Loot

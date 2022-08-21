@@ -16,7 +16,10 @@
 ## Slayer
 
 * [ ] This monster cannot be killed using the `.fight` command.
+
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) experience per kill while on a Slayer task: 201
+#### Slayer Requirements
+
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 54
 <img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Cave horrors](https://github.com/Suiticals/Suity-Bot/wiki/Cave-horrors-(Research)) research completed.
 ## Loot

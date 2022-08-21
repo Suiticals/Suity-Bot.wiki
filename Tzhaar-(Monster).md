@@ -16,7 +16,10 @@
 ## Slayer
 
 * [x] This monster can be killed using the `.fight` command.
+
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) experience per kill while on a Slayer task: 216
+#### Slayer Requirements
+
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 58
 <img src=https://cdn.discordapp.com/emojis/786599106868936705.png width=20 height=20> [Tzhaar city](https://github.com/Suiticals/Suity-Bot/wiki/Tzhaar-city-(Research)) research completed.
 ## Loot
