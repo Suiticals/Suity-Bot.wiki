@@ -21,13 +21,14 @@
 * <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Hidden mine loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Hidden-mine-loot-bag-(Lootbox)) lootbox.
 * <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
 * <img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=20 height=20> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Item))  sold in the shop for  2,500 x <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item))
 
 
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.
 
-This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Lootbox)) lootbox.
+This item provides **1** rolls for the <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Lootbox)) lootbox.
 
 * <img src=https://cdn.discordapp.com/emojis/661749337797427202.png width=20 height=20> [Uncut opal](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-opal-(Item)): 1 (45%)
 * <img src=https://cdn.discordapp.com/emojis/661749546275045411.png width=20 height=20> [Uncut red topaz](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-red-topaz-(Item)): 1 (35%)

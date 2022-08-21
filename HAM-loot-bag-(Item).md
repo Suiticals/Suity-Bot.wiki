@@ -17,7 +17,7 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
-This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag-(Lootbox)) lootbox.
+This item provides **1** rolls for the <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag-(Lootbox)) lootbox.
 
 * <img src=https://cdn.discordapp.com/emojis/673880734288838666.png width=20 height=20> [HAM hood](https://github.com/Suiticals/Suity-Bot/wiki/HAM-hood-(Item)): 1 (2%)
 * <img src=https://cdn.discordapp.com/emojis/673880755792904192.png width=20 height=20> [HAM shirt](https://github.com/Suiticals/Suity-Bot/wiki/HAM-shirt-(Item)): 1 (2%)

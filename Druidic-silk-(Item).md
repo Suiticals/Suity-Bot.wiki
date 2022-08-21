@@ -13,3 +13,8 @@ Item level: 10
 * <img src=https://cdn.discordapp.com/emojis/860937884193783849.png width=20 height=20> [Druidic robe top](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-robe-top-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937884084338718.png width=20 height=20> [Druidic robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-robe-bottoms-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/860937884651094057.png width=20 height=20> [Druidic silk](https://github.com/Suiticals/Suity-Bot/wiki/Druidic-silk-(Item))  sold in the shop for  2 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
+
+

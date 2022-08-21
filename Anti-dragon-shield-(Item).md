@@ -22,6 +22,11 @@ This item provides the following buffs when equipped:
 
 * <img src=https://cdn.discordapp.com/emojis/824710827780603966.png width=20 height=20> [Dragonfire shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/824710829504856115.png width=20 height=20> [Anti-dragon shield](https://github.com/Suiticals/Suity-Bot/wiki/Anti-dragon-shield-(Item))  sold in the shop for  1,200 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
+
+
 ## Tags
 
 `Melee` `Ranged` `Mage` `Paladin` 

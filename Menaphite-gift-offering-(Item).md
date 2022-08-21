@@ -18,7 +18,7 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
-This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=20 height=20> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering-(Lootbox)) lootbox.
+This item provides **1** rolls for the <img src=https://cdn.discordapp.com/emojis/855097266594643968.png width=20 height=20> [Menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-gift-offering-(Lootbox)) lootbox.
 
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 10,000 (20%)
 * <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Item)): 5 (20%)

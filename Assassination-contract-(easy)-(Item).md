@@ -26,6 +26,11 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contracts](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contracts-(Research)) research completed.
 
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (easy)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(easy)-(Item))  sold in the shop for  100 x <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract fragment](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-fragment-(Item))
+
+
 ## Tags
 
 `Chronicle` `Menaphos` 

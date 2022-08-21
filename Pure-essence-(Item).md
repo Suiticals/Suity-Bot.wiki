@@ -12,6 +12,11 @@ Item level: 20
 * <img src=https://cdn.discordapp.com/emojis/666404571211497494.png width=20 height=20> [Chaos rune](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-rune-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789932842771415080.png width=20 height=20> [Harmony rune](https://github.com/Suiticals/Suity-Bot/wiki/Harmony-rune-(Item)) recipe
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/666404259767779416.png width=20 height=20> [Pure essence](https://github.com/Suiticals/Suity-Bot/wiki/Pure-essence-(Item)) (200) sold in the shop for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)) + 600 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+
+
 ## Tags
 
 `Ore` 

@@ -24,5 +24,6 @@
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/679062958428520460.png width=20 height=20> [Imp](https://github.com/Suiticals/Suity-Bot/wiki/Imp-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item))  sold in the shop for  25 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 

@@ -28,13 +28,14 @@
 * <img src=https://cdn.discordapp.com/emojis/824750617594429451.png width=20 height=20> [Unicorn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786599107254288414.png width=20 height=20> [Mithril dragon](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-dragon-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Item))  sold in the shop for  3 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
 
 
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.
 
-This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Lootbox)) lootbox.
+This item provides **1** rolls for the <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Lootbox)) lootbox.
 
 * <img src=https://cdn.discordapp.com/emojis/787675185700405277.png width=20 height=20> [Snape grass seed](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-seed-(Item)): 1 (8%)
 * <img src=https://cdn.discordapp.com/emojis/665791335080394758.png width=20 height=20> [Dwellberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-seed-(Item)): 1 (8%)

@@ -49,6 +49,7 @@ One of the following items will be rolled:
 * <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Springsheared lamb](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold lamb](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced lamb](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-lamb-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White-lamb-(Item))  sold in the shop for  10,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
 
 
 ## Tags

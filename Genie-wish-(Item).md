@@ -13,7 +13,7 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
-This item provides **3** for the <img src=https://cdn.discordapp.com/emojis/857741247287263252.png width=20 height=20> [Genie's wish](https://github.com/Suiticals/Suity-Bot/wiki/Genie's-wish-(Lootbox)) lootbox.
+This item provides **3** rolls for the <img src=https://cdn.discordapp.com/emojis/857741247287263252.png width=20 height=20> [Genie's wish](https://github.com/Suiticals/Suity-Bot/wiki/Genie's-wish-(Lootbox)) lootbox.
 
 * <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item)): 1 (10%)
 * <img src=https://cdn.discordapp.com/emojis/802910118931857438.png width=20 height=20> [Tensile parts](https://github.com/Suiticals/Suity-Bot/wiki/Tensile-parts-(Item)): 1 (9%)

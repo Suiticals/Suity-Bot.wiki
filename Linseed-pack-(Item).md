@@ -9,7 +9,7 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
-This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack-(Lootbox)) lootbox.
+This item provides **1** rolls for the <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed pack](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-pack-(Lootbox)) lootbox.
 
 * No item (1%)
 * <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-(Item)): 10 (99%)

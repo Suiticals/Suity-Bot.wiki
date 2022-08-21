@@ -25,13 +25,14 @@
 * <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifalopine](https://github.com/Suiticals/Suity-Bot/wiki/Grifalopine-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786599107355475988.png width=20 height=20> [Gargoyle](https://github.com/Suiticals/Suity-Bot/wiki/Gargoyle-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Item))  sold in the shop for  2 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
 
 
 ## Lootbox
 
 This item is a lootbox and can be rolled using the `.use` command.
 
-This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
+This item provides **1** rolls for the <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
 
 * <img src=https://cdn.discordapp.com/emojis/665782251618828334.png width=20 height=20> [Willow seed](https://github.com/Suiticals/Suity-Bot/wiki/Willow-seed-(Item)): 1 (9%)
 * <img src=https://cdn.discordapp.com/emojis/786959340333957131.png width=20 height=20> [Orange seed](https://github.com/Suiticals/Suity-Bot/wiki/Orange-seed-(Item)): 1 (9%)

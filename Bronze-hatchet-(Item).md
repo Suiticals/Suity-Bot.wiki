@@ -22,3 +22,8 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Hatchets](https://github.com/Suiticals/Suity-Bot/wiki/Hatchets-(Research)) research
 
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item))  sold in the shop for  4,500 x <img src=https://cdn.discordapp.com/emojis/786711165501571083.png width=20 height=20> [Trading sticks](https://github.com/Suiticals/Suity-Bot/wiki/Trading-sticks-(Item))
+
+
