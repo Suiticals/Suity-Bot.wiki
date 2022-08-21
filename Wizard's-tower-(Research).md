@@ -5,7 +5,7 @@ The Wise Old Man's diary spoke about a bank robbery in Draynor sometime in the f
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-heist-planning-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-glass-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-glass-(Research)) research completed.
 
 
 ## Items Required

@@ -7,7 +7,7 @@ Learn how to make jugs of water and hand them in to complete the task.
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-jugs-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-(Research)) research completed.
 
 
 ## Items Required

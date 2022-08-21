@@ -6,7 +6,7 @@ Our animals require food to grow happy and healthy. What better to feed them tha
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make mushy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-mushy-mush-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make mushy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-mushy-mush-(Research)) research completed.
 
 
 ## Items Required

@@ -12,7 +12,7 @@
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 25
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 275
 * <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 45
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> style experience: 120
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 120
 ## Loot
 
 #### Loot
@@ -20,5 +20,5 @@
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
 * <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (30%)
-* No item ((40%))
+* No item (40%)
 * <img src=https://cdn.discordapp.com/emojis/789924171358535720.png width=20 height=20> [Mycelium flake](https://github.com/Suiticals/Suity-Bot/wiki/Mycelium-flake-(Item)): 1 (30%)

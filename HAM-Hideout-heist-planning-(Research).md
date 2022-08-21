@@ -7,7 +7,7 @@ Plan a heist on the HAM hideout.
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 10
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Notorious-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Notorious-(Research)) research completed.
 
 
 ## Items Required

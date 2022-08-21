@@ -6,7 +6,7 @@ Arrows go in your ammo slot. Equip bronze arrows to complete the task.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Fletch-bronze-arrows-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-bronze-arrows-(Research)) research completed.
 * <img src=https://cdn.discordapp.com/emojis/666892695708499979.png width=20 height=20> [Bronze arrow](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrow-(Item)) equipped.
 
 

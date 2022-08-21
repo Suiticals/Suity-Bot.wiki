@@ -4,8 +4,8 @@ Towns and cities begin to grow, creating the need for easily accessible water. A
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Construct some stone blocks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Construct-some-stone-blocks-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Catch-some-minnow-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Construct some stone blocks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Construct-some-stone-blocks-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-minnow-(Research)) research completed.
 
 
 ## Items Required

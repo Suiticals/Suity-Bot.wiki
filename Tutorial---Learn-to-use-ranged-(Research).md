@@ -7,7 +7,7 @@ Learn to how to use the ranged skill and level up.
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> [Ranged](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-(Skill)): 2
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-bronze-arrows-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-bronze-arrows-(Research)) research completed.
 
 
 ## Unlocks

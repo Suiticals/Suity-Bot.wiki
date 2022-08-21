@@ -6,7 +6,7 @@ Learn how to catch shrimp using fishing bait and hand in raw shrimp to complete 
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-fishing-bait-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research)) research completed.
 
 
 ## Items Required

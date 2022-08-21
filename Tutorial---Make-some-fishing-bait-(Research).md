@@ -6,7 +6,7 @@ Learn how to make fishing bait to catch better fish.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-minnow-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-minnow-(Research)) research completed.
 
 
 ## Items Required

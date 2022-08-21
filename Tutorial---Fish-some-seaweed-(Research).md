@@ -7,7 +7,7 @@ Learn how to fish seaweed and hand some in to complete the task.
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 35
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Cook-some-shrimp-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-shrimp-(Research)) research completed.
 
 
 ## Items Required

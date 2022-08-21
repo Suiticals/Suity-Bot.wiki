@@ -7,8 +7,8 @@ Learn how to make glass and hand some in to complete the task.
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 35
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Cook-some-soda-ash-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make buckets of sand](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-buckets-of-sand-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-soda-ash-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make buckets of sand](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-buckets-of-sand-(Research)) research completed.
 
 
 ## Items Required

@@ -7,7 +7,7 @@ We are nearly at our peak, but there is still work to be done. We have exerted d
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 30
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip mithril equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-mithril-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip mithril equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-mithril-equipment-(Research)) research completed.
 
 
 ## Items Required

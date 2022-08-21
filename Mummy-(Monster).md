@@ -15,7 +15,7 @@
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 130
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 800
 * <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 105
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> style experience: 280
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 280
 ## Loot
 
 #### Guaranteed loot
@@ -28,7 +28,7 @@ These drops are guaranteed every kill.
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
 * <img src=https://cdn.discordapp.com/emojis/855130952492908635.png width=20 height=20> [Linen](https://github.com/Suiticals/Suity-Bot/wiki/Linen-(Item)): 1 (30%)
-* No item ((40%))
+* No item (40%)
 * <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Item)): 1 (30%)
 ## Tags
 

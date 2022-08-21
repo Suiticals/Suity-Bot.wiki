@@ -11,7 +11,7 @@
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 40
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 575
 * <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 57
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> style experience: 154
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 154
 ## Loot
 
 #### Loot
@@ -19,7 +19,7 @@
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
 * <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (49%)
-* No item ((50%))
+* No item (50%)
 * <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Mithril chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chain-recipe-(Item)): 1 (1%)
 ## Tags
 

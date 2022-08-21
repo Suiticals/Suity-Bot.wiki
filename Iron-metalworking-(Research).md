@@ -7,7 +7,7 @@ Our metallurgic skills have advanced. We are exiting the Bronze Age into a new, 
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 5
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip bronze equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-bronze-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip bronze equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-bronze-equipment-(Research)) research completed.
 
 
 ## Items Required

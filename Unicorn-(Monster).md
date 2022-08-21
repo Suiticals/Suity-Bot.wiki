@@ -12,7 +12,7 @@
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 130
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 900
 * <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 105
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> style experience: 280
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 280
 ## Loot
 
 #### Loot
@@ -20,7 +20,7 @@
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
 * <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Item)): 1 (50%)
-* No item ((50%))
+* No item (50%)
 ## Skinning
 
 Every kill will grant you special skinning loot and additional hunter experience. Skinning loot is in additional to regular loot.
@@ -38,7 +38,7 @@ These drops are rolled every kill. These rolls are subject to Bonus skinning rol
 
 * <img src=https://cdn.discordapp.com/emojis/824710821308268614.png width=20 height=20> [Unicorn horn](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-horn-(Item)): 1 (40%)
 * <img src=https://cdn.discordapp.com/emojis/824710828468076564.png width=20 height=20> [Unicorn hide](https://github.com/Suiticals/Suity-Bot/wiki/Unicorn-hide-(Item)): 1 (10%)
-* No item ((50%))
+* No item (50%)
 ## Tags
 
 `Magical` 

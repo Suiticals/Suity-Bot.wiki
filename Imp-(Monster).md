@@ -11,7 +11,7 @@
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 13
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 130
 * <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 33
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> style experience: 90
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 90
 ## Loot
 
 #### Loot
@@ -19,7 +19,7 @@
 These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
 * <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item)): 1 (40%)
-* No item ((50%))
+* No item (50%)
 * <img src=https://cdn.discordapp.com/emojis/789924171336515585.png width=20 height=20> [Binding necklace](https://github.com/Suiticals/Suity-Bot/wiki/Binding-necklace-(Item)): 1 (10%)
 ## Skinning
 
@@ -32,7 +32,7 @@ Every kill will grant you special skinning loot and additional hunter experience
 These drops are rolled every kill. These rolls are subject to Bonus skinning rolls.
 
 * <img src=https://cdn.discordapp.com/emojis/666407332036476951.png width=20 height=20> [Imphide](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-(Item)): 1 (40%)
-* No item ((60%))
+* No item (60%)
 ## Tags
 
 `Demon` 

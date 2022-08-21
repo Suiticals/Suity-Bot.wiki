@@ -6,7 +6,7 @@ By harnessing greater temperatures, we have mastered the art of glassblowing. We
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-glass-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-glass-(Research)) research completed.
 
 
 ## Items Required

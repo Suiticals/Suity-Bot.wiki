@@ -7,7 +7,7 @@ The wizards at the tower have learned that by harnessing negative energy, negati
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)): 31
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-air-runes-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-air-runes-(Research)) research completed.
 
 
 ## Items Required

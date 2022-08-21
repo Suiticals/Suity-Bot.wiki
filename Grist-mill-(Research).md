@@ -6,7 +6,7 @@ It is important to make structures that not only enrich our lives, but also simp
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Construct some stone blocks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Construct-some-stone-blocks-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Construct some stone blocks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Construct-some-stone-blocks-(Research)) research completed.
 
 
 ## Items Required

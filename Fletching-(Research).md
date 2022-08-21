@@ -6,7 +6,7 @@ We can shape excess timber into bows and arrows.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Chop-some-logs-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Chop-some-logs-(Research)) research completed.
 
 
 ## Items Required

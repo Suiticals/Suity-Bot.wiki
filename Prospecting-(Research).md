@@ -6,7 +6,7 @@ While mining, we have noticed that some rocks are much different. Some rocks hav
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Mine some stone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Mine-some-stone-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some stone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-stone-(Research)) research completed.
 
 
 ## Items Required

@@ -6,7 +6,7 @@ We can take our water source and apply it to every aspect of our lives. We can u
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-soft-clay-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-soft-clay-(Research)) research completed.
 
 
 ## Unlocks

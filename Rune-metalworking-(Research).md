@@ -7,7 +7,7 @@ We are the masters of efficiency now. Once we were bound to limitations, but tho
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 40
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip adamant equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-adamant-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip adamant equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-adamant-equipment-(Research)) research completed.
 
 
 ## Items Required

@@ -6,7 +6,7 @@ Learn how to fletch bronze arrows.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Fletch arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Fletch-arrow-shafts-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-arrow-shafts-(Research)) research completed.
 * <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Metallurgy-(Research)) research completed.
 
 

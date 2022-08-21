@@ -7,7 +7,7 @@ Items gained through thieving can be sold to the marketplace to increase your no
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 10
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Steal from Lumbridge church](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Steal-from-Lumbridge-church-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Steal from Lumbridge church](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Steal-from-Lumbridge-church-(Research)) research completed.
 * <img src=https://cdn.discordapp.com/emojis/708474560537952378.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research)) research completed.
 
 

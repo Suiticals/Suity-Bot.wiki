@@ -6,7 +6,7 @@ The animal kingdom wasn't immune to our chaos. We began to skin them for their h
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Kill-a-man-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Kill-a-man-(Research)) research completed.
 
 
 ## Items Required

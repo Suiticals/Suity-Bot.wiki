@@ -7,7 +7,7 @@ Say goodbye to the Iron Age; we have entered the Steel Age! Our tools, weapons, 
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 10
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-iron-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-iron-equipment-(Research)) research completed.
 
 
 ## Items Required

@@ -6,7 +6,7 @@ We have harnessed the power of fire! Not only can we construct furnaces capable 
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Equip-steel-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-steel-equipment-(Research)) research completed.
 
 
 ## Unlocks

@@ -7,7 +7,7 @@ Why exhaust ourselves chasing after our food when the it can come to us. By sett
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/709166005020131358.png width=20 height=20> [Rudimentary tools](https://github.com/Suiticals/Suity-Bot/wiki/Rudimentary-tools-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Skin a rat](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Skin-a-rat-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Skin a rat](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Skin-a-rat-(Research)) research completed.
 
 
 ## Unlocks

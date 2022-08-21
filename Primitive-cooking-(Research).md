@@ -7,7 +7,7 @@ Great discovery! We learned that heating our food over a fire makes it healthier
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Catch-some-minnow-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-minnow-(Research)) research completed.
 
 
 ## Unlocks

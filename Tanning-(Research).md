@@ -6,7 +6,7 @@ In a life of scarcity, we cannot let anything go to waste. With lime water, we h
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Make-some-lime-water-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-lime-water-(Research)) research completed.
 
 
 ## Items Required

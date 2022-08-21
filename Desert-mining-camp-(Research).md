@@ -5,7 +5,7 @@
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Pollnivneach mayor's house heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-mayor's-house-heist-planning-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Fletch oak arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Fletch-oak-arrow-shafts-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch oak arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-oak-arrow-shafts-(Research)) research completed.
 
 
 ## Items Required

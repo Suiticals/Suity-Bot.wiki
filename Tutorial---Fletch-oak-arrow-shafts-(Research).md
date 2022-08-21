@@ -8,7 +8,7 @@ Learn how to fletch higher tier logs into more arrow shafts.
 
 * <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 10
 * <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)): 10
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial: Learn to use ranged](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial:-Learn-to-use-ranged-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Learn to use ranged](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Learn-to-use-ranged-(Research)) research completed.
 
 
 ## Items Required
