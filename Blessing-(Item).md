@@ -71,3 +71,12 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert Pantheon II](https://github.com/Suiticals/Suity-Bot/wiki/Desert-Pantheon-II-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert Pantheon III](https://github.com/Suiticals/Suity-Bot/wiki/Desert-Pantheon-III-(Research)) research
 
+## Sources
+
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/660626058286202922.png width=20 height=20> [Bones](https://github.com/Suiticals/Suity-Bot/wiki/Bones-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/989987613547036773.png width=20 height=20> [Big bones](https://github.com/Suiticals/Suity-Bot/wiki/Big-bones-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/982622547432583188.png width=20 height=20> [Dragon bones](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-bones-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Mangled bones](https://github.com/Suiticals/Suity-Bot/wiki/Mangled-bones-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Chewed bones](https://github.com/Suiticals/Suity-Bot/wiki/Chewed-bones-(Item)) (guaranteed)
+
+

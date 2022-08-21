@@ -23,3 +23,9 @@
 * <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Elder magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-magical-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make mushy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-mushy-mush-(Research)) research
 
+## Sources
+
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/796492632397709364.png width=20 height=20> [Bittercap mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Bittercap-mushroom-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/855130952563687505.png width=20 height=20> [Black mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-(Item)) (guaranteed)
+
+

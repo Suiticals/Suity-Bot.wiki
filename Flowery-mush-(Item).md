@@ -17,3 +17,12 @@
 * <img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=20 height=20> [Elder sacred yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-sacred-yak-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make flowery mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-flowery-mush-(Research)) research
 
+## Sources
+
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782381180878883.png width=20 height=20> [Marigold](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782410293542966.png width=20 height=20> [Rosemary](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782454358900784.png width=20 height=20> [Nasturtium](https://github.com/Suiticals/Suity-Bot/wiki/Nasturtium-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782476899221504.png width=20 height=20> [Woad leaf](https://github.com/Suiticals/Suity-Bot/wiki/Woad-leaf-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782502975209474.png width=20 height=20> [Limpwurt root](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-root-(Item)) (guaranteed)
+
+

@@ -29,3 +29,28 @@
 * <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Elder golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-golden-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fruity-mush-(Research)) research
 
+## Sources
+
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663810573175357460.png width=20 height=20> [Strawberry](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663139260580364315.png width=20 height=20> [Watermelon](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberries](https://github.com/Suiticals/Suity-Bot/wiki/Redberries-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberries](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberries-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782644352745483.png width=20 height=20> [Jangerberries](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberries-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782670890106880.png width=20 height=20> [Whiteberries](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberries-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Summer sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772570746940.png width=20 height=20> [Spring sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772503506944.png width=20 height=20> [Winter sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772536799242.png width=20 height=20> [Autumn sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136556171274.png width=20 height=20> [Apple](https://github.com/Suiticals/Suity-Bot/wiki/Apple-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136548438086.png width=20 height=20> [Banana](https://github.com/Suiticals/Suity-Bot/wiki/Banana-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/989993298313760819.png width=20 height=20> [Orange](https://github.com/Suiticals/Suity-Bot/wiki/Orange-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136515276820.png width=20 height=20> [Curry leaf](https://github.com/Suiticals/Suity-Bot/wiki/Curry-leaf-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136438730773.png width=20 height=20> [Pineapple](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136291930203.png width=20 height=20> [Papaya](https://github.com/Suiticals/Suity-Bot/wiki/Papaya-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136552239104.png width=20 height=20> [Lime](https://github.com/Suiticals/Suity-Bot/wiki/Lime-(Item)) (guaranteed)
+
+

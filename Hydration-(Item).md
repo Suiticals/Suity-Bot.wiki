@@ -107,3 +107,14 @@
 * <img src=https://cdn.discordapp.com/emojis/855130952467873823.png width=20 height=20> [Imperial warrior akh](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-warrior-akh-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855130952674443285.png width=20 height=20> [Genie](https://github.com/Suiticals/Suity-Bot/wiki/Genie-(Monster)) kills
 
+## Sources
+
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663139260580364315.png width=20 height=20> [Watermelon](https://github.com/Suiticals/Suity-Bot/wiki/Watermelon-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/675901869884702733.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/989984477239476254.png width=20 height=20> [Waterskin](https://github.com/Suiticals/Suity-Bot/wiki/Waterskin-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/855138360322818098.png width=20 height=20> [Hydrated cacti](https://github.com/Suiticals/Suity-Bot/wiki/Hydrated-cacti-(Item)) (guaranteed)
+
+

@@ -23,3 +23,14 @@
 * <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Elder harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-harlequin-cow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-veggie-mush-(Research)) research
 
+## Sources
+
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=20 height=20> [Potato](https://github.com/Suiticals/Suity-Bot/wiki/Potato-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663139060012810241.png width=20 height=20> [Onion](https://github.com/Suiticals/Suity-Bot/wiki/Onion-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663139108029333547.png width=20 height=20> [Cabbage](https://github.com/Suiticals/Suity-Bot/wiki/Cabbage-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663139215768289290.png width=20 height=20> [Tomato](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/663139170889498630.png width=20 height=20> [Sweetcorn](https://github.com/Suiticals/Suity-Bot/wiki/Sweetcorn-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772138471475.png width=20 height=20> [Garlic](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786963137365934110.png width=20 height=20> [Equa leaves](https://github.com/Suiticals/Suity-Bot/wiki/Equa-leaves-(Item)) (guaranteed)
+
+
