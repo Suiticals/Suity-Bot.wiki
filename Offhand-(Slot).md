@@ -92,3 +92,4 @@ Item|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/805468014019477514.png width=20 height=20> [Armadyl buckler](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-buckler-(Item))|<img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> 189<br>|
 <img src=https://cdn.discordapp.com/emojis/824710827780603966.png width=20 height=20> [Dragonfire shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield-(Item))|<img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> 189<br>|**30%** `Dragon` damage reduction<br>
 <img src=https://cdn.discordapp.com/emojis/805468013964689450.png width=20 height=20> [Armadyl crossbow](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-crossbow-(Item))|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 499<br>|
+

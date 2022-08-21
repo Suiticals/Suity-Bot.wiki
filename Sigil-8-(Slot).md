@@ -106,3 +106,4 @@ Item|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/800230074833436672.png width=20 height=20> [Reflect](https://github.com/Suiticals/Suity-Bot/wiki/Reflect-(Item))||
 <img src=https://cdn.discordapp.com/emojis/800230030562820107.png width=20 height=20> [Immortality](https://github.com/Suiticals/Suity-Bot/wiki/Immortality-(Item))||
 <img src=https://cdn.discordapp.com/emojis/800230075005534218.png width=20 height=20> [Onslaught](https://github.com/Suiticals/Suity-Bot/wiki/Onslaught-(Item))||
+

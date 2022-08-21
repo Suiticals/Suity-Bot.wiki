@@ -65,3 +65,4 @@ Item|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/805468014576402443.png width=20 height=20> [Bandos godsword](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-godsword-(Item))|<img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 2,391<br>|
 <img src=https://cdn.discordapp.com/emojis/805468014036123668.png width=20 height=20> [Zamorak godsword](https://github.com/Suiticals/Suity-Bot/wiki/Zamorak-godsword-(Item))|<img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 2,391<br>|
 <img src=https://cdn.discordapp.com/emojis/805468013985398835.png width=20 height=20> [Saradomin godsword](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin-godsword-(Item))|<img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> 2,391<br>|
+

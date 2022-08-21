@@ -14,3 +14,4 @@ Item|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/673880814194262026.png width=20 height=20> [HAM cloak](https://github.com/Suiticals/Suity-Bot/wiki/HAM-cloak-(Item))||<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> Bonus pickpocket rolls: **1**<br>
 <img src=https://cdn.discordapp.com/emojis/679122206319706152.png width=20 height=20> [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape-(Item))||
 <img src=https://cdn.discordapp.com/emojis/679122277769412659.png width=20 height=20> [Spottier cape](https://github.com/Suiticals/Suity-Bot/wiki/Spottier-cape-(Item))||
+

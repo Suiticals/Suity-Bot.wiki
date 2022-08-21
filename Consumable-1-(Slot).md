@@ -62,3 +62,4 @@ Item|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/838517995902205983.png width=20 height=20> [Rocktail](https://github.com/Suiticals/Suity-Bot/wiki/Rocktail-(Item))|<img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> 70<br>|
 <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item))|<img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> 1<br>|
 <img src=https://cdn.discordapp.com/emojis/824710829039157309.png width=20 height=20> [Manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-(Item))|<img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> 75<br>|
+
