@@ -37,3 +37,12 @@ Requirements|Item|Slot|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 50<br>|<img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Lumberjack gloves](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-gloves-(Item))|<img src=https://cdn.discordapp.com/emojis/666897340501721108.png width=20 height=20> [Hands](https://github.com/Suiticals/Suity-Bot/wiki/Hands-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) speed: **2%**<br>
 <img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 50<br>|<img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item))| [Hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Hatchet-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> [Woodcutting](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-(Skill)) speed: **210%**<br>
 
+## Researches
+
+Research|Skill Requirements
+-|-
+<img src=https://cdn.discordapp.com/emojis/786711165148856401.png width=20 height=20> [Garden of tranquility](https://github.com/Suiticals/Suity-Bot/wiki/Garden-of-tranquility-(Research))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 68<br>
+<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch oak arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-oak-arrow-shafts-(Research))|<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> 10<br><img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 10<br>
+<img src=https://cdn.discordapp.com/emojis/836345678719483935.png width=20 height=20> [Overgrown idols](https://github.com/Suiticals/Suity-Bot/wiki/Overgrown-idols-(Research))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 65<br>
+<img src=https://cdn.discordapp.com/emojis/836357580531826738.png width=20 height=20> [To be a Lumberjack](https://github.com/Suiticals/Suity-Bot/wiki/To-be-a-Lumberjack-(Research))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 65<br>
+

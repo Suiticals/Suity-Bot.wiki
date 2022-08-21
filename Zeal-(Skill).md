@@ -59,3 +59,9 @@ Requirements|Item|Slot|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 60<br>|<img src=https://cdn.discordapp.com/emojis/860931755833950289.png width=20 height=20> [Chivalry](https://github.com/Suiticals/Suity-Bot/wiki/Chivalry-(Item))|<img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **30%**<br><img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **30%**<br><img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Kill cap boost: **30%**<br>
 <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 65<br>|<img src=https://cdn.discordapp.com/emojis/860931755917967380.png width=20 height=20> [Rapid renewal](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-renewal-(Item))|<img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))<br>||<img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Healing boost: **20%**<br>
 
+## Researches
+
+Research|Skill Requirements
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert pantheon](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pantheon-(Research))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> 70<br><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 70<br>
+
