@@ -21,7 +21,7 @@
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 42
-<img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Slayer tower](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-tower-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/680522608139173909.png width=20 height=20> [Slayer tower](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-tower-(Research)) research completed.
 ## Loot
 
 #### Guaranteed loot

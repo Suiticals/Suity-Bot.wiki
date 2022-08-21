@@ -24,7 +24,7 @@
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 77
-<img src=https://cdn.discordapp.com/emojis/855135585600667708.png width=20 height=20> [Merchant district II](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-II-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/855135585600667708.png width=20 height=20> [Merchant district II](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-II-(Research)) research completed.
 ## Loot
 
 #### Guaranteed loot

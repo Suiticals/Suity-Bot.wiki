@@ -14,6 +14,10 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 7
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 10
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 15
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787101533472030731.png width=20 height=20> [Adamant gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-gauntlets-(Item))  sold in the shop for  100,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533887135814.png width=20 height=20> [Mithril gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-gauntlets-(Item))
+
 ## Tags
 
 `Melee` `Ranged` `Mage` `Paladin` 

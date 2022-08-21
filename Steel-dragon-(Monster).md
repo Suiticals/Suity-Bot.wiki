@@ -21,7 +21,7 @@
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 64
- [Brimhaven dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-dungeon-(Research)) research completed.
+*  [Brimhaven dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-dungeon-(Research)) research completed.
 ## Loot
 
 #### Guaranteed loot

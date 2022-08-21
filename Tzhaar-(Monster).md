@@ -21,7 +21,7 @@
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 58
-<img src=https://cdn.discordapp.com/emojis/786599106868936705.png width=20 height=20> [Tzhaar city](https://github.com/Suiticals/Suity-Bot/wiki/Tzhaar-city-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/786599106868936705.png width=20 height=20> [Tzhaar city](https://github.com/Suiticals/Suity-Bot/wiki/Tzhaar-city-(Research)) research completed.
 ## Loot
 
 #### Loot

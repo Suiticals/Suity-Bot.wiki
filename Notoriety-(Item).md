@@ -20,4 +20,6 @@
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855135585663451156.png width=20 height=20> [Imperial district III](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-III-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Item))  sold in the shop for  2,500 x <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item))
+* <img src=https://cdn.discordapp.com/emojis/787679133231743016.png width=20 height=20> [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-gembox-(Item))  sold in the shop for  5,000 x <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item))
 

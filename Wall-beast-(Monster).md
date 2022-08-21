@@ -21,7 +21,7 @@
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 7
-<img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Lumbridge swamp caves](https://github.com/Suiticals/Suity-Bot/wiki/Lumbridge-swamp-caves-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Lumbridge swamp caves](https://github.com/Suiticals/Suity-Bot/wiki/Lumbridge-swamp-caves-(Research)) research completed.
 ## Loot
 
 #### Loot

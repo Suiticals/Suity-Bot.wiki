@@ -14,6 +14,10 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 3
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 2
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 14
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787101533807443969.png width=20 height=20> [Steel gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Steel-gauntlets-(Item))  sold in the shop for  10,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787101533530488853.png width=20 height=20> [Iron gauntlets](https://github.com/Suiticals/Suity-Bot/wiki/Iron-gauntlets-(Item))
+
 ## Tags
 
 `Melee` `Ranged` `Mage` `Paladin` 

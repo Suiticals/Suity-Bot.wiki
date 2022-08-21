@@ -24,7 +24,7 @@
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 14
-<img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre slayer](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-slayer-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/786601279811878942.png width=20 height=20> [Vampyre slayer](https://github.com/Suiticals/Suity-Bot/wiki/Vampyre-slayer-(Research)) research completed.
 ## Loot
 
 #### Loot
