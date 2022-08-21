@@ -20,7 +20,7 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 10
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 10
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 10
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> Bonus drop rolls: **1**

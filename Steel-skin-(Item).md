@@ -28,7 +28,7 @@ Time: 5 seconds
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **30%**

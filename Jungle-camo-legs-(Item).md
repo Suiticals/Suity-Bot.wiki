@@ -32,7 +32,7 @@ Time: 1 minute, 20 seconds
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897376325271552.png width=20 height=20> [Legs](https://github.com/Suiticals/Suity-Bot/wiki/Legs-(Slot))
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill)) speed: **4%**

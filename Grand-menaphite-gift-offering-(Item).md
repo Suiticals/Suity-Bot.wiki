@@ -9,6 +9,8 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
+This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/855097266648907776.png width=20 height=20> [Grand menaphite gift offering](https://github.com/Suiticals/Suity-Bot/wiki/Grand-menaphite-gift-offering-(Lootbox)) lootbox.
+
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 15,000 (20%)
 * <img src=https://cdn.discordapp.com/emojis/787679133161357322.png width=20 height=20> [Rusty gembox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-gembox-(Item)): 5 (20%)
 * <img src=https://cdn.discordapp.com/emojis/787679133231743016.png width=20 height=20> [Strong gembox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-gembox-(Item)): 3 (7.199999999999999%)

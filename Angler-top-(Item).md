@@ -33,7 +33,7 @@ Time: 1 minute
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897467551252516.png width=20 height=20> [Body](https://github.com/Suiticals/Suity-Bot/wiki/Body-(Slot))
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **10%**

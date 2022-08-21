@@ -9,6 +9,8 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
+This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Lootbox)) lootbox.
+
 * <img src=https://cdn.discordapp.com/emojis/855130952480587787.png width=20 height=20> [Cactus seed](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-seed-(Item)): 1 (12.5%)
 * <img src=https://cdn.discordapp.com/emojis/860937885401219132.png width=20 height=20> [Cedarwood seed](https://github.com/Suiticals/Suity-Bot/wiki/Cedarwood-seed-(Item)): 1 (12.5%)
 * <img src=https://cdn.discordapp.com/emojis/855130952651898881.png width=20 height=20> [Potato cactus seed](https://github.com/Suiticals/Suity-Bot/wiki/Potato-cactus-seed-(Item)): 1 (12.5%)

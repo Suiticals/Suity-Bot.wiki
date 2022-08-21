@@ -33,7 +33,7 @@ Time: 40 seconds
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)) speed: **2%**

@@ -9,6 +9,8 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
+This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/787774104806752288.png width=20 height=20> [Reinforced seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Reinforced-seedbox-(Lootbox)) lootbox.
+
 * <img src=https://cdn.discordapp.com/emojis/787675185700405277.png width=20 height=20> [Snape grass seed](https://github.com/Suiticals/Suity-Bot/wiki/Snape-grass-seed-(Item)): 1 (8%)
 * <img src=https://cdn.discordapp.com/emojis/665791335080394758.png width=20 height=20> [Dwellberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-seed-(Item)): 1 (8%)
 * <img src=https://cdn.discordapp.com/emojis/665791260120055809.png width=20 height=20> [Limpwurt seed](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-seed-(Item)): 1 (8%)

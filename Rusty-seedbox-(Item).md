@@ -13,6 +13,8 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
+This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/787679133232660550.png width=20 height=20> [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Lootbox)) lootbox.
+
 * <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-(Item)): 1 (6%)
 * <img src=https://cdn.discordapp.com/emojis/663809220193419265.png width=20 height=20> [Wheat seed](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-seed-(Item)): 1 (6%)
 * <img src=https://cdn.discordapp.com/emojis/663137912245714959.png width=20 height=20> [Potato seed](https://github.com/Suiticals/Suity-Bot/wiki/Potato-seed-(Item)): 1 (5%)

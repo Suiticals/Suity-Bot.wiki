@@ -12,6 +12,8 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
+This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag-(Lootbox)) lootbox.
+
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 75 (20%)
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 100 (10%)
 * <img src=https://cdn.discordapp.com/emojis/982618151613235200.png width=20 height=20> [Stake](https://github.com/Suiticals/Suity-Bot/wiki/Stake-(Item)): 1 (10%)

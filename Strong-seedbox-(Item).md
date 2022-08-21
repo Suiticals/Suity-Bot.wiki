@@ -9,6 +9,8 @@
 
 This item is a lootbox and can be rolled using the `.use` command.
 
+This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/787679133223223356.png width=20 height=20> [Strong seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Strong-seedbox-(Lootbox)) lootbox.
+
 * <img src=https://cdn.discordapp.com/emojis/665782251618828334.png width=20 height=20> [Willow seed](https://github.com/Suiticals/Suity-Bot/wiki/Willow-seed-(Item)): 1 (9%)
 * <img src=https://cdn.discordapp.com/emojis/786959340333957131.png width=20 height=20> [Orange seed](https://github.com/Suiticals/Suity-Bot/wiki/Orange-seed-(Item)): 1 (9%)
 * <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Marrentill seed](https://github.com/Suiticals/Suity-Bot/wiki/Marrentill-seed-(Item)): 1 (9%)

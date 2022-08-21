@@ -13,7 +13,7 @@ Item level: 5
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897418427695104.png width=20 height=20> [Neck](https://github.com/Suiticals/Suity-Bot/wiki/Neck-(Slot))
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> Bonus pickpocket rolls: **1**

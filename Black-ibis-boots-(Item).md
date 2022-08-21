@@ -11,7 +11,7 @@
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897327167897654.png width=20 height=20> [Feet](https://github.com/Suiticals/Suity-Bot/wiki/Feet-(Slot))
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) speed: **2%**

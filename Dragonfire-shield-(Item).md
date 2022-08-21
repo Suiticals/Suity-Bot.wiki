@@ -37,7 +37,7 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 189
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * **30%** `Dragon` damage reduction

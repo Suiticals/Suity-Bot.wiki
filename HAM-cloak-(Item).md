@@ -13,7 +13,7 @@ Item level: 5
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897315306405909.png width=20 height=20> [Cape](https://github.com/Suiticals/Suity-Bot/wiki/Cape-(Slot))
-### Equipment Buffs
+#### Equipment Buffs
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> Bonus pickpocket rolls: **1**

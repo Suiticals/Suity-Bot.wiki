@@ -30,6 +30,8 @@ Time: 30 seconds
 
 This item is a lootbox and can be rolled using the `.use` command.
 
+This item provides **1** for the <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
+
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 500 (25%)
 * <img src=https://cdn.discordapp.com/emojis/663135480803754009.png width=20 height=20> [Bucket of sand](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-sand-(Item)): 1 (15%)
 * <img src=https://cdn.discordapp.com/emojis/582634804609024008.png width=20 height=20> [Coal](https://github.com/Suiticals/Suity-Bot/wiki/Coal-(Item)): 1 (15%)
