@@ -29,16 +29,20 @@ Disassembling this item will guarantee the following components per disassemble:
 * <img src=https://cdn.discordapp.com/emojis/786971910504185896.png width=20 height=20> [Fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-mush-(Item)): 1
 #### Common Roll
 
-There is a **90%** chance to roll a random component from the following:
+There is a **60%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118441648199.png width=20 height=20> [Blade parts](https://github.com/Suiticals/Suity-Bot/wiki/Blade-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item))
+#### Uncommon Roll
+
+There is a **30%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620402040832.png width=20 height=20> [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620053913620.png width=20 height=20> [Sharp components](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
 ## Tags
 
 `Fruit` 

@@ -196,6 +196,8 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax](https://github.com/Suiticals/Suity-Bot/wiki/Flax-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/712612008905932810.png width=20 height=20> [Kebab](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/712612239462367233.png width=20 height=20> [Fish n chips](https://github.com/Suiticals/Suity-Bot/wiki/Fish-n-chips-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/989990369670344714.png width=20 height=20> [Jug of wine](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-wine-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772138471475.png width=20 height=20> [Garlic](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Summer sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-(Item)) (rare)

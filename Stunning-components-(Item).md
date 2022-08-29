@@ -7,7 +7,6 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Potion reservoir](https://github.com/Suiticals/Suity-Bot/wiki/Potion-reservoir-(Item)) recipe
 
 ## Sources
 

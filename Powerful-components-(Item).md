@@ -6,6 +6,7 @@
 * [ ] This item cannot be sold to the [[Shop]].
 ## Uses
 
+* <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448499242729492.png width=20 height=20> [Hydropower plant](https://github.com/Suiticals/Suity-Bot/wiki/Hydropower-plant-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Engineering](https://github.com/Suiticals/Suity-Bot/wiki/Engineering-(Research)) research
 
@@ -17,8 +18,6 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311826434719775.png width=20 height=20> [Mithril scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-scimitar-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787341507526666.png width=20 height=20> [Adamant scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-scimitar-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787573313994804.png width=20 height=20> [Rune scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Rune-scimitar-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/712612239462367233.png width=20 height=20> [Fish n chips](https://github.com/Suiticals/Suity-Bot/wiki/Fish-n-chips-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787449977231507476.png width=20 height=20> [White scimitar](https://github.com/Suiticals/Suity-Bot/wiki/White-scimitar-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165530144788.png width=20 height=20> [Excalibur](https://github.com/Suiticals/Suity-Bot/wiki/Excalibur-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786991804523216976.png width=20 height=20> [Granite longsword](https://github.com/Suiticals/Suity-Bot/wiki/Granite-longsword-(Item)) (rare)

@@ -37,3 +37,6 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Alchemist's paradise](https://github.com/Suiticals/Suity-Bot/wiki/Alchemist's-paradise-(Research)) research completed.
 
 
+## Tags
+
+`Potion` 
