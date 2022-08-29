@@ -11,16 +11,15 @@
 * <img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=20 height=20> [Mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mirror-(Item)): 1
 ## Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 1,050
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 52
-* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 680
-* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 78
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 210
+* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 5,390
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 10,500
+* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 94
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 180
 ## Slayer
 
 * [x] This monster can be killed using the `.fight` command.
 
-* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) experience per kill while on a Slayer task: 168
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) experience per kill while on a Slayer task: 107
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 39

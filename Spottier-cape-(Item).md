@@ -32,6 +32,10 @@ Time: 30 seconds
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897315306405909.png width=20 height=20> [Cape](https://github.com/Suiticals/Suity-Bot/wiki/Cape-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 31
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 1
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
@@ -42,13 +46,14 @@ This item can be disassembled into components using `.disassemble`
 There is a **90%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118647169124.png width=20 height=20> [Padded parts](https://github.com/Suiticals/Suity-Bot/wiki/Padded-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620045393920.png width=20 height=20> [Variable components](https://github.com/Suiticals/Suity-Bot/wiki/Variable-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620204515368.png width=20 height=20> [Direct components](https://github.com/Suiticals/Suity-Bot/wiki/Direct-components-(Item))
 ## Tags
 
-`Melee` `Ranged` `Mage` `Paladin` `Clothing` 
+`Hybrid` `Clothing` 

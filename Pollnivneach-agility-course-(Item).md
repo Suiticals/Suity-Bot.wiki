@@ -26,4 +26,4 @@ Time: 1 minute, 1 second
 
 ## Tags
 
-`Agility` 
+`Agility` `Agility-60` 

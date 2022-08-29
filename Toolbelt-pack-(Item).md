@@ -7,6 +7,7 @@
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
+* <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Toolbelt](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt-(Research)) research
 
 ## Sources

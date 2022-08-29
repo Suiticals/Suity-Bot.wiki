@@ -28,6 +28,7 @@ Our confidence in efficiency has greatly improved. We have flew through the Stee
 * <img src=https://cdn.discordapp.com/emojis/989986943616028672.png width=20 height=20> [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-grapple-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617813581834.png width=20 height=20> [Mithril pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Precious metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Precious-metallurgy-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665311673027919883.png width=20 height=20> [Mithril chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip mithril equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-mithril-equipment-(Research)) research

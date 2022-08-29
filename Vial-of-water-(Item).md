@@ -46,6 +46,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787694450796789760.png width=20 height=20> [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item)) recipe
 *  [Divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Divination-potion-(Item)) recipe
@@ -57,31 +58,36 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/787708013506723840.png width=20 height=20> [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787688491593105428.png width=20 height=20> [Antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Antifire-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Combat-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Gathering potion set](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709170689080557629.png width=20 height=20> [Apothecary](https://github.com/Suiticals/Suity-Bot/wiki/Apothecary-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Alchemist's paradise](https://github.com/Suiticals/Suity-Bot/wiki/Alchemist's-paradise-(Research)) research
+
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/1013449428222365756.png width=20 height=20> [Vial of water compactor](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-compactor-(Item)) recipe
+
 
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
 * Chance of receiving junk: 61%
 * Component rolls per disassemble: 2
-#### Guaranteed Roll
-
-Disassembling this item will guarantee the following components per disassemble:
-
-* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 2
 #### Common Roll
 
 There is a **90%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item))
 ## Tags
 
 `Glass` 

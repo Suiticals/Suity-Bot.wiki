@@ -13,11 +13,12 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 139
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 910
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 13
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
-* **10%** `Dragon` damage reduction
+* **5%** `Dragon` damage reduction
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/824710827780603966.png width=20 height=20> [Dragonfire shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield-(Item)) recipe
@@ -29,4 +30,4 @@ This item provides the following buffs when equipped:
 
 ## Tags
 
-`Melee` `Ranged` `Mage` `Paladin` 
+`Hybrid` `Shield` 

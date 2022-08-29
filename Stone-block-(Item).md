@@ -29,6 +29,7 @@ Time: 20 seconds
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786991804612476958.png width=20 height=20> [Rock hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rock-hammer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448509820780594.png width=20 height=20> [Fishing accumulator](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-accumulator-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130440853815316.png width=20 height=20> [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787004086087450624.png width=20 height=20> [Furnace](https://github.com/Suiticals/Suity-Bot/wiki/Furnace-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/663809048650579972.png width=20 height=20> [Grist mill](https://github.com/Suiticals/Suity-Bot/wiki/Grist-mill-(Research)) research

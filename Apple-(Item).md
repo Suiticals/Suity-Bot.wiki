@@ -12,6 +12,7 @@ Item level: 20
 * <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991156703262.png width=20 height=20> [Fruity gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-gnomebowl-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-potion-set-(Item)) recipe
 
 ## Sources
 
@@ -44,7 +45,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Fruit` 

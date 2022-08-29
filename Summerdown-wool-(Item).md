@@ -11,7 +11,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Summerdown sheep](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Elder summerdown sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-summerdown-sheep-(Item)) recipe
 
 

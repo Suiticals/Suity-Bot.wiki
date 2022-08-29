@@ -26,4 +26,4 @@ Time: 6 minutes
 
 ## Tags
 
-`Menaphos` 
+`Menaphos` `Mining-60` 

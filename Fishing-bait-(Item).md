@@ -28,14 +28,14 @@ Time: 3 seconds
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/660625978665599006.png width=20 height=20> [Raw shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shrimp-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/660625993727475722.png width=20 height=20> [Raw anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Raw-anchovies-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663805719035904010.png width=20 height=20> [Raw sardine](https://github.com/Suiticals/Suity-Bot/wiki/Raw-sardine-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663805614404665377.png width=20 height=20> [Raw herring](https://github.com/Suiticals/Suity-Bot/wiki/Raw-herring-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/660625993727475722.png width=20 height=20> [Raw anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Raw-anchovies-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663813978857668609.png width=20 height=20> [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw-pike-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340643811340.png width=20 height=20> [Leaping trout](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-trout-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803343000436769.png width=20 height=20> [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw-desert-sole-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803477159444544.png width=20 height=20> [Raw catfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-catfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786959340643811340.png width=20 height=20> [Leaping trout](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-trout-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research)) research
 
 ## Disassemble
@@ -59,4 +59,3 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))

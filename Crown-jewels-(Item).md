@@ -13,6 +13,10 @@ Item level: 30
 
 This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 158
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 3
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
@@ -31,20 +35,19 @@ This item provides the following buffs when equipped:
 
 This item can be disassembled into components using `.disassemble`
 * Chance of receiving junk: 67%
-* Component rolls per disassemble: 4
+* Component rolls per disassemble: 2
 #### Common Roll
 
 There is a **90%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118639173682.png width=20 height=20> [Connector parts](https://github.com/Suiticals/Suity-Bot/wiki/Connector-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914620376481812.png width=20 height=20> [Precious components](https://github.com/Suiticals/Suity-Bot/wiki/Precious-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
-`Melee` `Ranged` `Mage` `Paladin` 
+`Hybrid` 

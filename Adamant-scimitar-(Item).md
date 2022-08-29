@@ -36,7 +36,8 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 721
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 790
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 26
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
@@ -46,15 +47,14 @@ This item can be disassembled into components using `.disassemble`
 
 There is a **90%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118441648199.png width=20 height=20> [Blade parts](https://github.com/Suiticals/Suity-Bot/wiki/Blade-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
+* <img src=https://cdn.discordapp.com/emojis/802914620402040832.png width=20 height=20> [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620053913620.png width=20 height=20> [Sharp components](https://github.com/Suiticals/Suity-Bot/wiki/Sharp-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620071084082.png width=20 height=20> [Dextrous components](https://github.com/Suiticals/Suity-Bot/wiki/Dextrous-components-(Item))
 ## Tags
 
 `Melee` `Weapon` 

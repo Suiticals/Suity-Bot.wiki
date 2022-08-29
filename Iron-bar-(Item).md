@@ -51,12 +51,14 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246974132264.png width=20 height=20> [Iron mace](https://github.com/Suiticals/Suity-Bot/wiki/Iron-mace-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Iron hammer](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Iron-metalworking-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Iron-manufacturing-factory-(Research)) research
 
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/786599107229253643.png width=20 height=20> [Iron dragon](https://github.com/Suiticals/Suity-Bot/wiki/Iron-dragon-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/1013404505443926088.png width=20 height=20> [Chaos Dwogre](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-Dwogre-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
 
 
@@ -73,4 +75,4 @@ There is a **100%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`Bar` 
+`Bar` `Bar-Ii` `Bar-Iii` `Bar-Iv` `Bar-V` `Bar-Vi` `Bar-Vii` 

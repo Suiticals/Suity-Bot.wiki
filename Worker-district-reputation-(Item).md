@@ -15,8 +15,8 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Concentrated sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated-sandstone-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266545491989.png width=20 height=20> [Marble](https://github.com/Suiticals/Suity-Bot/wiki/Marble-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Concentrated sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated-sandstone-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266603294740.png width=20 height=20> [Marble block](https://github.com/Suiticals/Suity-Bot/wiki/Marble-block-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Arduous soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Arduous-soul-obelisk-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952707604481.png width=20 height=20> [Plover bird](https://github.com/Suiticals/Suity-Bot/wiki/Plover-bird-(Item)) recipe

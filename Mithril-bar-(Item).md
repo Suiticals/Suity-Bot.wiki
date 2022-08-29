@@ -49,11 +49,13 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/824750617813581834.png width=20 height=20> [Mithril pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246943461406.png width=20 height=20> [Mithril mace](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-mace-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-metalworking-(Research)) research
 
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/786599107254288414.png width=20 height=20> [Mithril dragon](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-dragon-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/1013404505443926088.png width=20 height=20> [Chaos Dwogre](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-Dwogre-(Monster)) kills (regular loot)
 
 
 ## Disassemble
@@ -69,4 +71,4 @@ There is a **100%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`Bar` 
+`Bar` `Bar-Iv` `Bar-V` `Bar-Vi` `Bar-Vii` 

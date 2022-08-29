@@ -34,6 +34,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521806240579614.png
 
 * <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-artisan-potion-set-(Item)) recipe
 
 ## Disassemble
 
@@ -61,7 +62,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Menaphos` `Mushroom` 

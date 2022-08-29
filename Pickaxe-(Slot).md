@@ -1,4 +1,4 @@
- [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot))
+<img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot))
 
 ## Requirements
 

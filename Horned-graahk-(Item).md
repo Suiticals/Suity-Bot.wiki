@@ -30,3 +30,6 @@ Time: 2 minutes, 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Game-hunting-(Research)) research completed.
 
 
+## Tags
+
+`Marked` 

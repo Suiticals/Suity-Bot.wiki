@@ -35,7 +35,7 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 540
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 132
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
@@ -46,9 +46,7 @@ This item can be disassembled into components using `.disassemble`
 
 There is a **90%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118832242759.png width=20 height=20> [Stave parts](https://github.com/Suiticals/Suity-Bot/wiki/Stave-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118647169114.png width=20 height=20> [Head parts](https://github.com/Suiticals/Suity-Bot/wiki/Head-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:

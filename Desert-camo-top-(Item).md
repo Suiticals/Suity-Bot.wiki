@@ -44,19 +44,20 @@ This item provides the following buffs when equipped:
 
 This item can be disassembled into components using `.disassemble`
 * Chance of receiving junk: 73%
-* Component rolls per disassemble: 2
+* Component rolls per disassemble: 10
 #### Common Roll
 
 There is a **90%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118647169124.png width=20 height=20> [Padded parts](https://github.com/Suiticals/Suity-Bot/wiki/Padded-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620045393920.png width=20 height=20> [Variable components](https://github.com/Suiticals/Suity-Bot/wiki/Variable-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620204515368.png width=20 height=20> [Direct components](https://github.com/Suiticals/Suity-Bot/wiki/Direct-components-(Item))
 ## Tags
 
-`Melee` `Ranged` `Mage` `Paladin` `Clothing` `Camoflauge` 
+`Hybrid` `Clothing` `Camoflauge` 

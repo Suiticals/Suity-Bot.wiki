@@ -7,16 +7,15 @@
 
 ## Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 750
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 32
-* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 225
-* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 56
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 150
+* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 2,090
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 350
+* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 36
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 70
 ## Slayer
 
 * [x] This monster can be killed using the `.fight` command.
 
-* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) experience per kill while on a Slayer task: 120
+* <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) experience per kill while on a Slayer task: 41
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 12
@@ -34,7 +33,7 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 
 Every kill will grant you an additional loot roll (does not apply to guaranteed loot rolls) and additional Thieving experience. These rolls are subject to Bonus pickpocketing rolls.
 
-* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) level required to pickpocket: 1
+* <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) level required to pickpocket: 12
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) experience per kill: 1
 ## Tags
 

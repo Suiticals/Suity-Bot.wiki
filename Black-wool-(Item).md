@@ -15,7 +15,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Black-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Elder black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-black-sheep-(Item)) recipe
 
 

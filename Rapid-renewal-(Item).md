@@ -33,6 +33,21 @@ This item is equippable in the following slots:
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Healing boost: **20%**
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 28%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619789803532.png width=20 height=20> [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise-components-(Item))
 ## Tags
 
 `Prayer` 

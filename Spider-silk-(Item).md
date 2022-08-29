@@ -15,6 +15,7 @@
 * <img src=https://cdn.discordapp.com/emojis/789940140645679186.png width=20 height=20> [Spider silk shield](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-shield-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140742541392.png width=20 height=20> [Spider silk wand](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140763512894.png width=20 height=20> [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-orb-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Item)) recipe
 
 ## Sources
 

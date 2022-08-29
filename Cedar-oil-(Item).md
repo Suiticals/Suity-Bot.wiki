@@ -10,6 +10,7 @@
 * <img src=https://cdn.discordapp.com/emojis/857741247007162458.png width=20 height=20> [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-mummy-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266619547678.png width=20 height=20> [Oil lantern](https://github.com/Suiticals/Suity-Bot/wiki/Oil-lantern-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-firemaking-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-survivalist-potion-set-(Item)) recipe
 
 ## Sources
 

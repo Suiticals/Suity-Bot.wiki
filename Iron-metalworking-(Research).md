@@ -27,6 +27,7 @@ Our metallurgic skills have advanced. We are exiting the Bronze Age into a new, 
 * <img src=https://cdn.discordapp.com/emojis/678356371179044895.png width=20 height=20> [Iron armour set](https://github.com/Suiticals/Suity-Bot/wiki/Iron-armour-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Iron hammer](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/584478059021860864.png width=20 height=20> [Range](https://github.com/Suiticals/Suity-Bot/wiki/Range-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Iron-manufacturing-factory-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665309697623982090.png width=20 height=20> [Iron chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainmail-(Research)) research

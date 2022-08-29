@@ -14,6 +14,9 @@ Item level: 10
 * <img src=https://cdn.discordapp.com/emojis/985463912176705536.png width=20 height=20> [Adamant bar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-bar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune bar](https://github.com/Suiticals/Suity-Bot/wiki/Rune-bar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448497955078225.png width=20 height=20> [Coal plant](https://github.com/Suiticals/Suity-Bot/wiki/Coal-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013449859270987786.png width=20 height=20> [Dwarven furnace](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-furnace-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448499242729492.png width=20 height=20> [Hydropower plant](https://github.com/Suiticals/Suity-Bot/wiki/Hydropower-plant-(Item)) recipe
 
 ## Sources
 

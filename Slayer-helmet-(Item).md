@@ -36,12 +36,12 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 71
-* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 71
-* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 71
-* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 71
-* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 158
-* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 50
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 192
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 192
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 192
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 192
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 96
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 12
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
@@ -51,6 +51,24 @@ This item provides the following buffs when equipped:
 
 * <img src=https://cdn.discordapp.com/emojis/857741246565842974.png width=20 height=20> [Kharidian slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-slayer-helmet-(Item)) recipe
 
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 36%
+* Component rolls per disassemble: 4
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620204515368.png width=20 height=20> [Direct components](https://github.com/Suiticals/Suity-Bot/wiki/Direct-components-(Item))
 ## Tags
 
-`Melee` `Mage` `Ranged` `Paladin` 
+`Hybrid` 

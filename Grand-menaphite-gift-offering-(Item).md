@@ -24,7 +24,7 @@ This item provides **1** rolls for the <img src=https://cdn.discordapp.com/emoji
 * <img src=https://cdn.discordapp.com/emojis/857741247028527124.png width=20 height=20> [Black ibis body](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-body-(Item)): 1 (0.4%)
 * <img src=https://cdn.discordapp.com/emojis/857741246730076182.png width=20 height=20> [Black ibis legs](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-legs-(Item)): 1 (0.4%)
 * <img src=https://cdn.discordapp.com/emojis/857741246998904862.png width=20 height=20> [Black ibis boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-boots-(Item)): 1 (0.4%)
-* <img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharoah's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharoah's-sceptre-(Item)): 1 (0.2%)
+* <img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharaoh's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharaoh's-sceptre-(Item)): 1 (0.2%)
 * <img src=https://cdn.discordapp.com/emojis/855134874686717953.png width=20 height=20> [Icthlarin's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Icthlarin's-sceptre-(Item)): 1 (0.1%)
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Item)): 1 (0.5%)
 * <img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=20 height=20> [Sami's sandy sanctuary deed](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-sandy-sanctuary-deed-(Item)): 1 (1%)

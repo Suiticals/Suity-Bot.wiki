@@ -2,6 +2,8 @@
 
 ## Details
 
+Item level: 20
+
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
@@ -35,6 +37,7 @@
 * <img src=https://cdn.discordapp.com/emojis/786599107312484352.png width=20 height=20> [Ice warrior](https://github.com/Suiticals/Suity-Bot/wiki/Ice-warrior-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [Draynor loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-loot-bag-(Lootbox)) lootbox.
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
+* <img src=https://cdn.discordapp.com/emojis/786599106868936705.png width=20 height=20> [Fallen Tzhaar](https://github.com/Suiticals/Suity-Bot/wiki/Fallen-Tzhaar-(Lootbox)) lootbox.
 *  [Rusty seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Rusty-seedbox-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/824710828871122985.png width=20 height=20> [Agility arena ticket](https://github.com/Suiticals/Suity-Bot/wiki/Agility-arena-ticket-(Item))
 
 
@@ -67,3 +70,23 @@ This item provides **1** rolls for the <img src=https://cdn.discordapp.com/emoji
 * <img src=https://cdn.discordapp.com/emojis/786959340589547550.png width=20 height=20> [Apple seed](https://github.com/Suiticals/Suity-Bot/wiki/Apple-seed-(Item)): 1 (4%)
 * <img src=https://cdn.discordapp.com/emojis/661749391065088030.png width=20 height=20> [Harralander seed](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-seed-(Item)): 1 (4%)
 * <img src=https://cdn.discordapp.com/emojis/665782210808512535.png width=20 height=20> [Oak seed](https://github.com/Suiticals/Suity-Bot/wiki/Oak-seed-(Item)): 1 (4%)
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 78%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **60%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Uncommon Roll
+
+There is a **30%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620045393920.png width=20 height=20> [Variable components](https://github.com/Suiticals/Suity-Bot/wiki/Variable-components-(Item))

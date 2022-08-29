@@ -23,8 +23,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/786985712725000253.png width=20 height=20> [Oomlie meat](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-meat-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 31

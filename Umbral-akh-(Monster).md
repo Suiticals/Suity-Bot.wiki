@@ -14,11 +14,10 @@
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 10
 ## Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 2,250
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 220
-* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Defence: 825
-* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 168
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 450
+* <img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Hitpoints: 13,860
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Attack: 34,000
+* <img src=https://cdn.discordapp.com/emojis/660626075457421312.png width=20 height=20> [Combat](https://github.com/Suiticals/Suity-Bot/wiki/Combat-(Skill)) experience: 242
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Style experience: 464
 ## Slayer
 
 * [x] This monster can be killed using the `.fight` command.

@@ -4,6 +4,15 @@
 
 * [x] This item can be traded on the Grand Exchange.
 * [ ] This item cannot be sold to the [[Shop]].
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013449428222365756.png width=20 height=20> [Vial of water compactor](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-compactor-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Potion compactor](https://github.com/Suiticals/Suity-Bot/wiki/Potion-compactor-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super potion compactor](https://github.com/Suiticals/Suity-Bot/wiki/Super-potion-compactor-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme potion compactor](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-potion-compactor-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Potion reservoir](https://github.com/Suiticals/Suity-Bot/wiki/Potion-reservoir-(Item)) recipe
+
 ## Sources
 
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749337797427202.png width=20 height=20> [Uncut opal](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-opal-(Item)) (common)
@@ -26,36 +35,13 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749321741500427.png width=20 height=20> [Lapis lazuli](https://github.com/Suiticals/Suity-Bot/wiki/Lapis-lazuli-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749070175666207.png width=20 height=20> [Dragonstone](https://github.com/Suiticals/Suity-Bot/wiki/Dragonstone-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749156658020401.png width=20 height=20> [Onyx](https://github.com/Suiticals/Suity-Bot/wiki/Onyx-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165597253685.png width=20 height=20> [Crown jewels](https://github.com/Suiticals/Suity-Bot/wiki/Crown-jewels-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165526867999.png width=20 height=20> [Crown sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Crown-sceptre-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharaoh's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharaoh's-sceptre-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/855134874686717953.png width=20 height=20> [Icthlarin's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Icthlarin's-sceptre-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/663135442769805318.png width=20 height=20> [Vial](https://github.com/Suiticals/Suity-Bot/wiki/Vial-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/808814341825626142.png width=20 height=20> [Glass bottle](https://github.com/Suiticals/Suity-Bot/wiki/Glass-bottle-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993291305031.png width=20 height=20> [Bone staff](https://github.com/Suiticals/Suity-Bot/wiki/Bone-staff-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140621037578.png width=20 height=20> [Imp horn wand](https://github.com/Suiticals/Suity-Bot/wiki/Imp-horn-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140788678706.png width=20 height=20> [Imphide book](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-book-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140893929512.png width=20 height=20> [Wizard wand](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140755779614.png width=20 height=20> [Wizard book](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-book-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140742541392.png width=20 height=20> [Spider silk wand](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140763512894.png width=20 height=20> [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-orb-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140848054292.png width=20 height=20> [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140789071912.png width=20 height=20> [Batwing book](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-book-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140743065640.png width=20 height=20> [Xerician wand](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140519981057.png width=20 height=20> [Xerician book](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-book-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140809912351.png width=20 height=20> [Apprentice wand](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140813844520.png width=20 height=20> [Apprentice book](https://github.com/Suiticals/Suity-Bot/wiki/Apprentice-book-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789949945562136586.png width=20 height=20> [Splitbark wand](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789949945641566258.png width=20 height=20> [Splitbark orb](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-orb-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789947598978154556.png width=20 height=20> [Mystic wand](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789947598596472893.png width=20 height=20> [Mystic orb](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-orb-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789946836039237662.png width=20 height=20> [Grifolic wand](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789946836760526878.png width=20 height=20> [Grifolic orb](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-orb-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140759973918.png width=20 height=20> [Teacher wand](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140746997800.png width=20 height=20> [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014250164274.png width=20 height=20> [Steam battlestaff](https://github.com/Suiticals/Suity-Bot/wiki/Steam-battlestaff-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-potion-(Item)) (common)
@@ -76,6 +62,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787694450796789760.png width=20 height=20> [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item)) (common)
 * `.disassemble`  [Divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Divination-potion-(Item)) (common)
@@ -84,6 +71,8 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787689698126069810.png width=20 height=20> [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=20 height=20> [Mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mirror-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787708013506723840.png width=20 height=20> [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787688491593105428.png width=20 height=20> [Antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Antifire-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787689029617451029.png width=20 height=20> [Super firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-firemaking-potion-(Item)) (common)
@@ -106,6 +95,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787691862994452490.png width=20 height=20> [Super ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-ranged-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787694450653790239.png width=20 height=20> [Super magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-magic-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Item)) (common)
 * `.disassemble`  [Super divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-divination-potion-(Item)) (common)
@@ -114,6 +104,8 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787689698092515368.png width=20 height=20> [Super fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fishing-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787690193926619138.png width=20 height=20> [Super woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-woodcutting-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/808814341825626142.png width=20 height=20> [Glass bottle](https://github.com/Suiticals/Suity-Bot/wiki/Glass-bottle-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787708013426376754.png width=20 height=20> [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787688491475533874.png width=20 height=20> [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-firemaking-potion-(Item)) (common)
@@ -135,6 +127,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-defence-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-ranged-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-magic-potion-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Item)) (common)
@@ -145,18 +138,5 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-woodcutting-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-overkill-potion-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=20 height=20> [Mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mirror-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165597253685.png width=20 height=20> [Crown jewels](https://github.com/Suiticals/Suity-Bot/wiki/Crown-jewels-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165526867999.png width=20 height=20> [Crown sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Crown-sceptre-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563585642576.png width=20 height=20> [Archer ring](https://github.com/Suiticals/Suity-Bot/wiki/Archer-ring-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449537913094154.png width=20 height=20> [Warrior ring](https://github.com/Suiticals/Suity-Bot/wiki/Warrior-ring-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563267399691.png width=20 height=20> [Farseer ring](https://github.com/Suiticals/Suity-Bot/wiki/Farseer-ring-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449537853587486.png width=20 height=20> [Berserker ring](https://github.com/Suiticals/Suity-Bot/wiki/Berserker-ring-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563673985034.png width=20 height=20> [Saradomin's murmur](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-murmur-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563527315467.png width=20 height=20> [Saradomin's whisper](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-whisper-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563715534858.png width=20 height=20> [Saradomin's hiss](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-hiss-(Item)) (common)
 
 

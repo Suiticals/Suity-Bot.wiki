@@ -17,7 +17,7 @@
 * <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item)): 400,000
 * <img src=https://cdn.discordapp.com/emojis/786711165526867999.png width=20 height=20> [Crown sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Crown-sceptre-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/786711165597253685.png width=20 height=20> [Crown jewels](https://github.com/Suiticals/Suity-Bot/wiki/Crown-jewels-(Item)): 3
-* <img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharoah's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharoah's-sceptre-(Item)): 3
+* <img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharaoh's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharaoh's-sceptre-(Item)): 3
 * <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Pantheon ritual torch](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-ritual-torch-(Item)): 15
 * <img src=https://cdn.discordapp.com/emojis/857741247007162458.png width=20 height=20> [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-mummy-(Item)): 200
 * <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 3,000,000
@@ -29,15 +29,15 @@
 * <img src=https://cdn.discordapp.com/emojis/857741246540808202.png width=20 height=20> [Menaphite robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-robe-bottoms-(Item)): 1,000
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb reeds](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-reeds-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb enchanted doors](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-enchanted-doors-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb obstacles](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-obstacles-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb reeds](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-reeds-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb rubble](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rubble-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb enchanted doors](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-enchanted-doors-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-nightshade-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb overgrown vines](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-overgrown-vines-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb anti-curse potion](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-anti-curse-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb magical barrier](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-magical-barrier-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb vine rope](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-vine-rope-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb rubble](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rubble-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb rations](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rations-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb ladder](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-ladder-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb torch](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-torch-(Item)) recipe

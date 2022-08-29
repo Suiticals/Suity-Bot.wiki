@@ -15,14 +15,3 @@ Item level: 62
 * <img src=https://cdn.discordapp.com/emojis/805449563808333844.png width=20 height=20> [Skeletal boots](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/805449563753938994.png width=20 height=20> [Skeletal gloves](https://github.com/Suiticals/Suity-Bot/wiki/Skeletal-gloves-(Item)) recipe
 
-## Disassemble
-
-This item can be disassembled into components using `.disassemble`
-* Chance of receiving junk: 31%
-* Component rolls per disassemble: 2
-#### Common Roll
-
-There is a **100%** chance to roll a random component from the following:
-
-* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))

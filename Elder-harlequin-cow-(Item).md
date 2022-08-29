@@ -21,11 +21,11 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/786971910478495754.png width=20 height=20> [Veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Veggie-mush-(Item)): 10
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/786985712707698718.png width=20 height=20> [Milk](https://github.com/Suiticals/Suity-Bot/wiki/Milk-(Item)): 10
-* <img src=https://cdn.discordapp.com/emojis/786985712691838976.png width=20 height=20> [Strawberry milk](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-milk-(Item)): 10
-* <img src=https://cdn.discordapp.com/emojis/786985712473997313.png width=20 height=20> [Vanilla milk](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-milk-(Item)): 10
-* <img src=https://cdn.discordapp.com/emojis/786985712905879592.png width=20 height=20> [Chocolate milk](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-milk-(Item)): 10
-* <img src=https://cdn.discordapp.com/emojis/786985712767467530.png width=20 height=20> [Bull horns](https://github.com/Suiticals/Suity-Bot/wiki/Bull-horns-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/786985712707698718.png width=20 height=20> [Milk](https://github.com/Suiticals/Suity-Bot/wiki/Milk-(Item)): 15
+* <img src=https://cdn.discordapp.com/emojis/786985712691838976.png width=20 height=20> [Strawberry milk](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-milk-(Item)): 15
+* <img src=https://cdn.discordapp.com/emojis/786985712473997313.png width=20 height=20> [Vanilla milk](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-milk-(Item)): 15
+* <img src=https://cdn.discordapp.com/emojis/786985712905879592.png width=20 height=20> [Chocolate milk](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-milk-(Item)): 15
+* <img src=https://cdn.discordapp.com/emojis/786985712767467530.png width=20 height=20> [Bull horns](https://github.com/Suiticals/Suity-Bot/wiki/Bull-horns-(Item)): 15
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 46

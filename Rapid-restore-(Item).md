@@ -34,6 +34,21 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **5%**
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)) speed: **5%**
 * <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) speed: **5%**
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 67%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619789803532.png width=20 height=20> [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise-components-(Item))
 ## Tags
 
 `Prayer` 

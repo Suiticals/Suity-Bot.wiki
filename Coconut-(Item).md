@@ -14,6 +14,7 @@ Item level: 78
 * <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-survivalist-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos-(Research)) research
 
 ## Sources
@@ -31,7 +32,7 @@ This item can be disassembled into components using `.disassemble`
 Disassembling this item will guarantee the following components per disassemble:
 
 * <img src=https://cdn.discordapp.com/emojis/786971910504185896.png width=20 height=20> [Fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-mush-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 20
+* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 10
 #### Common Roll
 
 There is a **60%** chance to roll a random component from the following:
@@ -48,7 +49,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Fruit` 

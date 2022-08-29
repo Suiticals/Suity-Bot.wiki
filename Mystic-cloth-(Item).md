@@ -17,6 +17,7 @@ Item level: 40
 * <img src=https://cdn.discordapp.com/emojis/789947598873952276.png width=20 height=20> [Mystic shield](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-shield-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789947598978154556.png width=20 height=20> [Mystic wand](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789947598596472893.png width=20 height=20> [Mystic orb](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-orb-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Item)) recipe
 
 ## Sources
 

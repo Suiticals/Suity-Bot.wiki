@@ -8,6 +8,7 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786599107312484352.png width=20 height=20> [Asgarnian ice dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Asgarnian-ice-dungeon-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Alchemist's paradise](https://github.com/Suiticals/Suity-Bot/wiki/Alchemist's-paradise-(Research)) research
 
 ## Sources
 

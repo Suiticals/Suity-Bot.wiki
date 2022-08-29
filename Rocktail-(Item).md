@@ -38,6 +38,10 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 70
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/1013448519048233000.png width=20 height=20> [Calorie bomb](https://github.com/Suiticals/Suity-Bot/wiki/Calorie-bomb-(Item)) recipe
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
@@ -59,7 +63,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
-`Food` 
+`Food` `Intense-Food` 

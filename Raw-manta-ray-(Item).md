@@ -26,17 +26,6 @@ Time: 3 minutes, 45 seconds
 * <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Fishing trawler](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-trawler-(Research)) research completed.
 
 
-## Equipment
-
-#### Equipment Slots
-
-This item is equippable in the following slots:
-* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 1](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-1-(Slot))
-* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 2](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-2-(Slot))
-* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 3](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-3-(Slot))
-#### Equipment Stats
-
-* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/824710829039157309.png width=20 height=20> [Manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Manta-ray-(Item)) recipe
@@ -46,6 +35,11 @@ This item is equippable in the following slots:
 This item can be disassembled into components using `.disassemble`
 * Chance of receiving junk: 2%
 * Component rolls per disassemble: 2
+#### Guaranteed Roll
+
+Disassembling this item will guarantee the following components per disassemble:
+
+* <img src=https://cdn.discordapp.com/emojis/786971910697254922.png width=20 height=20> [Fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Fishy-mush-(Item)): 1
 #### Common Roll
 
 There is a **60%** chance to roll a random component from the following:
@@ -62,4 +56,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
+## Tags
+
+`Fish` `Fish-60` 

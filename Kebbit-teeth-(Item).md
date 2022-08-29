@@ -10,6 +10,7 @@ Item level: 28
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Gathering potion set](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-potion-set-(Item)) recipe
 
 ## Sources
 

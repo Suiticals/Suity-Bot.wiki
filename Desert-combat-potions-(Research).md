@@ -18,6 +18,6 @@
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-defence-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-ranged-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-magic-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-overkill-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-overkill-potion-(Item)) recipe
 

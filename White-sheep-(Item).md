@@ -23,7 +23,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White sheep](https://github.com/Suiticals/Suity-Bot/wiki/White-sheep-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 33

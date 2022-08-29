@@ -26,4 +26,4 @@ Time: 6 minutes
 
 ## Tags
 
-`Menaphos` `Agility` 
+`Menaphos` `Agility` `Agility-60` 

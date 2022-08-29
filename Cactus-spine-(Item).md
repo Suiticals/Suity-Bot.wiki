@@ -33,6 +33,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521789065166848.png
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-naturalist-potion-set-(Item)) recipe
 
 ## Tags
 

@@ -15,7 +15,7 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 689
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 184
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/786599107154149407.png width=20 height=20> [Cave goblin](https://github.com/Suiticals/Suity-Bot/wiki/Cave-goblin-(Monster)) kills (regular loot)
@@ -31,14 +31,12 @@ This item can be disassembled into components using `.disassemble`
 
 There is a **90%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118647169114.png width=20 height=20> [Head parts](https://github.com/Suiticals/Suity-Bot/wiki/Head-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118735380490.png width=20 height=20> [Spiked parts](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620426682368.png width=20 height=20> [Stunning components](https://github.com/Suiticals/Suity-Bot/wiki/Stunning-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914619789803532.png width=20 height=20> [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise-components-(Item))
 ## Tags
 
-`Ranged` `Bonebolt` 
+`Ranged` `Bone-Bolt` 

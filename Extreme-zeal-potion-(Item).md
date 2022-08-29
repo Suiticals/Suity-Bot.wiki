@@ -29,12 +29,21 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert combat potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-combat-potions-(Research)) research completed.
 
 
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Combat overload](https://github.com/Suiticals/Suity-Bot/wiki/Combat-overload-(Item)) recipe
+
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-combat-potion-set-(Item)) recipe
+
+
 ## Consumable Buff
 
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 1 hour
-* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **120%**
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **15%**
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> [Zeal](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-(Skill)) level boost: **10**
 ## Disassemble
 
@@ -45,12 +54,11 @@ This item can be disassembled into components using `.disassemble`
 
 There is a **90%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item))

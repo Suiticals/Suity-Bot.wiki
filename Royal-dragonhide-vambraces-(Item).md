@@ -34,8 +34,8 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897340501721108.png width=20 height=20> [Hands](https://github.com/Suiticals/Suity-Bot/wiki/Hands-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 44
-* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 21
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 232
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 4
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
@@ -46,14 +46,15 @@ This item can be disassembled into components using `.disassemble`
 There is a **90%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118931857438.png width=20 height=20> [Tensile parts](https://github.com/Suiticals/Suity-Bot/wiki/Tensile-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118647169124.png width=20 height=20> [Padded parts](https://github.com/Suiticals/Suity-Bot/wiki/Padded-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914619852455947.png width=20 height=20> [Flexible parts](https://github.com/Suiticals/Suity-Bot/wiki/Flexible-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620384739378.png width=20 height=20> [Evasive components](https://github.com/Suiticals/Suity-Bot/wiki/Evasive-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620384739378.png width=20 height=20> [Evasive components](https://github.com/Suiticals/Suity-Bot/wiki/Evasive-components-(Item))
 ## Tags
 
 `Ranged` 

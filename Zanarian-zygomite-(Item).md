@@ -23,7 +23,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786975773104799764.png width=20 height=20> [Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Zanarian-zygomite-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/786985712741253130.png width=20 height=20> [Zygomite fruit](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-fruit-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 63

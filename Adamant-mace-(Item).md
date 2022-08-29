@@ -36,6 +36,27 @@ This item is equippable in the following slots:
 #### Equipment Stats
 
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 721
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 67%
+* Component rolls per disassemble: 6
+#### Common Roll
+
+There is a **60%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118647169114.png width=20 height=20> [Head parts](https://github.com/Suiticals/Suity-Bot/wiki/Head-parts-(Item))
+#### Uncommon Roll
+
+There is a **30%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620342927380.png width=20 height=20> [Pious components](https://github.com/Suiticals/Suity-Bot/wiki/Pious-components-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620116959242.png width=20 height=20> [Strong components](https://github.com/Suiticals/Suity-Bot/wiki/Strong-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620071084082.png width=20 height=20> [Dextrous components](https://github.com/Suiticals/Suity-Bot/wiki/Dextrous-components-(Item))
 ## Tags
 
 `Paladin` `Weapon` 

@@ -16,8 +16,8 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 5
 
 #### Ingredients
-* <img src=https://cdn.discordapp.com/emojis/666404571211497494.png width=20 height=20> [Chaos rune](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-rune-(Item)): 10
-* <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/666404571211497494.png width=20 height=20> [Chaos rune](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-rune-(Item)): 5
+* <img src=https://cdn.discordapp.com/emojis/666404301207502868.png width=20 height=20> [Air rune](https://github.com/Suiticals/Suity-Bot/wiki/Air-rune-(Item)): 5
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/789984826131218432.png width=20 height=20> [Air bolt](https://github.com/Suiticals/Suity-Bot/wiki/Air-bolt-(Item)): 1
@@ -34,7 +34,22 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897296570712065.png width=20 height=20> [Ammo](https://github.com/Suiticals/Suity-Bot/wiki/Ammo-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 540
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 132
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 78%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619789803532.png width=20 height=20> [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise-components-(Item))
 ## Tags
 
 `Mage` `Spell` 

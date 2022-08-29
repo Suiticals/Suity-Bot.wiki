@@ -14,6 +14,7 @@ Item level: 14
 *  [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787708298928586802.png width=20 height=20> [Melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Melee-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013449429732294656.png width=20 height=20> [Herb compactor](https://github.com/Suiticals/Suity-Bot/wiki/Herb-compactor-(Item)) recipe
 
 ## Sources
 
@@ -41,7 +42,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Herb` 

@@ -8,6 +8,7 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-potion-set-(Item)) recipe
 
 ## Sources
 

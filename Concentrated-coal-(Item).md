@@ -27,4 +27,4 @@ Time: 1 minute
 
 ## Tags
 
-`Ore` 
+`Ore` `Mining-60` 

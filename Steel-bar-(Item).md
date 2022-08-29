@@ -51,12 +51,14 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246994186280.png width=20 height=20> [Steel mace](https://github.com/Suiticals/Suity-Bot/wiki/Steel-mace-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266619547678.png width=20 height=20> [Oil lantern](https://github.com/Suiticals/Suity-Bot/wiki/Oil-lantern-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Steel-metalworking-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Steel-manufacturing-factory-(Research)) research
 
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/786599107178266654.png width=20 height=20> [Steel dragon](https://github.com/Suiticals/Suity-Bot/wiki/Steel-dragon-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/1013404505443926088.png width=20 height=20> [Chaos Dwogre](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-Dwogre-(Monster)) kills (regular loot)
 
 
 ## Disassemble
@@ -72,4 +74,4 @@ There is a **100%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`Bar` 
+`Bar` `Bar-Iii` `Bar-Iv` `Bar-V` `Bar-Vi` `Bar-Vii` 

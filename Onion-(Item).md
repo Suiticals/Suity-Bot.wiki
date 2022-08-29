@@ -11,6 +11,7 @@ Item level: 5
 
 * <img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-potion-set-(Item)) recipe
 
 ## Sources
 
@@ -43,7 +44,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Vegetable` 

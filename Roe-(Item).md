@@ -42,12 +42,18 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/787695173861638204.png width=20 height=20> [Super defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-defence-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787691862994452490.png width=20 height=20> [Super ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-ranged-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787689698092515368.png width=20 height=20> [Super fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fishing-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787690193926619138.png width=20 height=20> [Super woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-woodcutting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787708013426376754.png width=20 height=20> [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787688491475533874.png width=20 height=20> [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-combat-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super gathering potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-gathering-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-artisan-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-naturalist-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-survivalist-potion-set-(Item)) recipe
 
 ## Disassemble
 
@@ -70,7 +76,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Cook` 

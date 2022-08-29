@@ -21,6 +21,7 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (medium)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(medium)-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (hard)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(hard)-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755909185566.png width=20 height=20> [Assassination contract (extreme)](https://github.com/Suiticals/Suity-Bot/wiki/Assassination-contract-(extreme)-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-survivalist-potion-set-(Item)) recipe
 
 ## Sources
 

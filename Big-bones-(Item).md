@@ -10,6 +10,7 @@ Item level: 15
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-potion-set-(Item)) recipe
 
 ## Sources
 
@@ -20,6 +21,7 @@ Item level: 15
 * <img src=https://cdn.discordapp.com/emojis/786599107338174484.png width=20 height=20> [Ice giant](https://github.com/Suiticals/Suity-Bot/wiki/Ice-giant-(Monster)) kills (guaranteed loot)
 * <img src=https://cdn.discordapp.com/emojis/786599106956230707.png width=20 height=20> [Moss giant](https://github.com/Suiticals/Suity-Bot/wiki/Moss-giant-(Monster)) kills (guaranteed loot)
 * <img src=https://cdn.discordapp.com/emojis/786599107337650207.png width=20 height=20> [Fire giant](https://github.com/Suiticals/Suity-Bot/wiki/Fire-giant-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/1013404505443926088.png width=20 height=20> [Chaos Dwogre](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-Dwogre-(Monster)) kills (guaranteed loot)
 * <img src=https://cdn.discordapp.com/emojis/679064060578496514.png width=20 height=20> [Big frog](https://github.com/Suiticals/Suity-Bot/wiki/Big-frog-(Monster)) kills (guaranteed skinning loot)
 * <img src=https://cdn.discordapp.com/emojis/679064081982029834.png width=20 height=20> [Giant bat](https://github.com/Suiticals/Suity-Bot/wiki/Giant-bat-(Monster)) kills (guaranteed skinning loot)
 * <img src=https://cdn.discordapp.com/emojis/681160726731030537.png width=20 height=20> [Giant snake](https://github.com/Suiticals/Suity-Bot/wiki/Giant-snake-(Monster)) kills (guaranteed skinning loot)

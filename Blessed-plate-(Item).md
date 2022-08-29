@@ -32,3 +32,14 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/857741246700453902.png width=20 height=20> [Proselyte hauberk](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte-hauberk-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741247002312784.png width=20 height=20> [Proselyte tasset](https://github.com/Suiticals/Suity-Bot/wiki/Proselyte-tasset-(Item)) recipe
 
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 67%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **100%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))

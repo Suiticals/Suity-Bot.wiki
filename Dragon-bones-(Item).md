@@ -10,6 +10,7 @@ Item level: 35
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/982617311984889856.png width=20 height=20> [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-survivalist-potion-set-(Item)) recipe
 
 ## Sources
 

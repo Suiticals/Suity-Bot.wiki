@@ -36,10 +36,10 @@ Time: 30 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 1 hour, 20 minutes
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage boost: **70%**
-* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage boost: **70%**
-* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage boost: **70%**
-* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **70%**
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage boost: **20%**
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage boost: **20%**
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage boost: **20%**
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **20%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
@@ -66,7 +66,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Menaphos` 

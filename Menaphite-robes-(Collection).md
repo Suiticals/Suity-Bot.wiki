@@ -11,3 +11,4 @@
 * <img src=https://cdn.discordapp.com/emojis/857741246541725697.png width=20 height=20> [Menaphite hood](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-hood-(Item))
 * <img src=https://cdn.discordapp.com/emojis/857741246566236201.png width=20 height=20> [Menaphite robe top](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-robe-top-(Item))
 * <img src=https://cdn.discordapp.com/emojis/857741246540808202.png width=20 height=20> [Menaphite robe bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-robe-bottoms-(Item))
+* <img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharaoh's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharaoh's-sceptre-(Item))

@@ -33,6 +33,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521789065166848.png
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fletching-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-artisan-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos regal division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-regal-division-(Research)) research
 
 ## Disassemble
@@ -44,7 +45,7 @@ This item can be disassembled into components using `.disassemble`
 
 Disassembling this item will guarantee the following components per disassemble:
 
-* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 100
+* <img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 50
 #### Common Roll
 
 There is a **60%** chance to roll a random component from the following:
@@ -61,7 +62,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Menaphos` 

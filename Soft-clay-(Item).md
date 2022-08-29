@@ -34,3 +34,14 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/857741246885920809.png width=20 height=20> [Canopic jar](https://github.com/Suiticals/Suity-Bot/wiki/Canopic-jar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-soft-clay-(Research)) research
 
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 98%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **100%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))

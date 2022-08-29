@@ -36,7 +36,12 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897435578335242.png width=20 height=20> [Offhand](https://github.com/Suiticals/Suity-Bot/wiki/Offhand-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 397
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 2,020
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 110
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/1012748452381335572.png width=20 height=20> [Obsidian staff](https://github.com/Suiticals/Suity-Bot/wiki/Obsidian-staff-(Item))  sold in the [[Shop]] for  2 x <img src=https://cdn.discordapp.com/emojis/789940140746997800.png width=20 height=20> [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand-(Item)) + 2 x <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item)) + 5 x <img src=https://cdn.discordapp.com/emojis/789924171408343060.png width=20 height=20> [Enchanted bauble](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-bauble-(Item)) + 400,000 x <img src=https://cdn.discordapp.com/emojis/787000992998621206.png width=20 height=20> [Tokkul](https://github.com/Suiticals/Suity-Bot/wiki/Tokkul-(Item))
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`
@@ -46,20 +51,14 @@ This item can be disassembled into components using `.disassemble`
 
 There is a **90%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118701170698.png width=20 height=20> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118832242759.png width=20 height=20> [Stave parts](https://github.com/Suiticals/Suity-Bot/wiki/Stave-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118647169124.png width=20 height=20> [Padded parts](https://github.com/Suiticals/Suity-Bot/wiki/Padded-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701170698.png width=20 height=20> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620057976832.png width=20 height=20> [Ethereal components](https://github.com/Suiticals/Suity-Bot/wiki/Ethereal-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802916993966538776.png width=20 height=20> [Faceted components](https://github.com/Suiticals/Suity-Bot/wiki/Faceted-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914619936342028.png width=20 height=20> [Imbued components](https://github.com/Suiticals/Suity-Bot/wiki/Imbued-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620402040832.png width=20 height=20> [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914619702116404.png width=20 height=20> [Subtle components](https://github.com/Suiticals/Suity-Bot/wiki/Subtle-components-(Item))
 ## Tags
 
-`Mage` `Weapon` 
+`Mage` 

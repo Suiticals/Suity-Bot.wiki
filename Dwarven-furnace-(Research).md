@@ -15,4 +15,5 @@
 
 * <img src=https://cdn.discordapp.com/emojis/824750620439216139.png width=20 height=20> [Dwarven heater](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-heater-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617842942042.png width=20 height=20> [Intense heat](https://github.com/Suiticals/Suity-Bot/wiki/Intense-heat-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013449859270987786.png width=20 height=20> [Dwarven furnace](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-furnace-(Item)) recipe
 

@@ -36,6 +36,17 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-(Item)) recipe
 
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 78%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **100%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
 `Mute` 

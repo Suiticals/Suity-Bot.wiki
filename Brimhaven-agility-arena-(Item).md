@@ -28,4 +28,4 @@ Time: 1 minute
 
 ## Tags
 
-`Agility` 
+`Agility` `Agility-60` 

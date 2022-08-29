@@ -4,6 +4,11 @@
 
 * [x] This item can be traded on the Grand Exchange.
 * [ ] This item cannot be sold to the [[Shop]].
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Potion reservoir](https://github.com/Suiticals/Suity-Bot/wiki/Potion-reservoir-(Item)) recipe
+
 ## Sources
 
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749337797427202.png width=20 height=20> [Uncut opal](https://github.com/Suiticals/Suity-Bot/wiki/Uncut-opal-(Item)) (rare)
@@ -26,15 +31,9 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749321741500427.png width=20 height=20> [Lapis lazuli](https://github.com/Suiticals/Suity-Bot/wiki/Lapis-lazuli-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749070175666207.png width=20 height=20> [Dragonstone](https://github.com/Suiticals/Suity-Bot/wiki/Dragonstone-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749156658020401.png width=20 height=20> [Onyx](https://github.com/Suiticals/Suity-Bot/wiki/Onyx-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786706363841118219.png width=20 height=20> [Mirror](https://github.com/Suiticals/Suity-Bot/wiki/Mirror-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165597253685.png width=20 height=20> [Crown jewels](https://github.com/Suiticals/Suity-Bot/wiki/Crown-jewels-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165526867999.png width=20 height=20> [Crown sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Crown-sceptre-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563585642576.png width=20 height=20> [Archer ring](https://github.com/Suiticals/Suity-Bot/wiki/Archer-ring-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449537913094154.png width=20 height=20> [Warrior ring](https://github.com/Suiticals/Suity-Bot/wiki/Warrior-ring-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563267399691.png width=20 height=20> [Farseer ring](https://github.com/Suiticals/Suity-Bot/wiki/Farseer-ring-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449537853587486.png width=20 height=20> [Berserker ring](https://github.com/Suiticals/Suity-Bot/wiki/Berserker-ring-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563673985034.png width=20 height=20> [Saradomin's murmur](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-murmur-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563527315467.png width=20 height=20> [Saradomin's whisper](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-whisper-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563715534858.png width=20 height=20> [Saradomin's hiss](https://github.com/Suiticals/Suity-Bot/wiki/Saradomin's-hiss-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharaoh's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharaoh's-sceptre-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/855134874686717953.png width=20 height=20> [Icthlarin's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Icthlarin's-sceptre-(Item)) (rare)
 
 

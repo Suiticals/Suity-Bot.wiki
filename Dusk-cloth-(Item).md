@@ -16,6 +16,7 @@ Item level: 55
 * <img src=https://cdn.discordapp.com/emojis/789948149023244309.png width=20 height=20> [Dusk mystic boots](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-mystic-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140759973918.png width=20 height=20> [Teacher wand](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Item)) recipe
 
 ## Sources
 

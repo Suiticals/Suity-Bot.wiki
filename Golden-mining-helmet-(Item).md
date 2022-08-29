@@ -38,4 +38,4 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)) speed: **4%**
 ## Tags
 
-`Melee` `Ranged` `Mage` `Clothing` `Paladin` 
+`Hybrid` `Clothing` 

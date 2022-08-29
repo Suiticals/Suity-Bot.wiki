@@ -8,12 +8,11 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787693076088487956.png width=20 height=20> [Super agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-agility-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-survivalist-potion-set-(Item)) recipe
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-rabbit-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Elder Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Rellekkan-cream-rabbit-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Jackalope-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Elder Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Jackalope-(Item)) recipe
 
 

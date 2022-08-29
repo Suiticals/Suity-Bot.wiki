@@ -34,7 +34,29 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521608047263814.png
 
 * <img src=https://cdn.discordapp.com/emojis/857741247007162458.png width=20 height=20> [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-mummy-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-smithing-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-artisan-potion-set-(Item)) recipe
 
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 20%
+* Component rolls per disassemble: 2
+* Quantity required per disassemble: 3 per roll
+#### Guaranteed Roll
+
+Disassembling this item will guarantee the following components per disassemble:
+
+* <img src=https://cdn.discordapp.com/emojis/786971910150946837.png width=20 height=20> [Flowery mush](https://github.com/Suiticals/Suity-Bot/wiki/Flowery-mush-(Item)): 1
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 ## Tags
 
-`Menaphos` 
+`Menaphos` `Sprinkle` 

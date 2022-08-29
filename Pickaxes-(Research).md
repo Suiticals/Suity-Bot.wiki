@@ -12,7 +12,7 @@
 * <img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Bronze pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-pickaxe-(Item)): 1
 ## Unlocks
 
-*  [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot)) equipment slot
+* <img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot)) equipment slot
 * <img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617813581834.png width=20 height=20> [Mithril pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-pickaxe-(Item)) recipe

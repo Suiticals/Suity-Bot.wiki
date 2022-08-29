@@ -24,13 +24,7 @@ This item can be disassembled into components using `.disassemble`
 * Quantity required per disassemble: 5 per roll
 #### Common Roll
 
-There is a **90%** chance to roll a random component from the following:
+There is a **100%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118832242759.png width=20 height=20> [Stave parts](https://github.com/Suiticals/Suity-Bot/wiki/Stave-parts-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802910118647169114.png width=20 height=20> [Head parts](https://github.com/Suiticals/Suity-Bot/wiki/Head-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
-#### Rare Roll
-
-There is a **10%** chance to roll a random component from the following:
-
-* <img src=https://cdn.discordapp.com/emojis/802914619789803532.png width=20 height=20> [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise-components-(Item))

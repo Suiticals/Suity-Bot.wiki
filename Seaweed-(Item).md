@@ -10,6 +10,7 @@ Item level: 35
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663135573531426816.png width=20 height=20> [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda-ash-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013449428222365756.png width=20 height=20> [Vial of water compactor](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-compactor-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fish some seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fish-some-seaweed-(Research)) research
 
 ## Disassemble
@@ -33,7 +34,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Seaweed` 

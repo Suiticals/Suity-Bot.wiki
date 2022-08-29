@@ -4,9 +4,9 @@
 
 * [ ] This item cannot be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
-* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 5,000
+* <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item)): 3,912
 ## Sources
 
-*  [Brown engine stock](https://github.com/Suiticals/Suity-Bot/wiki/Brown-engine-stock-(Item))  sold in the [[Shop]] for  5,000 x <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item))
+*  [Brown engine stock](https://github.com/Suiticals/Suity-Bot/wiki/Brown-engine-stock-(Item))  sold in the [[Shop]] for  3,912 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 

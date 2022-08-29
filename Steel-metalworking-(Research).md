@@ -28,6 +28,7 @@ Say goodbye to the Iron Age; we have entered the Steel Age! Our tools, weapons, 
 * <img src=https://cdn.discordapp.com/emojis/678356390007537684.png width=20 height=20> [Steel armour set](https://github.com/Suiticals/Suity-Bot/wiki/Steel-armour-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Steel-manufacturing-factory-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665310879587500033.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-steel-equipment-(Research)) research

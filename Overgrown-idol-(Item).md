@@ -28,4 +28,4 @@ Time: 4 minutes
 
 ## Tags
 
-`Elitegathering` 
+`Elite-Gathering` 

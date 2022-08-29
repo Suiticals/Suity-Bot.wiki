@@ -15,6 +15,7 @@
 * <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 1,000,000
 ## Unlocks
 
+* <img src=https://cdn.discordapp.com/emojis/1012748429358809170.png width=20 height=20> [Karambwan](https://github.com/Suiticals/Suity-Bot/wiki/Karambwan-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-planning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/663135480803754009.png width=20 height=20> [Hand in the Sand](https://github.com/Suiticals/Suity-Bot/wiki/Hand-in-the-Sand-(Research)) research

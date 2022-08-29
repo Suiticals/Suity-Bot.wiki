@@ -23,8 +23,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Brown-rabbit-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/786985712805347388.png width=20 height=20> [Rabbit teeth](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-teeth-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/825799879086571611.png width=20 height=20> [Rabbit meat](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-meat-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 20

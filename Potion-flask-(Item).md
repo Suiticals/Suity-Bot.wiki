@@ -49,6 +49,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-defence-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-ranged-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-magic-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Item)) recipe
@@ -59,5 +60,9 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-woodcutting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-overkill-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-combat-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme gathering potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-gathering-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-artisan-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-naturalist-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-survivalist-potion-set-(Item)) recipe
 

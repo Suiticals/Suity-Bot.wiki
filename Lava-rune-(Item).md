@@ -70,19 +70,15 @@ This item can be disassembled into components using `.disassemble`
 * Quantity required per disassemble: 40 per roll
 #### Common Roll
 
-There is a **60%** chance to roll a random component from the following:
+There is a **90%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802910118701170698.png width=20 height=20> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts-(Item))
-#### Uncommon Roll
-
-There is a **30%** chance to roll a random component from the following:
-
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 #### Rare Roll
 
 There is a **10%** chance to roll a random component from the following:
 
-* <img src=https://cdn.discordapp.com/emojis/802914620402040832.png width=20 height=20> [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701170698.png width=20 height=20> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts-(Item))
 ## Tags
 
 `Rune` 

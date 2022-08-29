@@ -24,5 +24,6 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782454358900784.png width=20 height=20> [Nasturtium](https://github.com/Suiticals/Suity-Bot/wiki/Nasturtium-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782476899221504.png width=20 height=20> [Woad leaf](https://github.com/Suiticals/Suity-Bot/wiki/Woad-leaf-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782502975209474.png width=20 height=20> [Limpwurt root](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-root-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/857741247027085323.png width=20 height=20> [Aloe](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-(Item)) (guaranteed)
 
 

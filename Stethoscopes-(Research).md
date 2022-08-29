@@ -14,7 +14,7 @@
 * <img src=https://cdn.discordapp.com/emojis/857741247052382228.png width=20 height=20> [Shuriken](https://github.com/Suiticals/Suity-Bot/wiki/Shuriken-(Item)): 5,000
 ## Unlocks
 
-*  [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Slot)) equipment slot
+* <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Slot)) equipment slot
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Yak hide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-stethoscope-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-stethoscope-(Item)) recipe

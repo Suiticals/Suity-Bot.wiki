@@ -21,7 +21,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971910683623434.png width=20 height=20> [Mushy mush](https://github.com/Suiticals/Suity-Bot/wiki/Mushy-mush-(Item)): 25
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/786985712808362045.png width=20 height=20> [Neem drupe](https://github.com/Suiticals/Suity-Bot/wiki/Neem-drupe-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/786985712808362045.png width=20 height=20> [Neem drupe](https://github.com/Suiticals/Suity-Bot/wiki/Neem-drupe-(Item)): 15
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 71

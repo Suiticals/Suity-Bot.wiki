@@ -42,7 +42,20 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/825799879065468979.png width=20 height=20> [Orikalkum armour set](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-armour-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246999167006.png width=20 height=20> [Orikalkum mace](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-mace-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416023581540363.png width=20 height=20> [Orikalkum arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-arrowheads-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Item)) recipe
 
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 34%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **100%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`Bar` 
+`Bar` `Bar-Vii` 

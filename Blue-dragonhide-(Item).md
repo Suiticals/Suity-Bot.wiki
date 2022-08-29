@@ -13,7 +13,6 @@ Item level: 50
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Elder blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-blue-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/679064712658550786.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Monster)) kills (skinning loot)
 

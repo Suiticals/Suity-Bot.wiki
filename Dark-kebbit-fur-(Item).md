@@ -22,6 +22,7 @@ Item level: 32
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/678358476338102292.png width=20 height=20> [Dark kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448534818836531.png width=20 height=20> [Midnight pelage stitcher](https://github.com/Suiticals/Suity-Bot/wiki/Midnight-pelage-stitcher-(Item)) recipe
 
 
 ## Disassemble
@@ -29,6 +30,11 @@ Item level: 32
 This item can be disassembled into components using `.disassemble`
 * Chance of receiving junk: 64%
 * Component rolls per disassemble: 2
+#### Guaranteed Roll
+
+Disassembling this item will guarantee the following components per disassemble:
+
+* <img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=20 height=20> [Kebbit fur rag](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-fur-rag-(Item)): 1
 #### Common Roll
 
 There is a **90%** chance to roll a random component from the following:

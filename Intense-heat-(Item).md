@@ -51,4 +51,10 @@ Time: 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/838517995907186729.png width=20 height=20> [Cavefish](https://github.com/Suiticals/Suity-Bot/wiki/Cavefish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/838517995902205983.png width=20 height=20> [Rocktail](https://github.com/Suiticals/Suity-Bot/wiki/Rocktail-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416023581540363.png width=20 height=20> [Orikalkum arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-arrowheads-(Item)) recipe
+
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/1013449859270987786.png width=20 height=20> [Dwarven furnace](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-furnace-(Item)) recipe
+
 

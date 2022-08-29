@@ -8,12 +8,11 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787708298882711553.png width=20 height=20> [Super melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-melee-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-combat-potion-set-(Item)) recipe
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Strawberry cow](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-cow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837782687764.png width=20 height=20> [Elder strawberry cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-strawberry-cow-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Harlequin-cow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Elder harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-harlequin-cow-(Item)) recipe
 
 

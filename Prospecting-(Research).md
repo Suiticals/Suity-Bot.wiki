@@ -19,10 +19,10 @@ While mining, we have noticed that some rocks are much different. Some rocks hav
 * <img src=https://cdn.discordapp.com/emojis/583006412666306560.png width=20 height=20> [Iron ore](https://github.com/Suiticals/Suity-Bot/wiki/Iron-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/582634804609024008.png width=20 height=20> [Coal](https://github.com/Suiticals/Suity-Bot/wiki/Coal-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/661025097082994709.png width=20 height=20> [Mithril ore](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-ore-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/661025113721929728.png width=20 height=20> [Adamantite ore](https://github.com/Suiticals/Suity-Bot/wiki/Adamantite-ore-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/661025130964844555.png width=20 height=20> [Runite ore](https://github.com/Suiticals/Suity-Bot/wiki/Runite-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/972835239648964637.png width=20 height=20> [Silver ore](https://github.com/Suiticals/Suity-Bot/wiki/Silver-ore-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/661025113721929728.png width=20 height=20> [Adamantite ore](https://github.com/Suiticals/Suity-Bot/wiki/Adamantite-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/972835239791571024.png width=20 height=20> [Gold ore](https://github.com/Suiticals/Suity-Bot/wiki/Gold-ore-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/661025130964844555.png width=20 height=20> [Runite ore](https://github.com/Suiticals/Suity-Bot/wiki/Runite-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710827713626112.png width=20 height=20> [Orichalcite ore](https://github.com/Suiticals/Suity-Bot/wiki/Orichalcite-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617917390888.png width=20 height=20> [Drakolith](https://github.com/Suiticals/Suity-Bot/wiki/Drakolith-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-ore-(Research)) research

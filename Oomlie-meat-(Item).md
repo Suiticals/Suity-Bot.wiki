@@ -8,10 +8,10 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-combat-potion-set-(Item)) recipe
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-oomlie-chicken-(Item)) recipe
 
 

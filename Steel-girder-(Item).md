@@ -28,8 +28,10 @@ Time: 20 seconds
 
 ## Uses
 
+* <img src=https://cdn.discordapp.com/emojis/1013448499242729492.png width=20 height=20> [Hydropower plant](https://github.com/Suiticals/Suity-Bot/wiki/Hydropower-plant-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/708475024310272041.png width=20 height=20> [Grand exchange](https://github.com/Suiticals/Suity-Bot/wiki/Grand-exchange-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Alchemist's paradise](https://github.com/Suiticals/Suity-Bot/wiki/Alchemist's-paradise-(Research)) research
 
 ## Tags
 

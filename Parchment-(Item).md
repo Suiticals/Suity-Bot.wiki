@@ -43,6 +43,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/825799878969524275.png width=20 height=20> [Angler book](https://github.com/Suiticals/Suity-Bot/wiki/Angler-book-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/808817057843642368.png width=20 height=20> [Consortium membership](https://github.com/Suiticals/Suity-Bot/wiki/Consortium-membership-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/825799878969524275.png width=20 height=20> [Dwarf multicannon manual](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-multicannon-manual-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=20 height=20> [Squeck juice recipe](https://github.com/Suiticals/Suity-Bot/wiki/Squeck-juice-recipe-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=20 height=20> [Kharidian cocktails recipe book](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-cocktails-recipe-book-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Bronze chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-recipe-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Iron chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chain-recipe-(Item)) (rare)

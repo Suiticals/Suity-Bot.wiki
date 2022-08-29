@@ -24,8 +24,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-yak-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/678347462053986331.png width=20 height=20> [Yak hide](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/786985712632332319.png width=20 height=20> [Yak milk](https://github.com/Suiticals/Suity-Bot/wiki/Yak-milk-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 51

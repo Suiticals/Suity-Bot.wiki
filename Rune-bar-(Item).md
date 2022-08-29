@@ -48,6 +48,8 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/824750617406734387.png width=20 height=20> [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-pickaxe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741247006113802.png width=20 height=20> [Rune mace](https://github.com/Suiticals/Suity-Bot/wiki/Rune-mace-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416010742771752.png width=20 height=20> [Rune ceremonial sword](https://github.com/Suiticals/Suity-Bot/wiki/Rune-ceremonial-sword-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Rune-metalworking-(Research)) research
 
 ## Disassemble
@@ -63,4 +65,4 @@ There is a **100%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`Bar` 
+`Bar` `Bar-Vi` `Bar-Vii` 

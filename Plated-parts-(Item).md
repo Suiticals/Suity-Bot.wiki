@@ -7,6 +7,7 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/824750620439216139.png width=20 height=20> [Dwarven heater](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-heater-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme potion compactor](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-potion-compactor-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Engineering](https://github.com/Suiticals/Suity-Bot/wiki/Engineering-(Research)) research
 
 ## Sources
@@ -18,6 +19,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365220640751636.png width=20 height=20> [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365236587495505.png width=20 height=20> [Bronze platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platelegs-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678339438367211573.png width=20 height=20> [Bronze chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainskirt-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365254048251934.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365314190377071.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/660630415987703814.png width=20 height=20> [Bronze boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749102853357589.png width=20 height=20> [Goblin mail](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-mail-(Item)) (common)
@@ -28,6 +30,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665309763768156180.png width=20 height=20> [Iron platebody](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665309780973322280.png width=20 height=20> [Iron platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platelegs-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678339511037591592.png width=20 height=20> [Iron chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainskirt-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665309839223685138.png width=20 height=20> [Iron sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Iron-sq-shield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665309863835992095.png width=20 height=20> [Iron kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Iron-kiteshield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665309880168742925.png width=20 height=20> [Iron boots](https://github.com/Suiticals/Suity-Bot/wiki/Iron-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787453826126184449.png width=20 height=20> [Steel chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chain-helm-(Item)) (common)
@@ -36,6 +39,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665310945723154434.png width=20 height=20> [Steel platebody](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665310969618104356.png width=20 height=20> [Steel platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platelegs-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678339780966350849.png width=20 height=20> [Steel chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainskirt-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311037221765146.png width=20 height=20> [Steel sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Steel-sq-shield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311051897765888.png width=20 height=20> [Steel kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Steel-kiteshield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311072252854289.png width=20 height=20> [Steel boots](https://github.com/Suiticals/Suity-Bot/wiki/Steel-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787453825921056788.png width=20 height=20> [Mithril chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chain-helm-(Item)) (common)
@@ -44,6 +48,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311724504743956.png width=20 height=20> [Mithril platebody](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311738232569876.png width=20 height=20> [Mithril platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-platelegs-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678343673167085599.png width=20 height=20> [Mithril chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chainskirt-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311772135391283.png width=20 height=20> [Mithril sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-sq-shield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311790321893407.png width=20 height=20> [Mithril kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-kiteshield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311805987618837.png width=20 height=20> [Mithril boots](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787453825576992771.png width=20 height=20> [Adamant chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-helm-(Item)) (common)
@@ -52,6 +57,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/676236717253984286.png width=20 height=20> [Adamant platebody](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787062615801906.png width=20 height=20> [Adamant platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-platelegs-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678343786102784022.png width=20 height=20> [Adamant chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chainskirt-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787102872731648.png width=20 height=20> [Adamant sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-sq-shield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787271747731458.png width=20 height=20> [Adamant kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-kiteshield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787320728813568.png width=20 height=20> [Adamant boots](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787453825963393045.png width=20 height=20> [Rune chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-helm-(Item)) (common)
@@ -60,6 +66,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787429071880222.png width=20 height=20> [Rune platebody](https://github.com/Suiticals/Suity-Bot/wiki/Rune-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787452354592818.png width=20 height=20> [Rune platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Rune-platelegs-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678344600150081536.png width=20 height=20> [Rune chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainskirt-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787493073027072.png width=20 height=20> [Rune sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Rune-sq-shield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787514774093844.png width=20 height=20> [Rune kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Rune-kiteshield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665790356717174825.png width=20 height=20> [Rune boots](https://github.com/Suiticals/Suity-Bot/wiki/Rune-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665793026232287242.png width=20 height=20> [Bronze gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-gloves-(Item)) (common)
@@ -83,6 +90,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787449977248415775.png width=20 height=20> [White full helm](https://github.com/Suiticals/Suity-Bot/wiki/White-full-helm-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787449977294553158.png width=20 height=20> [White platebody](https://github.com/Suiticals/Suity-Bot/wiki/White-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787450307092414473.png width=20 height=20> [White platelegs](https://github.com/Suiticals/Suity-Bot/wiki/White-platelegs-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787449977215516672.png width=20 height=20> [White kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/White-kiteshield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787449977197821954.png width=20 height=20> [White boots](https://github.com/Suiticals/Suity-Bot/wiki/White-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787449977219579924.png width=20 height=20> [White gloves](https://github.com/Suiticals/Suity-Bot/wiki/White-gloves-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787451151381299261.png width=20 height=20> [White chain helm](https://github.com/Suiticals/Suity-Bot/wiki/White-chain-helm-(Item)) (common)
@@ -93,6 +101,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787447942726156320.png width=20 height=20> [Dragon full helm](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-full-helm-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/855130952560803841.png width=20 height=20> [Dragon platebody](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787447942407520317.png width=20 height=20> [Dragon platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-platelegs-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787447942277627945.png width=20 height=20> [Dragon sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-sq-shield-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787447942667304976.png width=20 height=20> [Dragon boots](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787447300535615528.png width=20 height=20> [Dragon gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gloves-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787447300502192178.png width=20 height=20> [Dragon med helm](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-med-helm-(Item)) (common)
@@ -103,22 +112,10 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786991804582854677.png width=20 height=20> [Granite helm](https://github.com/Suiticals/Suity-Bot/wiki/Granite-helm-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786991804590850058.png width=20 height=20> [Granite body](https://github.com/Suiticals/Suity-Bot/wiki/Granite-body-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786991804531736647.png width=20 height=20> [Granite legs](https://github.com/Suiticals/Suity-Bot/wiki/Granite-legs-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786991804553494589.png width=20 height=20> [Granite shield](https://github.com/Suiticals/Suity-Bot/wiki/Granite-shield-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Black mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-mask-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787002106404929589.png width=20 height=20> [Granite boots](https://github.com/Suiticals/Suity-Bot/wiki/Granite-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787002106577682452.png width=20 height=20> [Granite gloves](https://github.com/Suiticals/Suity-Bot/wiki/Granite-gloves-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563737554994.png width=20 height=20> [Berserker helm](https://github.com/Suiticals/Suity-Bot/wiki/Berserker-helm-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563577909268.png width=20 height=20> [Warrior helm](https://github.com/Suiticals/Suity-Bot/wiki/Warrior-helm-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563392835635.png width=20 height=20> [Rock-shell helm](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-helm-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563673460756.png width=20 height=20> [Rock-shell plate](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-plate-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563653668914.png width=20 height=20> [Rock-shell legs](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-legs-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563703476224.png width=20 height=20> [Rock-shell boots](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-boots-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563636236288.png width=20 height=20> [Rock-shell gloves](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-gloves-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563745943592.png width=20 height=20> [Fremennik helm](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-helm-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563598094387.png width=20 height=20> [Gud raider platebody](https://github.com/Suiticals/Suity-Bot/wiki/Gud-raider-platebody-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014039793664.png width=20 height=20> [Bandos helmet](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-helmet-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468013762838591.png width=20 height=20> [Bandos chestplate](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-chestplate-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014010826772.png width=20 height=20> [Bandos tassets](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-tassets-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014089863248.png width=20 height=20> [Bandos boots](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-boots-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468013834928129.png width=20 height=20> [Bandos gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bandos-gloves-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/824710783463063603.png width=20 height=20> [Khazard helmet](https://github.com/Suiticals/Suity-Bot/wiki/Khazard-helmet-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/824710783492423700.png width=20 height=20> [Khazard platebody](https://github.com/Suiticals/Suity-Bot/wiki/Khazard-platebody-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/824750617943474216.png width=20 height=20> [Orikalkum full helm](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-full-helm-(Item)) (common)
@@ -127,6 +124,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/824750617821708320.png width=20 height=20> [Orikalkum boots](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-boots-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/824750617876234261.png width=20 height=20> [Orikalkum gloves](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-gloves-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/824750617939148810.png width=20 height=20> [Orikalkum kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-kiteshield-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1012748438343008256.png width=20 height=20> [Obsidian melee helmet](https://github.com/Suiticals/Suity-Bot/wiki/Obsidian-melee-helmet-(Item)) (common)
 * <img src=https://cdn.discordapp.com/emojis/857741247287263252.png width=20 height=20> [Genie's wish](https://github.com/Suiticals/Suity-Bot/wiki/Genie's-wish-(Lootbox)) lootbox.
 
 

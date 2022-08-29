@@ -33,4 +33,4 @@ Time: 1 minute
 
 ## Tags
 
-`Ore` `Menaphos` 
+`Ore` `Menaphos` `Mining-60` 

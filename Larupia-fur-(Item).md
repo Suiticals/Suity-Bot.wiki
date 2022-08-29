@@ -13,6 +13,7 @@ Item level: 69
 * <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Larupia hat](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-hat-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710830054309908.png width=20 height=20> [Larupia top](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-top-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710823099760721.png width=20 height=20> [Larupia legs](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-legs-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-combat-potion-set-(Item)) recipe
 
 ## Sources
 

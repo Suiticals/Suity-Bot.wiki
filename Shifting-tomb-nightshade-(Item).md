@@ -28,4 +28,4 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521608047263814.png
 
 ## Tags
 
-`Menaphos` 
+`Menaphos` `Sprinkle` 

@@ -15,6 +15,7 @@ Item level: 29
 * <img src=https://cdn.discordapp.com/emojis/787695173730828318.png width=20 height=20> [Defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Defence-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787689698126069810.png width=20 height=20> [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013449429732294656.png width=20 height=20> [Herb compactor](https://github.com/Suiticals/Suity-Bot/wiki/Herb-compactor-(Item)) recipe
 
 ## Sources
 
@@ -42,7 +43,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Herb` 

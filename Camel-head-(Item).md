@@ -8,6 +8,7 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme gathering potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-gathering-potion-set-(Item)) recipe
 
 ## Sources
 

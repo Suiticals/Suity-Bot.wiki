@@ -4,23 +4,13 @@
 
 * [x] This item can be traded on the Grand Exchange.
 * [ ] This item cannot be sold to the [[Shop]].
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/1013448512379310111.png width=20 height=20> [Woodcutting accumulator](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-accumulator-(Item)) recipe
+
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Affluent soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Affluent-soul-obelisk-(Item)) recipe
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892695708499979.png width=20 height=20> [Bronze arrow](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892718680571944.png width=20 height=20> [Iron arrow](https://github.com/Suiticals/Suity-Bot/wiki/Iron-arrow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892746279354389.png width=20 height=20> [Steel arrow](https://github.com/Suiticals/Suity-Bot/wiki/Steel-arrow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892765061185546.png width=20 height=20> [Mithril arrow](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-arrow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892782581055490.png width=20 height=20> [Adamant arrow](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892803992977418.png width=20 height=20> [Rune arrow](https://github.com/Suiticals/Suity-Bot/wiki/Rune-arrow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/674024660274249772.png width=20 height=20> [Bronze arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrowheads-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/674024686056767488.png width=20 height=20> [Iron arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Iron-arrowheads-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/674024719456141322.png width=20 height=20> [Steel arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Steel-arrowheads-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/674024746618322944.png width=20 height=20> [Mithril arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-arrowheads-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/674024771234693126.png width=20 height=20> [Adamant arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrowheads-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/674024793535807504.png width=20 height=20> [Rune arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Rune-arrowheads-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/797619677001154570.png width=20 height=20> [Broad arrowheads](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrowheads-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broad arrow](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrow-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993291305031.png width=20 height=20> [Bone staff](https://github.com/Suiticals/Suity-Bot/wiki/Bone-staff-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140621037578.png width=20 height=20> [Imp horn wand](https://github.com/Suiticals/Suity-Bot/wiki/Imp-horn-wand-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140788678706.png width=20 height=20> [Imphide book](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-book-(Item)) (common)
@@ -44,14 +34,6 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140746997800.png width=20 height=20> [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand-(Item)) (common)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014250164274.png width=20 height=20> [Steam battlestaff](https://github.com/Suiticals/Suity-Bot/wiki/Steam-battlestaff-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892530578882560.png width=20 height=20> [Shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Shortbow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892554268311573.png width=20 height=20> [Oak shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Oak-shortbow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892580864262155.png width=20 height=20> [Willow shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Willow-shortbow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Maple shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Maple-shortbow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892658723127316.png width=20 height=20> [Yew shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Yew-shortbow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892677887033364.png width=20 height=20> [Magic shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Magic-shortbow-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014148452363.png width=20 height=20> [Seercull](https://github.com/Suiticals/Suity-Bot/wiki/Seercull-(Item)) (common)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Acadia shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-shortbow-(Item)) (common)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1012748452381335572.png width=20 height=20> [Obsidian staff](https://github.com/Suiticals/Suity-Bot/wiki/Obsidian-staff-(Item)) (common)
 
 

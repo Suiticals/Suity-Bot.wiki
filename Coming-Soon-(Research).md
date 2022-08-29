@@ -55,7 +55,6 @@
 *  [Super dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-dungeoneering-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789929462741205053.png width=20 height=20> [Space rune](https://github.com/Suiticals/Suity-Bot/wiki/Space-rune-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789929463102046208.png width=20 height=20> [Time rune](https://github.com/Suiticals/Suity-Bot/wiki/Time-rune-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/789924171295358976.png width=20 height=20> [Daeyalt essence](https://github.com/Suiticals/Suity-Bot/wiki/Daeyalt-essence-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/805449563392835635.png width=20 height=20> [Rock-shell helm](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/805449563673460756.png width=20 height=20> [Rock-shell plate](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-plate-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/805449563653668914.png width=20 height=20> [Rock-shell legs](https://github.com/Suiticals/Suity-Bot/wiki/Rock-shell-legs-(Item)) recipe
@@ -83,6 +82,7 @@
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-divination-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme archaeology potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-archaeology-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme dungeoneering potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-dungeoneering-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/789924171295358976.png width=20 height=20> [Daeyalt essence](https://github.com/Suiticals/Suity-Bot/wiki/Daeyalt-essence-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/661749250643722240.png width=20 height=20> [Gem cutting](https://github.com/Suiticals/Suity-Bot/wiki/Gem-cutting-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709179904947781655.png width=20 height=20> [Fertiliser](https://github.com/Suiticals/Suity-Bot/wiki/Fertiliser-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/707368036998578217.png width=20 height=20> [Jewellery](https://github.com/Suiticals/Suity-Bot/wiki/Jewellery-(Research)) research

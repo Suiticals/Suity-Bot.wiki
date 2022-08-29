@@ -13,7 +13,7 @@
 * <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Item)): 1
 ## Unlocks
 
-*  [Hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Hatchet-(Slot)) equipment slot
+* <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Hatchet-(Slot)) equipment slot
 * <img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)) recipe

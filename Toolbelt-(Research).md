@@ -18,4 +18,5 @@
 * <img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Pickaxes](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxes-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Hatchets](https://github.com/Suiticals/Suity-Bot/wiki/Hatchets-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscopes](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscopes-(Research)) research
+*  [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research
 

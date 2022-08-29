@@ -34,4 +34,4 @@ One of the following items will be rolled:
 
 ## Tags
 
-`Elitegathering` 
+`Elite-Gathering` 

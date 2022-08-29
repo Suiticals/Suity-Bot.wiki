@@ -41,6 +41,12 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/786959340988268564.png width=20 height=20> [Red dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-leather-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340795068426.png width=20 height=20> [Black dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-leather-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975824884400179.png width=20 height=20> [Royal dragon leather](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-leather-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Iron hammer](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hammer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Adamant hammer](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hammer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Imbuing runestones, again](https://github.com/Suiticals/Suity-Bot/wiki/Imbuing-runestones,-again-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-lime-water-(Research)) research

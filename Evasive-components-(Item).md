@@ -4,6 +4,11 @@
 
 * [x] This item can be traded on the Grand Exchange.
 * [ ] This item cannot be sold to the [[Shop]].
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013450861931937842.png width=20 height=20> [Quiver replenisher](https://github.com/Suiticals/Suity-Bot/wiki/Quiver-replenisher-(Item)) recipe
+
 ## Sources
 
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/666895762373869568.png width=20 height=20> [Leather cowl](https://github.com/Suiticals/Suity-Bot/wiki/Leather-cowl-(Item)) (rare)
@@ -48,6 +53,15 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678347530488119317.png width=20 height=20> [Yak hide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-chaps-(Item)) (rare)
 * `.disassemble`  [Frog leather helm](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-helm-(Item)) (rare)
 * `.disassemble`  [Frog leather gloves](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-gloves-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/678347666882560020.png width=20 height=20> [Leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Leather-shield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/678347690903470080.png width=20 height=20> [Hard leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-shield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/678347713309310978.png width=20 height=20> [Studded leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Studded-leather-shield-(Item)) (rare)
+* `.disassemble`  [Yak hide shield](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-shield-(Item)) (rare)
+* `.disassemble`  [Frog leather shield](https://github.com/Suiticals/Suity-Bot/wiki/Frog-leather-shield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/678347743642648616.png width=20 height=20> [Carapace shield](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-shield-(Item)) (rare)
+* `.disassemble`  [Snakeskin shield](https://github.com/Suiticals/Suity-Bot/wiki/Snakeskin-shield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787457794731278399.png width=20 height=20> [Green dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-shield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787457795300786222.png width=20 height=20> [Blue dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-shield-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/679134183221886979.png width=20 height=20> [Spiked green dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-green-dragonhide-coif-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/679134198073655363.png width=20 height=20> [Spiked green dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-green-dragonhide-body-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/679134209390149641.png width=20 height=20> [Spiked green dragonhide legs](https://github.com/Suiticals/Suity-Bot/wiki/Spiked-green-dragonhide-legs-(Item)) (rare)
@@ -71,21 +85,14 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787470062843330590.png width=20 height=20> [Black dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-vambraces-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787470062537801769.png width=20 height=20> [Black dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-chaps-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787464905640640512.png width=20 height=20> [Black dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-boots-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993560789053.png width=20 height=20> [Focus sight](https://github.com/Suiticals/Suity-Bot/wiki/Focus-sight-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993506000916.png width=20 height=20> [Royal dragonhide coif](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-coif-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993338359849.png width=20 height=20> [Royal dragonhide body](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-body-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993379516458.png width=20 height=20> [Royal dragonhide chaps](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-chaps-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993300086804.png width=20 height=20> [Royal dragonhide vambraces](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-vambraces-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993291567144.png width=20 height=20> [Royal dragonhide boots](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragonhide-boots-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563720384572.png width=20 height=20> [Archer helm](https://github.com/Suiticals/Suity-Bot/wiki/Archer-helm-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563657469962.png width=20 height=20> [Spined helm](https://github.com/Suiticals/Suity-Bot/wiki/Spined-helm-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563686174740.png width=20 height=20> [Spined body](https://github.com/Suiticals/Suity-Bot/wiki/Spined-body-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563636760606.png width=20 height=20> [Spined chaps](https://github.com/Suiticals/Suity-Bot/wiki/Spined-chaps-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563674378280.png width=20 height=20> [Spined boots](https://github.com/Suiticals/Suity-Bot/wiki/Spined-boots-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805449563603337266.png width=20 height=20> [Spined gloves](https://github.com/Suiticals/Suity-Bot/wiki/Spined-gloves-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014027472906.png width=20 height=20> [Armadyl helmet](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-helmet-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014040186920.png width=20 height=20> [Armadyl chestplate](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-chestplate-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468013972291594.png width=20 height=20> [Armadyl chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-chainskirt-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014132723712.png width=20 height=20> [Armadyl boots](https://github.com/Suiticals/Suity-Bot/wiki/Armadyl-boots-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/805468014027735050.png width=20 height=20> [Armdayl gloves](https://github.com/Suiticals/Suity-Bot/wiki/Armdayl-gloves-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787457794973499403.png width=20 height=20> [Red dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-shield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787457795053191168.png width=20 height=20> [Black dragonhide shield](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-shield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1012748435532820601.png width=20 height=20> [Obsidian ranged helmet](https://github.com/Suiticals/Suity-Bot/wiki/Obsidian-ranged-helmet-(Item)) (rare)
 
 

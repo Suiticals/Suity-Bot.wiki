@@ -15,6 +15,7 @@ Item level: 50
 * <img src=https://cdn.discordapp.com/emojis/786985712670081055.png width=20 height=20> [Magic funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Magic-funeral-pyre-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Magic fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fishing-rod-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013449429732294656.png width=20 height=20> [Bucket compactor](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-compactor-(Item)) recipe
 
 ## Sources
 

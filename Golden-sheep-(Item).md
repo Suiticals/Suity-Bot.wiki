@@ -23,7 +23,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Golden-sheep-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/786985712671129660.png width=20 height=20> [Golden fleece](https://github.com/Suiticals/Suity-Bot/wiki/Golden-fleece-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 59

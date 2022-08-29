@@ -30,17 +30,18 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/666897418427695104.png width=20 height=20> [Neck](https://github.com/Suiticals/Suity-Bot/wiki/Neck-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 20
-* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 20
-* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 20
-* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 20
-* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 20
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 116
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 116
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage: 116
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 116
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 58
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 7
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
-* **80%** `Akh` damage boost
-* **80%** `Corrupted` damage boost
+* **35%** `Akh` damage boost
+* **35%** `Corrupted` damage boost
 * **10%** `Menaphos` output bonus
 ## Tags
 
-`Melee` `Mage` `Ranged` `Paladin` 
+`Hybrid` 

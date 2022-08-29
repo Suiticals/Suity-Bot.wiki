@@ -134,3 +134,23 @@ Time: 2 seconds
 * <img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Black dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-stethoscope-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Toolbelt](https://github.com/Suiticals/Suity-Bot/wiki/Toolbelt-(Research)) research
 
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 98%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **60%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Uncommon Roll
+
+There is a **30%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118756089916.png width=20 height=20> [Base parts](https://github.com/Suiticals/Suity-Bot/wiki/Base-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620045393920.png width=20 height=20> [Variable components](https://github.com/Suiticals/Suity-Bot/wiki/Variable-components-(Item))

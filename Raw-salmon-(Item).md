@@ -25,17 +25,6 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 30
 
 
-## Equipment
-
-#### Equipment Slots
-
-This item is equippable in the following slots:
-* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 1](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-1-(Slot))
-* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 2](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-2-(Slot))
-* <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 3](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-3-(Slot))
-#### Equipment Stats
-
-* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 1
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/663805268165001236.png width=20 height=20> [Salmon](https://github.com/Suiticals/Suity-Bot/wiki/Salmon-(Item)) recipe
@@ -67,7 +56,6 @@ There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
-* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
 ## Tags
 
 `Fish` 

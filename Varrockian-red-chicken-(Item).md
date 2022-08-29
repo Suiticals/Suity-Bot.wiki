@@ -23,8 +23,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384512901121.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786971838054924310.png width=20 height=20> [Varrockian red chicken](https://github.com/Suiticals/Suity-Bot/wiki/Varrockian-red-chicken-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/786985712749641749.png width=20 height=20> [Egg](https://github.com/Suiticals/Suity-Bot/wiki/Egg-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 30

@@ -23,7 +23,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/674023979497029645.png width=20 height=20> [Green dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 55

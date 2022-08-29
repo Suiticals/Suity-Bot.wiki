@@ -26,3 +26,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521629379493918.png
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 24
 
 
+## Tags
+
+`Sprinkle` 

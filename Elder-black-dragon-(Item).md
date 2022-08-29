@@ -21,7 +21,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384102514760.png
 * <img src=https://cdn.discordapp.com/emojis/786971910697254922.png width=20 height=20> [Fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Fishy-mush-(Item)): 30
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/786959340555993101.png width=20 height=20> [Black dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/786959340555993101.png width=20 height=20> [Black dragonhide](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-(Item)): 15
 * <img src=https://cdn.discordapp.com/emojis/982622547432583188.png width=20 height=20> [Dragon bones](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-bones-(Item)): 1
 #### Recipe Requirements
 

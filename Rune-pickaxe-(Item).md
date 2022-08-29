@@ -36,7 +36,7 @@ Time: 2 minutes
 #### Equipment Slots
 
 This item is equippable in the following slots:
-*  [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot))
+* <img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxe-(Slot))
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:

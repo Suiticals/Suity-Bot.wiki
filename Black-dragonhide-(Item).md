@@ -11,7 +11,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Elder black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-black-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786601279602032642.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Monster)) kills (skinning loot)
 

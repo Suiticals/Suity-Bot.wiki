@@ -8,6 +8,7 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super gathering potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-gathering-potion-set-(Item)) recipe
 
 ## Sources
 

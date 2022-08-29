@@ -34,9 +34,11 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/666892782581055490.png width=20 height=20> [Adamant arrow](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-arrow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/666892803992977418.png width=20 height=20> [Rune arrow](https://github.com/Suiticals/Suity-Bot/wiki/Rune-arrow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broad arrow](https://github.com/Suiticals/Suity-Bot/wiki/Broad-arrow-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013450861931937842.png width=20 height=20> [Quiver replenisher](https://github.com/Suiticals/Suity-Bot/wiki/Quiver-replenisher-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broader fletching](https://github.com/Suiticals/Suity-Bot/wiki/Broader-fletching-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-arrow-shafts-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch oak arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-oak-arrow-shafts-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1013416022474231898.png width=20 height=20> [Sturdy flighted projectile](https://github.com/Suiticals/Suity-Bot/wiki/Sturdy-flighted-projectile-(Item))  sold in the [[Shop]] for  2 x <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)) + 5 x <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Arrow-shaft-(Item)) + 500 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 ## Sources
 

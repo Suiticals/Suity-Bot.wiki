@@ -23,10 +23,6 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Magical-zygomite-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/786985712741253130.png width=20 height=20> [Zygomite fruit](https://github.com/Suiticals/Suity-Bot/wiki/Zygomite-fruit-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/786985712477143082.png width=20 height=20> [Mycelial webbing](https://github.com/Suiticals/Suity-Bot/wiki/Mycelial-webbing-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/786985712808362045.png width=20 height=20> [Neem drupe](https://github.com/Suiticals/Suity-Bot/wiki/Neem-drupe-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/786985712708485170.png width=20 height=20> [Mort myre fungus](https://github.com/Suiticals/Suity-Bot/wiki/Mort-myre-fungus-(Item)): 5
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 72

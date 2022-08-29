@@ -51,6 +51,7 @@ Time: 20 seconds
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/786599106965405698.png width=20 height=20> [Bronze dragon](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-dragon-(Monster)) kills (guaranteed loot)
+* <img src=https://cdn.discordapp.com/emojis/1013404505443926088.png width=20 height=20> [Chaos Dwogre](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-Dwogre-(Monster)) kills (regular loot)
 
 
 ## Disassemble
@@ -66,4 +67,4 @@ There is a **100%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`Bar` 
+`Bar` `Bar-I` `Bar-Ii` `Bar-Iii` `Bar-Iv` `Bar-V` `Bar-Vi` `Bar-Vii` 

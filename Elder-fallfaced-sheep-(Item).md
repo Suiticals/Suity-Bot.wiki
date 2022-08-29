@@ -21,7 +21,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786971910504185896.png width=20 height=20> [Fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-mush-(Item)): 5
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/786985712775462932.png width=20 height=20> [Fallfaced wool](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-wool-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/786985712775462932.png width=20 height=20> [Fallfaced wool](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-wool-(Item)): 15
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 57

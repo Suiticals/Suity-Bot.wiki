@@ -15,6 +15,7 @@
 * <img src=https://cdn.discordapp.com/emojis/789940140789071882.png width=20 height=20> [Batwing shield](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-shield-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140848054292.png width=20 height=20> [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140789071912.png width=20 height=20> [Batwing book](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-book-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Item)) recipe
 
 ## Sources
 
