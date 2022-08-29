@@ -21,6 +21,11 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Zeal damage: 107
 * <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 54
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 7
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786599106868936705.png width=20 height=20> [Fallen Tzhaar](https://github.com/Suiticals/Suity-Bot/wiki/Fallen-Tzhaar-(Lootbox)) lootbox.
+
+
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

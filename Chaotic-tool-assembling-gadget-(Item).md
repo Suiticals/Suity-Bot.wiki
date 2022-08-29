@@ -23,7 +23,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item)): 1,500
 * <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item)): 1,500
 * <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item)): 1,000
-* <img src=https://cdn.discordapp.com/emojis/802914620376481812.png width=20 height=20> [Precious components](https://github.com/Suiticals/Suity-Bot/wiki/Precious-components-(Item)): 500
+* <img src=https://cdn.discordapp.com/emojis/802914620426682368.png width=20 height=20> [Stunning components](https://github.com/Suiticals/Suity-Bot/wiki/Stunning-components-(Item)): 500
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)): 1

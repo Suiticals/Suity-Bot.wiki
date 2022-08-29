@@ -25,9 +25,3 @@ Time: 4 minutes
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon-(Research)) research completed.
 
 
-## Equipment
-
-#### Equipment Slots
-
-This item is equippable in the following slots:
-* <img src=https://cdn.discordapp.com/emojis/666897376325271552.png width=20 height=20> [Legs](https://github.com/Suiticals/Suity-Bot/wiki/Legs-(Slot))
