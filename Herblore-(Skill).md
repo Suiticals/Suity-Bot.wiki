@@ -135,30 +135,13 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert gathering potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-gathering-potions-(Research))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> 88<br>
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert naturalist potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-naturalist-potions-(Research))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> 66<br>
 
-## Herblore Boosts
+## Buffs
 
-### Herblore Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787696466587418695.png width=20 height=20> [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +3 level boost
-<img src=https://cdn.discordapp.com/emojis/787696466566447106.png width=20 height=20> [Super herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +12 level boost
-
-
-### Herblore Experience
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +20% XP bonus 
-
-
-### Herblore Speed
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/787696466587418695.png width=20 height=20> [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/787696466566447106.png width=20 height=20> [Super herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +120% speed 
-
+<img src=https://cdn.discordapp.com/emojis/787696466587418695.png width=20 height=20> [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/787696466566447106.png width=20 height=20> [Super herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-herblore-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-herblore-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
 

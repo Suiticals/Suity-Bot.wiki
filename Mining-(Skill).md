@@ -64,43 +64,27 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some limestone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-limestone-(Research))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> 25<br>
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-sandstone-(Research))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> 35<br>
 
-## Mining Boosts
+## Buffs
 
-### Mining Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +3 level boost
-<img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +12 level boost
-
-
-### Mining Experience
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/1013416017667555368.png width=20 height=20> [Dwarven stout](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-stout-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +20% XP bonus 
-
-
-### Mining Speed
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/679122113759805450.png width=20 height=20> [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +6% speed 
-<img src=https://cdn.discordapp.com/emojis/679122132285915155.png width=20 height=20> [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +4% speed 
-<img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/824710829961510943.png width=20 height=20> [Golden mining helmet](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-helmet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +4% speed 
-<img src=https://cdn.discordapp.com/emojis/824710823598751784.png width=20 height=20> [Golden mining top](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +10% speed 
-<img src=https://cdn.discordapp.com/emojis/824710821791268874.png width=20 height=20> [Golden mining trousers](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-trousers-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +8% speed 
-<img src=https://cdn.discordapp.com/emojis/824710829319389185.png width=20 height=20> [Golden mining boots](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-boots-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +2% speed 
-<img src=https://cdn.discordapp.com/emojis/824710827562238022.png width=20 height=20> [Golden mining gloves](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-gloves-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +2% speed 
-<img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Bronze pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +30% speed 
-<img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +60% speed 
-<img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +90% speed 
-<img src=https://cdn.discordapp.com/emojis/824750617813581834.png width=20 height=20> [Mithril pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +120% speed 
-<img src=https://cdn.discordapp.com/emojis/824750617812533318.png width=20 height=20> [Adamant pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +150% speed 
-<img src=https://cdn.discordapp.com/emojis/824750617406734387.png width=20 height=20> [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +180% speed 
-<img src=https://cdn.discordapp.com/emojis/824750617914245210.png width=20 height=20> [Orikalkum pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +210% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +120% speed 
-
+<img src=https://cdn.discordapp.com/emojis/679122113759805450.png width=20 height=20> [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/679122132285915155.png width=20 height=20> [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824710829961510943.png width=20 height=20> [Golden mining helmet](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-helmet-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824710823598751784.png width=20 height=20> [Golden mining top](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-top-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824710821791268874.png width=20 height=20> [Golden mining trousers](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-trousers-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824710829319389185.png width=20 height=20> [Golden mining boots](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-boots-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824710827562238022.png width=20 height=20> [Golden mining gloves](https://github.com/Suiticals/Suity-Bot/wiki/Golden-mining-gloves-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Bronze pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-pickaxe-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824750617826295858.png width=20 height=20> [Iron pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Iron-pickaxe-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824750617637421157.png width=20 height=20> [Steel pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Steel-pickaxe-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824750617813581834.png width=20 height=20> [Mithril pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-pickaxe-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824750617812533318.png width=20 height=20> [Adamant pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-pickaxe-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824750617406734387.png width=20 height=20> [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-pickaxe-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824750617914245210.png width=20 height=20> [Orikalkum pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-pickaxe-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/1013416017667555368.png width=20 height=20> [Dwarven stout](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-stout-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
 

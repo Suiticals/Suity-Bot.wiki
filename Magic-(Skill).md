@@ -168,5 +168,3 @@ Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Learn to use magic](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Learn-to-use-magic-(Research))|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 2<br>
 
-## Magic Boosts
-

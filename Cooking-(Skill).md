@@ -77,31 +77,14 @@ Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-soda-ash-(Research))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> 35<br>
 
-## Cooking Boosts
+## Buffs
 
-### Cooking Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +3 level boost
-<img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +12 level boost
-
-
-### Cooking Experience
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +20% XP bonus 
-
-
-### Cooking Speed
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755614535681.png width=20 height=20> [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +5% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +120% speed 
-
+<img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755614535681.png width=20 height=20> [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
 

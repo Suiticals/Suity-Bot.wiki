@@ -103,45 +103,29 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-planning-(Research))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 55<br>
 <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Keldagrim hidden mine heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-hidden-mine-heist-planning-(Research))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> 60<br>
 
-## Thieving Boosts
+## Buffs
 
-### Thieving Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +3 level boost
-<img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +12 level boost
-
-
-### Thieving Experience
-Buff|Boost
--|-
- [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +300% XP bonus 
-
-
-### Thieving Speed
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/824710823687356527.png width=20 height=20> [Graahk headdress](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-headdress-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +2% speed 
-<img src=https://cdn.discordapp.com/emojis/824710829937131581.png width=20 height=20> [Graahk top](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +6% speed 
-<img src=https://cdn.discordapp.com/emojis/824710828296634428.png width=20 height=20> [Graahk legs](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +4% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +10% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +30% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Yak hide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-stethoscope-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +60% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-stethoscope-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +90% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Green dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-stethoscope-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +120% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Blue dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-stethoscope-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +150% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Red dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-stethoscope-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +180% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Black dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-stethoscope-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +210% speed 
-<img src=https://cdn.discordapp.com/emojis/857741246906236929.png width=20 height=20> [Black ibis mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-mask-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +4% speed 
-<img src=https://cdn.discordapp.com/emojis/857741247028527124.png width=20 height=20> [Black ibis body](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-body-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +10% speed 
-<img src=https://cdn.discordapp.com/emojis/857741246730076182.png width=20 height=20> [Black ibis legs](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +8% speed 
-<img src=https://cdn.discordapp.com/emojis/857741246998904862.png width=20 height=20> [Black ibis boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-boots-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +2% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755963449354.png width=20 height=20> [Quick fingers](https://github.com/Suiticals/Suity-Bot/wiki/Quick-fingers-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +120% speed 
-
+ [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/824710823687356527.png width=20 height=20> [Graahk headdress](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-headdress-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/824710829937131581.png width=20 height=20> [Graahk top](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-top-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/824710828296634428.png width=20 height=20> [Graahk legs](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-legs-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Stethoscope-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Hard leather stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Hard-leather-stethoscope-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Yak hide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Yak-hide-stethoscope-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Carapace stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Carapace-stethoscope-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Green dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragonhide-stethoscope-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Blue dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragonhide-stethoscope-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Red dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragonhide-stethoscope-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755804065833.png width=20 height=20> [Black dragonhide stethoscope](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragonhide-stethoscope-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/857741246906236929.png width=20 height=20> [Black ibis mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-mask-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/857741247028527124.png width=20 height=20> [Black ibis body](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-body-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/857741246730076182.png width=20 height=20> [Black ibis legs](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-legs-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/857741246998904862.png width=20 height=20> [Black ibis boots](https://github.com/Suiticals/Suity-Bot/wiki/Black-ibis-boots-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860931755963449354.png width=20 height=20> [Quick fingers](https://github.com/Suiticals/Suity-Bot/wiki/Quick-fingers-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
 

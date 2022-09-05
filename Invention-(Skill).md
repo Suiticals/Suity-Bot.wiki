@@ -82,32 +82,15 @@ Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon-(Research))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> 500<br>
 
-## Invention Boosts
+## Buffs
 
-### Invention Level Boost
 Buff|Boost
 -|-
- [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +3 level boost
- [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +12 level boost
-
-
-### Invention Experience
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +20% XP bonus 
-
-
-### Invention Speed
-Buff|Boost
--|-
- [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +20% speed 
- [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448513675350187.png width=20 height=20> [Lab coat top](https://github.com/Suiticals/Suity-Bot/wiki/Lab-coat-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +6% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448515281748038.png width=20 height=20> [Lab coat bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Lab-coat-bottoms-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +4% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> +120% speed 
-
+ [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+ [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/1013448513675350187.png width=20 height=20> [Lab coat top](https://github.com/Suiticals/Suity-Bot/wiki/Lab-coat-top-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/1013448515281748038.png width=20 height=20> [Lab coat bottoms](https://github.com/Suiticals/Suity-Bot/wiki/Lab-coat-bottoms-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
 

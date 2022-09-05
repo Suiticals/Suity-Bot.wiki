@@ -65,20 +65,13 @@ Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert pantheon](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pantheon-(Research))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> 70<br><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 70<br>
 
-## Zeal Boosts
+## Buffs
 
-### Zeal Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +3 level boost
-<img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +10 level boost
-
-
-### Zeal Experience
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +30% XP bonus 
-<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Glory of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Glory-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +50% XP bonus 
-
+<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Glory of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Glory-of-the-Sphinx-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
 

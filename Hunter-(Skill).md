@@ -54,31 +54,15 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 72|<img src=https://cdn.discordapp.com/emojis/860931755967774770.png width=20 height=20> [Desert goat](https://github.com/Suiticals/Suity-Bot/wiki/Desert-goat-(Item)) (cluster)|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> 410.0<br>|100|14,760|<img src=https://cdn.discordapp.com/emojis/860931755817435197.png width=20 height=20> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 20<br><img src=https://cdn.discordapp.com/emojis/963822472174661683.png width=20 height=20> [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope-(Item)): 2<br>
 73|<img src=https://cdn.discordapp.com/emojis/860931755976294431.png width=20 height=20> [Oryx](https://github.com/Suiticals/Suity-Bot/wiki/Oryx-(Item)) (cluster)|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> 415.0<br>|100|14,940|<img src=https://cdn.discordapp.com/emojis/860931755817435197.png width=20 height=20> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 20<br><img src=https://cdn.discordapp.com/emojis/963822472174661683.png width=20 height=20> [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope-(Item)): 2<br>
 74|<img src=https://cdn.discordapp.com/emojis/860931756181815326.png width=20 height=20> [Fennec fox](https://github.com/Suiticals/Suity-Bot/wiki/Fennec-fox-(Item)) (cluster)|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> 420.0<br>|100|15,120|<img src=https://cdn.discordapp.com/emojis/860931755817435197.png width=20 height=20> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 20<br><img src=https://cdn.discordapp.com/emojis/963822472174661683.png width=20 height=20> [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope-(Item)): 2<br>
-## Hunter Boosts
+## Buffs
 
-### Hunter Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +3 level boost
-<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +12 level boost
-
-
-### Hunter Experience
-Buff|Boost
--|-
- [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +300% XP bonus 
-
-
-### Hunter Speed
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/679122082994454568.png width=20 height=20> [Jungle camo top](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +6% speed 
-<img src=https://cdn.discordapp.com/emojis/679122096172826674.png width=20 height=20> [Jungle camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +4% speed 
-<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +120% speed 
-
+ [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/679122082994454568.png width=20 height=20> [Jungle camo top](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-top-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/679122096172826674.png width=20 height=20> [Jungle camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-legs-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
 

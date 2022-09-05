@@ -115,5 +115,3 @@ Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Learn to use ranged](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Learn-to-use-ranged-(Research))|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 2<br>
 
-## Ranged Boosts
-

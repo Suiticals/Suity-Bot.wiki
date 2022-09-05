@@ -84,33 +84,16 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert pantheon](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pantheon-(Research))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> 70<br><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 70<br>
 <img src=https://cdn.discordapp.com/emojis/857741246901256193.png width=20 height=20> [Ritual Torches](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-Torches-(Research))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> 30<br>
 
-## Prayer Boosts
+## Buffs
 
-### Prayer Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +12 level boost
-
-
-### Prayer Experience
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +30% XP bonus 
-<img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +20% XP bonus 
-<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Glory of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Glory-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +50% XP bonus 
-
-
-### Prayer Speed
-Buff|Boost
--|-
- [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +20% speed 
- [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/860931755614535681.png width=20 height=20> [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +5% speed 
-<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +30% speed 
-<img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Glory of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Glory-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +50% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +120% speed 
-
+ [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+ [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/860931755614535681.png width=20 height=20> [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Glory of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Glory-of-the-Sphinx-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E07ACEDC0>
 

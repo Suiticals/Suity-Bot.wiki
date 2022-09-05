@@ -46,37 +46,26 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/836345678719483935.png width=20 height=20> [Overgrown idols](https://github.com/Suiticals/Suity-Bot/wiki/Overgrown-idols-(Research))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 65<br>
 <img src=https://cdn.discordapp.com/emojis/836357580531826738.png width=20 height=20> [To be a Lumberjack](https://github.com/Suiticals/Suity-Bot/wiki/To-be-a-Lumberjack-(Research))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 65<br>
 
-## Woodcutting Boosts
+## Buffs
 
-### Woodcutting Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +3 level boost
-<img src=https://cdn.discordapp.com/emojis/787690193926619138.png width=20 height=20> [Super woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-woodcutting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-woodcutting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +12 level boost
-
-
-### Woodcutting Speed
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/679122021287723029.png width=20 height=20> [Woodland camo top](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +6% speed 
-<img src=https://cdn.discordapp.com/emojis/679122038375317523.png width=20 height=20> [Woodland camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +4% speed 
-<img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/787690193926619138.png width=20 height=20> [Super woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-woodcutting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +30% speed 
-<img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +60% speed 
-<img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +90% speed 
-<img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +120% speed 
-<img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +150% speed 
-<img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +180% speed 
-<img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +210% speed 
-<img src=https://cdn.discordapp.com/emojis/836357580531826738.png width=20 height=20> [Lumberjack hat](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-hat-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +4% speed 
-<img src=https://cdn.discordapp.com/emojis/836357580540084274.png width=20 height=20> [Lumberjack top](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +10% speed 
-<img src=https://cdn.discordapp.com/emojis/836357580128780349.png width=20 height=20> [Lumberjack trousers](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-trousers-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +8% speed 
-<img src=https://cdn.discordapp.com/emojis/836357580614795295.png width=20 height=20> [Lumberjack boots](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-boots-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +2% speed 
-<img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Lumberjack gloves](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-gloves-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +2% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-woodcutting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> +120% speed 
-
+<img src=https://cdn.discordapp.com/emojis/679122021287723029.png width=20 height=20> [Woodland camo top](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-top-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/679122038375317523.png width=20 height=20> [Woodland camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Woodland-camo-legs-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/787690193926619138.png width=20 height=20> [Super woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-woodcutting-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836345678845313065.png width=20 height=20> [Bronze hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hatchet-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836345678807957504.png width=20 height=20> [Iron hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hatchet-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836345678917271582.png width=20 height=20> [Steel hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hatchet-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836345678829060157.png width=20 height=20> [Orikalkum hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hatchet-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836357580531826738.png width=20 height=20> [Lumberjack hat](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-hat-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836357580540084274.png width=20 height=20> [Lumberjack top](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-top-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836357580128780349.png width=20 height=20> [Lumberjack trousers](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-trousers-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/836357580614795295.png width=20 height=20> [Lumberjack boots](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-boots-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Lumberjack gloves](https://github.com/Suiticals/Suity-Bot/wiki/Lumberjack-gloves-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-woodcutting-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C181C0>
 

@@ -31,5 +31,3 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 1|<img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item))||3|0|<img src=https://cdn.discordapp.com/emojis/663809112588419083.png width=20 height=20> [Jug](https://github.com/Suiticals/Suity-Bot/wiki/Jug-(Item)): 1<br>
 1|<img src=https://cdn.discordapp.com/emojis/675901869884702733.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item))||5|0|<img src=https://cdn.discordapp.com/emojis/663809066296016909.png width=20 height=20> [Bucket](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-(Item)): 1<br>
 35|<img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item))||5|0|<img src=https://cdn.discordapp.com/emojis/663135442769805318.png width=20 height=20> [Vial](https://github.com/Suiticals/Suity-Bot/wiki/Vial-(Item)): 1<br>
-## Overall Boosts
-

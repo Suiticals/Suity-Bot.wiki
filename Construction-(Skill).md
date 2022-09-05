@@ -39,30 +39,13 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make buckets of sand](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-buckets-of-sand-(Research))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> 35<br>
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-glass-(Research))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> 35<br>
 
-## Construction Boosts
+## Buffs
 
-### Construction Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +3 level boost
-<img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +5 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +10 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +12 level boost
-
-
-### Construction Experience
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +20% XP bonus 
-
-
-### Construction Speed
-Buff|Boost
--|-
-<img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +40% speed 
-<img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +20% speed 
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +80% speed 
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +120% speed 
-
+<img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<coroutine object Wiki.buff_text at 0x0000012E03C18BC0>
 
