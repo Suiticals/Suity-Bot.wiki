@@ -30,7 +30,7 @@ Time: 30 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 6 hours
-* **10%** `Camoflauge` output bonus
+* **10%** `Camouflage` output bonus
 ## Tags
 
 `Chronicle` `Menaphos` 

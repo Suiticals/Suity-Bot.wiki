@@ -17,7 +17,7 @@ Time: 30 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/1013448495283306546.png width=20 height=20> [Electrical charge](https://github.com/Suiticals/Suity-Bot/wiki/Electrical-charge-(Item)): 6
-* <img src=https://cdn.discordapp.com/emojis/708862830660681728.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/1015954824459730975.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/802910118832242759.png width=20 height=20> [Stave parts](https://github.com/Suiticals/Suity-Bot/wiki/Stave-parts-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item)): 10
 

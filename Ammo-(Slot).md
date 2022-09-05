@@ -6,7 +6,6 @@ The following items are equippable in this slot:
 
 Item|Stats|Buff
 -|-|-
-<img src=https://cdn.discordapp.com/emojis/1013416024844013578.png width=20 height=20> [Orikalkum arrow](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-arrow-(Item))|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 478<br>|
 <img src=https://cdn.discordapp.com/emojis/1013416026207174746.png width=20 height=20> [Dragon arrow](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-arrow-(Item))|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 505<br>|
 <img src=https://cdn.discordapp.com/emojis/666892695708499979.png width=20 height=20> [Bronze arrow](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrow-(Item))|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 31<br>|
 <img src=https://cdn.discordapp.com/emojis/789982929932910592.png width=20 height=20> [Air strike](https://github.com/Suiticals/Suity-Bot/wiki/Air-strike-(Item))|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 31<br>|
@@ -47,6 +46,7 @@ Item|Stats|Buff
 <img src=https://cdn.discordapp.com/emojis/860931755606933545.png width=20 height=20> [Smite](https://github.com/Suiticals/Suity-Bot/wiki/Smite-(Item))||**50%** `Demon` damage boost<br>
 <img src=https://cdn.discordapp.com/emojis/789986450019450921.png width=20 height=20> [Air wave](https://github.com/Suiticals/Suity-Bot/wiki/Air-wave-(Item))|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 505<br>|
 <img src=https://cdn.discordapp.com/emojis/860931755833950289.png width=20 height=20> [Chivalry](https://github.com/Suiticals/Suity-Bot/wiki/Chivalry-(Item))||<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **8%**<br><img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **8%**<br><img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Kill cap boost: **8%**<br>
+<img src=https://cdn.discordapp.com/emojis/1013416024844013578.png width=20 height=20> [Orikalkum arrow](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-arrow-(Item))|<img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> 478<br>|
 <img src=https://cdn.discordapp.com/emojis/789986450095472640.png width=20 height=20> [Water wave](https://github.com/Suiticals/Suity-Bot/wiki/Water-wave-(Item))|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 579<br>|
 <img src=https://cdn.discordapp.com/emojis/860931755917967380.png width=20 height=20> [Rapid renewal](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-renewal-(Item))||<img src=https://cdn.discordapp.com/emojis/557347177597501441.png width=20 height=20> Healing boost: **20%**<br>
 <img src=https://cdn.discordapp.com/emojis/789986449759797249.png width=20 height=20> [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave-(Item))|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 661<br>|

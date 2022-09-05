@@ -19,6 +19,7 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/787694450796789760.png width=20 height=20> [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=20 height=20> [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824710828569657375.png width=20 height=20> [Larupia fur](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-fur-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/787694450653790239.png width=20 height=20> [Super magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-magic-potion-(Item)): 1
@@ -43,7 +44,7 @@ Time: 3 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 30 minutes
-* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage boost: **10%**
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage boost: **20%**
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

@@ -17,6 +17,7 @@ Item level: 21
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/678358621389717516.png width=20 height=20> [Feldip weasel](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448529999577088.png width=20 height=20> [Jungle pelage stitcher](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-pelage-stitcher-(Item)) recipe
 
 
 ## Disassemble

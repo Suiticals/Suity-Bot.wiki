@@ -34,9 +34,9 @@ Time: 3 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 1 hour, 40 minutes
-* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage boost: **20%**
-* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **20%**
-* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage boost: **20%**
-* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage boost: **20%**
-* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **20%**
-* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Kill cap boost: **20%**
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage boost: **50%**
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **50%**
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage boost: **50%**
+* <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> Magic damage boost: **50%**
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour boost: **50%**
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Kill cap boost: **50%**

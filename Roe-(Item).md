@@ -36,19 +36,24 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/787700511247826985.png width=20 height=20> [Super fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fletching-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787693076088487956.png width=20 height=20> [Super agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-agility-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-smithing-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-runecrafting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-slayer-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/982617311984889856.png width=20 height=20> [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-enchanting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787696466566447106.png width=20 height=20> [Super herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-herblore-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787708298882711553.png width=20 height=20> [Super melee potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-melee-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787695173861638204.png width=20 height=20> [Super defence potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-defence-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787691862994452490.png width=20 height=20> [Super ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-ranged-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787694450653790239.png width=20 height=20> [Super magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-magic-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787689698092515368.png width=20 height=20> [Super fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fishing-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787690193926619138.png width=20 height=20> [Super woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-woodcutting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787708013426376754.png width=20 height=20> [Super overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-overkill-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787688491475533874.png width=20 height=20> [Super antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-antifire-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-combat-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super gathering potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-gathering-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-artisan-potion-set-(Item)) recipe

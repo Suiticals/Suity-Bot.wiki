@@ -11,7 +11,7 @@ By harnessing greater temperatures, we have mastered the art of glassblowing. We
 
 ## Items Required
 
-* <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)): 25
+* <img src=https://cdn.discordapp.com/emojis/1014997857050304642.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)): 25
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/663135442769805318.png width=20 height=20> [Vial](https://github.com/Suiticals/Suity-Bot/wiki/Vial-(Item)) recipe

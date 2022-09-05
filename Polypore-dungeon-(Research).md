@@ -30,5 +30,5 @@ A Ramokee Skinweave who left her tribe because she was born into a role she did 
 * <img src=https://cdn.discordapp.com/emojis/796492632397709364.png width=20 height=20> [Mushroom patch](https://github.com/Suiticals/Suity-Bot/wiki/Mushroom-patch-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Fungal rodent](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-rodent-(Monster))
 * <img src=https://cdn.discordapp.com/emojis/789934593930690611.png width=20 height=20> [Fungal mage](https://github.com/Suiticals/Suity-Bot/wiki/Fungal-mage-(Monster))
-* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifalopine](https://github.com/Suiticals/Suity-Bot/wiki/Grifalopine-(Monster))
+* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifolapine](https://github.com/Suiticals/Suity-Bot/wiki/Grifolapine-(Monster))
 

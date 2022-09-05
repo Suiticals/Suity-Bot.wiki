@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/708862886851772436.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item))
+<img src=https://cdn.discordapp.com/emojis/1015954383881637929.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item))
 
 ## Details
 
@@ -19,7 +19,7 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/582634804558692393.png width=20 height=20> [Teak logs](https://github.com/Suiticals/Suity-Bot/wiki/Teak-logs-(Item)): 3
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/708862886851772436.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1015954383881637929.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 45

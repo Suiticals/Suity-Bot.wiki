@@ -10,7 +10,7 @@
 
 ## Items Required
 
-* <img src=https://cdn.discordapp.com/emojis/708862886851772436.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item)): 50
+* <img src=https://cdn.discordapp.com/emojis/1015954383881637929.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item)): 50
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Large paddock](https://github.com/Suiticals/Suity-Bot/wiki/Large-paddock-(Patch)) farming patch

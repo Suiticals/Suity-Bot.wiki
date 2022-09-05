@@ -9,7 +9,7 @@ Item level: 15
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 750
 ## Recipe
 
-Time: 2 minutes, 30 seconds
+Time: 5 minutes
 
 <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill))
 #### Experience

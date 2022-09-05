@@ -24,7 +24,7 @@ Item level: 40
 * <img src=https://cdn.discordapp.com/emojis/679064674599174163.png width=20 height=20> [Ent](https://github.com/Suiticals/Suity-Bot/wiki/Ent-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786599107330179132.png width=20 height=20> [Warped terrorbird](https://github.com/Suiticals/Suity-Bot/wiki/Warped-terrorbird-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786599107337650207.png width=20 height=20> [Fire giant](https://github.com/Suiticals/Suity-Bot/wiki/Fire-giant-(Monster)) kills (regular loot)
-* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifalopine](https://github.com/Suiticals/Suity-Bot/wiki/Grifalopine-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifolapine](https://github.com/Suiticals/Suity-Bot/wiki/Grifolapine-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786599107355475988.png width=20 height=20> [Gargoyle](https://github.com/Suiticals/Suity-Bot/wiki/Gargoyle-(Monster)) kills (regular loot)
 * <img src=https://cdn.discordapp.com/emojis/786711165261578261.png width=20 height=20> [Funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Funeral-pyre-(Lootbox)) lootbox.
 * <img src=https://cdn.discordapp.com/emojis/786599106868936705.png width=20 height=20> [Fallen Tzhaar](https://github.com/Suiticals/Suity-Bot/wiki/Fallen-Tzhaar-(Lootbox)) lootbox.

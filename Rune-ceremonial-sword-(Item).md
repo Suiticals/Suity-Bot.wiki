@@ -19,7 +19,6 @@ Time: 4 minutes, 10 seconds
 * <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune bar](https://github.com/Suiticals/Suity-Bot/wiki/Rune-bar-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 400
 * <img src=https://cdn.discordapp.com/emojis/1013416009492865054.png width=20 height=20> [Ceremonial sword blueprint](https://github.com/Suiticals/Suity-Bot/wiki/Ceremonial-sword-blueprint-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item)): 1,000,000
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/1013416010742771752.png width=20 height=20> [Rune ceremonial sword](https://github.com/Suiticals/Suity-Bot/wiki/Rune-ceremonial-sword-(Item)): 5

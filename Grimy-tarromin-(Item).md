@@ -13,9 +13,9 @@ Item level: 19
 * <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion-(Item)) recipe
 *  [Summoning potion](https://github.com/Suiticals/Suity-Bot/wiki/Summoning-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) recipe
 *  [Divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Divination-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787690194165563423.png width=20 height=20> [Woodcutting potion](https://github.com/Suiticals/Suity-Bot/wiki/Woodcutting-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Combat-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013449429732294656.png width=20 height=20> [Herb compactor](https://github.com/Suiticals/Suity-Bot/wiki/Herb-compactor-(Item)) recipe
 

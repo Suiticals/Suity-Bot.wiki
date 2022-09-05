@@ -13,7 +13,7 @@ Learn how to make glass and hand some in to complete the task.
 
 ## Items Required
 
-* <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)): 3
+* <img src=https://cdn.discordapp.com/emojis/1014997857050304642.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)): 3
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/709165375719342151.png width=20 height=20> [Glassblowing](https://github.com/Suiticals/Suity-Bot/wiki/Glassblowing-(Research)) research

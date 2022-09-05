@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Death relic of Ichtlarin](https://github.com/Suiticals/Suity-Bot/wiki/Death-relic-of-Ichtlarin-(Item))
+<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Death relic of Icthlarin](https://github.com/Suiticals/Suity-Bot/wiki/Death-relic-of-Icthlarin-(Item))
 
 ## Details
 
@@ -16,7 +16,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Pantheon relic](https://github.com/Suiticals/Suity-Bot/wiki/Pantheon-relic-(Item)): 300
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Death relic of Ichtlarin](https://github.com/Suiticals/Suity-Bot/wiki/Death-relic-of-Ichtlarin-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Death relic of Icthlarin](https://github.com/Suiticals/Suity-Bot/wiki/Death-relic-of-Icthlarin-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)): 70

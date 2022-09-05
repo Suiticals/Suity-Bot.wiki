@@ -6,30 +6,28 @@
 * [ ] This item cannot be sold to the [[Shop]].
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663803388957294638.png width=20 height=20> [Desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Desert-sole-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/663803500865781774.png width=20 height=20> [Catfish](https://github.com/Suiticals/Suity-Bot/wiki/Catfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803343000436769.png width=20 height=20> [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw-desert-sole-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/663803441285693450.png width=20 height=20> [Beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Beltfish-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb obstacles](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-obstacles-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663803388957294638.png width=20 height=20> [Desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Desert-sole-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803477159444544.png width=20 height=20> [Raw catfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-catfish-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb reeds](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-reeds-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663803500865781774.png width=20 height=20> [Catfish](https://github.com/Suiticals/Suity-Bot/wiki/Catfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb rubble](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rubble-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/855097266545491989.png width=20 height=20> [Marble](https://github.com/Suiticals/Suity-Bot/wiki/Marble-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663803441285693450.png width=20 height=20> [Beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Beltfish-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm-tree-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266426347560.png width=20 height=20> [Lamp of the Djinn](https://github.com/Suiticals/Suity-Bot/wiki/Lamp-of-the-Djinn-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266390302720.png width=20 height=20> [Ghul lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-lamp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266503286844.png width=20 height=20> [Ifrit lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-lamp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266535530516.png width=20 height=20> [Marid lamp](https://github.com/Suiticals/Suity-Bot/wiki/Marid-lamp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266306416661.png width=20 height=20> [Sila lamp](https://github.com/Suiticals/Suity-Bot/wiki/Sila-lamp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266616533022.png width=20 height=20> [Vetal lamp](https://github.com/Suiticals/Suity-Bot/wiki/Vetal-lamp-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb reeds](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-reeds-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb enchanted doors](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-enchanted-doors-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb obstacles](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-obstacles-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-nightshade-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb overgrown vines](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-overgrown-vines-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb anti-curse potion](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-anti-curse-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb magical barrier](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-magical-barrier-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb vine rope](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-vine-rope-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741247015157791.png width=20 height=20> [Robust sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Robust-sandstone-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb rubble](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rubble-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb rations](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-rations-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb ladder](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-ladder-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246767431690.png width=20 height=20> [Shifting tomb torch](https://github.com/Suiticals/Suity-Bot/wiki/Shifting-tomb-torch-(Item)) recipe
@@ -41,6 +39,7 @@
 * <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Acadia arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-arrow-shaft-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Acadia shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-shortbow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Concentrated sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Concentrated-sandstone-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/855097266545491989.png width=20 height=20> [Marble](https://github.com/Suiticals/Suity-Bot/wiki/Marble-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266603294740.png width=20 height=20> [Marble block](https://github.com/Suiticals/Suity-Bot/wiki/Marble-block-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266352291851.png width=20 height=20> [Agility pyramid](https://github.com/Suiticals/Suity-Bot/wiki/Agility-pyramid-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/985460910246207488.png width=20 height=20> [Simon templeton](https://github.com/Suiticals/Suity-Bot/wiki/Simon-templeton-(Item)) recipe
@@ -65,6 +64,7 @@
 * <img src=https://cdn.discordapp.com/emojis/855130952569454653.png width=20 height=20> [Prickly pear](https://github.com/Suiticals/Suity-Bot/wiki/Prickly-pear-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855138360322818098.png width=20 height=20> [Hydrated cacti](https://github.com/Suiticals/Suity-Bot/wiki/Hydrated-cacti-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952563687505.png width=20 height=20> [Black mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952707604481.png width=20 height=20> [Plover bird](https://github.com/Suiticals/Suity-Bot/wiki/Plover-bird-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741247027085323.png width=20 height=20> [Aloe](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Concoction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Concoction-chronicle-(Item)) recipe
@@ -76,7 +76,7 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Tangled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-chronicle-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Calefaction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Calefaction-chronicle-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Sphinx chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Sphinx-chronicle-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741247015157791.png width=20 height=20> [Robust sandstone](https://github.com/Suiticals/Suity-Bot/wiki/Robust-sandstone-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741247002050590.png width=20 height=20> [Potion flask](https://github.com/Suiticals/Suity-Bot/wiki/Potion-flask-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931756114575390.png width=20 height=20> [Ugthanki camel](https://github.com/Suiticals/Suity-Bot/wiki/Ugthanki-camel-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755967774770.png width=20 height=20> [Desert goat](https://github.com/Suiticals/Suity-Bot/wiki/Desert-goat-(Item)) recipe

@@ -10,7 +10,7 @@
 
 ## Items Required
 
-* <img src=https://cdn.discordapp.com/emojis/708862830660681728.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item)): 50
+* <img src=https://cdn.discordapp.com/emojis/1015954824459730975.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item)): 50
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Small paddock](https://github.com/Suiticals/Suity-Bot/wiki/Small-paddock-(Patch)) farming patch

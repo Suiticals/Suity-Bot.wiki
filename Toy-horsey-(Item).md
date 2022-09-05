@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/712437733347426305.png width=20 height=20> [Toy horsey](https://github.com/Suiticals/Suity-Bot/wiki/Toy-horsey-(Item))
+<img src=https://cdn.discordapp.com/emojis/1014979471209660416.png width=20 height=20> [Toy horsey](https://github.com/Suiticals/Suity-Bot/wiki/Toy-horsey-(Item))
 
 ## Details
 

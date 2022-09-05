@@ -16,6 +16,7 @@ Item level: 17
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/678358548761280545.png width=20 height=20> [Polar kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448533506015232.png width=20 height=20> [Polar pelage stitcher](https://github.com/Suiticals/Suity-Bot/wiki/Polar-pelage-stitcher-(Item)) recipe
 
 
 ## Disassemble

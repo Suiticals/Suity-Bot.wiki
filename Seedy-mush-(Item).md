@@ -77,7 +77,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665792979687964675.png width=20 height=20> [Whiteberry seed](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberry-seed-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665793005357236224.png width=20 height=20> [Poison ivy seed](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-seed-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/666902485088075776.png width=20 height=20> [Linseed](https://github.com/Suiticals/Suity-Bot/wiki/Linseed-(Item)) (guaranteed)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/712614488213553223.png width=20 height=20> [Grapevine seed](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine-seed-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1014996712005308437.png width=20 height=20> [Grapevine seed](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine-seed-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/663808898008088585.png width=20 height=20> [Garlic clove](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-clove-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787677171598360578.png width=20 height=20> [Summer sq'irk seed](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-seed-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787677171979780126.png width=20 height=20> [Spring sq'irk seed](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-seed-(Item)) (guaranteed)

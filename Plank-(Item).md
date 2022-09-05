@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/708862830660681728.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item))
+<img src=https://cdn.discordapp.com/emojis/1015954824459730975.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item))
 
 ## Details
 
@@ -19,7 +19,7 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/582613493077901364.png width=20 height=20> [Logs](https://github.com/Suiticals/Suity-Bot/wiki/Logs-(Item)): 3
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/708862830660681728.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1015954824459730975.png width=20 height=20> [Plank](https://github.com/Suiticals/Suity-Bot/wiki/Plank-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 3

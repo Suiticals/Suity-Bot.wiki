@@ -16,8 +16,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786959340643811340.png width=20 height=20> [Leaping trout](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-trout-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340752863232.png width=20 height=20> [Leaping salmon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-salmon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786959340938199080.png width=20 height=20> [Leaping sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-sturgeon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340778684466.png width=20 height=20> [Fish offcuts](https://github.com/Suiticals/Suity-Bot/wiki/Fish-offcuts-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340711837706.png width=20 height=20> [Caviar](https://github.com/Suiticals/Suity-Bot/wiki/Caviar-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786959340938199080.png width=20 height=20> [Leaping sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-sturgeon-(Item)) recipe
 

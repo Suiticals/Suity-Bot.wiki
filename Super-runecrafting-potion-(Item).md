@@ -19,6 +19,7 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=20 height=20> [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/824710828061229096.png width=20 height=20> [Kyatt fur](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-fur-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-runecrafting-potion-(Item)): 1

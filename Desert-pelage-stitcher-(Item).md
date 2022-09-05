@@ -21,7 +21,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item)): 1
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/679066938839662624.png width=20 height=20> [Common kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Common-kebbit-fur-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/679067020595167232.png width=20 height=20> [Desert devil fur](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-fur-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 78

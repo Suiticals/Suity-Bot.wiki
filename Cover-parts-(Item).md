@@ -6,8 +6,8 @@
 * [ ] This item cannot be sold to the [[Shop]].
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824756664108318760.png width=20 height=20> [Tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Tool-assembling-gadget-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448513675350187.png width=20 height=20> [Lab coat top](https://github.com/Suiticals/Suity-Bot/wiki/Lab-coat-top-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013449429732294656.png width=20 height=20> [Best herb compactor](https://github.com/Suiticals/Suity-Bot/wiki/Best-herb-compactor-(Item)) recipe
 

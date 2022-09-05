@@ -12,7 +12,7 @@ Our glass craftsmanship has enabled to erect houses of glass to moderate the con
 
 ## Items Required
 
-* <img src=https://cdn.discordapp.com/emojis/709166200516509696.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)): 100
+* <img src=https://cdn.discordapp.com/emojis/1014997857050304642.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)): 100
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/675521629379493918.png width=20 height=20> [Herb](https://github.com/Suiticals/Suity-Bot/wiki/Herb-(Patch)) farming patch

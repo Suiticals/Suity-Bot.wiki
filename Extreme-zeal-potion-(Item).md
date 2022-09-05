@@ -43,7 +43,7 @@ Time: 3 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 1 hour
-* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **15%**
+* <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **30%**
 * <img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> [Zeal](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-(Skill)) level boost: **10**
 ## Disassemble
 
@@ -62,3 +62,6 @@ There is a **90%** chance to roll a random component from the following:
 There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item))
+## Tags
+
+`Potion` 

@@ -13,7 +13,7 @@ Time: 1 minute
 
 <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 240
+* <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 125
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/582634804382793749.png width=20 height=20> [Oak logs](https://github.com/Suiticals/Suity-Bot/wiki/Oak-logs-(Item)): 4

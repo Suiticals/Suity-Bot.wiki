@@ -46,7 +46,6 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787694450796789760.png width=20 height=20> [Magic potion](https://github.com/Suiticals/Suity-Bot/wiki/Magic-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Item)) recipe
 *  [Divination potion](https://github.com/Suiticals/Suity-Bot/wiki/Divination-potion-(Item)) recipe
@@ -58,6 +57,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/787708013506723840.png width=20 height=20> [Overkill potion](https://github.com/Suiticals/Suity-Bot/wiki/Overkill-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787688491593105428.png width=20 height=20> [Antifire potion](https://github.com/Suiticals/Suity-Bot/wiki/Antifire-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Combat-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Gathering potion set](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-potion-set-(Item)) recipe

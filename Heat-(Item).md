@@ -41,7 +41,6 @@
 * <img src=https://cdn.discordapp.com/emojis/663803052800606236.png width=20 height=20> [Bass](https://github.com/Suiticals/Suity-Bot/wiki/Bass-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803151081668638.png width=20 height=20> [Swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Swordfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803262138318872.png width=20 height=20> [Monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Monkfish-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/1012748429358809170.png width=20 height=20> [Karambwan](https://github.com/Suiticals/Suity-Bot/wiki/Karambwan-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803388957294638.png width=20 height=20> [Desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Desert-sole-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803500865781774.png width=20 height=20> [Catfish](https://github.com/Suiticals/Suity-Bot/wiki/Catfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803441285693450.png width=20 height=20> [Beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Beltfish-(Item)) recipe
@@ -148,6 +147,7 @@
 * <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1012748429358809170.png width=20 height=20> [Karambwan](https://github.com/Suiticals/Suity-Bot/wiki/Karambwan-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013416010742771752.png width=20 height=20> [Rune ceremonial sword](https://github.com/Suiticals/Suity-Bot/wiki/Rune-ceremonial-sword-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/709130440853815316.png width=20 height=20> [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787004086087450624.png width=20 height=20> [Furnace](https://github.com/Suiticals/Suity-Bot/wiki/Furnace-(Research)) research

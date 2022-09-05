@@ -2,6 +2,8 @@
 
 ## Details
 
+Item level: 60
+
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
@@ -38,6 +40,22 @@ This item is equippable in the following slots:
 
 * <img src=https://cdn.discordapp.com/emojis/1013416026207174746.png width=20 height=20> [Dragon arrow](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-arrow-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/1013416024844013578.png width=20 height=20> [Orikalkum arrow](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-arrow-(Item)) + 1,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 34%
+* Component rolls per disassemble: 2
+* Quantity required per disassemble: 5 per roll
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619789803532.png width=20 height=20> [Precise components](https://github.com/Suiticals/Suity-Bot/wiki/Precise-components-(Item))
 ## Tags
 
 `Ranged` `Arrow` 

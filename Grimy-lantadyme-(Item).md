@@ -14,9 +14,9 @@ Item level: 69
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-slayer-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-herblore-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-ranged-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fishing-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-artisan-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013449429732294656.png width=20 height=20> [Best herb compactor](https://github.com/Suiticals/Suity-Bot/wiki/Best-herb-compactor-(Item)) recipe
 

@@ -6,7 +6,7 @@
 * [ ] This item cannot be sold to the [[Shop]].
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/1013416010742771752.png width=20 height=20> [Rune ceremonial sword](https://github.com/Suiticals/Suity-Bot/wiki/Rune-ceremonial-sword-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/852661378723479582.png width=20 height=20> [Red axe stock](https://github.com/Suiticals/Suity-Bot/wiki/Red-axe-stock-(Item))  sold in the [[Shop]] for  10 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 * <img src=https://cdn.discordapp.com/emojis/852661378719809566.png width=20 height=20> [Purple pewter stock](https://github.com/Suiticals/Suity-Bot/wiki/Purple-pewter-stock-(Item))  sold in the [[Shop]] for  50 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 * <img src=https://cdn.discordapp.com/emojis/852661379164667953.png width=20 height=20> [Blue opal stock](https://github.com/Suiticals/Suity-Bot/wiki/Blue-opal-stock-(Item))  sold in the [[Shop]] for  478 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))

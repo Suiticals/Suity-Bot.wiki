@@ -16,6 +16,7 @@ Item level: 24
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/678358732261949440.png width=20 height=20> [Desert devil](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448531677302784.png width=20 height=20> [Desert pelage stitcher](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pelage-stitcher-(Item)) recipe
 
 
 ## Disassemble

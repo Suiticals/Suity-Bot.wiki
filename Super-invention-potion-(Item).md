@@ -19,6 +19,7 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/989997866690936842.png width=20 height=20> [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136161992146963.png width=20 height=20> [Grimy toadflax](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-toadflax-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item)): 1

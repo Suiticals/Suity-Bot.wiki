@@ -1,4 +1,4 @@
- [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research))
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research))
 
 <img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> This research unlocks the Hammers equipment slot.
 

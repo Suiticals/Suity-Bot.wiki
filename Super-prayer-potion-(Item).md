@@ -19,6 +19,7 @@ Time: 3 seconds
 *  [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663136161992146963.png width=20 height=20> [Grimy toadflax](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-toadflax-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/982622547432583188.png width=20 height=20> [Dragon bones](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-bones-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786959340702531604.png width=20 height=20> [Roe](https://github.com/Suiticals/Suity-Bot/wiki/Roe-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/982617311984889856.png width=20 height=20> [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Item)): 1

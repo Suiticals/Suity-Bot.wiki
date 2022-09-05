@@ -2,7 +2,7 @@
 
 ## Requirements
 
-*  [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research completed.
 
 
 ## Items

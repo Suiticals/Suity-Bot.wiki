@@ -11,7 +11,7 @@
 
 ## Items Required
 
-* <img src=https://cdn.discordapp.com/emojis/708862862466088993.png width=20 height=20> [Oak plank](https://github.com/Suiticals/Suity-Bot/wiki/Oak-plank-(Item)): 50
+* <img src=https://cdn.discordapp.com/emojis/1015954823499223140.png width=20 height=20> [Oak plank](https://github.com/Suiticals/Suity-Bot/wiki/Oak-plank-(Item)): 50
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/787052384403718236.png width=20 height=20> [Medium paddock](https://github.com/Suiticals/Suity-Bot/wiki/Medium-paddock-(Patch)) farming patch

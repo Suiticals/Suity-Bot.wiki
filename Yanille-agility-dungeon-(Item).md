@@ -15,7 +15,7 @@ Time: 2 minutes
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 39
 
 #### Ingredients
-* <img src=https://cdn.discordapp.com/emojis/712616783303147590.png width=20 height=20> [Agility dungeon key](https://github.com/Suiticals/Suity-Bot/wiki/Agility-dungeon-key-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1015954090955644948.png width=20 height=20> [Agility dungeon key](https://github.com/Suiticals/Suity-Bot/wiki/Agility-dungeon-key-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/679122206319706152.png width=20 height=20> [Spotted cape](https://github.com/Suiticals/Suity-Bot/wiki/Spotted-cape-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum-(Item)): 450
 

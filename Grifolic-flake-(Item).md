@@ -16,6 +16,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifalopine](https://github.com/Suiticals/Suity-Bot/wiki/Grifalopine-(Monster)) kills (regular loot)
+* <img src=https://cdn.discordapp.com/emojis/789934593624637441.png width=20 height=20> [Grifolapine](https://github.com/Suiticals/Suity-Bot/wiki/Grifolapine-(Monster)) kills (regular loot)
 
 

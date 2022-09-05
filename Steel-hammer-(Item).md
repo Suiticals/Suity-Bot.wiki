@@ -28,7 +28,7 @@ Time: 2 minutes
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 20
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 20
-*  [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research completed.
 * <img src=https://cdn.discordapp.com/emojis/582634804462485507.png width=20 height=20> [Steel metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Steel-metalworking-(Research)) research completed.
 
 

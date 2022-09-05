@@ -21,7 +21,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/802914619852455947.png width=20 height=20> [Flexible parts](https://github.com/Suiticals/Suity-Bot/wiki/Flexible-parts-(Item)): 1
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/679066938839662624.png width=20 height=20> [Common kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Common-kebbit-fur-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/679066993277534221.png width=20 height=20> [Feldip weasel fur](https://github.com/Suiticals/Suity-Bot/wiki/Feldip-weasel-fur-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 77

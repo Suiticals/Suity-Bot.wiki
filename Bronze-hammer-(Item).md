@@ -19,7 +19,7 @@ This item provides the following buffs when equipped:
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Iron hammer](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hammer-(Item)) recipe
-*  [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research
 
 ## Sources
 
