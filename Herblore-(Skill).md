@@ -135,3 +135,16 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert gathering potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-gathering-potions-(Research))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> 88<br>
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert naturalist potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-naturalist-potions-(Research))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> 66<br>
 
+## Herblore Boosts
+
+### Herblore Speed
+Buff|Boost
+-|-
+1.2### Herblore Speed
+Buff|Boost
+-|-
+<img src=https://cdn.discordapp.com/emojis/787696466587418695.png width=20 height=20> [Herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/787696466566447106.png width=20 height=20> [Super herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +40boost
+<img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme herblore potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-herblore-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +80boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> +120boost

@@ -39,3 +39,16 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make buckets of sand](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-buckets-of-sand-(Research))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> 35<br>
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-glass-(Research))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> 35<br>
 
+## Construction Boosts
+
+### Construction Speed
+Buff|Boost
+-|-
+1.2### Construction Speed
+Buff|Boost
+-|-
+<img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +40boost
+<img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +80boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +120boost

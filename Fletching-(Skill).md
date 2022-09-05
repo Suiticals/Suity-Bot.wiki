@@ -44,3 +44,16 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broader fletching](https://github.com/Suiticals/Suity-Bot/wiki/Broader-fletching-(Research))|<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> 50<br>
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch oak arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-oak-arrow-shafts-(Research))|<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> 10<br><img src=https://cdn.discordapp.com/emojis/557347378370314261.png width=20 height=20> 10<br>
 
+## Fletching Boosts
+
+### Fletching Speed
+Buff|Boost
+-|-
+1.2### Fletching Speed
+Buff|Boost
+-|-
+<img src=https://cdn.discordapp.com/emojis/787700511431720980.png width=20 height=20> [Fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/787700511247826985.png width=20 height=20> [Super fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fletching-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> +40boost
+<img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fletching-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> +80boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> +120boost

@@ -77,3 +77,17 @@ Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-soda-ash-(Research))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> 35<br>
 
+## Cooking Boosts
+
+### Cooking Speed
+Buff|Boost
+-|-
+1.2### Cooking Speed
+Buff|Boost
+-|-
+<img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +40boost
+<img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/860931755614535681.png width=20 height=20> [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +5boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +80boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> +120boost

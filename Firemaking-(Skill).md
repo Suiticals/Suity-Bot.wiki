@@ -31,3 +31,15 @@ Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Otto's firemaking training](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-firemaking-training-(Research))|<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> 49<br>
 
+## Firemaking Boosts
+
+### Firemaking Speed
+Buff|Boost
+-|-
+1.2### Firemaking Speed
+Buff|Boost
+-|-
+<img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/787689029617451029.png width=20 height=20> [Super firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-firemaking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> +40boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-firemaking-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> +80boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> +120boost

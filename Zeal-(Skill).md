@@ -65,3 +65,9 @@ Research|Skill<br>Requirements
 -|-
 <img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Desert pantheon](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pantheon-(Research))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> 70<br><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> 70<br>
 
+## Zeal Boosts
+
+### Zeal Speed
+Buff|Boost
+-|-
+1.2

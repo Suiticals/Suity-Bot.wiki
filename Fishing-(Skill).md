@@ -65,3 +65,31 @@ Research|Skill<br>Requirements
 <img src=https://cdn.discordapp.com/emojis/838517995932352532.png width=20 height=20> [Living rock caverns: Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Living-rock-caverns:-Fishing-(Research))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 77<br>
 <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fish some seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fish-some-seaweed-(Research))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> 35<br>
 
+## Fishing Boosts
+
+### Fishing Speed
+Buff|Boost
+-|-
+1.2### Fishing Speed
+Buff|Boost
+-|-
+ [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +50boost
+<img src=https://cdn.discordapp.com/emojis/679122050945646614.png width=20 height=20> [Polar camo top](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +6boost
+<img src=https://cdn.discordapp.com/emojis/679122064850026537.png width=20 height=20> [Polar camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +4boost
+<img src=https://cdn.discordapp.com/emojis/787689698126069810.png width=20 height=20> [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +20boost
+<img src=https://cdn.discordapp.com/emojis/787689698092515368.png width=20 height=20> [Super fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +40boost
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-rod-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +30boost
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Oak fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Oak-fishing-rod-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +60boost
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Willow fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fishing-rod-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +90boost
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Maple fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fishing-rod-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +120boost
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Yew fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fishing-rod-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +150boost
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Magic fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Magic-fishing-rod-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +180boost
+<img src=https://cdn.discordapp.com/emojis/824710823829176330.png width=20 height=20> [Angler hat](https://github.com/Suiticals/Suity-Bot/wiki/Angler-hat-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +4boost
+<img src=https://cdn.discordapp.com/emojis/824710823594295316.png width=20 height=20> [Angler top](https://github.com/Suiticals/Suity-Bot/wiki/Angler-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +10boost
+<img src=https://cdn.discordapp.com/emojis/824710822647300106.png width=20 height=20> [Angler waders](https://github.com/Suiticals/Suity-Bot/wiki/Angler-waders-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +8boost
+<img src=https://cdn.discordapp.com/emojis/824710821757190236.png width=20 height=20> [Angler boots](https://github.com/Suiticals/Suity-Bot/wiki/Angler-boots-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +2boost
+<img src=https://cdn.discordapp.com/emojis/824710822982582373.png width=20 height=20> [Anger gloves](https://github.com/Suiticals/Suity-Bot/wiki/Anger-gloves-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +2boost
+<img src=https://cdn.discordapp.com/emojis/860931755614535681.png width=20 height=20> [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +5boost
+<img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Acadia fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fishing-rod-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +210boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +80boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +120boost
