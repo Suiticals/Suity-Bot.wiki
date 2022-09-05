@@ -167,18 +167,22 @@ Research|Skill<br>Requirements
 ### Smithing Speed
 Buff|Boost
 -|-
-1.2### Smithing Speed
+1.2
+
+### Smithing Speed
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-smithing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +40boost
-<img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-smithing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +80boost
-<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Bronze hammer](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +30boost
-<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Iron hammer](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +60boost
-<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +90boost
-<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +120boost
-<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Adamant hammer](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +150boost
-<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +180boost
-<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +210boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +120boost
+<img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-smithing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +40% speed 
+<img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-smithing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +80% speed 
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Bronze hammer](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +30% speed 
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Iron hammer](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +60% speed 
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +90% speed 
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +120% speed 
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Adamant hammer](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +150% speed 
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +180% speed 
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +210% speed 
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> +120% speed 
+
+

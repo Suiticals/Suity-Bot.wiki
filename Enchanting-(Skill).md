@@ -162,11 +162,15 @@ Research|Skill<br>Requirements
 ### Enchanting Speed
 Buff|Boost
 -|-
-1.2### Enchanting Speed
+1.2
+
+### Enchanting Speed
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +40boost
-<img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +80boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +120boost
+<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +40% speed 
+<img src=https://cdn.discordapp.com/emojis/857741246994186250.png width=20 height=20> [Pineappletini](https://github.com/Suiticals/Suity-Bot/wiki/Pineappletini-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +80% speed 
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +120% speed 
+
+

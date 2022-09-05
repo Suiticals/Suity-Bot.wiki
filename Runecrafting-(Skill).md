@@ -49,15 +49,19 @@ Research|Skill<br>Requirements
 ### Runecrafting Speed
 Buff|Boost
 -|-
-1.2### Runecrafting Speed
+1.2
+
+### Runecrafting Speed
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +40boost
-<img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/824710830079344691.png width=20 height=20> [Kyatt hat](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-hat-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +2boost
-<img src=https://cdn.discordapp.com/emojis/824710829944471652.png width=20 height=20> [Kyatt top](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +6boost
-<img src=https://cdn.discordapp.com/emojis/824710828904153108.png width=20 height=20> [Kyatt legs](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +4boost
-<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Light relic of Tumeken](https://github.com/Suiticals/Suity-Bot/wiki/Light-relic-of-Tumeken-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +80boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +80boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +120boost
+<img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +40% speed 
+<img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/824710830079344691.png width=20 height=20> [Kyatt hat](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-hat-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +2% speed 
+<img src=https://cdn.discordapp.com/emojis/824710829944471652.png width=20 height=20> [Kyatt top](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +6% speed 
+<img src=https://cdn.discordapp.com/emojis/824710828904153108.png width=20 height=20> [Kyatt legs](https://github.com/Suiticals/Suity-Bot/wiki/Kyatt-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +4% speed 
+<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Light relic of Tumeken](https://github.com/Suiticals/Suity-Bot/wiki/Light-relic-of-Tumeken-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +80% speed 
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +80% speed 
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +120% speed 
+
+

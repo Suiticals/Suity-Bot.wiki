@@ -26,18 +26,22 @@ Research|Skill<br>Requirements
 ### Slayer Speed
 Buff|Boost
 -|-
-1.2### Slayer Speed
+1.2
+
+### Slayer Speed
 Buff|Boost
 -|-
- [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +9,000boost
-<img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +40boost
-<img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Black mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-mask-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +5boost
-<img src=https://cdn.discordapp.com/emojis/787000993560789053.png width=20 height=20> [Focus sight](https://github.com/Suiticals/Suity-Bot/wiki/Focus-sight-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +5boost
-<img src=https://cdn.discordapp.com/emojis/787000993291436083.png width=20 height=20> [Hexcrest](https://github.com/Suiticals/Suity-Bot/wiki/Hexcrest-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +5boost
-<img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +10boost
-<img src=https://cdn.discordapp.com/emojis/857741246565842974.png width=20 height=20> [Kharidian slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-slayer-helmet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/860931756001329153.png width=20 height=20> [Boon of Vengeance](https://github.com/Suiticals/Suity-Bot/wiki/Boon-of-Vengeance-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +10boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +80boost
-<img src=https://cdn.discordapp.com/emojis/982663572071010305.png width=20 height=20> [Shibuichi ring of the lotus](https://github.com/Suiticals/Suity-Bot/wiki/Shibuichi-ring-of-the-lotus-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +85boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +120boost
+ [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +9,000% speed 
+<img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +40% speed 
+<img src=https://cdn.discordapp.com/emojis/787000993463795742.png width=20 height=20> [Black mask](https://github.com/Suiticals/Suity-Bot/wiki/Black-mask-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +5% speed 
+<img src=https://cdn.discordapp.com/emojis/787000993560789053.png width=20 height=20> [Focus sight](https://github.com/Suiticals/Suity-Bot/wiki/Focus-sight-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +5% speed 
+<img src=https://cdn.discordapp.com/emojis/787000993291436083.png width=20 height=20> [Hexcrest](https://github.com/Suiticals/Suity-Bot/wiki/Hexcrest-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +5% speed 
+<img src=https://cdn.discordapp.com/emojis/793183854051590194.png width=20 height=20> [Slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-helmet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +10% speed 
+<img src=https://cdn.discordapp.com/emojis/857741246565842974.png width=20 height=20> [Kharidian slayer helmet](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-slayer-helmet-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/860931756001329153.png width=20 height=20> [Boon of Vengeance](https://github.com/Suiticals/Suity-Bot/wiki/Boon-of-Vengeance-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +10% speed 
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +80% speed 
+<img src=https://cdn.discordapp.com/emojis/982663572071010305.png width=20 height=20> [Shibuichi ring of the lotus](https://github.com/Suiticals/Suity-Bot/wiki/Shibuichi-ring-of-the-lotus-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +85% speed 
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +120% speed 
+
+

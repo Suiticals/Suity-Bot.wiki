@@ -202,14 +202,18 @@ Research|Skill<br>Requirements
 ### Farming Speed
 Buff|Boost
 -|-
-1.2### Farming Speed
+1.2
+
+### Farming Speed
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787694886979502080.png width=20 height=20> [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/787694886988152862.png width=20 height=20> [Super farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +40boost
-<img src=https://cdn.discordapp.com/emojis/786959340631883816.png width=20 height=20> [Short green guy](https://github.com/Suiticals/Suity-Bot/wiki/Short-green-guy-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Larupia hat](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-hat-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +2boost
-<img src=https://cdn.discordapp.com/emojis/824710830054309908.png width=20 height=20> [Larupia top](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +6boost
-<img src=https://cdn.discordapp.com/emojis/824710823099760721.png width=20 height=20> [Larupia legs](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +4boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +80boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +120boost
+<img src=https://cdn.discordapp.com/emojis/787694886979502080.png width=20 height=20> [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/787694886988152862.png width=20 height=20> [Super farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +40% speed 
+<img src=https://cdn.discordapp.com/emojis/786959340631883816.png width=20 height=20> [Short green guy](https://github.com/Suiticals/Suity-Bot/wiki/Short-green-guy-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Larupia hat](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-hat-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +2% speed 
+<img src=https://cdn.discordapp.com/emojis/824710830054309908.png width=20 height=20> [Larupia top](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +6% speed 
+<img src=https://cdn.discordapp.com/emojis/824710823099760721.png width=20 height=20> [Larupia legs](https://github.com/Suiticals/Suity-Bot/wiki/Larupia-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +4% speed 
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +80% speed 
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +120% speed 
+
+

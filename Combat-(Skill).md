@@ -27,3 +27,4 @@ Skill<br>Requirements|Item|Slot|Stats|Buff
 Buff|Boost
 -|-
 1.2
+

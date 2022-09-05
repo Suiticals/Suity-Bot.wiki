@@ -89,14 +89,18 @@ Research|Skill<br>Requirements
 ### Prayer Speed
 Buff|Boost
 -|-
-120### Prayer Speed
+120
+
+### Prayer Speed
 Buff|Boost
 -|-
- [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +20boost
- [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +40boost
-<img src=https://cdn.discordapp.com/emojis/860931755614535681.png width=20 height=20> [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +5boost
-<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +30boost
-<img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +20boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +80boost
-<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Glory of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Glory-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +50boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +120boost
+ [Prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +20% speed 
+ [Super prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +40% speed 
+<img src=https://cdn.discordapp.com/emojis/860931755614535681.png width=20 height=20> [Rapid restore](https://github.com/Suiticals/Suity-Bot/wiki/Rapid-restore-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +5% speed 
+<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +30% speed 
+<img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +20% speed 
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +80% speed 
+<img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Glory of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Glory-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +50% speed 
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +120% speed 
+
+

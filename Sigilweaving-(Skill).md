@@ -110,3 +110,4 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 Buff|Boost
 -|-
 1.2
+
