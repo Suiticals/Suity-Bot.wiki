@@ -59,10 +59,10 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 ### Hunter Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +3.0 level boost
-<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +5.0 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +10.0 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +12.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +3 level boost
+<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +5 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +10 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +12 level boost
 
 
 ### Hunter Speed

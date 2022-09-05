@@ -89,8 +89,8 @@ Research|Skill<br>Requirements
 ### Prayer Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +10.0 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +12.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +10 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> +12 level boost
 
 
 ### Prayer Speed

@@ -44,10 +44,10 @@ Research|Skill<br>Requirements
 ### Construction Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +3.0 level boost
-<img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +5.0 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +10.0 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +12.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +3 level boost
+<img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +5 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +10 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Artisan overload](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> +12 level boost
 
 
 ### Construction Speed

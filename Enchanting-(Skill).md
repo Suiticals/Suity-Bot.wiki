@@ -162,10 +162,10 @@ Research|Skill<br>Requirements
 ### Enchanting Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +3.0 level boost
-<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +5.0 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +10.0 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +12.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +3 level boost
+<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +5 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +10 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> +12 level boost
 
 
 ### Enchanting Speed

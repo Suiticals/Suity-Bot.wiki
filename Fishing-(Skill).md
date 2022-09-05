@@ -70,10 +70,10 @@ Research|Skill<br>Requirements
 ### Fishing Level Boost
 Buff|Boost
 -|-
-<img src=https://cdn.discordapp.com/emojis/787689698126069810.png width=20 height=20> [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +3.0 level boost
-<img src=https://cdn.discordapp.com/emojis/787689698092515368.png width=20 height=20> [Super fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +5.0 level boost
-<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +10.0 level boost
-<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +12.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787689698126069810.png width=20 height=20> [Fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +3 level boost
+<img src=https://cdn.discordapp.com/emojis/787689698092515368.png width=20 height=20> [Super fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +5 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fishing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fishing-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +10 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> +12 level boost
 
 
 ### Fishing Speed
