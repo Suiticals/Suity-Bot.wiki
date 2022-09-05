@@ -1,0 +1,9 @@
+<img src=https://cdn.discordapp.com/emojis/789981238256467969.png width=20 height=20> Dark wizard
+
+## Collection
+
+* <img src=https://cdn.discordapp.com/emojis/789981238256467969.png width=20 height=20> [Dark wizard hat](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-hat-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789981238345072691.png width=20 height=20> [Dark wizard robe](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-robe-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789981238563700776.png width=20 height=20> [Dark wizard skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-skirt-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789981238618357760.png width=20 height=20> [Dark wizard gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789981238534340648.png width=20 height=20> [Dark wizard boots](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-boots-(Item))

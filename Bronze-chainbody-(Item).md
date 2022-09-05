@@ -1,0 +1,62 @@
+<img src=https://cdn.discordapp.com/emojis/678339419333459968.png width=20 height=20> [Bronze chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainbody-(Item))
+
+## Details
+
+Item level: 1
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 75
+## Recipe
+
+Time: 5 minutes
+
+<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 150
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Bronze bar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-bar-(Item)): 5
+* <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 200
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/678339419333459968.png width=20 height=20> [Bronze chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainbody-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 1
+* <img src=https://cdn.discordapp.com/emojis/707365169168384000.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research completed.
+
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897467551252516.png width=20 height=20> [Body](https://github.com/Suiticals/Suity-Bot/wiki/Body-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> Melee damage: 31
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 16
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 6
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 98%
+* Component rolls per disassemble: 10
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118681247794.png width=20 height=20> [Plated parts](https://github.com/Suiticals/Suity-Bot/wiki/Plated-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620196913153.png width=20 height=20> [Heavy components](https://github.com/Suiticals/Suity-Bot/wiki/Heavy-components-(Item))
+## Tags
+
+`Melee` 

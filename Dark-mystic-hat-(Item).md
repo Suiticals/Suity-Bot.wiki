@@ -1,0 +1,61 @@
+<img src=https://cdn.discordapp.com/emojis/679137000842067988.png width=20 height=20> [Dark mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-hat-(Item))
+
+## Details
+
+Item level: 50
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1,300
+## Recipe
+
+Time: 2 minutes
+
+<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 600
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/789924171114872863.png width=20 height=20> [Mystic thread](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-thread-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/789929462467657739.png width=20 height=20> [Light rune](https://github.com/Suiticals/Suity-Bot/wiki/Light-rune-(Item)): 20
+* <img src=https://cdn.discordapp.com/emojis/666405063677313041.png width=20 height=20> [Lava rune](https://github.com/Suiticals/Suity-Bot/wiki/Lava-rune-(Item)): 20
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/679137000842067988.png width=20 height=20> [Dark mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-hat-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 50
+
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897364648198164.png width=20 height=20> [Head](https://github.com/Suiticals/Suity-Bot/wiki/Head-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 304
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 5
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 44%
+* Component rolls per disassemble: 4
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118639173682.png width=20 height=20> [Connector parts](https://github.com/Suiticals/Suity-Bot/wiki/Connector-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701170698.png width=20 height=20> [Magic parts](https://github.com/Suiticals/Suity-Bot/wiki/Magic-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620489990174.png width=20 height=20> [Enhancing components](https://github.com/Suiticals/Suity-Bot/wiki/Enhancing-components-(Item))
+## Tags
+
+`Mage` 

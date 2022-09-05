@@ -1,0 +1,29 @@
+<img src=https://cdn.discordapp.com/emojis/1013448531677302784.png width=20 height=20> [Desert pelage stitcher](https://github.com/Suiticals/Suity-Bot/wiki/Desert-pelage-stitcher-(Item))
+
+## Details
+
+Item level: 78
+
+This is an item object recipe and is not an obtainable item.
+
+## Recipe
+
+Time: 5 seconds
+
+<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 24
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/1013448495283306546.png width=20 height=20> [Electrical charge](https://github.com/Suiticals/Suity-Bot/wiki/Electrical-charge-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=20 height=20> [Kebbit fur rag](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-fur-rag-(Item)): 6
+* <img src=https://cdn.discordapp.com/emojis/679067237893537805.png width=20 height=20> [Kebbit spike](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-spike-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/679067020595167232.png width=20 height=20> [Desert devil fur](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-fur-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 78
+
+

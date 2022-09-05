@@ -1,0 +1,44 @@
+<img src=https://cdn.discordapp.com/emojis/679066971270283314.png width=20 height=20> [Polar kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-fur-(Item))
+
+## Details
+
+Item level: 17
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/680942294458826770.png width=20 height=20> [Polar camo top](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-top-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/680942326306046062.png width=20 height=20> [Polar camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-legs-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Drying runestones](https://github.com/Suiticals/Suity-Bot/wiki/Drying-runestones-(Research)) research
+
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/678358548761280545.png width=20 height=20> [Polar kebbit](https://github.com/Suiticals/Suity-Bot/wiki/Polar-kebbit-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448533506015232.png width=20 height=20> [Polar pelage stitcher](https://github.com/Suiticals/Suity-Bot/wiki/Polar-pelage-stitcher-(Item)) recipe
+
+
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 81%
+* Component rolls per disassemble: 2
+#### Guaranteed Roll
+
+Disassembling this item will guarantee the following components per disassemble:
+
+* <img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=20 height=20> [Kebbit fur rag](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-fur-rag-(Item)): 1
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
+## Tags
+
+`Cloth` 

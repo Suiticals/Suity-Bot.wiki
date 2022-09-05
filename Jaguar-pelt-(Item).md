@@ -1,0 +1,17 @@
+<img src=https://cdn.discordapp.com/emojis/679067102950457365.png width=20 height=20> [Jaguar pelt](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar-pelt-(Item))
+
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-slayer-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-survivalist-potion-set-(Item)) recipe
+
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Elder-jaguar-(Item)) recipe
+
+

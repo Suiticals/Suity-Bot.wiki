@@ -1,0 +1,12 @@
+<img src=https://cdn.discordapp.com/emojis/666409042972770336.png width=20 height=20> Batwing
+
+## Collection
+
+* <img src=https://cdn.discordapp.com/emojis/666409042972770336.png width=20 height=20> [Batwing hood](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-hood-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666409097746186280.png width=20 height=20> [Batwing torso](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-torso-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666409082181124118.png width=20 height=20> [Batwing legs](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-legs-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140944392223.png width=20 height=20> [Batwing gloves](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-gloves-(Item))
+* <img src=https://cdn.discordapp.com/emojis/666408997741527070.png width=20 height=20> [Batwing boots](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-boots-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140789071882.png width=20 height=20> [Batwing shield](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140848054292.png width=20 height=20> [Batwing wand](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-wand-(Item))
+* <img src=https://cdn.discordapp.com/emojis/789940140789071912.png width=20 height=20> [Batwing book](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-book-(Item))
