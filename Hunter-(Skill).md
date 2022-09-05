@@ -68,6 +68,7 @@ Buff|Boost
 ### Hunter Speed
 Buff|Boost
 -|-
+ [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +300% XP bonus 
 <img src=https://cdn.discordapp.com/emojis/679122082994454568.png width=20 height=20> [Jungle camo top](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +6% speed 
 <img src=https://cdn.discordapp.com/emojis/679122096172826674.png width=20 height=20> [Jungle camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Jungle-camo-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +4% speed 
 <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +20% speed 

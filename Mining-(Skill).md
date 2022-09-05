@@ -95,6 +95,7 @@ Buff|Boost
 <img src=https://cdn.discordapp.com/emojis/824750617406734387.png width=20 height=20> [Rune pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +180% speed 
 <img src=https://cdn.discordapp.com/emojis/824750617914245210.png width=20 height=20> [Orikalkum pickaxe](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-pickaxe-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +210% speed 
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +80% speed 
+<img src=https://cdn.discordapp.com/emojis/1013416017667555368.png width=20 height=20> [Dwarven stout](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-stout-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +20% XP bonus 
 <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +120% speed 
 
 

@@ -40,6 +40,7 @@ Buff|Boost
 -|-
 <img src=https://cdn.discordapp.com/emojis/787693076234764318.png width=20 height=20> [Agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Agility-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +20% speed 
 <img src=https://cdn.discordapp.com/emojis/787693076088487956.png width=20 height=20> [Super agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-agility-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +40% speed 
+<img src=https://cdn.discordapp.com/emojis/786706363631403049.png width=20 height=20> [Racing boots](https://github.com/Suiticals/Suity-Bot/wiki/Racing-boots-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +10% XP bonus 
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-agility-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +80% speed 
 <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +120% speed 
 
