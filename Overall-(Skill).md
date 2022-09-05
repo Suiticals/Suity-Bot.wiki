@@ -33,8 +33,3 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 35|<img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item))||5|0|<img src=https://cdn.discordapp.com/emojis/663135442769805318.png width=20 height=20> [Vial](https://github.com/Suiticals/Suity-Bot/wiki/Vial-(Item)): 1<br>
 ## Overall Boosts
 
-### Overall Speed
-Buff|Boost
--|-
-1.2
-

@@ -170,8 +170,3 @@ Research|Skill<br>Requirements
 
 ## Magic Boosts
 
-### Magic Speed
-Buff|Boost
--|-
-1.2
-

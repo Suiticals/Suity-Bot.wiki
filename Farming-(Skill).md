@@ -199,10 +199,14 @@ Research|Skill<br>Requirements
 
 ## Farming Boosts
 
-### Farming Speed
+### Farming Level Boost
 Buff|Boost
 -|-
-1.2
+<img src=https://cdn.discordapp.com/emojis/787694886979502080.png width=20 height=20> [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +3.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787694886988152862.png width=20 height=20> [Super farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +5.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +10.0 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> +12.0 level boost
+
 
 ### Farming Speed
 Buff|Boost

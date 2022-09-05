@@ -25,10 +25,15 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 75|<img src=https://cdn.discordapp.com/emojis/855097266352291851.png width=20 height=20> [Agility pyramid](https://github.com/Suiticals/Suity-Bot/wiki/Agility-pyramid-(Item))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> 2,500.0<br>|200|45,000|<img src=https://cdn.discordapp.com/emojis/673880725631795230.png width=20 height=20> [Momentum](https://github.com/Suiticals/Suity-Bot/wiki/Momentum-(Item)): 200<br><img src=https://cdn.discordapp.com/emojis/680942350628814869.png width=20 height=20> [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/680942370119745565.png width=20 height=20> [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 1<br>
 ## Agility Boosts
 
-### Agility Speed
+### Agility Level Boost
 Buff|Boost
 -|-
-1.2
+<img src=https://cdn.discordapp.com/emojis/787693076234764318.png width=20 height=20> [Agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Agility-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +3.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787693076088487956.png width=20 height=20> [Super agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-agility-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +5.0 level boost
+<img src=https://cdn.discordapp.com/emojis/786706363631403049.png width=20 height=20> [Racing boots](https://github.com/Suiticals/Suity-Bot/wiki/Racing-boots-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +8.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-agility-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +10.0 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> +12.0 level boost
+
 
 ### Agility Speed
 Buff|Boost

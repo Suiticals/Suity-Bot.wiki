@@ -105,10 +105,14 @@ Research|Skill<br>Requirements
 
 ## Thieving Boosts
 
-### Thieving Speed
+### Thieving Level Boost
 Buff|Boost
 -|-
-1.2
+<img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +3.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +5.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +10.0 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +12.0 level boost
+
 
 ### Thieving Speed
 Buff|Boost

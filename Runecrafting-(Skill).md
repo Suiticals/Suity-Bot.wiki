@@ -46,10 +46,14 @@ Research|Skill<br>Requirements
 
 ## Runecrafting Boosts
 
-### Runecrafting Speed
+### Runecrafting Level Boost
 Buff|Boost
 -|-
-1.2
+<img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +3.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +5.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +10.0 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> +12.0 level boost
+
 
 ### Runecrafting Speed
 Buff|Boost

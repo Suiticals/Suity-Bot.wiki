@@ -66,10 +66,14 @@ Research|Skill<br>Requirements
 
 ## Mining Boosts
 
-### Mining Speed
+### Mining Level Boost
 Buff|Boost
 -|-
-1.2
+<img src=https://cdn.discordapp.com/emojis/787704949462007849.png width=20 height=20> [Mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +3.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787704949626765313.png width=20 height=20> [Super mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +5.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme mining potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-mining-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +10.0 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> +12.0 level boost
+
 
 ### Mining Speed
 Buff|Boost

@@ -23,10 +23,14 @@ Research|Skill<br>Requirements
 
 ## Slayer Boosts
 
-### Slayer Speed
+### Slayer Level Boost
 Buff|Boost
 -|-
-1.2
+<img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +3.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +5.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-slayer-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +10.0 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> +12.0 level boost
+
 
 ### Slayer Speed
 Buff|Boost

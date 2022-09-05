@@ -23,8 +23,3 @@ Skill<br>Requirements|Item|Slot|Stats|Buff
 
 ## Combat Boosts
 
-### Combat Speed
-Buff|Boost
--|-
-1.2
-

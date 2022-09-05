@@ -56,10 +56,14 @@ Level|Item|Experience|Time (s)|XP/h|Ingredients
 74|<img src=https://cdn.discordapp.com/emojis/860931756181815326.png width=20 height=20> [Fennec fox](https://github.com/Suiticals/Suity-Bot/wiki/Fennec-fox-(Item)) (cluster)|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> 420.0<br>|100|15,120|<img src=https://cdn.discordapp.com/emojis/860931755817435197.png width=20 height=20> [Hunter mark](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-mark-(Item)): 1<br><img src=https://cdn.discordapp.com/emojis/860937885112991764.png width=20 height=20> [Hydration](https://github.com/Suiticals/Suity-Bot/wiki/Hydration-(Item)): 20<br><img src=https://cdn.discordapp.com/emojis/963822472174661683.png width=20 height=20> [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope-(Item)): 2<br>
 ## Hunter Boosts
 
-### Hunter Speed
+### Hunter Level Boost
 Buff|Boost
 -|-
-1.2
+<img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +3.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +5.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme hunter potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-hunter-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +10.0 level boost
+<img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> +12.0 level boost
+
 
 ### Hunter Speed
 Buff|Boost

@@ -117,8 +117,3 @@ Research|Skill<br>Requirements
 
 ## Ranged Boosts
 
-### Ranged Speed
-Buff|Boost
--|-
-1.2
-

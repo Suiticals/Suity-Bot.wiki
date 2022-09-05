@@ -160,8 +160,3 @@ Research|Skill<br>Requirements
 
 ## Melee Boosts
 
-### Melee Speed
-Buff|Boost
--|-
-1.2
-

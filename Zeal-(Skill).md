@@ -67,8 +67,11 @@ Research|Skill<br>Requirements
 
 ## Zeal Boosts
 
-### Zeal Speed
+### Zeal Level Boost
 Buff|Boost
 -|-
-1.2
+<img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +3.0 level boost
+<img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-zeal-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +5.0 level boost
+<img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +10.0 level boost
+
 
