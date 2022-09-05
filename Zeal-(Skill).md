@@ -75,7 +75,7 @@ Buff|Boost
 <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-zeal-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +10 level boost
 
 
-### Zeal Speed
+### Zeal Experience
 Buff|Boost
 -|-
 <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> +30% XP bonus 

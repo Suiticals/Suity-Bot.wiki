@@ -114,10 +114,15 @@ Buff|Boost
 <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Gathering overload](https://github.com/Suiticals/Suity-Bot/wiki/Gathering-overload-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +12 level boost
 
 
-### Thieving Speed
+### Thieving Experience
 Buff|Boost
 -|-
  [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +300% XP bonus 
+
+
+### Thieving Speed
+Buff|Boost
+-|-
 <img src=https://cdn.discordapp.com/emojis/787691332193878036.png width=20 height=20> [Thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +20% speed 
 <img src=https://cdn.discordapp.com/emojis/787691332315119636.png width=20 height=20> [Super thieving potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-thieving-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +40% speed 
 <img src=https://cdn.discordapp.com/emojis/824710823687356527.png width=20 height=20> [Graahk headdress](https://github.com/Suiticals/Suity-Bot/wiki/Graahk-headdress-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> +2% speed 
