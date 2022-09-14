@@ -15,7 +15,7 @@ Time: 5 minutes, 15 seconds
 
 Farming patch: <img src=https://cdn.discordapp.com/emojis/675521608047263814.png width=20 height=20> [Flower](https://github.com/Suiticals/Suity-Bot/wiki/Flower-(Patch))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 65
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 65
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/857741246961156156.png width=20 height=20> [Aloe seed](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-seed-(Item)): 3

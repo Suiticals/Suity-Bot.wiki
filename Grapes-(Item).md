@@ -14,7 +14,7 @@ Time: 4 minutes
 
 Farming patch: <img src=https://cdn.discordapp.com/emojis/675521730080407573.png width=20 height=20> [Bush](https://github.com/Suiticals/Suity-Bot/wiki/Bush-(Patch))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 24.5
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 24.5
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/1014996712005308437.png width=20 height=20> [Grapevine seed](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine-seed-(Item)): 2

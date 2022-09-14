@@ -4,9 +4,9 @@
 
 * [ ] This item cannot be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
-* <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item)): 80,937
+* <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item)): 78,235
 ## Sources
 
-*  [Orange flame stock](https://github.com/Suiticals/Suity-Bot/wiki/Orange-flame-stock-(Item))  sold in the [[Shop]] for  80,937 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+*  [Orange flame stock](https://github.com/Suiticals/Suity-Bot/wiki/Orange-flame-stock-(Item))  sold in the [[Shop]] for  78,235 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 

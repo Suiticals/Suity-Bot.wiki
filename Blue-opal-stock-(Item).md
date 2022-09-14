@@ -4,9 +4,9 @@
 
 * [ ] This item cannot be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
-* <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item)): 495
+* <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item)): 517
 ## Sources
 
-*  [Blue opal stock](https://github.com/Suiticals/Suity-Bot/wiki/Blue-opal-stock-(Item))  sold in the [[Shop]] for  495 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+*  [Blue opal stock](https://github.com/Suiticals/Suity-Bot/wiki/Blue-opal-stock-(Item))  sold in the [[Shop]] for  517 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 
