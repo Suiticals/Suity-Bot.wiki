@@ -9,7 +9,7 @@ Item level: 44
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663136225464549377.png width=20 height=20> [Irit plant](https://github.com/Suiticals/Suity-Bot/wiki/Irit-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663136225464549377.png width=20 height=20> [Grimy irit](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-irit-(Item)) recipe
 
 ## Sources
 

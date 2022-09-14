@@ -9,7 +9,7 @@ Item level: 17
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786703772138471475.png width=20 height=20> [Garlic bulb](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-bulb-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772138471475.png width=20 height=20> [Garlic](https://github.com/Suiticals/Suity-Bot/wiki/Garlic-(Item)) recipe
 
 ## Sources
 

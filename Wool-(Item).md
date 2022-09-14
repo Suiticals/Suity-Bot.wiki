@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item))
+<img src=https://cdn.discordapp.com/emojis/1019318347852169278.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item))
 
 ## Details
 
@@ -21,6 +21,6 @@ Item level: 5
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [Elder white sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-white-sheep-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White sheep](https://github.com/Suiticals/Suity-Bot/wiki/White-sheep-(Item)) (guaranteed)
 
 

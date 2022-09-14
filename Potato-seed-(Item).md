@@ -9,7 +9,7 @@ Item level: 3
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=20 height=20> [Potato field](https://github.com/Suiticals/Suity-Bot/wiki/Potato-field-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=20 height=20> [Potato](https://github.com/Suiticals/Suity-Bot/wiki/Potato-(Item)) recipe
 
 ## Sources
 

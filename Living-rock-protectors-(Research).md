@@ -5,7 +5,7 @@
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347168831275008.png width=20 height=20> [Melee](https://github.com/Suiticals/Suity-Bot/wiki/Melee-(Skill)): 69
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Dwarven mine shaft](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-mine-shaft-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Dwarven mine shaft](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-mine-shaft-(Research)) research completed.
 
 
 ## Items Required

@@ -49,7 +49,7 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741247014764554.png width=20 height=20> [Adamant mace](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-mace-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Adamant hammer](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hammer-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707365135244591164.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317512229355542.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research
 
 ## Sources
 

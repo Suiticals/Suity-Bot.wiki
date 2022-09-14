@@ -12,6 +12,6 @@
 
 ## Sources
 
-*  [Light orb](https://github.com/Suiticals/Suity-Bot/wiki/Light-orb-(Item))  sold in the [[Shop]] for  10,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+*  [Light orb](https://github.com/Suiticals/Suity-Bot/wiki/Light-orb-(Item))  sold in the [[Shop]] for  1,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 

@@ -16,8 +16,8 @@ Time: 5 minutes, 25 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712614575916449904.png width=20 height=20> [Scout route notes](https://github.com/Suiticals/Suity-Bot/wiki/Scout-route-notes-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712614785279197234.png width=20 height=20> [White treasure room key](https://github.com/Suiticals/Suity-Bot/wiki/White-treasure-room-key-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318333981597727.png width=20 height=20> [Scout route notes](https://github.com/Suiticals/Suity-Bot/wiki/Scout-route-notes-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318346598060143.png width=20 height=20> [White treasure room key](https://github.com/Suiticals/Suity-Bot/wiki/White-treasure-room-key-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786703772214099970.png width=20 height=20> [White Knight loot bag](https://github.com/Suiticals/Suity-Bot/wiki/White-Knight-loot-bag-(Item)): 1

@@ -7,7 +7,7 @@ Our metallurgic skills have advanced. We are exiting the Bronze Age into a new, 
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 5
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip bronze equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-bronze-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip bronze equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-bronze-equipment-(Research)) research completed.
 
 
 ## Items Required
@@ -31,6 +31,6 @@ Our metallurgic skills have advanced. We are exiting the Bronze Age into a new, 
 * <img src=https://cdn.discordapp.com/emojis/584478059021860864.png width=20 height=20> [Range](https://github.com/Suiticals/Suity-Bot/wiki/Range-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Iron-manufacturing-factory-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665309697623982090.png width=20 height=20> [Iron chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-chainmail-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-iron-equipment-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-iron-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665309713365336094.png width=20 height=20> [Iron platemail](https://github.com/Suiticals/Suity-Bot/wiki/Iron-platemail-(Collection)) collection
 

@@ -9,7 +9,7 @@ Item level: 29
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663135789424574507.png width=20 height=20> [Harralander plant](https://github.com/Suiticals/Suity-Bot/wiki/Harralander-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663135789424574507.png width=20 height=20> [Grimy harralander](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-harralander-(Item)) recipe
 
 ## Sources
 

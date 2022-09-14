@@ -11,9 +11,9 @@ Item level: 10
 
 Time: 4 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 240
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 240
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/789921358124810241.png width=20 height=20> [Tattered shaman cloth](https://github.com/Suiticals/Suity-Bot/wiki/Tattered-shaman-cloth-(Item)): 4
@@ -24,7 +24,7 @@ Time: 4 minutes
 * <img src=https://cdn.discordapp.com/emojis/789940140662325269.png width=20 height=20> [Shaman skirt](https://github.com/Suiticals/Suity-Bot/wiki/Shaman-skirt-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 10
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 10
 
 
 ## Equipment

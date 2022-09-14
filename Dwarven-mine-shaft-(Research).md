@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Dwarven mine shaft](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-mine-shaft-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Dwarven mine shaft](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-mine-shaft-(Research))
 
 The secrets of the mines has led to the discovery of a fallen shaft deep beneath the Dwarven mines. The dwarves of Keldagrim are willing to clear the rubble as long as you provide the supplies, with coins and imported rum as payment.
 
@@ -14,7 +14,7 @@ The secrets of the mines has led to the discovery of a fallen shaft deep beneath
 * <img src=https://cdn.discordapp.com/emojis/808817057537851433.png width=20 height=20> [Secrets of the mine](https://github.com/Suiticals/Suity-Bot/wiki/Secrets-of-the-mine-(Item)): 10
 * <img src=https://cdn.discordapp.com/emojis/786703772561834004.png width=20 height=20> [Cave rubble](https://github.com/Suiticals/Suity-Bot/wiki/Cave-rubble-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/982618116850876446.png width=20 height=20> [Mallet](https://github.com/Suiticals/Suity-Bot/wiki/Mallet-(Item)): 100
-* <img src=https://cdn.discordapp.com/emojis/712614738663571526.png width=20 height=20> [Karamjan rum](https://github.com/Suiticals/Suity-Bot/wiki/Karamjan-rum-(Item)): 100
+* <img src=https://cdn.discordapp.com/emojis/1019318143107215380.png width=20 height=20> [Karamjan rum](https://github.com/Suiticals/Suity-Bot/wiki/Karamjan-rum-(Item)): 100
 * <img src=https://cdn.discordapp.com/emojis/963822472174661683.png width=20 height=20> [Rope](https://github.com/Suiticals/Suity-Bot/wiki/Rope-(Item)): 100
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 5,000
 ## Unlocks

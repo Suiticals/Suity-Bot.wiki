@@ -7,14 +7,30 @@ Item level: 4
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Recipe
+
+Time: 2 minutes, 40 seconds
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+
+Farming patch: <img src=https://cdn.discordapp.com/emojis/675521566402019333.png width=20 height=20> [Allotment](https://github.com/Suiticals/Suity-Bot/wiki/Allotment-(Patch))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 9
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/663139199679201302.png width=20 height=20> [Tomato seed](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-seed-(Item)): 3
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663139215768289290.png width=20 height=20> [Tomato](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-(Item)): 2
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 4
+
+
 ## Uses
 
+* <img src=https://cdn.discordapp.com/emojis/1019473117963354162.png width=20 height=20> [Medicinal honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Medicinal-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item)) recipe
-
-## Sources
-
-* <img src=https://cdn.discordapp.com/emojis/663139215768289290.png width=20 height=20> [Tomato field](https://github.com/Suiticals/Suity-Bot/wiki/Tomato-field-(Item)) recipe
-
 
 ## Disassemble
 

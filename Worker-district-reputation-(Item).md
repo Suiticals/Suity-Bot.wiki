@@ -20,9 +20,9 @@
 * <img src=https://cdn.discordapp.com/emojis/855097266603294740.png width=20 height=20> [Marble block](https://github.com/Suiticals/Suity-Bot/wiki/Marble-block-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Arduous soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Arduous-soul-obelisk-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952707604481.png width=20 height=20> [Plover bird](https://github.com/Suiticals/Suity-Bot/wiki/Plover-bird-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Elder-jaguar-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Elder panther](https://github.com/Suiticals/Suity-Bot/wiki/Elder-panther-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Elder snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Elder-snow-leopard-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Panther](https://github.com/Suiticals/Suity-Bot/wiki/Panther-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931756114575390.png width=20 height=20> [Ugthanki camel](https://github.com/Suiticals/Suity-Bot/wiki/Ugthanki-camel-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755967774770.png width=20 height=20> [Desert goat](https://github.com/Suiticals/Suity-Bot/wiki/Desert-goat-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755976294431.png width=20 height=20> [Oryx](https://github.com/Suiticals/Suity-Bot/wiki/Oryx-(Item)) recipe

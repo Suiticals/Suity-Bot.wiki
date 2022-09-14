@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-(Research))
 
 Learn how to make jugs and hand them in to complete the task.
 
@@ -15,5 +15,5 @@ Learn how to make jugs and hand them in to complete the task.
 * <img src=https://cdn.discordapp.com/emojis/663809112588419083.png width=20 height=20> [Jug](https://github.com/Suiticals/Suity-Bot/wiki/Jug-(Item)): 3
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some jugs of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-of-water-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some jugs of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-of-water-(Research)) research
 

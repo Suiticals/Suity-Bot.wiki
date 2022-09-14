@@ -9,7 +9,7 @@ Item level: 68
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786963136291930203.png width=20 height=20> [Papaya tree](https://github.com/Suiticals/Suity-Bot/wiki/Papaya-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786963136291930203.png width=20 height=20> [Papaya](https://github.com/Suiticals/Suity-Bot/wiki/Papaya-(Item)) recipe
 
 ## Sources
 

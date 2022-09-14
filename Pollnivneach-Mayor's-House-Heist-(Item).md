@@ -16,8 +16,8 @@ Time: 4 minutes, 10 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712612069072961588.png width=20 height=20> [Kharidian headpiece](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-headpiece-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712618163967098931.png width=20 height=20> [Menaphite tax purse](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-tax-purse-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318229518258246.png width=20 height=20> [Kharidian headpiece](https://github.com/Suiticals/Suity-Bot/wiki/Kharidian-headpiece-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318358820274207.png width=20 height=20> [Menaphite tax purse](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-tax-purse-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/975340502037717092.png width=20 height=20> [Fake beard](https://github.com/Suiticals/Suity-Bot/wiki/Fake-beard-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/989984477239476254.png width=20 height=20> [Waterskin](https://github.com/Suiticals/Suity-Bot/wiki/Waterskin-(Item)): 1
 

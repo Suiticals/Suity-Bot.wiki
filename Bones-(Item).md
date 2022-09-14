@@ -11,10 +11,10 @@ Item level: 1
 
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Lawless order](https://github.com/Suiticals/Suity-Bot/wiki/Lawless-order-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Illicit purloining](https://github.com/Suiticals/Suity-Bot/wiki/Illicit-purloining-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019318233301532733.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/680522608256614504.png width=20 height=20> [Steadfast slayer](https://github.com/Suiticals/Suity-Bot/wiki/Steadfast-slayer-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Kill-a-man-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Kill-a-man-(Research)) research
 
 ## Sources
 

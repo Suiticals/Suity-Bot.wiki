@@ -23,7 +23,7 @@ Time: 5 seconds
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 35
-* <img src=https://cdn.discordapp.com/emojis/709165375719342151.png width=20 height=20> [Glassblowing](https://github.com/Suiticals/Suity-Bot/wiki/Glassblowing-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318243611123743.png width=20 height=20> [Glassblowing](https://github.com/Suiticals/Suity-Bot/wiki/Glassblowing-(Research)) research completed.
 
 
 ## Uses
@@ -32,8 +32,8 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Spring sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winter sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772645982248.png width=20 height=20> [Autumn sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-juice-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/1013416017667555368.png width=20 height=20> [Dwarven stout](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-stout-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)) + 10,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
-* <img src=https://cdn.discordapp.com/emojis/1013416019055870042.png width=20 height=20> [Dwarven sulphur stout](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-sulphur-stout-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787000993178058774.png width=20 height=20> [Sulphur](https://github.com/Suiticals/Suity-Bot/wiki/Sulphur-(Item)) + 500 x <img src=https://cdn.discordapp.com/emojis/787000992998621206.png width=20 height=20> [Tokkul](https://github.com/Suiticals/Suity-Bot/wiki/Tokkul-(Item)) + 10,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+* <img src=https://cdn.discordapp.com/emojis/1013416017667555368.png width=20 height=20> [Dwarven stout](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-stout-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)) + 5,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+* <img src=https://cdn.discordapp.com/emojis/1013416019055870042.png width=20 height=20> [Dwarven sulphur stout](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-sulphur-stout-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/787000993467990046.png width=20 height=20> [Glass pitcher](https://github.com/Suiticals/Suity-Bot/wiki/Glass-pitcher-(Item)) + 1 x <img src=https://cdn.discordapp.com/emojis/787000993178058774.png width=20 height=20> [Sulphur](https://github.com/Suiticals/Suity-Bot/wiki/Sulphur-(Item)) + 500 x <img src=https://cdn.discordapp.com/emojis/787000992998621206.png width=20 height=20> [Tokkul](https://github.com/Suiticals/Suity-Bot/wiki/Tokkul-(Item)) + 5,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 ## Disassemble
 
@@ -52,3 +52,6 @@ There is a **90%** chance to roll a random component from the following:
 There is a **10%** chance to roll a random component from the following:
 
 * <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item))
+## Tags
+
+`Glass` 

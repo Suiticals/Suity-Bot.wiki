@@ -26,16 +26,16 @@ Time: 3 seconds
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 66
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert naturalist potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-naturalist-potions-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert survivalist potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-survivalist-potions-(Research)) research completed.
 
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Naturalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-overload-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Survivalist overload](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-overload-(Item)) recipe
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-naturalist-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-survivalist-potion-set-(Item)) recipe
 
 
 ## Consumable Buff

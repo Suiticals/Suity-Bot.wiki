@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item))
+<img src=https://cdn.discordapp.com/emojis/1019317744337944678.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item))
 
 ## Details
 
@@ -20,7 +20,7 @@ Time: 2 minutes
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 80
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019317744337944678.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 1

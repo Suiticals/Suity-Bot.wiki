@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some limestone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-limestone-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Mine some limestone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-limestone-(Research))
 
 Learn how to mine limestone and hand some in to complete the task.
 
@@ -15,5 +15,5 @@ Learn how to mine limestone and hand some in to complete the task.
 * <img src=https://cdn.discordapp.com/emojis/674023948912033820.png width=20 height=20> [Limestone](https://github.com/Suiticals/Suity-Bot/wiki/Limestone-(Item)): 3
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-lime-water-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-lime-water-(Research)) research
 

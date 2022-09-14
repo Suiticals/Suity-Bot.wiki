@@ -17,7 +17,7 @@ Time: 5 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/674023948912033820.png width=20 height=20> [Limestone](https://github.com/Suiticals/Suity-Bot/wiki/Limestone-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/675901869884702733.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019329968800546918.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 10
 
 #### Output
@@ -26,7 +26,7 @@ Time: 5 seconds
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 1
 * <img src=https://cdn.discordapp.com/emojis/674023948912033820.png width=20 height=20> [Quarry](https://github.com/Suiticals/Suity-Bot/wiki/Quarry-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318241606242324.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
 
 
 ## Uses
@@ -47,7 +47,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Adamant hammer](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317543204298792.png width=20 height=20> [Tanning](https://github.com/Suiticals/Suity-Bot/wiki/Tanning-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Imbuing runestones, again](https://github.com/Suiticals/Suity-Bot/wiki/Imbuing-runestones,-again-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-lime-water-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some lime water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-lime-water-(Research)) research
 

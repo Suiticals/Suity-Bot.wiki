@@ -17,6 +17,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786959340716163093.png width=20 height=20> [Chocolate saturday](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-saturday-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1019481910528966657.png width=20 height=20> [Strawberry daiquiri](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-daiquiri-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summerdown sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sq'irk-juice-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Springsheared sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sq'irk-juice-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winterwold sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-sq'irk-juice-(Item)) (guaranteed)

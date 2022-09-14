@@ -9,7 +9,7 @@ Item level: 53
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665791260120055809.png width=20 height=20> [Limpwurt plant](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782502975209474.png width=20 height=20> [Limpwurt root](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-root-(Item)) recipe
 
 ## Sources
 

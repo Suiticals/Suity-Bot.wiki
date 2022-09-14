@@ -12,13 +12,13 @@
 ## Sources
 
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787453825690763266.png width=20 height=20> [Bronze chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-helm-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1019317744337944678.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678339419333459968.png width=20 height=20> [Bronze chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainbody-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365220640751636.png width=20 height=20> [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platebody-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365236587495505.png width=20 height=20> [Bronze platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platelegs-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1019317774138490930.png width=20 height=20> [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platebody-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1019317792798937088.png width=20 height=20> [Bronze platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platelegs-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/678339438367211573.png width=20 height=20> [Bronze chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainskirt-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365254048251934.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item)) (rare)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/707365314190377071.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1019317817046220861.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1019317760788025375.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/660630415987703814.png width=20 height=20> [Bronze boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-boots-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749102853357589.png width=20 height=20> [Goblin mail](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-mail-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/661749002068557827.png width=20 height=20> [Goblin platebody](https://github.com/Suiticals/Suity-Bot/wiki/Goblin-platebody-(Item)) (rare)

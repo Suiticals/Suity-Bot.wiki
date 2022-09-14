@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Kill-a-man-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Kill-a-man-(Research))
 
 Learn how to kill a human and hand in their bones to complete the task.
 
@@ -6,7 +6,7 @@ Learn how to kill a human and hand in their bones to complete the task.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709166184381153371.png width=20 height=20> [Homicide](https://github.com/Suiticals/Suity-Bot/wiki/Homicide-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318231925801002.png width=20 height=20> [Homicide](https://github.com/Suiticals/Suity-Bot/wiki/Homicide-(Research)) research completed.
 
 
 ## Items Required
@@ -15,5 +15,5 @@ Learn how to kill a human and hand in their bones to complete the task.
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Lawless order](https://github.com/Suiticals/Suity-Bot/wiki/Lawless-order-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019318233301532733.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research
 

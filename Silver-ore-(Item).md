@@ -9,8 +9,8 @@ Item level: 28
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 105
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/708473302301016106.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Precious metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Precious-metallurgy-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019318338461114468.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317500338507927.png width=20 height=20> [Precious metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Precious-metallurgy-(Research)) research
 
 ## Sources
 

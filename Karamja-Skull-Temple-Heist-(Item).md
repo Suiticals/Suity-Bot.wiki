@@ -16,8 +16,8 @@ Time: 8 minutes, 20 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
-* <img src=https://cdn.discordapp.com/emojis/712618004432814117.png width=20 height=20> [Machete](https://github.com/Suiticals/Suity-Bot/wiki/Machete-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712618029539655711.png width=20 height=20> [Pirate hook](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-hook-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318353111818321.png width=20 height=20> [Machete](https://github.com/Suiticals/Suity-Bot/wiki/Machete-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318328566763623.png width=20 height=20> [Pirate hook](https://github.com/Suiticals/Suity-Bot/wiki/Pirate-hook-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/982622172826710047.png width=20 height=20> [Dragonkin register](https://github.com/Suiticals/Suity-Bot/wiki/Dragonkin-register-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/989987951410831411.png width=20 height=20> [Musa point supply crate](https://github.com/Suiticals/Suity-Bot/wiki/Musa-point-supply-crate-(Item)): 1
 

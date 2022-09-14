@@ -36,7 +36,15 @@ Time: 3 seconds
 * <img src=https://cdn.discordapp.com/emojis/663803477159444544.png width=20 height=20> [Raw catfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-catfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340643811340.png width=20 height=20> [Leaping trout](https://github.com/Suiticals/Suity-Bot/wiki/Leaping-trout-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Grown tiger prawn](https://github.com/Suiticals/Suity-Bot/wiki/Grown-tiger-prawn-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473113076990052.png width=20 height=20> [Grown great wolffish](https://github.com/Suiticals/Suity-Bot/wiki/Grown-great-wolffish-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473075852558336.png width=20 height=20> [Grown bluefin tuna](https://github.com/Suiticals/Suity-Bot/wiki/Grown-bluefin-tuna-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473084996124702.png width=20 height=20> [Grown white lobster](https://github.com/Suiticals/Suity-Bot/wiki/Grown-white-lobster-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473086174736464.png width=20 height=20> [Grown opah](https://github.com/Suiticals/Suity-Bot/wiki/Grown-opah-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473087764365312.png width=20 height=20> [Grown oarfish](https://github.com/Suiticals/Suity-Bot/wiki/Grown-oarfish-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473089161084928.png width=20 height=20> [Grown scarlet sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Grown-scarlet-sturgeon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473090683621387.png width=20 height=20> [Grown gouramis](https://github.com/Suiticals/Suity-Bot/wiki/Grown-gouramis-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research)) research
 
 ## Disassemble
 

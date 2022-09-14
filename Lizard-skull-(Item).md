@@ -12,7 +12,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Elder lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-lizard-chicken-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837585817640.png width=20 height=20> [Lizard chicken](https://github.com/Suiticals/Suity-Bot/wiki/Lizard-chicken-(Item)) (guaranteed)
 * <img src=https://cdn.discordapp.com/emojis/679064154426048514.png width=20 height=20> [Lizardman](https://github.com/Suiticals/Suity-Bot/wiki/Lizardman-(Monster)) kills (skinning loot)
 
 

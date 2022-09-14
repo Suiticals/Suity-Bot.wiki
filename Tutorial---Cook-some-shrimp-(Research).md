@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-shrimp-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-shrimp-(Research))
 
 Learn how to cook shrimp and hand some in to complete the task.
 
@@ -6,7 +6,7 @@ Learn how to cook shrimp and hand some in to complete the task.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Catch some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-shrimp-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Catch some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-shrimp-(Research)) research completed.
 
 
 ## Items Required
@@ -14,5 +14,5 @@ Learn how to cook shrimp and hand some in to complete the task.
 * <img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp-(Item)): 3
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fish some seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fish-some-seaweed-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Fish some seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fish-some-seaweed-(Research)) research
 

@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research))
 
 Learn how to make fishing bait to catch better fish.
 
@@ -6,7 +6,7 @@ Learn how to make fishing bait to catch better fish.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-minnow-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-minnow-(Research)) research completed.
 
 
 ## Items Required
@@ -14,5 +14,5 @@ Learn how to make fishing bait to catch better fish.
 * <img src=https://cdn.discordapp.com/emojis/663812701159555115.png width=20 height=20> [Fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-bait-(Item)): 3
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Catch some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-shrimp-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Catch some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-shrimp-(Research)) research
 

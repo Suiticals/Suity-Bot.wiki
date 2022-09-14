@@ -7,10 +7,30 @@ Item level: 3
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
-## Sources
+## Recipe
 
-* <img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=20 height=20> [Potato field](https://github.com/Suiticals/Suity-Bot/wiki/Potato-field-(Item)) recipe
+Time: 2 minutes, 40 seconds
 
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+
+Farming patch: <img src=https://cdn.discordapp.com/emojis/675521566402019333.png width=20 height=20> [Allotment](https://github.com/Suiticals/Suity-Bot/wiki/Allotment-(Patch))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 7
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/663137912245714959.png width=20 height=20> [Potato seed](https://github.com/Suiticals/Suity-Bot/wiki/Potato-seed-(Item)): 3
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/663138988059787306.png width=20 height=20> [Potato](https://github.com/Suiticals/Suity-Bot/wiki/Potato-(Item)): 2
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 3
+
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787695173730828318.png width=20 height=20> [Ranching potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-potion-set-(Item)) recipe
 
 ## Disassemble
 

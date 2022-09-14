@@ -7,7 +7,7 @@
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712443271338786818.png width=20 height=20> [Culinaromancer's chest](https://github.com/Suiticals/Suity-Bot/wiki/Culinaromancer's-chest-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317595079462983.png width=20 height=20> [Culinaromancer's chest](https://github.com/Suiticals/Suity-Bot/wiki/Culinaromancer's-chest-(Research)) research
 
 ## Sources
 

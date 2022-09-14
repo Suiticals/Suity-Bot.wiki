@@ -11,9 +11,9 @@ Item level: 50
 
 Time: 2 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 600
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 600
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/789924171114872863.png width=20 height=20> [Mystic thread](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-thread-(Item)): 2
@@ -24,7 +24,7 @@ Time: 2 minutes
 * <img src=https://cdn.discordapp.com/emojis/679137000842067988.png width=20 height=20> [Dark mystic hat](https://github.com/Suiticals/Suity-Bot/wiki/Dark-mystic-hat-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 50
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 50
 
 
 ## Equipment

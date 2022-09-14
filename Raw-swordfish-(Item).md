@@ -20,6 +20,12 @@ Time: 1 minute
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/663803111030128670.png width=20 height=20> [Raw swordfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-swordfish-(Item)): 1
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (83.39999999999999%)
+* <img src=https://cdn.discordapp.com/emojis/1019473086174736464.png width=20 height=20> [Opah](https://github.com/Suiticals/Suity-Bot/wiki/Opah-(Item)): 1 (16.6%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 50

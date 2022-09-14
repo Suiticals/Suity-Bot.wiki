@@ -9,7 +9,7 @@ Item level: 2
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663809258567106569.png width=20 height=20> [Wheat field](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-field-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663809258567106569.png width=20 height=20> [Wheat](https://github.com/Suiticals/Suity-Bot/wiki/Wheat-(Item)) recipe
 
 ## Sources
 

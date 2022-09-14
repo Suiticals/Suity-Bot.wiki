@@ -12,7 +12,7 @@ Item level: 40
 * <img src=https://cdn.discordapp.com/emojis/666892658723127316.png width=20 height=20> [Yew shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Yew-shortbow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Yew fire](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fire-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Yew arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Yew-arrow-shaft-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712612190649319495.png width=20 height=20> [Yew blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Yew-blackjack-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318350549090374.png width=20 height=20> [Yew blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Yew-blackjack-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786985712926195722.png width=20 height=20> [Yew funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Yew-funeral-pyre-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710828522995733.png width=20 height=20> [Teasing stick](https://github.com/Suiticals/Suity-Bot/wiki/Teasing-stick-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Yew fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Yew-fishing-rod-(Item)) recipe

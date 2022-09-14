@@ -12,7 +12,7 @@ Item level: 30
 * <img src=https://cdn.discordapp.com/emojis/666892594885820437.png width=20 height=20> [Maple shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Maple-shortbow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Maple fire](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fire-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Maple arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Maple-arrow-shaft-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712612172169084939.png width=20 height=20> [Maple blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Maple-blackjack-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318357163524209.png width=20 height=20> [Maple blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Maple-blackjack-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Maple fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Maple-fishing-rod-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678900756480.png width=20 height=20> [Adamant hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hatchet-(Item)) recipe
 

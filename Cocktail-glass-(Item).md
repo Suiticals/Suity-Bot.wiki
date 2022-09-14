@@ -35,6 +35,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/786959340274843680.png width=20 height=20> [Drunk dragon](https://github.com/Suiticals/Suity-Bot/wiki/Drunk-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340716163093.png width=20 height=20> [Chocolate saturday](https://github.com/Suiticals/Suity-Bot/wiki/Chocolate-saturday-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019481910528966657.png width=20 height=20> [Strawberry daiquiri](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-daiquiri-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246692065321.png width=20 height=20> [Purple rain](https://github.com/Suiticals/Suity-Bot/wiki/Purple-rain-(Item)) recipe

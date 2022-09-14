@@ -12,6 +12,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Elder-cheetah-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-(Item)) (guaranteed)
 
 

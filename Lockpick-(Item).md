@@ -28,7 +28,7 @@ Time: 1 minute
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712443271338786818.png width=20 height=20> [Cairn isle chest](https://github.com/Suiticals/Suity-Bot/wiki/Cairn-isle-chest-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317595079462983.png width=20 height=20> [Cairn isle chest](https://github.com/Suiticals/Suity-Bot/wiki/Cairn-isle-chest-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [HAM Hideout Heist](https://github.com/Suiticals/Suity-Bot/wiki/HAM-Hideout-Heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor Heist](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-Heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Al Kharid Palace Heist](https://github.com/Suiticals/Suity-Bot/wiki/Al-Kharid-Palace-Heist-(Item)) recipe

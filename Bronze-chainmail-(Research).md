@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/707365169168384000.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317607708500020.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research))
 
 <img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> This research unlocks the ability to smith bronze chainmail.
 

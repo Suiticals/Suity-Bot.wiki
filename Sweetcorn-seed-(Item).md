@@ -9,7 +9,7 @@ Item level: 9
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663139170889498630.png width=20 height=20> [Sweetcorn field](https://github.com/Suiticals/Suity-Bot/wiki/Sweetcorn-field-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663139170889498630.png width=20 height=20> [Sweetcorn](https://github.com/Suiticals/Suity-Bot/wiki/Sweetcorn-(Item)) recipe
 
 ## Sources
 

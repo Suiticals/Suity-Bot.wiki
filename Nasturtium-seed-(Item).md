@@ -9,7 +9,7 @@ Item level: 17
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665791210576805908.png width=20 height=20> [Nasturtium plant](https://github.com/Suiticals/Suity-Bot/wiki/Nasturtium-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782454358900784.png width=20 height=20> [Nasturtium](https://github.com/Suiticals/Suity-Bot/wiki/Nasturtium-(Item)) recipe
 
 ## Sources
 

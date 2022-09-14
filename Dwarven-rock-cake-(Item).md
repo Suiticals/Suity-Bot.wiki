@@ -11,6 +11,6 @@
 
 ## Sources
 
-*  [Dwarven rock cake](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-rock-cake-(Item))  sold in the [[Shop]] for  50,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+*  [Dwarven rock cake](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-rock-cake-(Item))  sold in the [[Shop]] for  5,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 

@@ -9,7 +9,7 @@ Item level: 20
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786963136556171274.png width=20 height=20> [Apple tree](https://github.com/Suiticals/Suity-Bot/wiki/Apple-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786963136556171274.png width=20 height=20> [Apple](https://github.com/Suiticals/Suity-Bot/wiki/Apple-(Item)) recipe
 
 ## Sources
 

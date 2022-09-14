@@ -11,9 +11,9 @@ Item level: 25
 
 Time: 1 minute
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 100
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 100
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/789924171408474112.png width=20 height=20> [Xerician fabric](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-fabric-(Item)): 1
@@ -24,7 +24,7 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/679745346611839060.png width=20 height=20> [Xerician boots](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-boots-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 25
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 25
 
 
 ## Equipment

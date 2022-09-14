@@ -11,6 +11,8 @@ This is an item object recipe and is not an obtainable item.
 Time: 3 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 2,500
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme potion compactor](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-potion-compactor-(Item)): 1

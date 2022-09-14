@@ -14,9 +14,9 @@ Item level: 15
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Elder fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-fremennik-yak-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Elder spirit yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-spirit-yak-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=20 height=20> [Elder sacred yak](https://github.com/Suiticals/Suity-Bot/wiki/Elder-sacred-yak-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786975772799664159.png width=20 height=20> [Fremennik yak](https://github.com/Suiticals/Suity-Bot/wiki/Fremennik-yak-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971910122242070.png width=20 height=20> [Spirit yak](https://github.com/Suiticals/Suity-Bot/wiki/Spirit-yak-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=20 height=20> [Sacred yak](https://github.com/Suiticals/Suity-Bot/wiki/Sacred-yak-(Item)) (guaranteed)
 * <img src=https://cdn.discordapp.com/emojis/679064028219179023.png width=20 height=20> [Yak](https://github.com/Suiticals/Suity-Bot/wiki/Yak-(Monster)) kills (skinning loot)
 
 

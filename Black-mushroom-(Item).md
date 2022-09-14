@@ -15,7 +15,7 @@ Time: 3 minutes
 
 Farming patch: <img src=https://cdn.discordapp.com/emojis/675521806240579614.png width=20 height=20> [Mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Mushroom-(Patch))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 50
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 50
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/855130952614412298.png width=20 height=20> [Black mushroom spore](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-spore-(Item)): 1
@@ -32,6 +32,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521806240579614.png
 
 ## Uses
 
+* <img src=https://cdn.discordapp.com/emojis/1019473129111834664.png width=20 height=20> [Shimmering honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Shimmering-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-artisan-potion-set-(Item)) recipe

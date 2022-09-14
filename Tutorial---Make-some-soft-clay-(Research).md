@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-soft-clay-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-soft-clay-(Research))
 
 Learn how to make soft clay and hand some in to complete the task.
 
@@ -6,8 +6,8 @@ Learn how to make soft clay and hand some in to complete the task.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some jugs of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-of-water-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-clay-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some jugs of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-of-water-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Mine some clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-clay-(Research)) research completed.
 
 
 ## Items Required

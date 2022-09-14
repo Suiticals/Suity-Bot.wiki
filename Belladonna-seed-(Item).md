@@ -9,7 +9,7 @@ Item level: 50
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/808814341654183938.png width=20 height=20> [Cave nightshade plant](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/808814341654183938.png width=20 height=20> [Cave nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade-(Item)) recipe
 
 ## Sources
 

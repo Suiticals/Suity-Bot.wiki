@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709166154161062162.png width=20 height=20> [Irrigation](https://github.com/Suiticals/Suity-Bot/wiki/Irrigation-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317474988130345.png width=20 height=20> [Irrigation](https://github.com/Suiticals/Suity-Bot/wiki/Irrigation-(Research))
 
 We have discovered that by relying on the weather that we are setting ourselves up for failure. With our newfound knowledge of creating aquaducts, we can divert water to our crops to sustain them.
 
@@ -7,7 +7,7 @@ We have discovered that by relying on the weather that we are setting ourselves 
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Agriculture](https://github.com/Suiticals/Suity-Bot/wiki/Agriculture-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709165937756209254.png width=20 height=20> [Aqueduct](https://github.com/Suiticals/Suity-Bot/wiki/Aqueduct-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318239945293844.png width=20 height=20> [Aqueduct](https://github.com/Suiticals/Suity-Bot/wiki/Aqueduct-(Research)) research completed.
 
 
 ## Unlocks

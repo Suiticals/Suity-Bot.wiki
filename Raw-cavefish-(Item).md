@@ -20,6 +20,12 @@ Time: 2 minutes, 50 seconds
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/838517995932352532.png width=20 height=20> [Raw cavefish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-cavefish-(Item)): 1
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (52.78%)
+* <img src=https://cdn.discordapp.com/emojis/1019473089161084928.png width=20 height=20> [Scarlet sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Scarlet-sturgeon-(Item)): 1 (47.22%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 77

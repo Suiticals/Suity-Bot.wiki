@@ -16,7 +16,7 @@ Time: 15 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 3
 
 #### Ingredients
-* <img src=https://cdn.discordapp.com/emojis/712611962504085524.png width=20 height=20> [Sheepskin](https://github.com/Suiticals/Suity-Bot/wiki/Sheepskin-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019325747049009313.png width=20 height=20> [Sheepskin](https://github.com/Suiticals/Suity-Bot/wiki/Sheepskin-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)): 1
 
 #### Output
@@ -24,13 +24,13 @@ Time: 15 seconds
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 15
-* <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318241606242324.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
 
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712437805451706428.png width=20 height=20> [Kebab seller](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-seller-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712439071284396045.png width=20 height=20> [Pollnivneach market stall](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-market-stall-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318227442073714.png width=20 height=20> [Kebab seller](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-seller-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318329846014014.png width=20 height=20> [Pollnivneach market stall](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-market-stall-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/989982598937841684.png width=20 height=20> [Menaphite thug](https://github.com/Suiticals/Suity-Bot/wiki/Menaphite-thug-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Al Kharid Palace Heist](https://github.com/Suiticals/Suity-Bot/wiki/Al-Kharid-Palace-Heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Pollnivneach Mayor's House Heist](https://github.com/Suiticals/Suity-Bot/wiki/Pollnivneach-Mayor's-House-Heist-(Item)) recipe

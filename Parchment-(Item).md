@@ -37,10 +37,13 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786713093924585513.png width=20 height=20> [Otto's herblore book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-herblore-book-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786713093924585513.png width=20 height=20> [Otto's ancient cavern book](https://github.com/Suiticals/Suity-Bot/wiki/Otto's-ancient-cavern-book-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787003258441957477.png width=20 height=20> [Granny potterington's will](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-will-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/808817057926742026.png width=20 height=20> [Book on dwarven engineering](https://github.com/Suiticals/Suity-Bot/wiki/Book-on-dwarven-engineering-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Book on game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Book-on-game-hunting-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Book on fur dressing](https://github.com/Suiticals/Suity-Bot/wiki/Book-on-fur-dressing-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/825808057598083104.png width=20 height=20> [Tower of life pamphlet](https://github.com/Suiticals/Suity-Bot/wiki/Tower-of-life-pamphlet-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/825799878969524275.png width=20 height=20> [Angler book](https://github.com/Suiticals/Suity-Bot/wiki/Angler-book-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/825799878969524275.png width=20 height=20> [Dwarven firemaking manual](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-firemaking-manual-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787682804447707156.png width=20 height=20> [Forcae's lost journal](https://github.com/Suiticals/Suity-Bot/wiki/Forcae's-lost-journal-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/808817057843642368.png width=20 height=20> [Consortium membership](https://github.com/Suiticals/Suity-Bot/wiki/Consortium-membership-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/825799878969524275.png width=20 height=20> [Dwarf multicannon manual](https://github.com/Suiticals/Suity-Bot/wiki/Dwarf-multicannon-manual-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/860931756000280606.png width=20 height=20> [Squeck juice recipe](https://github.com/Suiticals/Suity-Bot/wiki/Squeck-juice-recipe-(Item)) (guaranteed)
@@ -51,5 +54,6 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Mithril chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chain-recipe-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Adamant chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-recipe-(Item)) (rare)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Rune chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-recipe-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/808817057537851433.png width=20 height=20> [Secrets of the mine](https://github.com/Suiticals/Suity-Bot/wiki/Secrets-of-the-mine-(Item)) (rare)
 
 

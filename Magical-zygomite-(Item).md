@@ -11,11 +11,11 @@ Item level: 72
 
 Time: 4 hours, 10 minutes
 
-<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+<img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill))
 
 Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png width=20 height=20> [Medium paddock](https://github.com/Suiticals/Suity-Bot/wiki/Medium-paddock-(Patch))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 6,500
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 6,500
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Baby magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-magical-zygomite-(Item)): 1
@@ -25,11 +25,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787052384403718236.png
 * <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Magical-zygomite-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 72
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 72
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
-
-## Uses
-
-* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Elder magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-magical-zygomite-(Item)) recipe
 

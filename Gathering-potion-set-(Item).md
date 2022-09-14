@@ -11,12 +11,14 @@ This is an item object recipe and is not an obtainable item.
 Time: 3 seconds
 
 <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 25
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Potion compactor](https://github.com/Suiticals/Suity-Bot/wiki/Potion-compactor-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/1013449429732294656.png width=20 height=20> [Herb compactor](https://github.com/Suiticals/Suity-Bot/wiki/Herb-compactor-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/712612008905932810.png width=20 height=20> [Kebab](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318226364157982.png width=20 height=20> [Kebab](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/679067292616622178.png width=20 height=20> [Kebbit teeth](https://github.com/Suiticals/Suity-Bot/wiki/Kebbit-teeth-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/663813965138231300.png width=20 height=20> [Cod](https://github.com/Suiticals/Suity-Bot/wiki/Cod-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/665782381180878883.png width=20 height=20> [Marigold](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-(Item)): 1

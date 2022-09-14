@@ -9,7 +9,7 @@ Item level: 1
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax plant](https://github.com/Suiticals/Suity-Bot/wiki/Flax-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/666902513387175956.png width=20 height=20> [Flax](https://github.com/Suiticals/Suity-Bot/wiki/Flax-(Item)) recipe
 
 ## Sources
 

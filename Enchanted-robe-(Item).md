@@ -11,9 +11,9 @@ Item level: 60
 
 Time: 5 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 2,500
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 2,500
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/789924171408343060.png width=20 height=20> [Enchanted bauble](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-bauble-(Item)): 5
@@ -25,7 +25,7 @@ Time: 5 minutes
 * <img src=https://cdn.discordapp.com/emojis/789944334043971604.png width=20 height=20> [Enchanted robe](https://github.com/Suiticals/Suity-Bot/wiki/Enchanted-robe-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 60
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 60
 
 
 ## Equipment

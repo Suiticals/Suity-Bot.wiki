@@ -16,8 +16,8 @@ Time: 1 minute, 40 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712444649800859708.png width=20 height=20> [Hideout plans](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-plans-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712618141913710713.png width=20 height=20> [Hideout key](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-key-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318116037165216.png width=20 height=20> [Hideout plans](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-plans-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318104712560651.png width=20 height=20> [Hideout key](https://github.com/Suiticals/Suity-Bot/wiki/Hideout-key-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag-(Item)): 1

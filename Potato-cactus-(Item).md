@@ -15,7 +15,7 @@ Time: 5 minutes, 20 seconds
 
 Farming patch: <img src=https://cdn.discordapp.com/emojis/675521789065166848.png width=20 height=20> [Cactus](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-(Patch))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 105
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 105
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/855130952651898881.png width=20 height=20> [Potato cactus seed](https://github.com/Suiticals/Suity-Bot/wiki/Potato-cactus-seed-(Item)): 5

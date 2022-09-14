@@ -11,9 +11,9 @@ Item level: 35
 
 Time: 4 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 800
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 800
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/789927087371845682.png width=20 height=20> [Chaos druidic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-druidic-cloth-(Item)): 4
@@ -24,7 +24,7 @@ Time: 4 minutes
 * <img src=https://cdn.discordapp.com/emojis/679134147243147275.png width=20 height=20> [Elder chaos druid skirt](https://github.com/Suiticals/Suity-Bot/wiki/Elder-chaos-druid-skirt-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 35
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 35
 
 
 ## Equipment

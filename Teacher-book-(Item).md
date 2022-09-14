@@ -11,9 +11,9 @@ Item level: 55
 
 Time: 1 minute, 20 seconds
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 750
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 750
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/789924171022991361.png width=20 height=20> [Dusk cloth](https://github.com/Suiticals/Suity-Bot/wiki/Dusk-cloth-(Item)): 2
@@ -24,7 +24,7 @@ Time: 1 minute, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/789940140751454209.png width=20 height=20> [Teacher book](https://github.com/Suiticals/Suity-Bot/wiki/Teacher-book-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 55
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 55
 
 
 ## Equipment

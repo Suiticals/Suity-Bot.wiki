@@ -12,7 +12,7 @@ Item level: 20
 * <img src=https://cdn.discordapp.com/emojis/666892580864262155.png width=20 height=20> [Willow shortbow](https://github.com/Suiticals/Suity-Bot/wiki/Willow-shortbow-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Willow fire](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fire-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Willow arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Willow-arrow-shaft-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712612156880977970.png width=20 height=20> [Willow blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Willow-blackjack-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019329967336726628.png width=20 height=20> [Willow blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Willow-blackjack-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617809256468.png width=20 height=20> [Willow fishing rod](https://github.com/Suiticals/Suity-Bot/wiki/Willow-fishing-rod-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/836345678866284564.png width=20 height=20> [Mithril hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hatchet-(Item)) recipe
 

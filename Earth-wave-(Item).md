@@ -11,9 +11,9 @@ Item level: 70
 
 Time: 5 seconds
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 15
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 15
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/666404727218503691.png width=20 height=20> [Death rune](https://github.com/Suiticals/Suity-Bot/wiki/Death-rune-(Item)): 5
@@ -23,7 +23,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789986449759797249.png width=20 height=20> [Earth wave](https://github.com/Suiticals/Suity-Bot/wiki/Earth-wave-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 70
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 70
 
 
 ## Equipment

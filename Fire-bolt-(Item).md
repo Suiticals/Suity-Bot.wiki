@@ -11,9 +11,9 @@ Item level: 35
 
 Time: 5 seconds
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 8
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 8
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/666404571211497494.png width=20 height=20> [Chaos rune](https://github.com/Suiticals/Suity-Bot/wiki/Chaos-rune-(Item)): 5
@@ -23,7 +23,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789984727578705920.png width=20 height=20> [Fire bolt](https://github.com/Suiticals/Suity-Bot/wiki/Fire-bolt-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 35
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 35
 
 
 ## Equipment

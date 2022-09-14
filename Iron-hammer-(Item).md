@@ -19,7 +19,7 @@ Time: 2 minutes
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Bronze hammer](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-hammer-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron bar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-bar-(Item)): 1,000
-* <img src=https://cdn.discordapp.com/emojis/707365349791891528.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item)): 1,000
+* <img src=https://cdn.discordapp.com/emojis/1019318347852169278.png width=20 height=20> [Wool](https://github.com/Suiticals/Suity-Bot/wiki/Wool-(Item)): 1,000
 * <img src=https://cdn.discordapp.com/emojis/674023963713863700.png width=20 height=20> [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime-water-(Item)): 1,000
 
 #### Output

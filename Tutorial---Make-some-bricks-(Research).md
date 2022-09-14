@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some bricks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-bricks-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some bricks](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-bricks-(Research))
 
 Learn how to make bricks and hand them in to complete the task.
 

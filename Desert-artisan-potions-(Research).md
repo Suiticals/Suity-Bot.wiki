@@ -17,4 +17,5 @@
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-construction-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme fletching potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-fletching-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-smithing-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-invention-potion-(Item)) recipe
 

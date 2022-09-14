@@ -15,7 +15,7 @@ Time: 50 seconds
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 22
 
 #### Ingredients
-* <img src=https://cdn.discordapp.com/emojis/712614820322607104.png width=20 height=20> [Rolling pin](https://github.com/Suiticals/Suity-Bot/wiki/Rolling-pin-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318332828172368.png width=20 height=20> [Rolling pin](https://github.com/Suiticals/Suity-Bot/wiki/Rolling-pin-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/989986139500863508.png width=20 height=20> [Palace gossip](https://github.com/Suiticals/Suity-Bot/wiki/Palace-gossip-(Item)): 1

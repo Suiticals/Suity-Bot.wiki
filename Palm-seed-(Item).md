@@ -9,7 +9,7 @@ Item level: 78
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut-(Item)) recipe
 
 ## Sources
 

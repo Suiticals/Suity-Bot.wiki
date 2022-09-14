@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/712443271338786818.png width=20 height=20> [Culinaromancer's chest](https://github.com/Suiticals/Suity-Bot/wiki/Culinaromancer's-chest-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317595079462983.png width=20 height=20> [Culinaromancer's chest](https://github.com/Suiticals/Suity-Bot/wiki/Culinaromancer's-chest-(Research))
 
 <img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> This research unlocks gauntlets for sale in the shop.
 

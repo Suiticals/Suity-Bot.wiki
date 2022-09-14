@@ -11,7 +11,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971910571032646.png width=20 height=20> [Elder red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-red-dragon-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971910571032646.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Item)) (guaranteed)
 * <img src=https://cdn.discordapp.com/emojis/786599107236986931.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Monster)) kills (skinning loot)
 
 

@@ -20,6 +20,12 @@ Time: 1 minute
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/663813978857668609.png width=20 height=20> [Raw pike](https://github.com/Suiticals/Suity-Bot/wiki/Raw-pike-(Item)): 1
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (83.39999999999999%)
+* <img src=https://cdn.discordapp.com/emojis/1019473113076990052.png width=20 height=20> [Great wolffish](https://github.com/Suiticals/Suity-Bot/wiki/Great-wolffish-(Item)): 1 (16.6%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 25

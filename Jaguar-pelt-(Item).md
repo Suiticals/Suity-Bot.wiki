@@ -12,6 +12,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Elder-jaguar-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar-(Item)) (guaranteed)
 
 

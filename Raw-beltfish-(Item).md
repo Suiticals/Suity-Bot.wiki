@@ -23,6 +23,12 @@ Time: 1 minute
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=20 height=20> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item)): 16
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (78%)
+* <img src=https://cdn.discordapp.com/emojis/1019473089161084928.png width=20 height=20> [Scarlet sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Scarlet-sturgeon-(Item)): 1 (22%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 72

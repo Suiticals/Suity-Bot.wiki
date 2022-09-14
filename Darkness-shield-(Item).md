@@ -11,9 +11,9 @@ Item level: 30
 
 Time: 3 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 375
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 375
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/679067083891277826.png width=20 height=20> [Dark kebbit fur](https://github.com/Suiticals/Suity-Bot/wiki/Dark-kebbit-fur-(Item)): 3
@@ -24,7 +24,7 @@ Time: 3 minutes
 * <img src=https://cdn.discordapp.com/emojis/789949664539574272.png width=20 height=20> [Darkness shield](https://github.com/Suiticals/Suity-Bot/wiki/Darkness-shield-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 30
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 30
 
 
 ## Equipment

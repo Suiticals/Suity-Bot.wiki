@@ -12,5 +12,5 @@ The nomadic life is cyclical and with any cycle, we arrive at our original point
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)) skill
-* <img src=https://cdn.discordapp.com/emojis/709166154161062162.png width=20 height=20> [Irrigation](https://github.com/Suiticals/Suity-Bot/wiki/Irrigation-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317474988130345.png width=20 height=20> [Irrigation](https://github.com/Suiticals/Suity-Bot/wiki/Irrigation-(Research)) research
 

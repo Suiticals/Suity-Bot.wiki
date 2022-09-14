@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fruity-mush-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fruity-mush-(Research))
 
 Our animals require food to grow happy and healthy. What better to feed them than mush!
 
@@ -6,7 +6,7 @@ Our animals require food to grow happy and healthy. What better to feed them tha
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-veggie-mush-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-veggie-mush-(Research)) research completed.
 
 
 ## Items Required
@@ -14,5 +14,5 @@ Our animals require food to grow happy and healthy. What better to feed them tha
 * <img src=https://cdn.discordapp.com/emojis/786971910504185896.png width=20 height=20> [Fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-mush-(Item)): 1
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make flowery mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-flowery-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make flowery mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-flowery-mush-(Research)) research
 

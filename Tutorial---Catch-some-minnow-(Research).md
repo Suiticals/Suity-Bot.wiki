@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-minnow-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Catch some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-minnow-(Research))
 
 Learn how to catch fish and hand in raw minnows to complete the task.
 
@@ -15,5 +15,5 @@ Learn how to catch fish and hand in raw minnows to complete the task.
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Primitive cooking](https://github.com/Suiticals/Suity-Bot/wiki/Primitive-cooking-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709165937756209254.png width=20 height=20> [Aqueduct](https://github.com/Suiticals/Suity-Bot/wiki/Aqueduct-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019318239945293844.png width=20 height=20> [Aqueduct](https://github.com/Suiticals/Suity-Bot/wiki/Aqueduct-(Research)) research
 

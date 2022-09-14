@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/675901869884702733.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item))
+<img src=https://cdn.discordapp.com/emojis/1019329968800546918.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item))
 
 ## Details
 
@@ -17,16 +17,16 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/663809066296016909.png width=20 height=20> [Bucket](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-(Item)): 1
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/675901869884702733.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019329968800546918.png width=20 height=20> [Bucket of water](https://github.com/Suiticals/Suity-Bot/wiki/Bucket-of-water-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318241606242324.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
 
 
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/674023963713863700.png width=20 height=20> [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime-water-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some buckets of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-buckets-of-water-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some buckets of water](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-buckets-of-water-(Research)) research
 
 ## Disassemble
 

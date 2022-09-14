@@ -2,11 +2,11 @@
 
 Our squabbles descended into chaos, people began to loot each other.
 
-<img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> This research unlocks **Pickpocketing**. Humanoid enemies can be pickpocketed when idling combat for extra loot rolls.
+<img src=https://cdn.discordapp.com/emojis/845074530165981194.png width=20 height=20> This research unlocks Pickpocketing. Humanoid enemies can be pickpocketed when idling combat for extra loot rolls.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Kill-a-man-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Kill a man](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Kill-a-man-(Research)) research completed.
 
 
 ## Items Required

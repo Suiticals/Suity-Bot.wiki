@@ -7,19 +7,35 @@ Item level: 58
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Recipe
+
+Time: 13 minutes, 20 seconds
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+
+Farming patch: <img src=https://cdn.discordapp.com/emojis/675521758857789473.png width=20 height=20> [Fruit tree](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-tree-(Patch))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 1,167
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/787681514363027476.png width=20 height=20> [Lemon seed](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-seed-(Item)): 5
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-(Item)): 10
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 58
+
+
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Fruit blast](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-blast-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340707905546.png width=20 height=20> [Pineapple punch](https://github.com/Suiticals/Suity-Bot/wiki/Pineapple-punch-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340607242260.png width=20 height=20> [Wizard blizzard](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-blizzard-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786959340636209183.png width=20 height=20> [Blurberry special](https://github.com/Suiticals/Suity-Bot/wiki/Blurberry-special-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019481910528966657.png width=20 height=20> [Strawberry daiquiri](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-daiquiri-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246571216896.png width=20 height=20> [Pink fizz](https://github.com/Suiticals/Suity-Bot/wiki/Pink-fizz-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246969413642.png width=20 height=20> [Lemon sour](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-sour-(Item)) recipe
-
-## Sources
-
-* <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon tree](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-tree-(Item)) recipe
-
 
 ## Disassemble
 

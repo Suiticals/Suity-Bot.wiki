@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-ore-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-ore-(Research))
 
 Learn how to mine ore and hand in copper and tin ore to complete the task.
 
@@ -6,7 +6,7 @@ Learn how to mine ore and hand in copper and tin ore to complete the task.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709166113619181591.png width=20 height=20> [Prospecting](https://github.com/Suiticals/Suity-Bot/wiki/Prospecting-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318238707990548.png width=20 height=20> [Prospecting](https://github.com/Suiticals/Suity-Bot/wiki/Prospecting-(Research)) research completed.
 
 
 ## Items Required
@@ -18,5 +18,5 @@ Learn how to mine ore and hand in copper and tin ore to complete the task.
 * <img src=https://cdn.discordapp.com/emojis/787004086087450624.png width=20 height=20> [Furnace](https://github.com/Suiticals/Suity-Bot/wiki/Furnace-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/661749250643722240.png width=20 height=20> [Gem cutting](https://github.com/Suiticals/Suity-Bot/wiki/Gem-cutting-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/674023948912033820.png width=20 height=20> [Quarry](https://github.com/Suiticals/Suity-Bot/wiki/Quarry-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-clay-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Mine some clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-clay-(Research)) research
 

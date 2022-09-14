@@ -2,7 +2,7 @@
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318233301532733.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research completed.
 
 
 ## Stats
@@ -19,7 +19,7 @@
 #### Slayer Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level required to be assigned as a Slayer task: 1
-* <img src=https://cdn.discordapp.com/emojis/707368051946815599.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318233301532733.png width=20 height=20> [Skinning](https://github.com/Suiticals/Suity-Bot/wiki/Skinning-(Research)) research completed.
 ## Loot
 
 #### Loot

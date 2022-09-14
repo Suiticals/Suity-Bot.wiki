@@ -15,15 +15,15 @@
 
 ## Sources
 
+* <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Lion](https://github.com/Suiticals/Suity-Bot/wiki/Lion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/985460910246207488.png width=20 height=20> [Simon templeton](https://github.com/Suiticals/Suity-Bot/wiki/Simon-templeton-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741247007162458.png width=20 height=20> [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-mummy-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266515476521.png width=20 height=20> [Acadia funeral pyre](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-funeral-pyre-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246885920809.png width=20 height=20> [Canopic jar](https://github.com/Suiticals/Suity-Bot/wiki/Canopic-jar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Affluent soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Affluent-soul-obelisk-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Elder lion](https://github.com/Suiticals/Suity-Bot/wiki/Elder-lion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Elder panther](https://github.com/Suiticals/Suity-Bot/wiki/Elder-panther-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Elder-cheetah-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Elder snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Elder-snow-leopard-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Panther](https://github.com/Suiticals/Suity-Bot/wiki/Panther-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952753348608.png width=20 height=20> [Corrupted worker](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-worker-(Monster)) kills (guaranteed loot)
 * <img src=https://cdn.discordapp.com/emojis/855130952770256946.png width=20 height=20> [Corrupted scorpion](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-scorpion-(Monster)) kills (guaranteed loot)
 * <img src=https://cdn.discordapp.com/emojis/855130952483995679.png width=20 height=20> [Corrupted scarab](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-scarab-(Monster)) kills (guaranteed loot)

@@ -9,7 +9,7 @@ Item level: 11
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665791170231664690.png width=20 height=20> [Marigold plant](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782381180878883.png width=20 height=20> [Marigold](https://github.com/Suiticals/Suity-Bot/wiki/Marigold-(Item)) recipe
 
 ## Sources
 

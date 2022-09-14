@@ -2,7 +2,7 @@
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Enchant-imphide-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Enchant-imphide-(Research)) research completed.
 
 
 ## Equipment
@@ -166,5 +166,5 @@ Skill<br>Requirements|Item|Slot|Stats|Buff
 
 Research|Skill<br>Requirements
 -|-
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Learn to use magic](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Learn-to-use-magic-(Research))|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 2<br>
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Learn to use magic](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Learn-to-use-magic-(Research))|<img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> 2<br>
 

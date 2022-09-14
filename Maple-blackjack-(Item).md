@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/712612172169084939.png width=20 height=20> [Maple blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Maple-blackjack-(Item))
+<img src=https://cdn.discordapp.com/emojis/1019318357163524209.png width=20 height=20> [Maple blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Maple-blackjack-(Item))
 
 ## Details
 
@@ -19,7 +19,7 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/665782113970421760.png width=20 height=20> [Maple logs](https://github.com/Suiticals/Suity-Bot/wiki/Maple-logs-(Item)): 1
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/712612172169084939.png width=20 height=20> [Maple blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Maple-blackjack-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318357163524209.png width=20 height=20> [Maple blackjack](https://github.com/Suiticals/Suity-Bot/wiki/Maple-blackjack-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 10
@@ -27,5 +27,5 @@ Time: 30 seconds
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712441537660977169.png width=20 height=20> [Reldo](https://github.com/Suiticals/Suity-Bot/wiki/Reldo-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318331523731587.png width=20 height=20> [Reldo](https://github.com/Suiticals/Suity-Bot/wiki/Reldo-(Item)) recipe
 

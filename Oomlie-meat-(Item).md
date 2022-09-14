@@ -12,6 +12,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Elder oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Elder-oomlie-chicken-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837883613184.png width=20 height=20> [Oomlie chicken](https://github.com/Suiticals/Suity-Bot/wiki/Oomlie-chicken-(Item)) (guaranteed)
 
 

@@ -7,7 +7,7 @@ The wizards at the tower have learned that by harnessing negative energy, negati
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)): 31
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-air-runes-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-air-runes-(Research)) research completed.
 
 
 ## Items Required
@@ -16,5 +16,5 @@ The wizards at the tower have learned that by harnessing negative energy, negati
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/666404477175201813.png width=20 height=20> [Body rune](https://github.com/Suiticals/Suity-Bot/wiki/Body-rune-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make body runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-body-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make body runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-body-runes-(Research)) research
 

@@ -11,9 +11,9 @@ Item level: 35
 
 Time: 1 minute, 20 seconds
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 400
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 400
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/666408861866917888.png width=20 height=20> [Splitbark](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-(Item)): 2
@@ -24,7 +24,7 @@ Time: 1 minute, 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/789949945562136586.png width=20 height=20> [Splitbark wand](https://github.com/Suiticals/Suity-Bot/wiki/Splitbark-wand-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 35
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 35
 
 
 ## Equipment

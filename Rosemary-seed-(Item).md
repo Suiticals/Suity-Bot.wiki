@@ -9,7 +9,7 @@ Item level: 12
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665791192189108244.png width=20 height=20> [Rosemary plant](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782410293542966.png width=20 height=20> [Rosemary](https://github.com/Suiticals/Suity-Bot/wiki/Rosemary-(Item)) recipe
 
 ## Sources
 

@@ -41,7 +41,7 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 3](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-3-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 600
+* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 300
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

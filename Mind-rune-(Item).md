@@ -65,7 +65,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789940140755779614.png width=20 height=20> [Wizard book](https://github.com/Suiticals/Suity-Bot/wiki/Wizard-book-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140742541392.png width=20 height=20> [Spider silk wand](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140763512894.png width=20 height=20> [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-orb-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make mind runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-mind-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make mind runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-mind-runes-(Research)) research
 
 ## Disassemble
 

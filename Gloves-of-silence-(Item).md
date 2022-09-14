@@ -38,12 +38,12 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712440359535509525.png width=20 height=20> [Thessalia's fine clothes](https://github.com/Suiticals/Suity-Bot/wiki/Thessalia's-fine-clothes-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712441559983063051.png width=20 height=20> [Gnome](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712443095190601788.png width=20 height=20> [Knight of Ardougne](https://github.com/Suiticals/Suity-Bot/wiki/Knight-of-Ardougne-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712443126274588734.png width=20 height=20> [Clock tower](https://github.com/Suiticals/Suity-Bot/wiki/Clock-tower-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712440255609045002.png width=20 height=20> [Ardougne Hero](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Hero-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712443159665180792.png width=20 height=20> [Ardougne Paladin](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Paladin-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318343938871347.png width=20 height=20> [Thessalia's fine clothes](https://github.com/Suiticals/Suity-Bot/wiki/Thessalia's-fine-clothes-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318009510244463.png width=20 height=20> [Gnome](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318230772363313.png width=20 height=20> [Knight of Ardougne](https://github.com/Suiticals/Suity-Bot/wiki/Knight-of-Ardougne-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317846251163679.png width=20 height=20> [Clock tower](https://github.com/Suiticals/Suity-Bot/wiki/Clock-tower-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317649278238780.png width=20 height=20> [Ardougne Hero](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Hero-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317664373538896.png width=20 height=20> [Ardougne Paladin](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Paladin-(Item)) recipe
 
 ## Disassemble
 

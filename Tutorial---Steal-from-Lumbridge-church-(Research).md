@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Steal from Lumbridge church](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Steal-from-Lumbridge-church-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Steal from Lumbridge church](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Steal-from-Lumbridge-church-(Research))
 
 Learn how to idle steal and hand in Silvthril symbols to complete the task.
 
@@ -14,5 +14,5 @@ Learn how to idle steal and hand in Silvthril symbols to complete the task.
 * <img src=https://cdn.discordapp.com/emojis/982618833246376018.png width=20 height=20> [Silvthril symbol](https://github.com/Suiticals/Suity-Bot/wiki/Silvthril-symbol-(Item)): 3
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Notorious-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Notorious-(Research)) research
 

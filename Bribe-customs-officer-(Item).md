@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/712440255609045002.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item))
+<img src=https://cdn.discordapp.com/emojis/1019317679552741437.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item))
 
 ## Details
 

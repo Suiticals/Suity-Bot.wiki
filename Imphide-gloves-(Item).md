@@ -11,9 +11,9 @@ Item level: 1
 
 Time: 1 minute
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 30
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 30
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/666407332036476951.png width=20 height=20> [Imphide](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-(Item)): 1
@@ -24,7 +24,7 @@ Time: 1 minute
 * <img src=https://cdn.discordapp.com/emojis/666407221248393256.png width=20 height=20> [Imphide gloves](https://github.com/Suiticals/Suity-Bot/wiki/Imphide-gloves-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 1
 
 
 ## Equipment

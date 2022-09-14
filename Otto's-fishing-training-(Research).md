@@ -6,7 +6,7 @@
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 31
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle heist planning](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-heist-planning-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fish some seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fish-some-seaweed-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Fish some seaweed](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fish-some-seaweed-(Research)) research completed.
 
 
 ## Items Required

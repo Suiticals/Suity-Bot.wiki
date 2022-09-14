@@ -9,7 +9,7 @@ Item level: 1
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 75
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/707365169168384000.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317607708500020.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research
 
 ## Sources
 

@@ -2,7 +2,7 @@
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709166184381153371.png width=20 height=20> [Homicide](https://github.com/Suiticals/Suity-Bot/wiki/Homicide-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318231925801002.png width=20 height=20> [Homicide](https://github.com/Suiticals/Suity-Bot/wiki/Homicide-(Research)) research completed.
 
 
 ## Equipment

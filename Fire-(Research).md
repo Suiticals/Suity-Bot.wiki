@@ -6,7 +6,7 @@ We discovered that the timber burned to produce heat.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Chop-some-logs-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Chop-some-logs-(Research)) research completed.
 
 
 ## Items Required
@@ -16,5 +16,5 @@ We discovered that the timber burned to produce heat.
 
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Primitive cooking](https://github.com/Suiticals/Suity-Bot/wiki/Primitive-cooking-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make a fire](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-a-fire-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make a fire](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-a-fire-(Research)) research
 

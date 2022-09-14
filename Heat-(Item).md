@@ -15,13 +15,13 @@
 * <img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Shrimp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660626044457320468.png width=20 height=20> [Anchovies](https://github.com/Suiticals/Suity-Bot/wiki/Anchovies-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787453825690763266.png width=20 height=20> [Bronze chain helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-helm-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317744337944678.png width=20 height=20> [Bronze full helm](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-full-helm-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678339419333459968.png width=20 height=20> [Bronze chainbody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainbody-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707365220640751636.png width=20 height=20> [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platebody-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707365236587495505.png width=20 height=20> [Bronze platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platelegs-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317774138490930.png width=20 height=20> [Bronze platebody](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platebody-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317792798937088.png width=20 height=20> [Bronze platelegs](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platelegs-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678339438367211573.png width=20 height=20> [Bronze chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainskirt-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707365254048251934.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707365314190377071.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317817046220861.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317760788025375.png width=20 height=20> [Bronze kiteshield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-kiteshield-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660630415987703814.png width=20 height=20> [Bronze boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-boots-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660630245543510050.png width=20 height=20> [Bronze scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-scimitar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/661749024914800689.png width=20 height=20> [Meat](https://github.com/Suiticals/Suity-Bot/wiki/Meat-(Item)) recipe
@@ -127,8 +127,8 @@
 * <img src=https://cdn.discordapp.com/emojis/678343716032741404.png width=20 height=20> [Mithril chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-chain-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/679746044094971946.png width=20 height=20> [Adamant chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-gloves-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678344636976070667.png width=20 height=20> [Rune chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chain-gloves-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/708473302301016106.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Gold bar](https://github.com/Suiticals/Suity-Bot/wiki/Gold-bar-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318338461114468.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317500338507927.png width=20 height=20> [Gold bar](https://github.com/Suiticals/Suity-Bot/wiki/Gold-bar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/989986943616028672.png width=20 height=20> [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-grapple-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991156703262.png width=20 height=20> [Fruity gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-gnomebowl-(Item)) recipe
@@ -149,9 +149,9 @@
 * <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1012748429358809170.png width=20 height=20> [Karambwan](https://github.com/Suiticals/Suity-Bot/wiki/Karambwan-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013416010742771752.png width=20 height=20> [Rune ceremonial sword](https://github.com/Suiticals/Suity-Bot/wiki/Rune-ceremonial-sword-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130440853815316.png width=20 height=20> [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019318237487440003.png width=20 height=20> [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787004086087450624.png width=20 height=20> [Furnace](https://github.com/Suiticals/Suity-Bot/wiki/Furnace-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make a fire](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-a-fire-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make a fire](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-a-fire-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/824750620439216139.png width=20 height=20> [Dwarven furnace](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-furnace-(Research)) research
 
 ## Sources

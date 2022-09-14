@@ -14,6 +14,8 @@
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Large paddock](https://github.com/Suiticals/Suity-Bot/wiki/Large-paddock-(Patch)) farming patch
+* <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [The Great Gats-Bee](https://github.com/Suiticals/Suity-Bot/wiki/The-Great-Gats-Bee-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019215510174445658.png width=20 height=20> [Bigger fish to fry](https://github.com/Suiticals/Suity-Bot/wiki/Bigger-fish-to-fry-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Cow](https://github.com/Suiticals/Suity-Bot/wiki/Cow-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/786975773047128115.png width=20 height=20> [Yak](https://github.com/Suiticals/Suity-Bot/wiki/Yak-(Collection)) collection
 * <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Dragon](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-(Collection)) collection

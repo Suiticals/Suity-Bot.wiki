@@ -12,7 +12,7 @@
 
 * <img src=https://cdn.discordapp.com/emojis/855135585596604467.png width=20 height=20> [Imperial district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-reputation-(Item)): 500,000
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 750,000
-* <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 3,000,000
+* <img src=https://cdn.discordapp.com/emojis/1019318361894694922.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 3,000,000
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/855134874968391680.png width=20 height=20> [Pyramid plunder](https://github.com/Suiticals/Suity-Bot/wiki/Pyramid-plunder-(Item)) recipe

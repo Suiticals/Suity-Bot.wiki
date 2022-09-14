@@ -17,7 +17,7 @@ Time: 5 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318042737516645.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/989990369670344714.png width=20 height=20> [Jug of wine](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-wine-(Item)): 1
@@ -28,7 +28,7 @@ Time: 5 seconds
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712440255609045002.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317679552741437.png width=20 height=20> [Bribe customs officer](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-customs-officer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787695773454303242.png width=20 height=20> [Smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-potion-set-(Item)) recipe
 

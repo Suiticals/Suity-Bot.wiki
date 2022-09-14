@@ -12,7 +12,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Elder vanilla cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-vanilla-cow-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Elder harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Elder-harlequin-cow-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837653057577.png width=20 height=20> [Vanilla cow](https://github.com/Suiticals/Suity-Bot/wiki/Vanilla-cow-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837741006858.png width=20 height=20> [Harlequin cow](https://github.com/Suiticals/Suity-Bot/wiki/Harlequin-cow-(Item)) (guaranteed)
 
 

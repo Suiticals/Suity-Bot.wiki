@@ -28,7 +28,7 @@ Time: 2 minutes
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 40
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 40
 * <img src=https://cdn.discordapp.com/emojis/824750617754075186.png width=20 height=20> [Pickaxes](https://github.com/Suiticals/Suity-Bot/wiki/Pickaxes-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/707365135244591164.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317512229355542.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research completed.
 
 
 ## Equipment

@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Enchant-imphide-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Enchant-imphide-(Research))
 
 Learn how to enchant armour.
 
@@ -6,12 +6,12 @@ Learn how to enchant armour.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 2
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 2
 * <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Research)) research completed.
 
 
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/557347303082688513.png width=20 height=20> [Magic](https://github.com/Suiticals/Suity-Bot/wiki/Magic-(Skill)) skill
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Learn to use magic](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Learn-to-use-magic-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Learn to use magic](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Learn-to-use-magic-(Research)) research
 

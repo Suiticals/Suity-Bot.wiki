@@ -9,7 +9,7 @@ Item level: 38
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 135
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Gold bar](https://github.com/Suiticals/Suity-Bot/wiki/Gold-bar-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317500338507927.png width=20 height=20> [Gold bar](https://github.com/Suiticals/Suity-Bot/wiki/Gold-bar-(Item)) recipe
 
 ## Sources
 

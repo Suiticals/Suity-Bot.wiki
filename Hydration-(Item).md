@@ -12,7 +12,15 @@
 * <img src=https://cdn.discordapp.com/emojis/663803500865781774.png width=20 height=20> [Catfish](https://github.com/Suiticals/Suity-Bot/wiki/Catfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803441285693450.png width=20 height=20> [Beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Beltfish-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Grown tiger prawn](https://github.com/Suiticals/Suity-Bot/wiki/Grown-tiger-prawn-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473113076990052.png width=20 height=20> [Grown great wolffish](https://github.com/Suiticals/Suity-Bot/wiki/Grown-great-wolffish-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473075852558336.png width=20 height=20> [Grown bluefin tuna](https://github.com/Suiticals/Suity-Bot/wiki/Grown-bluefin-tuna-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473084996124702.png width=20 height=20> [Grown white lobster](https://github.com/Suiticals/Suity-Bot/wiki/Grown-white-lobster-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473086174736464.png width=20 height=20> [Grown opah](https://github.com/Suiticals/Suity-Bot/wiki/Grown-opah-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473087764365312.png width=20 height=20> [Grown oarfish](https://github.com/Suiticals/Suity-Bot/wiki/Grown-oarfish-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473089161084928.png width=20 height=20> [Grown scarlet sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Grown-scarlet-sturgeon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473090683621387.png width=20 height=20> [Grown gouramis](https://github.com/Suiticals/Suity-Bot/wiki/Grown-gouramis-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266426347560.png width=20 height=20> [Lamp of the Djinn](https://github.com/Suiticals/Suity-Bot/wiki/Lamp-of-the-Djinn-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266390302720.png width=20 height=20> [Ghul lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ghul-lamp-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266503286844.png width=20 height=20> [Ifrit lamp](https://github.com/Suiticals/Suity-Bot/wiki/Ifrit-lamp-(Item)) recipe
@@ -93,6 +101,7 @@
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden City of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-City-of-Menaphos-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Menaphos regal division](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-regal-division-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [The Golden Palace of Menaphos](https://github.com/Suiticals/Suity-Bot/wiki/The-Golden-Palace-of-Menaphos-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019215510174445658.png width=20 height=20> [Bigger fish to fry](https://github.com/Suiticals/Suity-Bot/wiki/Bigger-fish-to-fry-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/855130952753348608.png width=20 height=20> [Corrupted worker](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-worker-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855130952770256946.png width=20 height=20> [Corrupted scorpion](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-scorpion-(Monster)) kills
 * <img src=https://cdn.discordapp.com/emojis/855130952483995679.png width=20 height=20> [Corrupted scarab](https://github.com/Suiticals/Suity-Bot/wiki/Corrupted-scarab-(Monster)) kills

@@ -12,7 +12,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Elder brown rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-brown-rabbit-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Elder Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Jackalope-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Brown-rabbit-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Jackalope-(Item)) (guaranteed)
 
 

@@ -20,6 +20,12 @@ Time: 4 minutes
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/663803282572967946.png width=20 height=20> [Raw shark](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shark-(Item)): 1
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (62.5%)
+* <img src=https://cdn.discordapp.com/emojis/1019473089161084928.png width=20 height=20> [Scarlet sturgeon](https://github.com/Suiticals/Suity-Bot/wiki/Scarlet-sturgeon-(Item)): 1 (37.5%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 76

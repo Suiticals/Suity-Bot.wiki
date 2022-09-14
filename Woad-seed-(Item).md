@@ -9,7 +9,7 @@ Item level: 19
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665791247763374080.png width=20 height=20> [Woad plant](https://github.com/Suiticals/Suity-Bot/wiki/Woad-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782476899221504.png width=20 height=20> [Woad leaf](https://github.com/Suiticals/Suity-Bot/wiki/Woad-leaf-(Item)) recipe
 
 ## Sources
 

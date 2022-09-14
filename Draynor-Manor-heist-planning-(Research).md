@@ -14,7 +14,7 @@ Plan a heist on Draynor Manor.
 
 * <img src=https://cdn.discordapp.com/emojis/786703772806021120.png width=20 height=20> [HAM loot bag](https://github.com/Suiticals/Suity-Bot/wiki/HAM-loot-bag-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 500
-* <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 300
+* <img src=https://cdn.discordapp.com/emojis/1019318361894694922.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 300
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Draynor Manor Heist](https://github.com/Suiticals/Suity-Bot/wiki/Draynor-Manor-Heist-(Item)) recipe

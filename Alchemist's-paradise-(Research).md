@@ -11,7 +11,7 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel girder](https://github.com/Suiticals/Suity-Bot/wiki/Steel-girder-(Item)): 1,000
-* <img src=https://cdn.discordapp.com/emojis/708862917340037154.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)): 600
+* <img src=https://cdn.discordapp.com/emojis/1015004367973257266.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)): 600
 * <img src=https://cdn.discordapp.com/emojis/1015954383881637929.png width=20 height=20> [Teak plank](https://github.com/Suiticals/Suity-Bot/wiki/Teak-plank-(Item)): 800
 * <img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item)): 30,000
 * <img src=https://cdn.discordapp.com/emojis/786706363812020254.png width=20 height=20> [Frozen splinter](https://github.com/Suiticals/Suity-Bot/wiki/Frozen-splinter-(Item)): 1

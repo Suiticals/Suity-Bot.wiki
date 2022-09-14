@@ -22,6 +22,12 @@ Time: 1 minute
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/663803343000436769.png width=20 height=20> [Raw desert sole](https://github.com/Suiticals/Suity-Bot/wiki/Raw-desert-sole-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=20 height=20> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item)): 16
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (83.39999999999999%)
+* <img src=https://cdn.discordapp.com/emojis/1019473086174736464.png width=20 height=20> [Opah](https://github.com/Suiticals/Suity-Bot/wiki/Opah-(Item)): 1 (16.6%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 52

@@ -29,3 +29,6 @@ Time: 1 second
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 60
 
 
+## Tags
+
+`Glass` 

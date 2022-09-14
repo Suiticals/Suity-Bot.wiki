@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Catch some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-shrimp-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Catch some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Catch-some-shrimp-(Research))
 
 Learn how to catch shrimp using fishing bait and hand in raw shrimp to complete the task.
 
@@ -6,7 +6,7 @@ Learn how to catch shrimp using fishing bait and hand in raw shrimp to complete 
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some fishing bait](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-fishing-bait-(Research)) research completed.
 
 
 ## Items Required
@@ -14,5 +14,5 @@ Learn how to catch shrimp using fishing bait and hand in raw shrimp to complete 
 * <img src=https://cdn.discordapp.com/emojis/660625978665599006.png width=20 height=20> [Raw shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Raw-shrimp-(Item)): 3
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-shrimp-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-shrimp-(Research)) research
 

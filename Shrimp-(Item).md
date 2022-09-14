@@ -36,10 +36,10 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/681160726743744565.png width=20 height=20> [Consumable 3](https://github.com/Suiticals/Suity-Bot/wiki/Consumable-3-(Slot))
 #### Equipment Stats
 
-* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 2
+* <img src=https://cdn.discordapp.com/emojis/798690609446912010.png width=20 height=20> Hitpoints healed: 4
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-shrimp-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Cook some shrimp](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-shrimp-(Research)) research
 
 ## Disassemble
 

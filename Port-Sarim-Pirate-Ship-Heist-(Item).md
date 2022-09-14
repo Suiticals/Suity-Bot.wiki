@@ -17,7 +17,7 @@ Time: 5 minutes
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/989986346066124820.png width=20 height=20> [Ship ledger](https://github.com/Suiticals/Suity-Bot/wiki/Ship-ledger-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712614738663571526.png width=20 height=20> [Karamjan rum](https://github.com/Suiticals/Suity-Bot/wiki/Karamjan-rum-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318143107215380.png width=20 height=20> [Karamjan rum](https://github.com/Suiticals/Suity-Bot/wiki/Karamjan-rum-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/989993298313760819.png width=20 height=20> [Orange](https://github.com/Suiticals/Suity-Bot/wiki/Orange-(Item)): 1
 
 #### Output

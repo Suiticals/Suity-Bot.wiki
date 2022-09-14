@@ -18,7 +18,7 @@ Time: 1 minute, 40 seconds
 * <img src=https://cdn.discordapp.com/emojis/679122306043346974.png width=20 height=20> [Davy kebbit hat](https://github.com/Suiticals/Suity-Bot/wiki/Davy-kebbit-hat-(Item)): 1
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/712618004432814117.png width=20 height=20> [Machete](https://github.com/Suiticals/Suity-Bot/wiki/Machete-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318353111818321.png width=20 height=20> [Machete](https://github.com/Suiticals/Suity-Bot/wiki/Machete-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)): 46

@@ -39,7 +39,7 @@ This item is equippable in the following slots:
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/985459698658586624.png width=20 height=20> [Tai bwo tribesman](https://github.com/Suiticals/Suity-Bot/wiki/Tai-bwo-tribesman-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/712443209451831386.png width=20 height=20> [Brimhaven pirate](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-pirate-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317732497428531.png width=20 height=20> [Brimhaven pirate](https://github.com/Suiticals/Suity-Bot/wiki/Brimhaven-pirate-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/985460399044448326.png width=20 height=20> [Ship yard](https://github.com/Suiticals/Suity-Bot/wiki/Ship-yard-(Item)) recipe
 
 ## Disassemble

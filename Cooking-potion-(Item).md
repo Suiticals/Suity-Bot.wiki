@@ -30,11 +30,11 @@ Time: 3 seconds
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-naturalist-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-survivalist-potion-set-(Item)) recipe
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-potion-set-(Item)) recipe
 
 
 ## Consumable Buff

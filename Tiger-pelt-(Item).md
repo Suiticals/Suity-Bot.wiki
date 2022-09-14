@@ -12,6 +12,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/857741246977277962.png width=20 height=20> [Elder tiger](https://github.com/Suiticals/Suity-Bot/wiki/Elder-tiger-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/857741246977277962.png width=20 height=20> [Tiger](https://github.com/Suiticals/Suity-Bot/wiki/Tiger-(Item)) (guaranteed)
 
 

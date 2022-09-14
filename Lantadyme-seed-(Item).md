@@ -9,7 +9,7 @@ Item level: 69
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663137275160297492.png width=20 height=20> [Lantadyme plant](https://github.com/Suiticals/Suity-Bot/wiki/Lantadyme-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663137275160297492.png width=20 height=20> [Grimy lantadyme](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-lantadyme-(Item)) recipe
 
 ## Sources
 

@@ -11,6 +11,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Elder snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Elder-snow-leopard-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-(Item)) (guaranteed)
 
 

@@ -7,7 +7,7 @@ We've mastered the use of clay to create far subtler creations than from tools o
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)): 5
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-soft-clay-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-soft-clay-(Research)) research completed.
 
 
 ## Items Required

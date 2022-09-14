@@ -11,6 +11,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Elder winterwold sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-winterwold-sheep-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold sheep](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-sheep-(Item)) (guaranteed)
 
 

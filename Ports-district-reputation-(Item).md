@@ -21,7 +21,7 @@
 * <img src=https://cdn.discordapp.com/emojis/663803500865781774.png width=20 height=20> [Catfish](https://github.com/Suiticals/Suity-Bot/wiki/Catfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803402937171970.png width=20 height=20> [Raw beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-beltfish-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/663803441285693450.png width=20 height=20> [Beltfish](https://github.com/Suiticals/Suity-Bot/wiki/Beltfish-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Palm tree](https://github.com/Suiticals/Suity-Bot/wiki/Palm-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786963136505839646.png width=20 height=20> [Coconut](https://github.com/Suiticals/Suity-Bot/wiki/Coconut-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266678792222.png width=20 height=20> [Harboured soul obelisk](https://github.com/Suiticals/Suity-Bot/wiki/Harboured-soul-obelisk-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660629008228286496.png width=20 height=20> [Cedarwood tree](https://github.com/Suiticals/Suity-Bot/wiki/Cedarwood-tree-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952635383828.png width=20 height=20> [Cactus spine](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-spine-(Item)) recipe
@@ -31,9 +31,9 @@
 * <img src=https://cdn.discordapp.com/emojis/855130952563687505.png width=20 height=20> [Black mushroom](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855130952568668201.png width=20 height=20> [Black mushroom ink](https://github.com/Suiticals/Suity-Bot/wiki/Black-mushroom-ink-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741247027085323.png width=20 height=20> [Aloe](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246977277962.png width=20 height=20> [Elder tiger](https://github.com/Suiticals/Suity-Bot/wiki/Elder-tiger-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Elder cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Elder-cheetah-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Elder snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Elder-snow-leopard-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246977277962.png width=20 height=20> [Tiger](https://github.com/Suiticals/Suity-Bot/wiki/Tiger-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-(Item)) recipe
 *  [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/855136391696482314.png width=20 height=20> [Menaphos reputation](https://github.com/Suiticals/Suity-Bot/wiki/Menaphos-reputation-(Item))
 *  [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item))  sold in the [[Shop]] for  10 x <img src=https://cdn.discordapp.com/emojis/855135585596604467.png width=20 height=20> [Imperial district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Imperial-district-reputation-(Item))
 *  [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item))  sold in the [[Shop]] for  10 x <img src=https://cdn.discordapp.com/emojis/855135585627013150.png width=20 height=20> [Merchant district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Merchant-district-reputation-(Item))

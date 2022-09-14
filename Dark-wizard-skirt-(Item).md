@@ -11,9 +11,9 @@ Item level: 5
 
 Time: 4 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 160
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 160
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/786985712741384212.png width=20 height=20> [Black wool](https://github.com/Suiticals/Suity-Bot/wiki/Black-wool-(Item)): 4
@@ -24,7 +24,7 @@ Time: 4 minutes
 * <img src=https://cdn.discordapp.com/emojis/789981238563700776.png width=20 height=20> [Dark wizard skirt](https://github.com/Suiticals/Suity-Bot/wiki/Dark-wizard-skirt-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 5
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 5
 
 
 ## Equipment

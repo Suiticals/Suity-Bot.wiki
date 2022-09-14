@@ -9,7 +9,7 @@ Item level: 52
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberry-bush-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782582809460746.png width=20 height=20> [Dwellberries](https://github.com/Suiticals/Suity-Bot/wiki/Dwellberries-(Item)) recipe
 
 ## Sources
 

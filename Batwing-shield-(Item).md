@@ -11,9 +11,9 @@ Item level: 20
 
 Time: 3 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 255
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 255
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/666408806103777281.png width=20 height=20> [Batwing](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-(Item)): 3
@@ -24,7 +24,7 @@ Time: 3 minutes
 * <img src=https://cdn.discordapp.com/emojis/789940140789071882.png width=20 height=20> [Batwing shield](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-shield-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 20
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 20
 
 
 ## Equipment

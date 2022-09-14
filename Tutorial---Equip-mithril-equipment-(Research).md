@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip mithril equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-mithril-equipment-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip mithril equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-mithril-equipment-(Research))
 
 It's time to upgrade your gear. Smith mithril equipment and equip it to complete the task.
 
@@ -15,5 +15,5 @@ It's time to upgrade your gear. Smith mithril equipment and equip it to complete
 
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/707365135244591164.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317512229355542.png width=20 height=20> [Adamant metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-metalworking-(Research)) research
 

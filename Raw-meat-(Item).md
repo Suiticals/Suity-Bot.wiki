@@ -26,8 +26,8 @@ Item level: 1
 * <img src=https://cdn.discordapp.com/emojis/678358732261949440.png width=20 height=20> [Desert devil](https://github.com/Suiticals/Suity-Bot/wiki/Desert-devil-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/678358380196134913.png width=20 height=20> [Feral kebbits](https://github.com/Suiticals/Suity-Bot/wiki/Feral-kebbits-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunting](https://github.com/Suiticals/Suity-Bot/wiki/Hunting-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709165907846365274.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Skin a rat](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Skin-a-rat-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019318234756960306.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Skin a rat](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Skin-a-rat-(Research)) research
 
 ## Sources
 

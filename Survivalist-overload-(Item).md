@@ -15,6 +15,7 @@ Time: 3 seconds
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Potion reservoir](https://github.com/Suiticals/Suity-Bot/wiki/Potion-reservoir-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme agility potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-agility-potion-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme slayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-slayer-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme prayer potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-prayer-potion-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-firemaking-potion-(Item)): 1
@@ -36,7 +37,9 @@ This item grants a temporary buff using the `.use` command.
 * <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill)) level boost: **12**
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) level boost: **12**
 * <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) level boost: **12**
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)) level boost: **12**
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Firemaking](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-(Skill)) speed: **120%**
 * <img src=https://cdn.discordapp.com/emojis/557347157867495445.png width=20 height=20> [Agility](https://github.com/Suiticals/Suity-Bot/wiki/Agility-(Skill)) speed: **120%**
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) speed: **120%**
 * <img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) speed: **120%**
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)) speed: **120%**

@@ -30,7 +30,7 @@ Time: 1 minute
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712440199661224027.png width=20 height=20> [Castle scout](https://github.com/Suiticals/Suity-Bot/wiki/Castle-scout-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019317831701123072.png width=20 height=20> [Castle scout](https://github.com/Suiticals/Suity-Bot/wiki/Castle-scout-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Varrock Library Heist](https://github.com/Suiticals/Suity-Bot/wiki/Varrock-Library-Heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Ardougne Castle Heist](https://github.com/Suiticals/Suity-Bot/wiki/Ardougne-Castle-Heist-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786707088701259826.png width=20 height=20> [Wizard's guild heist](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-heist-(Item)) recipe

@@ -9,7 +9,7 @@ Item level: 56
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786963136515276820.png width=20 height=20> [Curry tree](https://github.com/Suiticals/Suity-Bot/wiki/Curry-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786963136515276820.png width=20 height=20> [Curry leaf](https://github.com/Suiticals/Suity-Bot/wiki/Curry-leaf-(Item)) recipe
 
 ## Sources
 

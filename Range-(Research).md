@@ -6,7 +6,7 @@ We are becoming more advanced and our basic daily routines should become easier,
 
 * <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Primitive cooking](https://github.com/Suiticals/Suity-Bot/wiki/Primitive-cooking-(Research)) research completed.
 * <img src=https://cdn.discordapp.com/emojis/582634804256702530.png width=20 height=20> [Iron metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Iron-metalworking-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-minnow-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Cook some minnow](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-minnow-(Research)) research completed.
 
 
 ## Unlocks

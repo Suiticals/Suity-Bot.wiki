@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Run laps](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Run-laps-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Run laps](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Run-laps-(Research))
 
 Learn how to traverse agility courses and gain momentum to complete the task.
 
@@ -6,7 +6,7 @@ Learn how to traverse agility courses and gain momentum to complete the task.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709165907846365274.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318234756960306.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research completed.
 
 
 ## Items Required

@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make a fire](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-a-fire-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make a fire](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-a-fire-(Research))
 
 Learn how to make a fire and hand in heat to complete the task.
 
@@ -14,5 +14,5 @@ Learn how to make a fire and hand in heat to complete the task.
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 10
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130440853815316.png width=20 height=20> [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019318237487440003.png width=20 height=20> [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln-(Research)) research
 

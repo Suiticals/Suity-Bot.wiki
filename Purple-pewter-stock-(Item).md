@@ -4,9 +4,9 @@
 
 * [ ] This item cannot be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
-* <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item)): 50
+* <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item)): 47
 ## Sources
 
-*  [Purple pewter stock](https://github.com/Suiticals/Suity-Bot/wiki/Purple-pewter-stock-(Item))  sold in the [[Shop]] for  50 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+*  [Purple pewter stock](https://github.com/Suiticals/Suity-Bot/wiki/Purple-pewter-stock-(Item))  sold in the [[Shop]] for  47 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 

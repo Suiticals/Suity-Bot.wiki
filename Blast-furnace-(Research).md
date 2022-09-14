@@ -6,7 +6,7 @@ We have harnessed the power of fire! Not only can we construct furnaces capable 
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-steel-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-steel-equipment-(Research)) research completed.
 
 
 ## Unlocks
@@ -18,5 +18,5 @@ We have harnessed the power of fire! Not only can we construct furnaces capable 
 * <img src=https://cdn.discordapp.com/emojis/663135573531426816.png width=20 height=20> [Soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Soda-ash-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1014997857050304642.png width=20 height=20> [Glass](https://github.com/Suiticals/Suity-Bot/wiki/Glass-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-metalworking-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-soda-ash-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Cook some soda ash](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Cook-some-soda-ash-(Research)) research
 

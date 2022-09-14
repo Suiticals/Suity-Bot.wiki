@@ -9,7 +9,7 @@ Item level: 24
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663135714103263262.png width=20 height=20> [Tarromin plant](https://github.com/Suiticals/Suity-Bot/wiki/Tarromin-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663135714103263262.png width=20 height=20> [Grimy tarromin](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-tarromin-(Item)) recipe
 
 ## Sources
 

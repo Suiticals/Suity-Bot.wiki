@@ -23,6 +23,12 @@ Time: 1 minute
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/663803477159444544.png width=20 height=20> [Raw catfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-catfish-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/855135585252802621.png width=20 height=20> [Ports district reputation](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-reputation-(Item)): 16
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (80.56%)
+* <img src=https://cdn.discordapp.com/emojis/1019473086174736464.png width=20 height=20> [Opah](https://github.com/Suiticals/Suity-Bot/wiki/Opah-(Item)): 1 (19.439999999999998%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 58

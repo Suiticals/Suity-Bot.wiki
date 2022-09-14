@@ -7,15 +7,30 @@ Item level: 10
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Recipe
+
+Time: 4 minutes
+
+<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+
+Farming patch: <img src=https://cdn.discordapp.com/emojis/675521730080407573.png width=20 height=20> [Bush](https://github.com/Suiticals/Suity-Bot/wiki/Bush-(Patch))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 19.5
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/665793005357236224.png width=20 height=20> [Poison ivy seed](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-seed-(Item)): 2
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 10
+
+
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/989997436107886692.png width=20 height=20> [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-artisan-potion-set-(Item)) recipe
-
-## Sources
-
-* <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berry bush](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berry-bush-(Item)) recipe
-
 
 ## Disassemble
 

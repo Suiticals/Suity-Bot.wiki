@@ -7,7 +7,7 @@ Say goodbye to the Iron Age; we have entered the Steel Age! Our tools, weapons, 
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 10
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-iron-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-iron-equipment-(Research)) research completed.
 
 
 ## Items Required
@@ -31,6 +31,6 @@ Say goodbye to the Iron Age; we have entered the Steel Age! Our tools, weapons, 
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Steel-manufacturing-factory-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665310879587500033.png width=20 height=20> [Steel chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-chainmail-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-steel-equipment-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip steel equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-steel-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665310900026212352.png width=20 height=20> [Steel platemail](https://github.com/Suiticals/Suity-Bot/wiki/Steel-platemail-(Collection)) collection
 

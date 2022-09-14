@@ -6,8 +6,8 @@
 
 * <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)): 50
 * <img src=https://cdn.discordapp.com/emojis/680522608256614504.png width=20 height=20> [Steadfast slayer](https://github.com/Suiticals/Suity-Bot/wiki/Steadfast-slayer-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch oak arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-oak-arrow-shafts-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/708474560537952378.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Fletch oak arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-oak-arrow-shafts-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317556898713650.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research)) research completed.
 
 
 ## Items Required

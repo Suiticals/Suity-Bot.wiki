@@ -2,7 +2,7 @@
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/707365169168384000.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317607708500020.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research completed.
 
 
 ## Collection
@@ -12,4 +12,4 @@
 * <img src=https://cdn.discordapp.com/emojis/678339438367211573.png width=20 height=20> [Bronze chainskirt](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainskirt-(Item))
 * <img src=https://cdn.discordapp.com/emojis/678339468750618624.png width=20 height=20> [Bronze chain gloves](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-gloves-(Item))
 * <img src=https://cdn.discordapp.com/emojis/678339453458055171.png width=20 height=20> [Bronze chain boots](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chain-boots-(Item))
-* <img src=https://cdn.discordapp.com/emojis/707365254048251934.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item))
+* <img src=https://cdn.discordapp.com/emojis/1019317817046220861.png width=20 height=20> [Bronze sq shield](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-sq-shield-(Item))

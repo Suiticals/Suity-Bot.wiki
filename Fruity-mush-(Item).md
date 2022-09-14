@@ -9,25 +9,19 @@
 
 * <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White lamb](https://github.com/Suiticals/Suity-Bot/wiki/White-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [White sheep](https://github.com/Suiticals/Suity-Bot/wiki/White-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837623566386.png width=20 height=20> [Elder white sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-white-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Black lamb](https://github.com/Suiticals/Suity-Bot/wiki/Black-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Black-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837341892639.png width=20 height=20> [Elder black sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-black-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Summerdown lamb](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Summerdown sheep](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837505732629.png width=20 height=20> [Elder summerdown sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-summerdown-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Springsheared lamb](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Springsheared sheep](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Elder springsheared sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-springsheared-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold lamb](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Winterwold sheep](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837560782879.png width=20 height=20> [Elder winterwold sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-winterwold-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced lamb](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced sheep](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Elder fallfaced sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-fallfaced-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Golden-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Elder golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Elder-golden-sheep-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fruity-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fruity-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [The Great Gats-Bee](https://github.com/Suiticals/Suity-Bot/wiki/The-Great-Gats-Bee-(Research)) research
 
 ## Sources
 
@@ -38,7 +32,7 @@
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782644352745483.png width=20 height=20> [Jangerberries](https://github.com/Suiticals/Suity-Bot/wiki/Jangerberries-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782670890106880.png width=20 height=20> [Whiteberries](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberries-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/665782688682344461.png width=20 height=20> [Poison ivy berries](https://github.com/Suiticals/Suity-Bot/wiki/Poison-ivy-berries-(Item)) (guaranteed)
-* `.disassemble` <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1019318042737516645.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Summer sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772570746940.png width=20 height=20> [Spring sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-(Item)) (guaranteed)
 * `.disassemble` <img src=https://cdn.discordapp.com/emojis/786703772503506944.png width=20 height=20> [Winter sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-(Item)) (guaranteed)

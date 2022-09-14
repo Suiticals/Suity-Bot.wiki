@@ -16,10 +16,10 @@ Time: 7 minutes, 30 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/982616294102798366.png width=20 height=20> [Lockpick](https://github.com/Suiticals/Suity-Bot/wiki/Lockpick-(Item)): 2
-* <img src=https://cdn.discordapp.com/emojis/712616862071914599.png width=20 height=20> [Wrench](https://github.com/Suiticals/Suity-Bot/wiki/Wrench-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712616882187796491.png width=20 height=20> [Knight's crest](https://github.com/Suiticals/Suity-Bot/wiki/Knight's-crest-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712616901351571486.png width=20 height=20> [Hero's crest](https://github.com/Suiticals/Suity-Bot/wiki/Hero's-crest-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/712617969833869333.png width=20 height=20> [Paladin's crest](https://github.com/Suiticals/Suity-Bot/wiki/Paladin's-crest-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318349446000691.png width=20 height=20> [Wrench](https://github.com/Suiticals/Suity-Bot/wiki/Wrench-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318351803191316.png width=20 height=20> [Knight's crest](https://github.com/Suiticals/Suity-Bot/wiki/Knight's-crest-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318070608674926.png width=20 height=20> [Hero's crest](https://github.com/Suiticals/Suity-Bot/wiki/Hero's-crest-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318362821640203.png width=20 height=20> [Paladin's crest](https://github.com/Suiticals/Suity-Bot/wiki/Paladin's-crest-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/989986943616028672.png width=20 height=20> [Mithril grapple](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-grapple-(Item)): 1
 
 #### Output

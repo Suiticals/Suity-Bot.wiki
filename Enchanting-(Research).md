@@ -6,7 +6,7 @@ The wizards at the tower have managed to enchant materials using runes to create
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-soul-runes-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-soul-runes-(Research)) research completed.
 
 
 ## Items Required
@@ -18,6 +18,6 @@ The wizards at the tower have managed to enchant materials using runes to create
 * <img src=https://cdn.discordapp.com/emojis/674023905068843008.png width=20 height=20> [Stone block](https://github.com/Suiticals/Suity-Bot/wiki/Stone-block-(Item)): 150
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)) skill
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Enchant-imphide-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)) skill
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Enchant imphide](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Enchant-imphide-(Research)) research
 

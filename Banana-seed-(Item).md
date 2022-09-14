@@ -9,7 +9,7 @@ Item level: 31
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786963136548438086.png width=20 height=20> [Banana tree](https://github.com/Suiticals/Suity-Bot/wiki/Banana-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786963136548438086.png width=20 height=20> [Banana](https://github.com/Suiticals/Suity-Bot/wiki/Banana-(Item)) recipe
 
 ## Sources
 

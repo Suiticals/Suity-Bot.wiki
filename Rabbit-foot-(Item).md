@@ -12,7 +12,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Elder Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Rellekkan-cream-rabbit-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Elder Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Jackalope-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-rabbit-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Jackalope-(Item)) (guaranteed)
 
 

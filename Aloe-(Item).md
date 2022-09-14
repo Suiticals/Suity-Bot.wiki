@@ -15,7 +15,7 @@ Time: 5 minutes, 15 seconds
 
 Farming patch: <img src=https://cdn.discordapp.com/emojis/675521608047263814.png width=20 height=20> [Flower](https://github.com/Suiticals/Suity-Bot/wiki/Flower-(Patch))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 65
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 65
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/857741246961156156.png width=20 height=20> [Aloe seed](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-seed-(Item)): 3
@@ -32,6 +32,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521608047263814.png
 
 ## Uses
 
+* <img src=https://cdn.discordapp.com/emojis/1019473129111834664.png width=20 height=20> [Shimmering honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Shimmering-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741247007162458.png width=20 height=20> [Ritual mummy](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-mummy-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme smithing potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-smithing-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-artisan-potion-set-(Item)) recipe

@@ -20,12 +20,13 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709165966818541598.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709165375719342151.png width=20 height=20> [Glassblowing](https://github.com/Suiticals/Suity-Bot/wiki/Glassblowing-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318241606242324.png width=20 height=20> [Cistern](https://github.com/Suiticals/Suity-Bot/wiki/Cistern-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318243611123743.png width=20 height=20> [Glassblowing](https://github.com/Suiticals/Suity-Bot/wiki/Glassblowing-(Research)) research completed.
 
 
 ## Uses
 
+* <img src=https://cdn.discordapp.com/emojis/787695173730828318.png width=20 height=20> [Ranching potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787689029395152907.png width=20 height=20> [Firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Firemaking-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-potion-(Item)) recipe
@@ -63,7 +64,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-potion-set-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-potion-set-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709170689080557629.png width=20 height=20> [Apothecary](https://github.com/Suiticals/Suity-Bot/wiki/Apothecary-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317532072611910.png width=20 height=20> [Apothecary](https://github.com/Suiticals/Suity-Bot/wiki/Apothecary-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Alchemist's paradise](https://github.com/Suiticals/Suity-Bot/wiki/Alchemist's-paradise-(Research)) research
 
 ## Sources

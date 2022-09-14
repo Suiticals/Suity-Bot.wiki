@@ -18,5 +18,5 @@ We need to lay the infrastructure of constant improvement so we can focus our ef
 * <img src=https://cdn.discordapp.com/emojis/663809131844468738.png width=20 height=20> [Jug of water](https://github.com/Suiticals/Suity-Bot/wiki/Jug-of-water-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron girder](https://github.com/Suiticals/Suity-Bot/wiki/Iron-girder-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/583379214976417808.png width=20 height=20> [Steel manufacturing factory](https://github.com/Suiticals/Suity-Bot/wiki/Steel-manufacturing-factory-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some jugs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-jugs-(Research)) research
 

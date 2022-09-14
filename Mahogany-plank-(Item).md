@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/708862917340037154.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item))
+<img src=https://cdn.discordapp.com/emojis/1015004367973257266.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item))
 
 ## Details
 
@@ -19,11 +19,11 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/582634804277805076.png width=20 height=20> [Mahogany logs](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-logs-(Item)): 3
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/708862917340037154.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1015004367973257266.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)): 55
-* <img src=https://cdn.discordapp.com/emojis/709170713679888384.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317487931752589.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research completed.
 
 
 ## Uses
@@ -35,6 +35,7 @@ Time: 30 seconds
 * <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Sami's large pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-large-pen-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787053054289641493.png width=20 height=20> [Sami's breeding pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-breeding-pen-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Alchemist's paradise](https://github.com/Suiticals/Suity-Bot/wiki/Alchemist's-paradise-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [The Great Gats-Bee](https://github.com/Suiticals/Suity-Bot/wiki/The-Great-Gats-Bee-(Research)) research
 
 ## Disassemble
 

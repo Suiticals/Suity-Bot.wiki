@@ -28,7 +28,7 @@ Time: 10 seconds
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Naturalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Naturalist-potion-set-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Survivalist-potion-set-(Item)) recipe
 
 ## Disassemble
 

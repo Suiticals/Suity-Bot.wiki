@@ -11,7 +11,7 @@
 ## Items Required
 
 * <img src=https://cdn.discordapp.com/emojis/824710823628243044.png width=20 height=20> [Angler fishing net](https://github.com/Suiticals/Suity-Bot/wiki/Angler-fishing-net-(Item)): 1
-* <img src=https://cdn.discordapp.com/emojis/708862917340037154.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)): 5,000
+* <img src=https://cdn.discordapp.com/emojis/1015004367973257266.png width=20 height=20> [Mahogany plank](https://github.com/Suiticals/Suity-Bot/wiki/Mahogany-plank-(Item)): 5,000
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/824710823356268644.png width=20 height=20> [Raw manta ray](https://github.com/Suiticals/Suity-Bot/wiki/Raw-manta-ray-(Item)) recipe

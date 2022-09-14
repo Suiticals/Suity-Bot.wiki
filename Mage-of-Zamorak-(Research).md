@@ -8,7 +8,7 @@ A mysterious mage claims to hold knowledge of the abyss and makes you an offer t
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)): 31
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)): 10
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-soul-runes-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-soul-runes-(Research)) research completed.
 
 
 ## Items Required

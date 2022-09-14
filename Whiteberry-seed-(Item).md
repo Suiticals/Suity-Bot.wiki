@@ -9,7 +9,7 @@ Item level: 16
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/665782670890106880.png width=20 height=20> [Whiteberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberry-bush-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/665782670890106880.png width=20 height=20> [Whiteberries](https://github.com/Suiticals/Suity-Bot/wiki/Whiteberries-(Item)) recipe
 
 ## Sources
 

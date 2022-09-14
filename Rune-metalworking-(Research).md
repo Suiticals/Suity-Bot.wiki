@@ -7,7 +7,7 @@ We are the masters of efficiency now. Once we were bound to limitations, but tho
 ## Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 40
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip adamant equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-adamant-equipment-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip adamant equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-adamant-equipment-(Research)) research completed.
 
 
 ## Items Required
@@ -29,6 +29,6 @@ We are the masters of efficiency now. Once we were bound to limitations, but tho
 * <img src=https://cdn.discordapp.com/emojis/836345678673346592.png width=20 height=20> [Rune hatchet](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hatchet-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/665787366685933607.png width=20 height=20> [Rune chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-chainmail-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip rune equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-rune-equipment-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip rune equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-rune-equipment-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/665787381667987456.png width=20 height=20> [Rune platemail](https://github.com/Suiticals/Suity-Bot/wiki/Rune-platemail-(Collection)) collection
 

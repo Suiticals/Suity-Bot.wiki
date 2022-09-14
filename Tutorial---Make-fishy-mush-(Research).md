@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fishy-mush-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make fishy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fishy-mush-(Research))
 
 Our animals require food to grow happy and healthy. What better to feed them than mush!
 
@@ -6,7 +6,7 @@ Our animals require food to grow happy and healthy. What better to feed them tha
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make meaty mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-meaty-mush-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make meaty mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-meaty-mush-(Research)) research completed.
 
 
 ## Items Required

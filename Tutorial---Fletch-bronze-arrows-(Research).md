@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-bronze-arrows-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-bronze-arrows-(Research))
 
 Learn how to fletch bronze arrows.
 
@@ -6,7 +6,7 @@ Learn how to fletch bronze arrows.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-arrow-shafts-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Fletch arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-arrow-shafts-(Research)) research completed.
 * <img src=https://cdn.discordapp.com/emojis/582634804575600640.png width=20 height=20> [Metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Metallurgy-(Research)) research completed.
 
 
@@ -15,5 +15,5 @@ Learn how to fletch bronze arrows.
 * <img src=https://cdn.discordapp.com/emojis/666892695708499979.png width=20 height=20> [Bronze arrow](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-arrow-(Item)): 10
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-bronze-arrows-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-bronze-arrows-(Research)) research
 

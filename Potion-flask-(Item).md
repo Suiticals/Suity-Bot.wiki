@@ -30,6 +30,7 @@ Time: 5 seconds
 
 ## Uses
 
+* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme ranching potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-ranching-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme firemaking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-firemaking-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-cooking-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Extreme crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-crafting-potion-(Item)) recipe

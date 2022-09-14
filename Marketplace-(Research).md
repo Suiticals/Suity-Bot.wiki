@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/708474560537952378.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317556898713650.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research))
 
 Establishing a marketplace will facilitate the exchange of goods. Merchants from other realms may come to visit and set up shop to trade their wares.
 
@@ -17,6 +17,7 @@ Establishing a marketplace will facilitate the exchange of goods. Merchants from
 * <img src=https://cdn.discordapp.com/emojis/582640888446976002.png width=20 height=20> [Iron girder](https://github.com/Suiticals/Suity-Bot/wiki/Iron-girder-(Item)): 300
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Notorious-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Animal domestication](https://github.com/Suiticals/Suity-Bot/wiki/Animal-domestication-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Notorious](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Notorious-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/797619677353607188.png width=20 height=20> [Broader fletching](https://github.com/Suiticals/Suity-Bot/wiki/Broader-fletching-(Research)) research
 

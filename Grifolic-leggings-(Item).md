@@ -11,9 +11,9 @@ Item level: 50
 
 Time: 4 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 1,200
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 1,200
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/789924171407687700.png width=20 height=20> [Grifolic flake](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-flake-(Item)): 4
@@ -24,7 +24,7 @@ Time: 4 minutes
 * <img src=https://cdn.discordapp.com/emojis/679137144337334284.png width=20 height=20> [Grifolic leggings](https://github.com/Suiticals/Suity-Bot/wiki/Grifolic-leggings-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 50
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 50
 * <img src=https://cdn.discordapp.com/emojis/679064128442204172.png width=20 height=20> [Polypore dungeon](https://github.com/Suiticals/Suity-Bot/wiki/Polypore-dungeon-(Research)) research completed.
 
 

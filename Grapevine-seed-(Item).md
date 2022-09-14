@@ -6,10 +6,10 @@ Item level: 23
 
 * [x] This item can be traded on the Grand Exchange.
 * [x] This item can be sold to the [[Shop]] for the following:
-* <img src=https://cdn.discordapp.com/emojis/712437622378856478.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 15
+* <img src=https://cdn.discordapp.com/emojis/1019318361894694922.png width=20 height=20> [Notoriety](https://github.com/Suiticals/Suity-Bot/wiki/Notoriety-(Item)): 15
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/712614514671091713.png width=20 height=20> [Grapevine](https://github.com/Suiticals/Suity-Bot/wiki/Grapevine-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019318042737516645.png width=20 height=20> [Grapes](https://github.com/Suiticals/Suity-Bot/wiki/Grapes-(Item)) recipe
 
 ## Sources
 

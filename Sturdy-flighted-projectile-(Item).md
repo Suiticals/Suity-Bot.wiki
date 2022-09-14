@@ -11,6 +11,6 @@
 
 ## Sources
 
-*  [Sturdy flighted projectile](https://github.com/Suiticals/Suity-Bot/wiki/Sturdy-flighted-projectile-(Item))  sold in the [[Shop]] for  2 x <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)) + 5 x <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Arrow-shaft-(Item)) + 500 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+*  [Sturdy flighted projectile](https://github.com/Suiticals/Suity-Bot/wiki/Sturdy-flighted-projectile-(Item))  sold in the [[Shop]] for  2 x <img src=https://cdn.discordapp.com/emojis/661749408236306447.png width=20 height=20> [Feather](https://github.com/Suiticals/Suity-Bot/wiki/Feather-(Item)) + 5 x <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Arrow-shaft-(Item)) + 100 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 

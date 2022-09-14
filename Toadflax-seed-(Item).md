@@ -9,7 +9,7 @@ Item level: 39
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663136161992146963.png width=20 height=20> [Toadflax plant](https://github.com/Suiticals/Suity-Bot/wiki/Toadflax-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663136161992146963.png width=20 height=20> [Grimy toadflax](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-toadflax-(Item)) recipe
 
 ## Sources
 

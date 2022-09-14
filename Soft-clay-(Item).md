@@ -24,7 +24,7 @@ Time: 5 seconds
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)): 1
-* <img src=https://cdn.discordapp.com/emojis/709130440853815316.png width=20 height=20> [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318237487440003.png width=20 height=20> [Kiln](https://github.com/Suiticals/Suity-Bot/wiki/Kiln-(Research)) research completed.
 
 
 ## Uses
@@ -32,7 +32,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/663809030950617109.png width=20 height=20> [Pot](https://github.com/Suiticals/Suity-Bot/wiki/Pot-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/582634804651229196.png width=20 height=20> [Bricks](https://github.com/Suiticals/Suity-Bot/wiki/Bricks-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246885920809.png width=20 height=20> [Canopic jar](https://github.com/Suiticals/Suity-Bot/wiki/Canopic-jar-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-soft-clay-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some soft clay](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-soft-clay-(Research)) research
 
 ## Disassemble
 

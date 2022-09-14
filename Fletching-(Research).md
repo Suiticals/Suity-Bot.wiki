@@ -6,7 +6,7 @@ We can shape excess timber into bows and arrows.
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Chop-some-logs-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Chop-some-logs-(Research)) research completed.
 
 
 ## Items Required
@@ -16,5 +16,5 @@ We can shape excess timber into bows and arrows.
 
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> [Ranged](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-(Skill)) skill
 * <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Skill)) skill
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Fletch arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-arrow-shafts-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Fletch arrow shafts](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-arrow-shafts-(Research)) research
 

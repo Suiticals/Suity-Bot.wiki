@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/708475024310272041.png width=20 height=20> [Grand exchange](https://github.com/Suiticals/Suity-Bot/wiki/Grand-exchange-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317567384453201.png width=20 height=20> [Grand exchange](https://github.com/Suiticals/Suity-Bot/wiki/Grand-exchange-(Research))
 
 As global markets prosper through trade, we develop the need for a centralised institution.
 

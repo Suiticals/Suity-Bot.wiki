@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/712439050925113344.png width=20 height=20> [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard-(Item))
+<img src=https://cdn.discordapp.com/emojis/1019317687182164058.png width=20 height=20> [Bribe palace guard](https://github.com/Suiticals/Suity-Bot/wiki/Bribe-palace-guard-(Item))
 
 ## Details
 
@@ -16,7 +16,7 @@ Time: 40 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 30
-* <img src=https://cdn.discordapp.com/emojis/712612008905932810.png width=20 height=20> [Kebab](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318226364157982.png width=20 height=20> [Kebab](https://github.com/Suiticals/Suity-Bot/wiki/Kebab-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/989984240949162135.png width=20 height=20> [Palace guard schedule](https://github.com/Suiticals/Suity-Bot/wiki/Palace-guard-schedule-(Item)): 1

@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-seedy-mush-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-seedy-mush-(Research))
 
 Our animals require food to grow happy and healthy. What better to feed them than mush!
 
@@ -6,7 +6,7 @@ Our animals require food to grow happy and healthy. What better to feed them tha
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Animal domestication](https://github.com/Suiticals/Suity-Bot/wiki/Animal-domestication-(Research)) research completed.
 
 
 ## Items Required
@@ -14,5 +14,5 @@ Our animals require food to grow happy and healthy. What better to feed them tha
 * <img src=https://cdn.discordapp.com/emojis/786971910679429130.png width=20 height=20> [Seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Seedy-mush-(Item)): 1
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-veggie-mush-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make veggie mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-veggie-mush-(Research)) research
 

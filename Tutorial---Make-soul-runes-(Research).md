@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-soul-runes-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make soul runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-soul-runes-(Research))
 
 Learn how to runecraft neutral runes and hand them in.
 

@@ -11,9 +11,9 @@ Item level: 10
 
 Time: 3 minutes
 
-<img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
+<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill))
 #### Experience
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 180
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 180
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/666407347735887872.png width=20 height=20> [Spider silk](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-(Item)): 3
@@ -24,7 +24,7 @@ Time: 3 minutes
 * <img src=https://cdn.discordapp.com/emojis/789940140645679186.png width=20 height=20> [Spider silk shield](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-shield-(Item)): 1
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/676557555551567873.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 10
+* <img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)): 10
 
 
 ## Equipment

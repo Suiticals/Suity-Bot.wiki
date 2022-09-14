@@ -8,7 +8,7 @@ General Viggora needs assistance in creating a tower to prove to his fellow gene
 
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)): 32
 * <img src=https://cdn.discordapp.com/emojis/680522608256614504.png width=20 height=20> [Steadfast slayer](https://github.com/Suiticals/Suity-Bot/wiki/Steadfast-slayer-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-glass-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make some glass](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-some-glass-(Research)) research completed.
 
 
 ## Items Required

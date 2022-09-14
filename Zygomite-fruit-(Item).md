@@ -12,7 +12,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786975773104799764.png width=20 height=20> [Elder Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Zanarian-zygomite-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Elder magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Elder-magical-zygomite-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786975773104799764.png width=20 height=20> [Zanarian zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Zanarian-zygomite-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Magical-zygomite-(Item)) (guaranteed)
 
 

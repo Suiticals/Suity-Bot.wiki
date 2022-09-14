@@ -9,7 +9,7 @@ Item level: 20
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/709170689080557629.png width=20 height=20> [Chemistry](https://github.com/Suiticals/Suity-Bot/wiki/Chemistry-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317532072611910.png width=20 height=20> [Chemistry](https://github.com/Suiticals/Suity-Bot/wiki/Chemistry-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Alchemist's paradise](https://github.com/Suiticals/Suity-Bot/wiki/Alchemist's-paradise-(Research)) research
 
 ## Sources

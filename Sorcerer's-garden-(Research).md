@@ -15,10 +15,10 @@
 * <img src=https://cdn.discordapp.com/emojis/787677171606749215.png width=20 height=20> [Autumn sq'irk seed](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-seed-(Item)): 10
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Summer sq'irk tree](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-tree-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786703772570746940.png width=20 height=20> [Spring sq'irk tree](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-tree-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786703772503506944.png width=20 height=20> [Winter sq'irk tree](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-tree-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786703772536799242.png width=20 height=20> [Autumn sq'irk tree](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Summer sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772570746940.png width=20 height=20> [Spring sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772503506944.png width=20 height=20> [Winter sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772536799242.png width=20 height=20> [Autumn sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summer sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summer-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Spring sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winter sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winter-sq'irk-juice-(Item)) recipe

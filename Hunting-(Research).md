@@ -6,8 +6,8 @@ By studying natural predators, we begin to mimic the art of stalking, tracking, 
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709166005020131358.png width=20 height=20> [Rudimentary tools](https://github.com/Suiticals/Suity-Bot/wiki/Rudimentary-tools-(Research)) research completed.
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Skin a rat](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Skin-a-rat-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019318236040417300.png width=20 height=20> [Rudimentary tools](https://github.com/Suiticals/Suity-Bot/wiki/Rudimentary-tools-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Skin a rat](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Skin-a-rat-(Research)) research completed.
 
 
 ## Items Required
@@ -15,7 +15,7 @@ By studying natural predators, we begin to mimic the art of stalking, tracking, 
 * <img src=https://cdn.discordapp.com/emojis/661749192162672652.png width=20 height=20> [Raw meat](https://github.com/Suiticals/Suity-Bot/wiki/Raw-meat-(Item)): 10
 ## Unlocks
 
-* <img src=https://cdn.discordapp.com/emojis/709165907846365274.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019318234756960306.png width=20 height=20> [Agile endurance](https://github.com/Suiticals/Suity-Bot/wiki/Agile-endurance-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Agriculture](https://github.com/Suiticals/Suity-Bot/wiki/Agriculture-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/824710821950128138.png width=20 height=20> [Game hunting](https://github.com/Suiticals/Suity-Bot/wiki/Game-hunting-(Research)) research
 

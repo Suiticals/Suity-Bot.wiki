@@ -6,7 +6,7 @@ To facilitate the proper flow of water, we must create pathways. Ploughing our f
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709166154161062162.png width=20 height=20> [Irrigation](https://github.com/Suiticals/Suity-Bot/wiki/Irrigation-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317474988130345.png width=20 height=20> [Irrigation](https://github.com/Suiticals/Suity-Bot/wiki/Irrigation-(Research)) research completed.
 
 
 ## Unlocks

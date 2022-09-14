@@ -11,7 +11,7 @@ Item level: 60
 
 Time: 8 hours, 20 minutes
 
-<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill))
+<img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill))
 
 Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png width=20 height=20> [Breeding pen](https://github.com/Suiticals/Suity-Bot/wiki/Breeding-pen-(Patch))
 
@@ -24,7 +24,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png
 * <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Item)): 2
 #### Recipe Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 60
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 60
 * <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.
 
 

@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-iron-equipment-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip iron equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-iron-equipment-(Research))
 
 It's time to upgrade your gear. Smith iron equipment and equip it to complete the task.
 

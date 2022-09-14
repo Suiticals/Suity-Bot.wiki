@@ -51,7 +51,7 @@ Time: 5 seconds
 * <img src=https://cdn.discordapp.com/emojis/789940140763512894.png width=20 height=20> [Spider silk orb](https://github.com/Suiticals/Suity-Bot/wiki/Spider-silk-orb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140746997800.png width=20 height=20> [Master wand](https://github.com/Suiticals/Suity-Bot/wiki/Master-wand-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/789940140742541382.png width=20 height=20> [Master book](https://github.com/Suiticals/Suity-Bot/wiki/Master-book-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make mist runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-mist-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make mist runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-mist-runes-(Research)) research
 
 ## Disassemble
 

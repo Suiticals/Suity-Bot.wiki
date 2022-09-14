@@ -13,5 +13,5 @@ The wizards submerge the runestones in lime water and wait. Nothing interesting 
 ## Unlocks
 
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)) skill
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-air-runes-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make air runes](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-air-runes-(Research)) research
 

@@ -12,7 +12,7 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Elder Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Piscatorian-cottontail-rabbit-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Elder Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Elder-Jackalope-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-rabbit-(Item)) (guaranteed)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Jackalope-(Item)) (guaranteed)
 
 

@@ -20,6 +20,12 @@ Time: 1 minute
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/663803237899436054.png width=20 height=20> [Raw monkfish](https://github.com/Suiticals/Suity-Bot/wiki/Raw-monkfish-(Item)): 1
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (80%)
+* <img src=https://cdn.discordapp.com/emojis/1019473087764365312.png width=20 height=20> [Oarfish](https://github.com/Suiticals/Suity-Bot/wiki/Oarfish-(Item)): 1 (20%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 62

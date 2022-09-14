@@ -25,7 +25,6 @@ Time: 3 seconds
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 89
-* <img src=https://cdn.discordapp.com/emojis/860937885845946388.png width=20 height=20> [Desert gathering potions](https://github.com/Suiticals/Suity-Bot/wiki/Desert-gathering-potions-(Research)) research completed.
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon-(Research)) research completed.
 
 

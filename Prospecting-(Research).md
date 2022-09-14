@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709166113619181591.png width=20 height=20> [Prospecting](https://github.com/Suiticals/Suity-Bot/wiki/Prospecting-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019318238707990548.png width=20 height=20> [Prospecting](https://github.com/Suiticals/Suity-Bot/wiki/Prospecting-(Research))
 
 While mining, we have noticed that some rocks are much different. Some rocks have a different glean, texture, and hardness. After enough mining, we've identified there's more to rocks than stone.
 
@@ -6,7 +6,7 @@ While mining, we have noticed that some rocks are much different. Some rocks hav
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some stone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-stone-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Mine some stone](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-stone-(Research)) research completed.
 
 
 ## Items Required
@@ -25,5 +25,5 @@ While mining, we have noticed that some rocks are much different. Some rocks hav
 * <img src=https://cdn.discordapp.com/emojis/972835239791571024.png width=20 height=20> [Gold ore](https://github.com/Suiticals/Suity-Bot/wiki/Gold-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824710827713626112.png width=20 height=20> [Orichalcite ore](https://github.com/Suiticals/Suity-Bot/wiki/Orichalcite-ore-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/824750617917390888.png width=20 height=20> [Drakolith](https://github.com/Suiticals/Suity-Bot/wiki/Drakolith-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-ore-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-ore-(Research)) research
 

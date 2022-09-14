@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/708473302301016106.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item))
+<img src=https://cdn.discordapp.com/emojis/1019318338461114468.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item))
 
 ## Details
 
@@ -20,11 +20,11 @@ Time: 20 seconds
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Heat](https://github.com/Suiticals/Suity-Bot/wiki/Heat-(Item)): 175
 
 #### Output
-* <img src=https://cdn.discordapp.com/emojis/708473302301016106.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1019318338461114468.png width=20 height=20> [Silver bar](https://github.com/Suiticals/Suity-Bot/wiki/Silver-bar-(Item)): 1
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 28
-* <img src=https://cdn.discordapp.com/emojis/707368024537169950.png width=20 height=20> [Precious metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Precious-metallurgy-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317500338507927.png width=20 height=20> [Precious metallurgy](https://github.com/Suiticals/Suity-Bot/wiki/Precious-metallurgy-(Research)) research completed.
 
 
 ## Disassemble

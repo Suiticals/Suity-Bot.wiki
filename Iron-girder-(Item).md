@@ -30,7 +30,7 @@ Time: 20 seconds
 
 * <img src=https://cdn.discordapp.com/emojis/1013448497955078225.png width=20 height=20> [Coal plant](https://github.com/Suiticals/Suity-Bot/wiki/Coal-plant-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448511087460454.png width=20 height=20> [Mining accumulator](https://github.com/Suiticals/Suity-Bot/wiki/Mining-accumulator-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/708474560537952378.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317556898713650.png width=20 height=20> [Marketplace](https://github.com/Suiticals/Suity-Bot/wiki/Marketplace-(Research)) research
 
 ## Tags
 

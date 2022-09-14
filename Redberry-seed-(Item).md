@@ -9,7 +9,7 @@ Item level: 7
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberry bush](https://github.com/Suiticals/Suity-Bot/wiki/Redberry-bush-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberries](https://github.com/Suiticals/Suity-Bot/wiki/Redberries-(Item)) recipe
 
 ## Sources
 

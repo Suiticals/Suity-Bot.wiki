@@ -38,7 +38,7 @@ This item is equippable in the following slots:
 * <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage: 478
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/1013416026207174746.png width=20 height=20> [Dragon arrow](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-arrow-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/1013416024844013578.png width=20 height=20> [Orikalkum arrow](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-arrow-(Item)) + 1,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
+* <img src=https://cdn.discordapp.com/emojis/1013416026207174746.png width=20 height=20> [Dragon arrow](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-arrow-(Item))  sold in the [[Shop]] for  1 x <img src=https://cdn.discordapp.com/emojis/1013416024844013578.png width=20 height=20> [Orikalkum arrow](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-arrow-(Item)) + 100 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))
 
 ## Disassemble
 

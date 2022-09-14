@@ -12,6 +12,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Elder panther](https://github.com/Suiticals/Suity-Bot/wiki/Elder-panther-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/857741246176165929.png width=20 height=20> [Panther](https://github.com/Suiticals/Suity-Bot/wiki/Panther-(Item)) (guaranteed)
 
 

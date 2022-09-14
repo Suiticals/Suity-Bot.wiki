@@ -13,7 +13,7 @@ Item level: 65
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Elder royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Elder-royal-dragon-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-(Item)) (guaranteed)
 
 
 ## Disassemble

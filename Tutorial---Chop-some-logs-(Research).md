@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Chop-some-logs-(Research))
+<img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Chop some logs](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Chop-some-logs-(Research))
 
 Learn how to chop a tree and hand in logs to complete the task.
 
@@ -16,5 +16,5 @@ Learn how to chop a tree and hand in logs to complete the task.
 
 * <img src=https://cdn.discordapp.com/emojis/557347253568667648.png width=20 height=20> [Fire](https://github.com/Suiticals/Suity-Bot/wiki/Fire-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/557347272673722408.png width=20 height=20> [Fletching](https://github.com/Suiticals/Suity-Bot/wiki/Fletching-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/709170713679888384.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research
+* <img src=https://cdn.discordapp.com/emojis/1019317487931752589.png width=20 height=20> [Sawmill](https://github.com/Suiticals/Suity-Bot/wiki/Sawmill-(Research)) research
 

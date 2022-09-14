@@ -7,7 +7,7 @@
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/786703772570746940.png width=20 height=20> [Spring sq'irk tree](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-tree-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786703772570746940.png width=20 height=20> [Spring sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Spring-sq'irk-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Sorcerer's garden](https://github.com/Suiticals/Suity-Bot/wiki/Sorcerer's-garden-(Research)) research
 
 ## Sources

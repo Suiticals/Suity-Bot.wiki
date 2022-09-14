@@ -20,6 +20,12 @@ Time: 20 seconds
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/663805530954792975.png width=20 height=20> [Raw mackerel](https://github.com/Suiticals/Suity-Bot/wiki/Raw-mackerel-(Item)): 1
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* No item (88.9%)
+* <img src=https://cdn.discordapp.com/emojis/660626011402272778.png width=20 height=20> [Tiger prawn](https://github.com/Suiticals/Suity-Bot/wiki/Tiger-prawn-(Item)): 1 (11.1%)
 #### Recipe Requirements
 
 * <img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)): 16

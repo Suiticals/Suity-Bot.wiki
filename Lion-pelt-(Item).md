@@ -12,6 +12,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Elder lion](https://github.com/Suiticals/Suity-Bot/wiki/Elder-lion-(Item)) recipe
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Lion](https://github.com/Suiticals/Suity-Bot/wiki/Lion-(Item)) (guaranteed)
 
 

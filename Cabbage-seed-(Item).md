@@ -9,7 +9,7 @@ Item level: 6
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663139108029333547.png width=20 height=20> [Cabbage field](https://github.com/Suiticals/Suity-Bot/wiki/Cabbage-field-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663139108029333547.png width=20 height=20> [Cabbage](https://github.com/Suiticals/Suity-Bot/wiki/Cabbage-(Item)) recipe
 
 ## Sources
 

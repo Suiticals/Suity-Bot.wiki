@@ -9,7 +9,7 @@ Item level: 54
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=20 height=20> [Kwuarm plant](https://github.com/Suiticals/Suity-Bot/wiki/Kwuarm-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/663136642227503154.png width=20 height=20> [Grimy kwuarm](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-kwuarm-(Item)) recipe
 
 ## Sources
 

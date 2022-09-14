@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/712440359535509525.png width=20 height=20> [Thessalia's fine clothes](https://github.com/Suiticals/Suity-Bot/wiki/Thessalia's-fine-clothes-(Item))
+<img src=https://cdn.discordapp.com/emojis/1019318343938871347.png width=20 height=20> [Thessalia's fine clothes](https://github.com/Suiticals/Suity-Bot/wiki/Thessalia's-fine-clothes-(Item))
 
 ## Details
 

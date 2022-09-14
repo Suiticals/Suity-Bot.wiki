@@ -4,7 +4,7 @@
 
 ## Requirements
 
-* <img src=https://cdn.discordapp.com/emojis/709130430674108417.png width=20 height=20> [Tutorial - Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-ore-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Mine some ore](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Mine-some-ore-(Research)) research completed.
 * <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Coming Soon](https://github.com/Suiticals/Suity-Bot/wiki/Coming-Soon-(Research)) research completed.
 
 
