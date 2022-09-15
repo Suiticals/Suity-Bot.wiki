@@ -1,0 +1,49 @@
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Item))
+
+## Details
+
+Item level: 50
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Recipe
+
+Time: 2 minutes
+
+<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 2,000
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Adamant hammer](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hammer-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune bar](https://github.com/Suiticals/Suity-Bot/wiki/Rune-bar-(Item)): 1,000
+* <img src=https://cdn.discordapp.com/emojis/789924171538759710.png width=20 height=20> [Mystic cloth](https://github.com/Suiticals/Suity-Bot/wiki/Mystic-cloth-(Item)): 1,000
+* <img src=https://cdn.discordapp.com/emojis/674023963713863700.png width=20 height=20> [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime-water-(Item)): 1,000
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 50
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 50
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/660625962328784908.png width=20 height=20> [Rune metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Rune-metalworking-(Research)) research completed.
+
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Hammer](https://github.com/Suiticals/Suity-Bot/wiki/Hammer-(Slot))
+#### Equipment Buffs
+
+This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **180%**
+* **6%** `Bar-Vi` output bonus
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Item)) recipe
+

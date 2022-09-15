@@ -1,0 +1,49 @@
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Item))
+
+## Details
+
+Item level: 30
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Recipe
+
+Time: 2 minutes
+
+<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 1,000
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/1013416011711660043.png width=20 height=20> [Chaotic tool assembling gadget](https://github.com/Suiticals/Suity-Bot/wiki/Chaotic-tool-assembling-gadget-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril bar](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-bar-(Item)): 1,000
+* <img src=https://cdn.discordapp.com/emojis/666408806103777281.png width=20 height=20> [Batwing](https://github.com/Suiticals/Suity-Bot/wiki/Batwing-(Item)): 1,000
+* <img src=https://cdn.discordapp.com/emojis/674023963713863700.png width=20 height=20> [Lime water](https://github.com/Suiticals/Suity-Bot/wiki/Lime-water-(Item)): 1,000
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 30
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)): 30
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Hammers](https://github.com/Suiticals/Suity-Bot/wiki/Hammers-(Research)) research completed.
+* <img src=https://cdn.discordapp.com/emojis/660625926903693362.png width=20 height=20> [Mithril metalworking](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-metalworking-(Research)) research completed.
+
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Hammer](https://github.com/Suiticals/Suity-Bot/wiki/Hammer-(Slot))
+#### Equipment Buffs
+
+This item provides the following buffs when equipped:
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **120%**
+* **4%** `Bar-Iv` output bonus
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Adamant hammer](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hammer-(Item)) recipe
+

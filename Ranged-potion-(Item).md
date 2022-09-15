@@ -1,0 +1,65 @@
+<img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item))
+
+## Details
+
+Item level: 18
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 20
+## Recipe
+
+Time: 3 seconds
+
+<img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 3
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/663135456296173598.png width=20 height=20> [Vial of water](https://github.com/Suiticals/Suity-Bot/wiki/Vial-of-water-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/663135714103263262.png width=20 height=20> [Grimy tarromin](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-tarromin-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/676236765417308208.png width=20 height=20> [Redberries](https://github.com/Suiticals/Suity-Bot/wiki/Redberries-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/787691862974660638.png width=20 height=20> [Ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Ranged-potion-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347279304917089.png width=20 height=20> [Herblore](https://github.com/Suiticals/Suity-Bot/wiki/Herblore-(Skill)): 18
+
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/787691862994452490.png width=20 height=20> [Super ranged potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-ranged-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-combat-potion-set-(Item)) recipe
+
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Combat potion set](https://github.com/Suiticals/Suity-Bot/wiki/Combat-potion-set-(Item)) recipe
+
+
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+
+* Duration: 1 hour
+* <img src=https://cdn.discordapp.com/emojis/557347326788763658.png width=20 height=20> Ranged damage boost: **10%**
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 80%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item))
+## Tags
+
+`Potion` 

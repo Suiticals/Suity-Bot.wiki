@@ -1,0 +1,31 @@
+<img src=https://cdn.discordapp.com/emojis/802914620402040832.png width=20 height=20> [Powerful components](https://github.com/Suiticals/Suity-Bot/wiki/Powerful-components-(Item))
+
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [ ] This item cannot be sold to the [[Shop]].
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/824750617741623347.png width=20 height=20> [Lava flow mine](https://github.com/Suiticals/Suity-Bot/wiki/Lava-flow-mine-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1013448499242729492.png width=20 height=20> [Hydropower plant](https://github.com/Suiticals/Suity-Bot/wiki/Hydropower-plant-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Engineering](https://github.com/Suiticals/Suity-Bot/wiki/Engineering-(Research)) research
+
+## Sources
+
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/660630245543510050.png width=20 height=20> [Bronze scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-scimitar-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665309896098709544.png width=20 height=20> [Iron scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Iron-scimitar-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311104171376642.png width=20 height=20> [Steel scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Steel-scimitar-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665311826434719775.png width=20 height=20> [Mithril scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-scimitar-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787341507526666.png width=20 height=20> [Adamant scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-scimitar-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/665787573313994804.png width=20 height=20> [Rune scimitar](https://github.com/Suiticals/Suity-Bot/wiki/Rune-scimitar-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787449977231507476.png width=20 height=20> [White scimitar](https://github.com/Suiticals/Suity-Bot/wiki/White-scimitar-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786711165530144788.png width=20 height=20> [Excalibur](https://github.com/Suiticals/Suity-Bot/wiki/Excalibur-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786991804523216976.png width=20 height=20> [Granite longsword](https://github.com/Suiticals/Suity-Bot/wiki/Granite-longsword-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993350680654.png width=20 height=20> [Bone dagger](https://github.com/Suiticals/Suity-Bot/wiki/Bone-dagger-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/787000993287766047.png width=20 height=20> [Bone spear](https://github.com/Suiticals/Suity-Bot/wiki/Bone-spear-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/824750617804275712.png width=20 height=20> [Orikalkum warhammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-warhammer-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/824750617758793778.png width=20 height=20> [Orikalkum greathammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-greathammer-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1012748449374031892.png width=20 height=20> [Obsidian dagger](https://github.com/Suiticals/Suity-Bot/wiki/Obsidian-dagger-(Item)) (rare)
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/1013416010742771752.png width=20 height=20> [Rune ceremonial sword](https://github.com/Suiticals/Suity-Bot/wiki/Rune-ceremonial-sword-(Item)) (rare)
+
+
