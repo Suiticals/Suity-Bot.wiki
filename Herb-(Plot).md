@@ -9,8 +9,7 @@
 
 Every requirement in the following list will add one plot to the maximum number of production orders you can have simultaneously.
 
-Recipe|Ingredients|Requirements
--|-|-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 1
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 1
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 20
 
 
@@ -18,6 +17,8 @@ Recipe|Ingredients|Requirements
 
 The following objects use the <img src=https://cdn.discordapp.com/emojis/675521629379493918.png width=20 height=20> [Herb](https://github.com/Suiticals/Suity-Bot/wiki/Herb-(Plot)) plot.
 
+Recipe|Ingredients|Requirements
+-|-|-
 <img src=https://cdn.discordapp.com/emojis/663136420822515755.png width=20 height=20> [Grimy avantoe](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-avantoe-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 49<br>
 <img src=https://cdn.discordapp.com/emojis/663136988521693233.png width=20 height=20> [Grimy cadantine](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-cadantine-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 64<br>
 <img src=https://cdn.discordapp.com/emojis/663137369813286962.png width=20 height=20> [Grimy dwarf weed](https://github.com/Suiticals/Suity-Bot/wiki/Grimy-dwarf-weed-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 74<br>

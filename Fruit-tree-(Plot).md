@@ -9,14 +9,15 @@
 
 Every requirement in the following list will add one plot to the maximum number of production orders you can have simultaneously.
 
-Recipe|Ingredients|Requirements
--|-|-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 18
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 18
 
 
 ## Plot Contents
 
 The following objects use the <img src=https://cdn.discordapp.com/emojis/675521758857789473.png width=20 height=20> [Fruit tree](https://github.com/Suiticals/Suity-Bot/wiki/Fruit-tree-(Plot)) plot.
 
+Recipe|Ingredients|Requirements
+-|-|-
 <img src=https://cdn.discordapp.com/emojis/786963136556171274.png width=20 height=20> [Apple](https://github.com/Suiticals/Suity-Bot/wiki/Apple-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 20<br>
 <img src=https://cdn.discordapp.com/emojis/786703772536799242.png width=20 height=20> [Autumn sq'irk](https://github.com/Suiticals/Suity-Bot/wiki/Autumn-sq'irk-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 18<br>* <img src=https://cdn.discordapp.com/emojis/786703772525002792.png width=20 height=20> [Sorcerer's garden](https://github.com/Suiticals/Suity-Bot/wiki/Sorcerer's-garden-(Research)) research completed.<br>
 <img src=https://cdn.discordapp.com/emojis/786963136548438086.png width=20 height=20> [Banana](https://github.com/Suiticals/Suity-Bot/wiki/Banana-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 31<br>

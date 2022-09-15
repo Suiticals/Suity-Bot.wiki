@@ -9,8 +9,7 @@
 
 Every requirement in the following list will add one plot to the maximum number of production orders you can have simultaneously.
 
-Recipe|Ingredients|Requirements
--|-|-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 40
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 40
 * <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Sami's large pen](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-large-pen-(Research)) research completed.
 
 
@@ -18,6 +17,8 @@ Recipe|Ingredients|Requirements
 
 The following objects use the <img src=https://cdn.discordapp.com/emojis/787052384102514760.png width=20 height=20> [Large paddock](https://github.com/Suiticals/Suity-Bot/wiki/Large-paddock-(Plot)) plot.
 
+Recipe|Ingredients|Requirements
+-|-|-
 <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 70<br>* <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.<br>
 <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 60<br>* <img src=https://cdn.discordapp.com/emojis/786971838046797834.png width=20 height=20> [Granny potterington's farm](https://github.com/Suiticals/Suity-Bot/wiki/Granny-potterington's-farm-(Research)) research completed.<br>
 <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Cheetah](https://github.com/Suiticals/Suity-Bot/wiki/Cheetah-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 69<br>* <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research completed.<br>

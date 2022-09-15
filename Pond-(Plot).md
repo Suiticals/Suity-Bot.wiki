@@ -9,14 +9,15 @@
 
 Every requirement in the following list will add one plot to the maximum number of production orders you can have simultaneously.
 
-Recipe|Ingredients|Requirements
--|-|-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 5
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 5
 
 
 ## Plot Contents
 
 The following objects use the <img src=https://cdn.discordapp.com/emojis/1019215510174445658.png width=20 height=20> [Pond](https://github.com/Suiticals/Suity-Bot/wiki/Pond-(Plot)) plot.
 
+Recipe|Ingredients|Requirements
+-|-|-
 <img src=https://cdn.discordapp.com/emojis/1019473075852558336.png width=20 height=20> [Grown bluefin tuna](https://github.com/Suiticals/Suity-Bot/wiki/Grown-bluefin-tuna-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 35<br>* 30 collections completed.<br>
 <img src=https://cdn.discordapp.com/emojis/1019473090683621387.png width=20 height=20> [Grown gouramis](https://github.com/Suiticals/Suity-Bot/wiki/Grown-gouramis-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 85<br>* 80 collections completed.<br>
 <img src=https://cdn.discordapp.com/emojis/1019473113076990052.png width=20 height=20> [Grown great wolffish](https://github.com/Suiticals/Suity-Bot/wiki/Grown-great-wolffish-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 25<br>* 20 collections completed.<br>

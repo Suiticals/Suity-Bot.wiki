@@ -9,14 +9,15 @@
 
 Every requirement in the following list will add one plot to the maximum number of production orders you can have simultaneously.
 
-Recipe|Ingredients|Requirements
--|-|-* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 70
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 70
 
 
 ## Plot Contents
 
 The following objects use the <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [Beehive](https://github.com/Suiticals/Suity-Bot/wiki/Beehive-(Plot)) plot.
 
+Recipe|Ingredients|Requirements
+-|-|-
 <img src=https://cdn.discordapp.com/emojis/1019473123306909698.png width=20 height=20> [Candied honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Candied-honeycomb-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 70<br>* <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [The Great Gats-Bee](https://github.com/Suiticals/Suity-Bot/wiki/The-Great-Gats-Bee-(Research)) research completed.<br>
 <img src=https://cdn.discordapp.com/emojis/1019473114880548884.png width=20 height=20> [Delicious honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Delicious-honeycomb-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 70<br>* <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [The Great Gats-Bee](https://github.com/Suiticals/Suity-Bot/wiki/The-Great-Gats-Bee-(Research)) research completed.<br>
 <img src=https://cdn.discordapp.com/emojis/1019473116352761877.png width=20 height=20> [Dense honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Dense-honeycomb-(Item))||* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 70<br>* <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [The Great Gats-Bee](https://github.com/Suiticals/Suity-Bot/wiki/The-Great-Gats-Bee-(Research)) research completed.<br>

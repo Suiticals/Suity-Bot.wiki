@@ -9,8 +9,7 @@
 
 Every requirement in the following list will add one plot to the maximum number of production orders you can have simultaneously.
 
-Recipe|Ingredients|Requirements
--|-|-* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 11
+* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 11
 * <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 53
 
 
@@ -18,6 +17,8 @@ Recipe|Ingredients|Requirements
 
 The following objects use the <img src=https://cdn.discordapp.com/emojis/675521608047263814.png width=20 height=20> [Flower](https://github.com/Suiticals/Suity-Bot/wiki/Flower-(Plot)) plot.
 
+Recipe|Ingredients|Requirements
+-|-|-
 <img src=https://cdn.discordapp.com/emojis/857741247027085323.png width=20 height=20> [Aloe](https://github.com/Suiticals/Suity-Bot/wiki/Aloe-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 72<br>* <img src=https://cdn.discordapp.com/emojis/855135585555578900.png width=20 height=20> [Ports district II](https://github.com/Suiticals/Suity-Bot/wiki/Ports-district-II-(Research)) research completed.<br>
 <img src=https://cdn.discordapp.com/emojis/808814341654183938.png width=20 height=20> [Cave nightshade](https://github.com/Suiticals/Suity-Bot/wiki/Cave-nightshade-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 50<br>
 <img src=https://cdn.discordapp.com/emojis/665782502975209474.png width=20 height=20> [Limpwurt root](https://github.com/Suiticals/Suity-Bot/wiki/Limpwurt-root-(Item))||* <img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)): 53<br>
