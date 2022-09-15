@@ -30,8 +30,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521566402019333.png
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/1019481910528966657.png width=20 height=20> [Strawberry daiquiri](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-daiquiri-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/1019473122052808775.png width=20 height=20> [Fertile honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Fertile-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787706739679297586.png width=20 height=20> [Super cooking potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-cooking-potion-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473122052808775.png width=20 height=20> [Fertile honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Fertile-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super survivalist potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-survivalist-potion-set-(Item)) recipe
 
 ## Disassemble

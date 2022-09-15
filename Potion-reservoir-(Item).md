@@ -17,12 +17,12 @@ Time: 30 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/1013448495283306546.png width=20 height=20> [Electrical charge](https://github.com/Suiticals/Suity-Bot/wiki/Electrical-charge-(Item)): 100
-* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item)): 3
-* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item)): 3
-* <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item)): 5
+* <img src=https://cdn.discordapp.com/emojis/802910118705627136.png width=20 height=20> [Smooth parts](https://github.com/Suiticals/Suity-Bot/wiki/Smooth-parts-(Item)): 5
 * <img src=https://cdn.discordapp.com/emojis/802910118512820265.png width=20 height=20> [Simple parts](https://github.com/Suiticals/Suity-Bot/wiki/Simple-parts-(Item)): 5
-* <img src=https://cdn.discordapp.com/emojis/802914620116959242.png width=20 height=20> [Strong components](https://github.com/Suiticals/Suity-Bot/wiki/Strong-components-(Item)): 1
 * <img src=https://cdn.discordapp.com/emojis/802914620045393920.png width=20 height=20> [Variable components](https://github.com/Suiticals/Suity-Bot/wiki/Variable-components-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/679066971270283314.png width=20 height=20> [Snow leopard pelt](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-pelt-(Item)): 1
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Potion reservoir](https://github.com/Suiticals/Suity-Bot/wiki/Potion-reservoir-(Item)): 1

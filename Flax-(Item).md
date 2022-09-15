@@ -31,6 +31,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521566402019333.png
 
 * <img src=https://cdn.discordapp.com/emojis/666895700659011614.png width=20 height=20> [Bowstring](https://github.com/Suiticals/Suity-Bot/wiki/Bowstring-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/666902539366694912.png width=20 height=20> [Thread](https://github.com/Suiticals/Suity-Bot/wiki/Thread-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473129111834664.png width=20 height=20> [Shimmering honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Shimmering-honeycomb-(Item)) recipe
 
 ## Disassemble
 

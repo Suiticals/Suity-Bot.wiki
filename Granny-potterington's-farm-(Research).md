@@ -35,20 +35,20 @@
 * <img src=https://cdn.discordapp.com/emojis/786971910679429150.png width=20 height=20> [Daemoncap zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Daemoncap-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975773059711047.png width=20 height=20> [Baby arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-arcspore-zygomite-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786975773059711047.png width=20 height=20> [Arcspore zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Arcspore-zygomite-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Magical-zygomite-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975825290723338.png width=20 height=20> [Green dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-egg-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975825093328946.png width=20 height=20> [Blue dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-egg-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975825097785374.png width=20 height=20> [Red dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-egg-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910571032646.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786975825140383754.png width=20 height=20> [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772277538867.png width=20 height=20> [Summerdown sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Summerdown-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Springsheared sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772574810132.png width=20 height=20> [Winterwold sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Winterwold-sq'irk-juice-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786703772645982248.png width=20 height=20> [Fallfaced sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sq'irk-juice-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786975773164044298.png width=20 height=20> [Magical zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Magical-zygomite-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786975825290723338.png width=20 height=20> [Green dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-egg-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971910692405248.png width=20 height=20> [Green dragon](https://github.com/Suiticals/Suity-Bot/wiki/Green-dragon-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971910536691712.png width=20 height=20> [Blue dragon](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786975825093328946.png width=20 height=20> [Blue dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Blue-dragon-egg-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971910571032646.png width=20 height=20> [Red dragon](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786975825097785374.png width=20 height=20> [Red dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Red-dragon-egg-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786975825140383754.png width=20 height=20> [Black dragon egg](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-egg-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971910675365918.png width=20 height=20> [Black dragon](https://github.com/Suiticals/Suity-Bot/wiki/Black-dragon-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/786971910428557353.png width=20 height=20> [Royal dragon](https://github.com/Suiticals/Suity-Bot/wiki/Royal-dragon-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Small paddock](https://github.com/Suiticals/Suity-Bot/wiki/Small-paddock-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/787052384512901121.png width=20 height=20> [Sami's stray stock sandy sanctuary](https://github.com/Suiticals/Suity-Bot/wiki/Sami's-stray-stock-sandy-sanctuary-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rabbit-(Collection)) collection

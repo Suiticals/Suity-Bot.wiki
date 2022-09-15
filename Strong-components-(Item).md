@@ -7,7 +7,6 @@
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/1013449859270987786.png width=20 height=20> [Dwarven furnace](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-furnace-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/1013448526245658665.png width=20 height=20> [Potion reservoir](https://github.com/Suiticals/Suity-Bot/wiki/Potion-reservoir-(Item)) recipe
 
 ## Sources
 

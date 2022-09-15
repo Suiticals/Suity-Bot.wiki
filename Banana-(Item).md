@@ -29,9 +29,9 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521758857789473.png
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/1019473124925915197.png width=20 height=20> [Nutritious honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Nutritious-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-crafting-potion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991156703262.png width=20 height=20> [Fruity gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Fruity-gnomebowl-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473124925915197.png width=20 height=20> [Nutritious honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Nutritious-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448524836393020.png width=20 height=20> [Super artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Super-artisan-potion-set-(Item)) recipe
 
 ## Disassemble

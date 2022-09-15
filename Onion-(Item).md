@@ -30,8 +30,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521566402019333.png
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Item)) recipe
-* <img src=https://cdn.discordapp.com/emojis/1019473127350222888.png width=20 height=20> [Moreish honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Moreish-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473127350222888.png width=20 height=20> [Moreish honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Moreish-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1013448522667917453.png width=20 height=20> [Artisan potion set](https://github.com/Suiticals/Suity-Bot/wiki/Artisan-potion-set-(Item)) recipe
 
 ## Disassemble

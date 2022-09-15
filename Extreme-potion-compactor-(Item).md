@@ -17,9 +17,9 @@ Time: 5 seconds
 
 #### Ingredients
 * <img src=https://cdn.discordapp.com/emojis/1013448495283306546.png width=20 height=20> [Electrical charge](https://github.com/Suiticals/Suity-Bot/wiki/Electrical-charge-(Item)): 12
-* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item)): 3
+* <img src=https://cdn.discordapp.com/emojis/802910118781779989.png width=20 height=20> [Clear parts](https://github.com/Suiticals/Suity-Bot/wiki/Clear-parts-(Item)): 2
 * <img src=https://cdn.discordapp.com/emojis/802910118835912754.png width=20 height=20> [Delicate parts](https://github.com/Suiticals/Suity-Bot/wiki/Delicate-parts-(Item)): 3
-* <img src=https://cdn.discordapp.com/emojis/802910118681247794.png width=20 height=20> [Plated parts](https://github.com/Suiticals/Suity-Bot/wiki/Plated-parts-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/802910118681247794.png width=20 height=20> [Plated parts](https://github.com/Suiticals/Suity-Bot/wiki/Plated-parts-(Item)): 3
 
 #### Output
 * <img src=https://cdn.discordapp.com/emojis/1013448527487189012.png width=20 height=20> [Extreme potion compactor](https://github.com/Suiticals/Suity-Bot/wiki/Extreme-potion-compactor-(Item)): 1

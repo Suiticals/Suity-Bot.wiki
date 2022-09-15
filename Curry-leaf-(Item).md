@@ -29,8 +29,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521758857789473.png
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/1019473114880548884.png width=20 height=20> [Delicious honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Delicious-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071990749855775.png width=20 height=20> [Gnome spice](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-spice-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473114880548884.png width=20 height=20> [Delicious honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Delicious-honeycomb-(Item)) recipe
 
 ## Disassemble
 

@@ -29,8 +29,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521566402019333.png
 
 ## Uses
 
-* <img src=https://cdn.discordapp.com/emojis/1019473117963354162.png width=20 height=20> [Medicinal honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Medicinal-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/787071991777067008.png width=20 height=20> [Veg ball gnomebowl](https://github.com/Suiticals/Suity-Bot/wiki/Veg-ball-gnomebowl-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473117963354162.png width=20 height=20> [Medicinal honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Medicinal-honeycomb-(Item)) recipe
 
 ## Disassemble
 

@@ -1,4 +1,4 @@
-<img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> Bronze platemail
+<img src=https://cdn.discordapp.com/emojis/1019317744337944678.png width=20 height=20> Bronze platemail
 
 ## Requirements
 

@@ -20,6 +20,7 @@
 * <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced lamb](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-lamb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837388161065.png width=20 height=20> [Fallfaced sheep](https://github.com/Suiticals/Suity-Bot/wiki/Fallfaced-sheep-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/786971837410050061.png width=20 height=20> [Golden sheep](https://github.com/Suiticals/Suity-Bot/wiki/Golden-sheep-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/1019473129111834664.png width=20 height=20> [Shimmering honeycomb](https://github.com/Suiticals/Suity-Bot/wiki/Shimmering-honeycomb-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Make fruity mush](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Make-fruity-mush-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [The Great Gats-Bee](https://github.com/Suiticals/Suity-Bot/wiki/The-Great-Gats-Bee-(Research)) research
 

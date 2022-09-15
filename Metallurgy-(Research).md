@@ -25,5 +25,5 @@ We have begun extracting the newly discovered rare metals and we have discovered
 * <img src=https://cdn.discordapp.com/emojis/1019317607708500020.png width=20 height=20> [Bronze chainmail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-chainmail-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Fletch bronze arrows](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Fletch-bronze-arrows-(Research)) research
 * <img src=https://cdn.discordapp.com/emojis/1019317585503862804.png width=20 height=20> [Tutorial - Equip bronze equipment](https://github.com/Suiticals/Suity-Bot/wiki/Tutorial---Equip-bronze-equipment-(Research)) research
-* <img src=https://cdn.discordapp.com/emojis/707365184900956230.png width=20 height=20> [Bronze platemail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platemail-(Collection)) collection
+* <img src=https://cdn.discordapp.com/emojis/1019317744337944678.png width=20 height=20> [Bronze platemail](https://github.com/Suiticals/Suity-Bot/wiki/Bronze-platemail-(Collection)) collection
 

@@ -15,7 +15,6 @@
 
 ## Sources
 
-* <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Lion](https://github.com/Suiticals/Suity-Bot/wiki/Lion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/855097266515476521.png width=20 height=20> [Acadia logs](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-logs-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/673880716379029504.png width=20 height=20> [Acadia fire](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-fire-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/674023927630135307.png width=20 height=20> [Acadia arrow shaft](https://github.com/Suiticals/Suity-Bot/wiki/Acadia-arrow-shaft-(Item)) recipe
@@ -35,6 +34,7 @@
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Tangled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-chronicle-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Calefaction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Calefaction-chronicle-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Sphinx chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Sphinx-chronicle-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/857741246935465994.png width=20 height=20> [Lion](https://github.com/Suiticals/Suity-Bot/wiki/Lion-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246943592448.png width=20 height=20> [Jaguar](https://github.com/Suiticals/Suity-Bot/wiki/Jaguar-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246977277962.png width=20 height=20> [Tiger](https://github.com/Suiticals/Suity-Bot/wiki/Tiger-(Item)) recipe
 * <img src=https://cdn.discordapp.com/emojis/857741246570299432.png width=20 height=20> [Snow leopard](https://github.com/Suiticals/Suity-Bot/wiki/Snow-leopard-(Item)) recipe
