@@ -14,7 +14,7 @@ Every requirement in the following list will add one plot to the maximum number 
 
 ## Plot Contents
 
-The following objects use the <img src=https://cdn.discordapp.com/emojis/675521685377777664.png width=20 height=20> [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree-(Plot)) plot.
+The following recipes use the <img src=https://cdn.discordapp.com/emojis/675521685377777664.png width=20 height=20> [Tree](https://github.com/Suiticals/Suity-Bot/wiki/Tree-(Plot)) plot:
 
 Recipe|Ingredients|Requirements
 -|-|-

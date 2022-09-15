@@ -1,0 +1,68 @@
+<img src=https://cdn.discordapp.com/emojis/1019481910528966657.png width=20 height=20> [Strawberry daiquiri](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-daiquiri-(Item))
+
+## Details
+
+Item level: 47
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Recipe
+
+Time: 20 seconds
+
+<img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 115
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/786959340992331817.png width=20 height=20> [Cocktail glass](https://github.com/Suiticals/Suity-Bot/wiki/Cocktail-glass-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786963136464420916.png width=20 height=20> [Vodka](https://github.com/Suiticals/Suity-Bot/wiki/Vodka-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/786963136635863070.png width=20 height=20> [Lemon](https://github.com/Suiticals/Suity-Bot/wiki/Lemon-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/989993298313760819.png width=20 height=20> [Orange](https://github.com/Suiticals/Suity-Bot/wiki/Orange-(Item)): 1
+* <img src=https://cdn.discordapp.com/emojis/663810573175357460.png width=20 height=20> [Strawberry](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-(Item)): 3
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/1019481910528966657.png width=20 height=20> [Strawberry daiquiri](https://github.com/Suiticals/Suity-Bot/wiki/Strawberry-daiquiri-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347192541675556.png width=20 height=20> [Cooking](https://github.com/Suiticals/Suity-Bot/wiki/Cooking-(Skill)): 47
+* <img src=https://cdn.discordapp.com/emojis/786959340393070594.png width=20 height=20> [Gnome cocktails](https://github.com/Suiticals/Suity-Bot/wiki/Gnome-cocktails-(Research)) research completed.
+
+
+## Consumable Buff
+
+This item grants a temporary buff using the `.use` command.
+
+* Duration: 12 hours
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)) bonus experience: **20%**
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)) speed: **20%**
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 48%
+* Component rolls per disassemble: 2
+#### Guaranteed Roll
+
+Disassembling this item will guarantee the following components per disassemble:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620217884712.png width=20 height=20> [Culinary components](https://github.com/Suiticals/Suity-Bot/wiki/Culinary-components-(Item)): 1
+#### Common Roll
+
+There is a **60%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118625673217.png width=20 height=20> [Organic parts](https://github.com/Suiticals/Suity-Bot/wiki/Organic-parts-(Item))
+#### Uncommon Roll
+
+There is a **30%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
+## Tags
+
+`Cocktail` 

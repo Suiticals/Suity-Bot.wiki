@@ -1,0 +1,16 @@
+<img src=https://cdn.discordapp.com/emojis/786985712351838259.png width=20 height=20> [Springsheared wool](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-wool-(Item))
+
+## Details
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786703772734717963.png width=20 height=20> [Springsheared sq'irk juice](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sq'irk-juice-(Item)) recipe
+
+## Sources
+
+* `.disassemble` <img src=https://cdn.discordapp.com/emojis/786971837362995242.png width=20 height=20> [Springsheared sheep](https://github.com/Suiticals/Suity-Bot/wiki/Springsheared-sheep-(Item)) (guaranteed)
+
+

@@ -11,7 +11,7 @@ Every requirement in the following list will add one plot to the maximum number 
 
 ## Plot Contents
 
-The following objects use the <img src=https://cdn.discordapp.com/emojis/675521566402019333.png width=20 height=20> [Allotment](https://github.com/Suiticals/Suity-Bot/wiki/Allotment-(Plot)) plot.
+The following recipes use the <img src=https://cdn.discordapp.com/emojis/675521566402019333.png width=20 height=20> [Allotment](https://github.com/Suiticals/Suity-Bot/wiki/Allotment-(Plot)) plot:
 
 Recipe|Ingredients|Requirements
 -|-|-

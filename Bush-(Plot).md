@@ -16,7 +16,7 @@ Every requirement in the following list will add one plot to the maximum number 
 
 ## Plot Contents
 
-The following objects use the <img src=https://cdn.discordapp.com/emojis/675521730080407573.png width=20 height=20> [Bush](https://github.com/Suiticals/Suity-Bot/wiki/Bush-(Plot)) plot.
+The following recipes use the <img src=https://cdn.discordapp.com/emojis/675521730080407573.png width=20 height=20> [Bush](https://github.com/Suiticals/Suity-Bot/wiki/Bush-(Plot)) plot:
 
 Recipe|Ingredients|Requirements
 -|-|-

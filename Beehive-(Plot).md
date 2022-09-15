@@ -14,7 +14,7 @@ Every requirement in the following list will add one plot to the maximum number 
 
 ## Plot Contents
 
-The following objects use the <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [Beehive](https://github.com/Suiticals/Suity-Bot/wiki/Beehive-(Plot)) plot.
+The following recipes use the <img src=https://cdn.discordapp.com/emojis/1019246407242227773.png width=20 height=20> [Beehive](https://github.com/Suiticals/Suity-Bot/wiki/Beehive-(Plot)) plot:
 
 Recipe|Ingredients|Requirements
 -|-|-

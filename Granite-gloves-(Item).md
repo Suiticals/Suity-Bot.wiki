@@ -1,0 +1,61 @@
+<img src=https://cdn.discordapp.com/emojis/787002106577682452.png width=20 height=20> [Granite gloves](https://github.com/Suiticals/Suity-Bot/wiki/Granite-gloves-(Item))
+
+## Details
+
+Item level: 50
+
+* [x] This item can be traded on the Grand Exchange.
+* [x] This item can be sold to the [[Shop]] for the following:
+* <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 650
+## Recipe
+
+Time: 1 minute
+
+<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill))
+#### Experience
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 255
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/786991804640919612.png width=20 height=20> [Granite](https://github.com/Suiticals/Suity-Bot/wiki/Granite-(Item)): 10
+* <img src=https://cdn.discordapp.com/emojis/786991804531867678.png width=20 height=20> [Granite dust](https://github.com/Suiticals/Suity-Bot/wiki/Granite-dust-(Item)): 10
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/787002106577682452.png width=20 height=20> [Granite gloves](https://github.com/Suiticals/Suity-Bot/wiki/Granite-gloves-(Item)): 1
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)): 50
+* <img src=https://cdn.discordapp.com/emojis/663809012252540969.png width=20 height=20> [Desert mining camp](https://github.com/Suiticals/Suity-Bot/wiki/Desert-mining-camp-(Research)) research completed.
+
+
+## Equipment
+
+#### Equipment Slots
+
+This item is equippable in the following slots:
+* <img src=https://cdn.discordapp.com/emojis/666897340501721108.png width=20 height=20> [Hands](https://github.com/Suiticals/Suity-Bot/wiki/Hands-(Slot))
+#### Equipment Stats
+
+* <img src=https://cdn.discordapp.com/emojis/557347216390488096.png width=20 height=20> Armour: 152
+* <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 3
+## Disassemble
+
+This item can be disassembled into components using `.disassemble`
+* Chance of receiving junk: 44%
+* Component rolls per disassemble: 2
+#### Common Roll
+
+There is a **90%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802910118810222652.png width=20 height=20> [Cover parts](https://github.com/Suiticals/Suity-Bot/wiki/Cover-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118701563945.png width=20 height=20> [Deflecting parts](https://github.com/Suiticals/Suity-Bot/wiki/Deflecting-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118681247794.png width=20 height=20> [Plated parts](https://github.com/Suiticals/Suity-Bot/wiki/Plated-parts-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802910118810353664.png width=20 height=20> [Metallic parts](https://github.com/Suiticals/Suity-Bot/wiki/Metallic-parts-(Item))
+#### Rare Roll
+
+There is a **10%** chance to roll a random component from the following:
+
+* <img src=https://cdn.discordapp.com/emojis/802914620103720980.png width=20 height=20> [Protective components](https://github.com/Suiticals/Suity-Bot/wiki/Protective-components-(Item))
+* <img src=https://cdn.discordapp.com/emojis/802914620196913153.png width=20 height=20> [Heavy components](https://github.com/Suiticals/Suity-Bot/wiki/Heavy-components-(Item))
+## Tags
+
+`Melee` 

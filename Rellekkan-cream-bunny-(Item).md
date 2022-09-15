@@ -1,0 +1,49 @@
+<img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream bunny](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-bunny-(Item))
+
+## Details
+
+Item level: 3
+
+This is an item object recipe and is not an obtainable item.
+
+## Recipe
+
+Time: 3 minutes, 20 seconds
+
+<img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill))
+
+Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png width=20 height=20> [Breeding pen](https://github.com/Suiticals/Suity-Bot/wiki/Breeding-pen-(Plot))
+
+#### Ingredients
+* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-rabbit-(Item)): 2
+* <img src=https://cdn.discordapp.com/emojis/786971910679429130.png width=20 height=20> [Seedy mush](https://github.com/Suiticals/Suity-Bot/wiki/Seedy-mush-(Item)): 1
+
+#### Output
+* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-rabbit-(Item)): 2
+#### Tertiary roll
+
+One of the following items will be rolled:
+
+* <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny-(Item)): 1 (15%)
+* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream bunny](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-bunny-(Item)): 1 (65%)
+* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail bunny](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-bunny-(Item)): 1 (15%)
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Baby Jackalope](https://github.com/Suiticals/Suity-Bot/wiki/Baby-Jackalope-(Item)): 1 (5%)
+#### Recipe Requirements
+
+* <img src=https://cdn.discordapp.com/emojis/786971838181277716.png width=20 height=20> [Ranching](https://github.com/Suiticals/Suity-Bot/wiki/Ranching-(Skill)): 3
+
+
+## Uses
+
+* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream rabbit](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-rabbit-(Item)) recipe
+
+## Sources
+
+* <img src=https://cdn.discordapp.com/emojis/786971837757653013.png width=20 height=20> [Brown bunny](https://github.com/Suiticals/Suity-Bot/wiki/Brown-bunny-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837850583073.png width=20 height=20> [Rellekkan cream bunny](https://github.com/Suiticals/Suity-Bot/wiki/Rellekkan-cream-bunny-(Item)) recipe
+* <img src=https://cdn.discordapp.com/emojis/786971837762240573.png width=20 height=20> [Piscatorian cottontail bunny](https://github.com/Suiticals/Suity-Bot/wiki/Piscatorian-cottontail-bunny-(Item)) recipe
+
+
+## Tags
+
+`Breeding` 

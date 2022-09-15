@@ -15,7 +15,7 @@ Every requirement in the following list will add one plot to the maximum number 
 
 ## Plot Contents
 
-The following objects use the <img src=https://cdn.discordapp.com/emojis/675521789065166848.png width=20 height=20> [Cactus](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-(Plot)) plot.
+The following recipes use the <img src=https://cdn.discordapp.com/emojis/675521789065166848.png width=20 height=20> [Cactus](https://github.com/Suiticals/Suity-Bot/wiki/Cactus-(Plot)) plot:
 
 Recipe|Ingredients|Requirements
 -|-|-
