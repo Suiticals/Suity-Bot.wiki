@@ -32,4 +32,4 @@ Time: 30 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 25 minutes
-* **20%** `Marked` output bonus
+* **20%** `MARKED` output bonus

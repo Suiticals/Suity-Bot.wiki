@@ -61,4 +61,5 @@ There is a **10%** chance to roll a random component from the following:
 `FISH` `FISH-60` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/1013448509820780594.png width=20 height=20> [Fishing accumulator](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-accumulator-(Buff))|**20%** `Fish-60` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/1013448509820780594.png width=20 height=20> [Fishing accumulator](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-accumulator-(Buff))|**20%** `FISH-60` output bonus<br>

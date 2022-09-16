@@ -34,4 +34,4 @@ Time: 30 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 25 minutes
-* **20%** `Arrowhead` output bonus
+* **20%** `ARROWHEAD` output bonus

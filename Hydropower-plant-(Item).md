@@ -34,4 +34,5 @@ Time: 30 seconds
 `ELECTRICAL` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/1013448521321554064.png width=20 height=20> [Enlightened vision](https://github.com/Suiticals/Suity-Bot/wiki/Enlightened-vision-(Buff))|**20%** `Electrical` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/1013448521321554064.png width=20 height=20> [Enlightened vision](https://github.com/Suiticals/Suity-Bot/wiki/Enlightened-vision-(Buff))|**20%** `ELECTRICAL` output bonus<br>

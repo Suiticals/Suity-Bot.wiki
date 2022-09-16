@@ -26,7 +26,7 @@ This item is equippable in the following slots:
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/680522608080584729.png width=20 height=20> Slayer point boost: **35%**
 * <img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) speed: **85%**
-* **30%** `Humanoid` damage boost
+* **30%** `HUMANOID` damage boost
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

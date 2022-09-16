@@ -63,4 +63,5 @@ There is a **10%** chance to roll a random component from the following:
 `HYBRID` `CLOTHING` `CAMOUFLAGE` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Veiled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Veiled-chronicle-(Buff))|**10%** `Camouflage` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Veiled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Veiled-chronicle-(Buff))|**10%** `CAMOUFLAGE` output bonus<br>

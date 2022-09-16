@@ -24,7 +24,7 @@ This item is equippable in the following slots:
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
-* **20%** `Fires` output bonus
+* **20%** `FIRES` output bonus
 ## Sources
 
 *  [Flame gloves](https://github.com/Suiticals/Suity-Bot/wiki/Flame-gloves-(Item))  sold in the [[Shop]] for  1,000,000 x <img src=https://cdn.discordapp.com/emojis/1013416013192241193.png width=20 height=20> [Keldagrim sovereigns](https://github.com/Suiticals/Suity-Bot/wiki/Keldagrim-sovereigns-(Item))

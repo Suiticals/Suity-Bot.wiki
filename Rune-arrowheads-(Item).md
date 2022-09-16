@@ -48,4 +48,5 @@ There is a **100%** chance to roll a random component from the following:
 `ARROW` `ARROWHEAD` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/1013450861931937842.png width=20 height=20> [Quiver replenisher](https://github.com/Suiticals/Suity-Bot/wiki/Quiver-replenisher-(Buff))|**20%** `Arrowhead` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/1013450861931937842.png width=20 height=20> [Quiver replenisher](https://github.com/Suiticals/Suity-Bot/wiki/Quiver-replenisher-(Buff))|**20%** `ARROWHEAD` output bonus<br>

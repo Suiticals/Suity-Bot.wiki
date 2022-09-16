@@ -39,9 +39,9 @@ This item is equippable in the following slots:
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
-* **35%** `Akh` damage boost
-* **35%** `Corrupted` damage boost
-* **10%** `Menaphos` output bonus
+* **35%** `AKH` damage boost
+* **35%** `CORRUPTED` damage boost
+* **10%** `MENAPHOS` output bonus
 ## Tags
 
 `HYBRID` 

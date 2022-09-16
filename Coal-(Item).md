@@ -29,4 +29,5 @@ Item level: 10
 `ORE` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Resourceful relic of Crondis](https://github.com/Suiticals/Suity-Bot/wiki/Resourceful-relic-of-Crondis-(Buff))|**10%** `Ore` output bonus<br>**10%** `Logs` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Resourceful relic of Crondis](https://github.com/Suiticals/Suity-Bot/wiki/Resourceful-relic-of-Crondis-(Buff))|**10%** `ORE` output bonus<br>**10%** `LOGS` output bonus<br>

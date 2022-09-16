@@ -18,7 +18,7 @@ This item is equippable in the following slots:
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
-* **10%** `Dragon` damage reduction
+* **10%** `DRAGON` damage reduction
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/824710827780603966.png width=20 height=20> [Dragonfire shield](https://github.com/Suiticals/Suity-Bot/wiki/Dragonfire-shield-(Item)) recipe

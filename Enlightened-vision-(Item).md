@@ -33,4 +33,4 @@ Time: 30 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 25 minutes
-* **20%** `Electrical` output bonus
+* **20%** `ELECTRICAL` output bonus

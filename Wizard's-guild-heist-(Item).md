@@ -32,4 +32,5 @@ Time: 9 minutes, 10 seconds
 `HEIST` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharoah's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharoah's-sceptre-(Buff))|**20%** `Heist` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/855134874751205417.png width=20 height=20> [Pharoah's sceptre](https://github.com/Suiticals/Suity-Bot/wiki/Pharoah's-sceptre-(Buff))|**20%** `HEIST` output bonus<br>

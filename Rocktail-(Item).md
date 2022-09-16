@@ -68,5 +68,6 @@ There is a **10%** chance to roll a random component from the following:
 `FOOD` `INTENSE-FOOD` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Friendship relic of Apkemen](https://github.com/Suiticals/Suity-Bot/wiki/Friendship-relic-of-Apkemen-(Buff))|**20%** `Food` output bonus<br>
-<img src=https://cdn.discordapp.com/emojis/1013416019055870042.png width=20 height=20> [Dwarven sulphur water](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-sulphur-water-(Buff))|**10%** `Intense-Food` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Friendship relic of Apkemen](https://github.com/Suiticals/Suity-Bot/wiki/Friendship-relic-of-Apkemen-(Buff))|**20%** `FOOD` output bonus<br>
+<img src=https://cdn.discordapp.com/emojis/1013416019055870042.png width=20 height=20> [Dwarven sulphur water](https://github.com/Suiticals/Suity-Bot/wiki/Dwarven-sulphur-water-(Buff))|**10%** `INTENSE-FOOD` output bonus<br>

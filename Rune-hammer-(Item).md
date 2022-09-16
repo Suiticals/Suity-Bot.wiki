@@ -42,7 +42,7 @@ This item is equippable in the following slots:
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **180%**
-* **6%** `Bar-Vi` output bonus
+* **6%** `BAR-VI` output bonus
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Item)) recipe

@@ -52,4 +52,5 @@ There is a **100%** chance to roll a random component from the following:
 `MUTE` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931756034883604.png width=20 height=20> [Hand of Mute](https://github.com/Suiticals/Suity-Bot/wiki/Hand-of-Mute-(Buff))|**50%** `Mute` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931756034883604.png width=20 height=20> [Hand of Mute](https://github.com/Suiticals/Suity-Bot/wiki/Hand-of-Mute-(Buff))|**50%** `MUTE` output bonus<br>

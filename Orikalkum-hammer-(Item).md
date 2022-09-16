@@ -42,4 +42,4 @@ This item is equippable in the following slots:
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **210%**
-* **7%** `Bar-Vii` output bonus
+* **7%** `BAR-VII` output bonus

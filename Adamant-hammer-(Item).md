@@ -42,7 +42,7 @@ This item is equippable in the following slots:
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **150%**
-* **5%** `Bar-V` output bonus
+* **5%** `BAR-V` output bonus
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Item)) recipe

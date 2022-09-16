@@ -22,4 +22,4 @@
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 1 hour
-* **20%** `Heist` output bonus
+* **20%** `HEIST` output bonus

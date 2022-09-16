@@ -39,4 +39,5 @@ There is a **10%** chance to roll a random component from the following:
 `SEAWEED` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Tangled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-chronicle-(Buff))|**100%** `Seaweed` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Tangled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Tangled-chronicle-(Buff))|**100%** `SEAWEED` output bonus<br>

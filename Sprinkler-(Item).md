@@ -32,4 +32,4 @@ Time: 30 seconds
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 25 minutes
-* **15%** `Sprinkle` output bonus
+* **15%** `SPRINKLE` output bonus

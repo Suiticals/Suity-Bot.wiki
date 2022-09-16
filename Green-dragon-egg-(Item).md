@@ -42,4 +42,5 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png
 `BREEDING` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Fertility relic of Elidinis](https://github.com/Suiticals/Suity-Bot/wiki/Fertility-relic-of-Elidinis-(Buff))|**10%** `Breeding` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Fertility relic of Elidinis](https://github.com/Suiticals/Suity-Bot/wiki/Fertility-relic-of-Elidinis-(Buff))|**10%** `BREEDING` output bonus<br>

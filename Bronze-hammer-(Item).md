@@ -15,7 +15,7 @@ This item is equippable in the following slots:
 
 This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **30%**
-* **1%** `Bar-I` output bonus
+* **1%** `BAR-I` output bonus
 ## Uses
 
 * <img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Iron hammer](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hammer-(Item)) recipe

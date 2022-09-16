@@ -15,4 +15,4 @@
 This item grants a temporary buff using the `.use` command.
 
 * Duration: 30 minutes
-* **10%** `Intense-Food` output bonus
+* **10%** `INTENSE-FOOD` output bonus

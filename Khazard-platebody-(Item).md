@@ -21,7 +21,7 @@ This item is equippable in the following slots:
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
-* **20%** `Humanoid` damage boost
+* **20%** `HUMANOID` damage boost
 ## Sources
 
 * <img src=https://cdn.discordapp.com/emojis/786703772365357067.png width=20 height=20> [Wizard's guild loot bag](https://github.com/Suiticals/Suity-Bot/wiki/Wizard's-guild-loot-bag-(Lootbox)) lootbox.

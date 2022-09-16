@@ -41,7 +41,7 @@ This item is equippable in the following slots:
 #### Equipment Buffs
 
 This item provides the following buffs when equipped:
-* **20%** `Dragon` damage reduction
+* **20%** `DRAGON` damage reduction
 ## Disassemble
 
 This item can be disassembled into components using `.disassemble`

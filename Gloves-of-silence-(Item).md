@@ -68,4 +68,5 @@ There is a **10%** chance to roll a random component from the following:
 `HYBRID` `CLOTHING` `MUTE` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931756034883604.png width=20 height=20> [Hand of Mute](https://github.com/Suiticals/Suity-Bot/wiki/Hand-of-Mute-(Buff))|**50%** `Mute` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931756034883604.png width=20 height=20> [Hand of Mute](https://github.com/Suiticals/Suity-Bot/wiki/Hand-of-Mute-(Buff))|**50%** `MUTE` output bonus<br>

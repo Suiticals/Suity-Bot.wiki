@@ -55,4 +55,5 @@ There is a **10%** chance to roll a random component from the following:
 `MAGE` `SPELL` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Archmage chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Archmage-chronicle-(Buff))|**20%** `Spell` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Archmage chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Archmage-chronicle-(Buff))|**20%** `SPELL` output bonus<br>

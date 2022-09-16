@@ -29,4 +29,5 @@ Time: 5 seconds
 `FIRES` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/1013416008389763142.png width=20 height=20> [Flame gloves](https://github.com/Suiticals/Suity-Bot/wiki/Flame-gloves-(Buff))|**20%** `Fires` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/1013416008389763142.png width=20 height=20> [Flame gloves](https://github.com/Suiticals/Suity-Bot/wiki/Flame-gloves-(Buff))|**20%** `FIRES` output bonus<br>

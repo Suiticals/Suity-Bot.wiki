@@ -48,4 +48,5 @@ There is a **100%** chance to roll a random component from the following:
 `PLANK` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/1013448505471287426.png width=20 height=20> [Flatpack depacker](https://github.com/Suiticals/Suity-Bot/wiki/Flatpack-depacker-(Buff))|**20%** `Plank` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/1013448505471287426.png width=20 height=20> [Flatpack depacker](https://github.com/Suiticals/Suity-Bot/wiki/Flatpack-depacker-(Buff))|**20%** `PLANK` output bonus<br>

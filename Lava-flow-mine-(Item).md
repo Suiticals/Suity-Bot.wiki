@@ -36,4 +36,5 @@ One of the following items will be rolled:
 `ELITE-GATHERING` ## Applicable Buffs
 
 Buff|Effect
--|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Dexterity chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Dexterity-chronicle-(Buff))|**10%** `Elite-Gathering` output bonus<br>
+-|-
+<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Dexterity chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Dexterity-chronicle-(Buff))|**10%** `ELITE-GATHERING` output bonus<br>
