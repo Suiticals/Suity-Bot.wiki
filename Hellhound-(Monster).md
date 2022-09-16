@@ -32,4 +32,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * <img src=https://cdn.discordapp.com/emojis/787447300502192178.png width=20 height=20> [Dragon med helm](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-med-helm-(Item)): 1 (0.1%)
 ## Tags
 
-`Demon` 
+`DEMON` 

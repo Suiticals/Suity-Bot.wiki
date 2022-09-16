@@ -30,7 +30,8 @@ Time: 30 seconds
 
 ## Tags
 
-`ELECTRICAL` ## Applicable Buffs
+`ELECTRICAL` 
+## Buffs
 
 Buff|Effect
 -|-

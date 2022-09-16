@@ -37,4 +37,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * <img src=https://cdn.discordapp.com/emojis/787000993505214474.png width=20 height=20> [Adamant chain recipe](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-chain-recipe-(Item)): 1 (1%)
 ## Tags
 
-`Humanoid` 
+`HUMANOID` 

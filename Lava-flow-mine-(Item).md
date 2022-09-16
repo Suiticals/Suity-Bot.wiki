@@ -33,7 +33,8 @@ One of the following items will be rolled:
 
 ## Tags
 
-`ELITE-GATHERING` ## Applicable Buffs
+`ELITE-GATHERING` 
+## Buffs
 
 Buff|Effect
 -|-

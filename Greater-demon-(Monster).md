@@ -32,4 +32,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * <img src=https://cdn.discordapp.com/emojis/787447300535615528.png width=20 height=20> [Dragon gloves](https://github.com/Suiticals/Suity-Bot/wiki/Dragon-gloves-(Item)): 1 (0.1%)
 ## Tags
 
-`Demon` 
+`DEMON` 

@@ -36,7 +36,8 @@ Time: 30 seconds
 
 ## Tags
 
-`DWARVEN-HEATER` ## Applicable Buffs
+`DWARVEN-HEATER` 
+## Buffs
 
 Buff|Effect
 -|-

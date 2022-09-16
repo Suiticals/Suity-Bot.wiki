@@ -31,7 +31,8 @@ Time: 10 minutes, 50 seconds
 
 ## Tags
 
-`MENAPHOS` `HEIST` ## Applicable Buffs
+`MENAPHOS` `HEIST` 
+## Buffs
 
 Buff|Effect
 -|-

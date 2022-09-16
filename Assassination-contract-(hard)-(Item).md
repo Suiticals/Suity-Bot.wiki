@@ -33,7 +33,8 @@ Time: 30 seconds
 
 ## Tags
 
-`CHRONICLE` `MENAPHOS` ## Applicable Buffs
+`CHRONICLE` `MENAPHOS` 
+## Buffs
 
 Buff|Effect
 -|-

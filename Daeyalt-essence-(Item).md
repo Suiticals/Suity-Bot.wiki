@@ -9,7 +9,8 @@ Item level: 80
 * <img src=https://cdn.discordapp.com/emojis/675488209249239061.png width=20 height=20> [Coins](https://github.com/Suiticals/Suity-Bot/wiki/Coins-(Item)): 1
 ## Tags
 
-`ORE` `MINING-60` ## Applicable Buffs
+`ORE` `MINING-60` 
+## Buffs
 
 Buff|Effect
 -|-

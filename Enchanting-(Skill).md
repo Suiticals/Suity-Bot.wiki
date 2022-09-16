@@ -159,7 +159,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
 <img src=https://cdn.discordapp.com/emojis/787701296965746719.png width=20 height=20> [Enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)) level boost: **3**<br><img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)) speed: **20%**<br>
 <img src=https://cdn.discordapp.com/emojis/787701297126047794.png width=20 height=20> [Super enchanting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-enchanting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)) level boost: **5**<br><img src=https://cdn.discordapp.com/emojis/1019317622929633340.png width=20 height=20> [Enchanting](https://github.com/Suiticals/Suity-Bot/wiki/Enchanting-(Skill)) speed: **40%**<br>

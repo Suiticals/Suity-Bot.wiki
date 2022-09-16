@@ -29,7 +29,8 @@ Time: 5 seconds
 
 ## Tags
 
-`MENAPHOS` `FIRES` ## Applicable Buffs
+`MENAPHOS` `FIRES` 
+## Buffs
 
 Buff|Effect
 -|-

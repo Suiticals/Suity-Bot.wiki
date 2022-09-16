@@ -29,7 +29,8 @@ Time: 5 minutes, 25 seconds
 
 ## Tags
 
-`HEIST` ## Applicable Buffs
+`HEIST` 
+## Buffs
 
 Buff|Effect
 -|-

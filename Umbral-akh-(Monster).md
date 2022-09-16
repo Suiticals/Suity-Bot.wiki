@@ -42,4 +42,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * No item (20%)
 ## Tags
 
-`Akh` 
+`AKH` 

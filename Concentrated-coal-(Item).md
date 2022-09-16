@@ -27,7 +27,8 @@ Time: 1 minute
 
 ## Tags
 
-`ORE` `MINING-60` ## Applicable Buffs
+`ORE` `MINING-60` 
+## Buffs
 
 Buff|Effect
 -|-

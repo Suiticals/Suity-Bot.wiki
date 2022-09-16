@@ -41,7 +41,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
 <img src=https://cdn.discordapp.com/emojis/787704206932049951.png width=20 height=20> [Construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) level boost: **3**<br><img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) speed: **20%**<br>
 <img src=https://cdn.discordapp.com/emojis/787704206927986688.png width=20 height=20> [Super construction potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-construction-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) level boost: **5**<br><img src=https://cdn.discordapp.com/emojis/557347185595777081.png width=20 height=20> [Construction](https://github.com/Suiticals/Suity-Bot/wiki/Construction-(Skill)) speed: **40%**<br>

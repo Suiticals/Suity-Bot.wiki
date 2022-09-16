@@ -156,7 +156,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
 <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)) level boost: **3**<br><img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)) speed: **20%**<br>
 <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super crafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-crafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)) level boost: **5**<br><img src=https://cdn.discordapp.com/emojis/557347209948168202.png width=20 height=20> [Crafting](https://github.com/Suiticals/Suity-Bot/wiki/Crafting-(Skill)) speed: **40%**<br>

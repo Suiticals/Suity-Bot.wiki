@@ -33,7 +33,8 @@ Time: 1 minute
 
 ## Tags
 
-`ORE` `MENAPHOS` `MINING-60` ## Applicable Buffs
+`ORE` `MENAPHOS` `MINING-60` 
+## Buffs
 
 Buff|Effect
 -|-

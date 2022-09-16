@@ -32,7 +32,8 @@ Time: 30 seconds
 
 ## Tags
 
-`MENAPHOS` `LAMP` ## Applicable Buffs
+`MENAPHOS` `LAMP` 
+## Buffs
 
 Buff|Effect
 -|-

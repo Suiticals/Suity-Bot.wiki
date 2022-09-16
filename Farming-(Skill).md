@@ -87,7 +87,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
 <img src=https://cdn.discordapp.com/emojis/787694886979502080.png width=20 height=20> [Farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)) level boost: **3**<br><img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)) speed: **20%**<br>
 <img src=https://cdn.discordapp.com/emojis/787694886988152862.png width=20 height=20> [Super farming potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-farming-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)) level boost: **5**<br><img src=https://cdn.discordapp.com/emojis/557347246497333249.png width=20 height=20> [Farming](https://github.com/Suiticals/Suity-Bot/wiki/Farming-(Skill)) speed: **40%**<br>

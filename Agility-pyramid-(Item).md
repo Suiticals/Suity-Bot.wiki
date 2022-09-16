@@ -31,7 +31,8 @@ Time: 3 minutes, 20 seconds
 
 ## Tags
 
-`MENAPHOS` `AGILITY` `AGILITY-60` ## Applicable Buffs
+`MENAPHOS` `AGILITY` `AGILITY-60` 
+## Buffs
 
 Buff|Effect
 -|-

@@ -32,7 +32,8 @@ Time: 2 minutes, 30 seconds
 
 ## Tags
 
-`MARKED` ## Applicable Buffs
+`MARKED` 
+## Buffs
 
 Buff|Effect
 -|-

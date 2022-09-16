@@ -30,4 +30,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * <img src=https://cdn.discordapp.com/emojis/786971910650200104.png width=20 height=20> [Baby gloomshroom zygomite](https://github.com/Suiticals/Suity-Bot/wiki/Baby-gloomshroom-zygomite-(Item)): 1 (0.25%)
 ## Tags
 
-`Magical` 
+`MAGICAL` 

@@ -26,7 +26,8 @@ Time: 6 minutes
 
 ## Tags
 
-`MENAPHOS` `MINING-60` ## Applicable Buffs
+`MENAPHOS` `MINING-60` 
+## Buffs
 
 Buff|Effect
 -|-

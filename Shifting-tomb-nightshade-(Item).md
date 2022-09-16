@@ -28,7 +28,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521608047263814.png
 
 ## Tags
 
-`MENAPHOS` `SPRINKLE` ## Applicable Buffs
+`MENAPHOS` `SPRINKLE` 
+## Buffs
 
 Buff|Effect
 -|-

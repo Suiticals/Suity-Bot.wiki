@@ -8,7 +8,8 @@ This is an item object recipe and is not an obtainable item.
 
 ## Tags
 
-`AGILITY` ## Applicable Buffs
+`AGILITY` 
+## Buffs
 
 Buff|Effect
 -|-

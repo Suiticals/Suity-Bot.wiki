@@ -46,7 +46,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
 <img src=https://cdn.discordapp.com/emojis/787699156511752273.png width=20 height=20> [Runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)) level boost: **3**<br><img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)) speed: **20%**<br>
 <img src=https://cdn.discordapp.com/emojis/787695773289807904.png width=20 height=20> [Super runecrafting potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-runecrafting-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)) level boost: **5**<br><img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)) speed: **40%**<br>

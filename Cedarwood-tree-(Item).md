@@ -32,7 +32,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521685377777664.png
 
 ## Tags
 
-`MENAPHOS` ## Applicable Buffs
+`MENAPHOS` 
+## Buffs
 
 Buff|Effect
 -|-

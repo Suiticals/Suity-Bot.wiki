@@ -36,4 +36,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * <img src=https://cdn.discordapp.com/emojis/679132194463154207.png width=20 height=20> [Occultist robe top](https://github.com/Suiticals/Suity-Bot/wiki/Occultist-robe-top-(Item)): 1 (1%)
 ## Tags
 
-`Undead` 
+`UNDEAD` 

@@ -33,7 +33,8 @@ This item grants a temporary buff using the `.use` command.
 * **100%** `SEAWEED` output bonus
 ## Tags
 
-`CHRONICLE` `MENAPHOS` ## Applicable Buffs
+`CHRONICLE` `MENAPHOS` 
+## Buffs
 
 Buff|Effect
 -|-

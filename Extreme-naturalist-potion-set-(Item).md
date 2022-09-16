@@ -44,7 +44,8 @@ Time: 3 seconds
 
 ## Tags
 
-`POTION` ## Applicable Buffs
+`POTION` 
+## Buffs
 
 Buff|Effect
 -|-

@@ -67,7 +67,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
  [Stat Boost Generic](https://github.com/Suiticals/Suity-Bot/wiki/Stat-Boost-Generic-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347287836131328.png width=20 height=20> [Hunter](https://github.com/Suiticals/Suity-Bot/wiki/Hunter-(Skill)) bonus experience: **300%**<br><img src=https://cdn.discordapp.com/emojis/557347371768610837.png width=20 height=20> [Thieving](https://github.com/Suiticals/Suity-Bot/wiki/Thieving-(Skill)) bonus experience: **300%**<br><img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **50%**<br><img src=https://cdn.discordapp.com/emojis/557347343142223876.png width=20 height=20> [Slayer](https://github.com/Suiticals/Suity-Bot/wiki/Slayer-(Skill)) speed: **9000%**<br>
 <img src=https://cdn.discordapp.com/emojis/679122050945646614.png width=20 height=20> [Polar camo top](https://github.com/Suiticals/Suity-Bot/wiki/Polar-camo-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347265715503146.png width=20 height=20> [Fishing](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-(Skill)) speed: **6%**<br>

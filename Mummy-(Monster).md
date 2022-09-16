@@ -40,4 +40,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * <img src=https://cdn.discordapp.com/emojis/855130952702492722.png width=20 height=20> [Sandy seedbox](https://github.com/Suiticals/Suity-Bot/wiki/Sandy-seedbox-(Item)): 1 (30%)
 ## Tags
 
-`Undead` `Humanoid` 
+`UNDEAD` `HUMANOID` 

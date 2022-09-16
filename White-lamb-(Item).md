@@ -53,7 +53,8 @@ One of the following items will be rolled:
 
 ## Tags
 
-`BREEDING` ## Applicable Buffs
+`BREEDING` 
+## Buffs
 
 Buff|Effect
 -|-

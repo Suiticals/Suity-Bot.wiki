@@ -84,7 +84,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
  [Invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Invention-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) level boost: **3**<br><img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) speed: **20%**<br>
  [Super invention potion](https://github.com/Suiticals/Suity-Bot/wiki/Super-invention-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) level boost: **5**<br><img src=https://cdn.discordapp.com/emojis/557347296225001473.png width=20 height=20> [Invention](https://github.com/Suiticals/Suity-Bot/wiki/Invention-(Skill)) speed: **40%**<br>

@@ -26,7 +26,8 @@ Time: 5 seconds
 
 ## Tags
 
-`FIRES` ## Applicable Buffs
+`FIRES` 
+## Buffs
 
 Buff|Effect
 -|-

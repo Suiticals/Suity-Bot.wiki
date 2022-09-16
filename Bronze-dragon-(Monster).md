@@ -39,4 +39,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * <img src=https://cdn.discordapp.com/emojis/824710822818218084.png width=20 height=20> [Draconic visage](https://github.com/Suiticals/Suity-Bot/wiki/Draconic-visage-(Item)): 1 (0.004%)
 ## Tags
 
-`Dragon` 
+`DRAGON` 

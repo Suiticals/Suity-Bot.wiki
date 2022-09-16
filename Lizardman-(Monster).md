@@ -47,4 +47,4 @@ These drops are rolled every kill. These rolls are subject to Bonus skinning rol
 * <img src=https://cdn.discordapp.com/emojis/789924171408474112.png width=20 height=20> [Xerician fabric](https://github.com/Suiticals/Suity-Bot/wiki/Xerician-fabric-(Item)): 1 (30%)
 ## Tags
 
-`Humanoid` 
+`HUMANOID` 

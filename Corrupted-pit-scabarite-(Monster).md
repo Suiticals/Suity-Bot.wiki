@@ -39,4 +39,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * No item (60%)
 ## Tags
 
-`Corrupted` 
+`CORRUPTED` 

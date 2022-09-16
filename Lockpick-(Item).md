@@ -45,7 +45,8 @@ Time: 1 minute
 
 ## Tags
 
-`MUTE` ## Applicable Buffs
+`MUTE` 
+## Buffs
 
 Buff|Effect
 -|-

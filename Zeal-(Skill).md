@@ -67,7 +67,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
 <img src=https://cdn.discordapp.com/emojis/855136391251755031.png width=20 height=20> [Ritual of the Sphinx](https://github.com/Suiticals/Suity-Bot/wiki/Ritual-of-the-Sphinx-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **15%**<br><img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Kill cap boost: **15%**<br><img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) bonus experience: **30%**<br><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> [Zeal](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-(Skill)) bonus experience: **30%**<br><img src=https://cdn.discordapp.com/emojis/860943040986349609.png width=20 height=20> [Prayer](https://github.com/Suiticals/Suity-Bot/wiki/Prayer-(Skill)) speed: **30%**<br>**15%** `MENAPHOS` output bonus<br>
 <img src=https://cdn.discordapp.com/emojis/787706739709050930.png width=20 height=20> [Zeal potion](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-potion-(Buff))|<img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> Paladin damage boost: **10%**<br><img src=https://cdn.discordapp.com/emojis/860943041346666526.png width=20 height=20> [Zeal](https://github.com/Suiticals/Suity-Bot/wiki/Zeal-(Skill)) level boost: **3**<br>

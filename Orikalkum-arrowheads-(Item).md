@@ -32,7 +32,8 @@ Time: 30 seconds
 
 ## Tags
 
-`ARROW` `ARROWHEAD` ## Applicable Buffs
+`ARROW` `ARROWHEAD` 
+## Buffs
 
 Buff|Effect
 -|-

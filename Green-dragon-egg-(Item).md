@@ -39,7 +39,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/787053054289641493.png
 
 ## Tags
 
-`BREEDING` ## Applicable Buffs
+`BREEDING` 
+## Buffs
 
 Buff|Effect
 -|-

@@ -30,7 +30,8 @@ Time: 2 minutes, 55 seconds
 
 ## Tags
 
-`MENAPHOS` ## Applicable Buffs
+`MENAPHOS` 
+## Buffs
 
 Buff|Effect
 -|-

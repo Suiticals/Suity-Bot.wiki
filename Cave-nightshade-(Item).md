@@ -33,7 +33,8 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521608047263814.png
 
 ## Tags
 
-`SPRINKLE` ## Applicable Buffs
+`SPRINKLE` 
+## Buffs
 
 Buff|Effect
 -|-

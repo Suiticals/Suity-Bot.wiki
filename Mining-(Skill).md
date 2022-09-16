@@ -66,7 +66,7 @@ Research|Skill<br>Requirements
 
 ## Buffs
 
-Buff|Boost
+Buff|Effect
 -|-
 <img src=https://cdn.discordapp.com/emojis/679122113759805450.png width=20 height=20> [Desert camo top](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-top-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)) speed: **6%**<br>
 <img src=https://cdn.discordapp.com/emojis/679122132285915155.png width=20 height=20> [Desert camo legs](https://github.com/Suiticals/Suity-Bot/wiki/Desert-camo-legs-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347309369950208.png width=20 height=20> [Mining](https://github.com/Suiticals/Suity-Bot/wiki/Mining-(Skill)) speed: **4%**<br>

@@ -26,7 +26,8 @@ Time: 6 minutes
 
 ## Tags
 
-`MENAPHOS` `FISH-60` ## Applicable Buffs
+`MENAPHOS` `FISH-60` 
+## Buffs
 
 Buff|Effect
 -|-

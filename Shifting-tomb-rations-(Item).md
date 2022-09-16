@@ -26,7 +26,8 @@ Time: 6 minutes
 
 ## Tags
 
-`MENAPHOS` `FOOD` ## Applicable Buffs
+`MENAPHOS` `FOOD` 
+## Buffs
 
 Buff|Effect
 -|-

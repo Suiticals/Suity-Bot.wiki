@@ -16,7 +16,8 @@ Item level: 1
 
 ## Tags
 
-`ORE` ## Applicable Buffs
+`ORE` 
+## Buffs
 
 Buff|Effect
 -|-

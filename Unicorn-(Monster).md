@@ -49,4 +49,4 @@ These drops are rolled every kill. These rolls are subject to Bonus skinning rol
 * No item (50%)
 ## Tags
 
-`Magical` 
+`MAGICAL` 

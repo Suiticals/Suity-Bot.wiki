@@ -28,7 +28,8 @@ Time: 1 minute
 
 ## Tags
 
-`AGILITY` `AGILITY-60` ## Applicable Buffs
+`AGILITY` `AGILITY-60` 
+## Buffs
 
 Buff|Effect
 -|-

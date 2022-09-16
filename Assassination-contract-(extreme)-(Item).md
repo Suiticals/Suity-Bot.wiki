@@ -38,7 +38,8 @@ The following items can be sold to the [[Shop]] for <img src=https://cdn.discord
 
 ## Tags
 
-`CHRONICLE` `MENAPHOS` ## Applicable Buffs
+`CHRONICLE` `MENAPHOS` 
+## Buffs
 
 Buff|Effect
 -|-

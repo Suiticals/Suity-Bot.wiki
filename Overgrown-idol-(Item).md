@@ -28,7 +28,8 @@ Time: 4 minutes
 
 ## Tags
 
-`ELITE-GATHERING` ## Applicable Buffs
+`ELITE-GATHERING` 
+## Buffs
 
 Buff|Effect
 -|-

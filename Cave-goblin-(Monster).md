@@ -38,4 +38,4 @@ These drops are rolled every kill. These rolls are subject to Bonus loot rolls.
 * <img src=https://cdn.discordapp.com/emojis/787000993313194061.png width=20 height=20> [Bone bolt](https://github.com/Suiticals/Suity-Bot/wiki/Bone-bolt-(Item)): 20 (1%)
 ## Tags
 
-`Humanoid` 
+`HUMANOID` 
