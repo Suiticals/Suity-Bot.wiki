@@ -18,4 +18,4 @@ Item level: 30
 
 ## Tags
 
-`Hide` 
+`HIDE` 

@@ -30,4 +30,4 @@ This item provides the following buffs when equipped:
 
 ## Tags
 
-`Hybrid` `Shield` 
+`HYBRID` `SHIELD` 

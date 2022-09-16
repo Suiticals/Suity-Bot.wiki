@@ -60,4 +60,7 @@ There is a **10%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802914620204515368.png width=20 height=20> [Direct components](https://github.com/Suiticals/Suity-Bot/wiki/Direct-components-(Item))
 ## Tags
 
-`Hybrid` `Clothing` `Camouflage` 
+`HYBRID` `CLOTHING` `CAMOUFLAGE` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Veiled chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Veiled-chronicle-(Buff))|**10%** `Camouflage` output bonus<br>

@@ -70,4 +70,7 @@ There is a **10%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
 ## Tags
 
-`Food` 
+`FOOD` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Friendship relic of Apkemen](https://github.com/Suiticals/Suity-Bot/wiki/Friendship-relic-of-Apkemen-(Buff))|**20%** `Food` output bonus<br>

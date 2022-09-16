@@ -15,4 +15,4 @@
 
 ## Tags
 
-`Lamp` 
+`LAMP` 

@@ -23,4 +23,4 @@
 
 ## Tags
 
-`Cloth` 
+`CLOTH` 

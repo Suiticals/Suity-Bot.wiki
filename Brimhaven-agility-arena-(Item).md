@@ -28,4 +28,8 @@ Time: 1 minute
 
 ## Tags
 
-`Agility` `Agility-60` 
+`AGILITY` `AGILITY-60` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Velocity chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Velocity-chronicle-(Buff))|**20%** `Agility` output bonus<br>
+<img src=https://cdn.discordapp.com/emojis/1013448508373729372.png width=20 height=20> [Pogo stick](https://github.com/Suiticals/Suity-Bot/wiki/Pogo-stick-(Buff))|**20%** `Agility-60` output bonus<br>

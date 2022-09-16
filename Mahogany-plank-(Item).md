@@ -50,4 +50,7 @@ There is a **100%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`Plank` 
+`PLANK` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/1013448505471287426.png width=20 height=20> [Flatpack depacker](https://github.com/Suiticals/Suity-Bot/wiki/Flatpack-depacker-(Buff))|**20%** `Plank` output bonus<br>

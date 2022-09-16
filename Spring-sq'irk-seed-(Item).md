@@ -17,4 +17,4 @@
 
 ## Tags
 
-`Seed` 
+`SEED` 

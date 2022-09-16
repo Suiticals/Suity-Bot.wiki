@@ -42,4 +42,4 @@ There is a **10%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802914620426682368.png width=20 height=20> [Stunning components](https://github.com/Suiticals/Suity-Bot/wiki/Stunning-components-(Item))
 ## Tags
 
-`Ranged` `Weapon` `Crossbow` 
+`RANGED` `WEAPON` `CROSSBOW` 

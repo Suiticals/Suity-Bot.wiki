@@ -36,4 +36,4 @@
 
 ## Tags
 
-`Currency` 
+`CURRENCY` 

@@ -30,4 +30,4 @@ This item is equippable in the following slots:
 
 ## Tags
 
-`Hybrid` `Weapon` 
+`HYBRID` `WEAPON` 

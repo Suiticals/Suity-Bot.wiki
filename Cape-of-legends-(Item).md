@@ -26,4 +26,4 @@ This item is equippable in the following slots:
 
 ## Tags
 
-`Hybrid` 
+`HYBRID` 

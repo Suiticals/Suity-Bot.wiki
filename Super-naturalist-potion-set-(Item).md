@@ -43,4 +43,7 @@ Time: 3 seconds
 
 ## Tags
 
-`Potion` 
+`POTION` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Concoction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Concoction-chronicle-(Buff))|**10%** `Potion` output bonus<br>

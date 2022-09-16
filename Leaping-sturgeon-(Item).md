@@ -58,4 +58,7 @@ There is a **10%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802914620405973022.png width=20 height=20> [Healthy components](https://github.com/Suiticals/Suity-Bot/wiki/Healthy-components-(Item))
 ## Tags
 
-`Fish` `Fish-60` 
+`FISH` `FISH-60` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/1013448509820780594.png width=20 height=20> [Fishing accumulator](https://github.com/Suiticals/Suity-Bot/wiki/Fishing-accumulator-(Buff))|**20%** `Fish-60` output bonus<br>

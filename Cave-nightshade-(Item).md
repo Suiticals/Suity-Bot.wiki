@@ -33,4 +33,7 @@ Farming patch: <img src=https://cdn.discordapp.com/emojis/675521608047263814.png
 
 ## Tags
 
-`Sprinkle` 
+`SPRINKLE` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/1013448504200413245.png width=20 height=20> [Sprinkler](https://github.com/Suiticals/Suity-Bot/wiki/Sprinkler-(Buff))|**15%** `Sprinkle` output bonus<br>

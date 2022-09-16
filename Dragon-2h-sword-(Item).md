@@ -43,4 +43,4 @@ This item prevents the following slots from being equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347359428968468.png width=20 height=20> Maximum kills per hour: 22
 ## Tags
 
-`Melee` `Weapon` 
+`MELEE` `WEAPON` 

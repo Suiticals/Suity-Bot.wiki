@@ -39,4 +39,4 @@ This item provides the following buffs when equipped:
 * <img src=https://cdn.discordapp.com/emojis/557347335428898838.png width=20 height=20> [Runecrafting](https://github.com/Suiticals/Suity-Bot/wiki/Runecrafting-(Skill)) speed: **4%**
 ## Tags
 
-`Hybrid` `Clothing` 
+`HYBRID` `CLOTHING` 

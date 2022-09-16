@@ -21,4 +21,4 @@ This item is equippable in the following slots:
 
 ## Tags
 
-`Ranged` `Arrow` 
+`RANGED` `ARROW` 

@@ -40,4 +40,4 @@ There is a **10%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802914620342927380.png width=20 height=20> [Pious components](https://github.com/Suiticals/Suity-Bot/wiki/Pious-components-(Item))
 ## Tags
 
-`Remains` 
+`REMAINS` 

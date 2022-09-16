@@ -27,4 +27,7 @@ Time: 45 seconds
 
 ## Tags
 
-`Marked` 
+`MARKED` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/1013448506951880804.png width=20 height=20> [Electrified traps](https://github.com/Suiticals/Suity-Bot/wiki/Electrified-traps-(Buff))|**20%** `Marked` output bonus<br>

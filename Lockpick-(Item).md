@@ -45,4 +45,7 @@ Time: 1 minute
 
 ## Tags
 
-`Mute` 
+`MUTE` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/860931756034883604.png width=20 height=20> [Hand of Mute](https://github.com/Suiticals/Suity-Bot/wiki/Hand-of-Mute-(Buff))|**50%** `Mute` output bonus<br>

@@ -36,4 +36,7 @@ Time: 30 seconds
 
 ## Tags
 
-`Dwarven-Heater` 
+`DWARVEN-HEATER` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Calefaction chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Calefaction-chronicle-(Buff))|**10%** `Dwarven-Heater` output bonus<br>

@@ -27,4 +27,4 @@ This item provides the following buffs when equipped:
 
 ## Tags
 
-`Hybrid` `Clothing` 
+`HYBRID` `CLOTHING` 

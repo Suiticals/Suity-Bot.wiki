@@ -47,4 +47,4 @@ Time: 20 seconds
 
 ## Tags
 
-`Building` 
+`BUILDING` 

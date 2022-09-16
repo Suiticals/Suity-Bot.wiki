@@ -38,4 +38,4 @@ Time: 30 seconds
 
 ## Tags
 
-`Leather` 
+`LEATHER` 

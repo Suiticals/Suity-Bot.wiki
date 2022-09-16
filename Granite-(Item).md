@@ -36,4 +36,7 @@ There is a **10%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802914619819294782.png width=20 height=20> [Living components](https://github.com/Suiticals/Suity-Bot/wiki/Living-components-(Item))
 ## Tags
 
-`Ore` 
+`ORE` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/860931755834081291.png width=20 height=20> [Resourceful relic of Crondis](https://github.com/Suiticals/Suity-Bot/wiki/Resourceful-relic-of-Crondis-(Buff))|**10%** `Ore` output bonus<br>**10%** `Logs` output bonus<br>

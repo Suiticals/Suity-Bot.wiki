@@ -75,4 +75,13 @@ There is a **100%** chance to roll a random component from the following:
 * <img src=https://cdn.discordapp.com/emojis/802910118735249438.png width=20 height=20> [Crafted parts](https://github.com/Suiticals/Suity-Bot/wiki/Crafted-parts-(Item))
 ## Tags
 
-`Bar` `Bar-Ii` `Bar-Iii` `Bar-Iv` `Bar-V` `Bar-Vi` `Bar-Vii` 
+`BAR` `BAR-II` `BAR-III` `BAR-IV` `BAR-V` `BAR-VI` `BAR-VII` ## Applicable Buffs
+
+Buff|Effect
+-|-<img src=https://cdn.discordapp.com/emojis/860931755976818718.png width=20 height=20> [Forged chronicle](https://github.com/Suiticals/Suity-Bot/wiki/Forged-chronicle-(Buff))|**10%** `Bar` output bonus<br>
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Iron hammer](https://github.com/Suiticals/Suity-Bot/wiki/Iron-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **60%**<br>**2%** `Bar-Ii` output bonus<br>
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Steel hammer](https://github.com/Suiticals/Suity-Bot/wiki/Steel-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **90%**<br>**3%** `Bar-Iii` output bonus<br>
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Mithril hammer](https://github.com/Suiticals/Suity-Bot/wiki/Mithril-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **120%**<br>**4%** `Bar-Iv` output bonus<br>
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Adamant hammer](https://github.com/Suiticals/Suity-Bot/wiki/Adamant-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **150%**<br>**5%** `Bar-V` output bonus<br>
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Rune hammer](https://github.com/Suiticals/Suity-Bot/wiki/Rune-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **180%**<br>**6%** `Bar-Vi` output bonus<br>
+<img src=https://cdn.discordapp.com/emojis/1013416014488281149.png width=20 height=20> [Orikalkum hammer](https://github.com/Suiticals/Suity-Bot/wiki/Orikalkum-hammer-(Buff))|<img src=https://cdn.discordapp.com/emojis/557347351405264916.png width=20 height=20> [Smithing](https://github.com/Suiticals/Suity-Bot/wiki/Smithing-(Skill)) speed: **210%**<br>**7%** `Bar-Vii` output bonus<br>

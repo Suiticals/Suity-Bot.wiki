@@ -45,4 +45,4 @@ This item is equippable in the following slots:
 
 ## Tags
 
-`Melee` `Weapon` 
+`MELEE` `WEAPON` 

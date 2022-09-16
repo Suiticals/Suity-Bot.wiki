@@ -28,4 +28,4 @@ Item level: 75
 
 ## Tags
 
-`Melee` `Weapon` 
+`MELEE` `WEAPON` 

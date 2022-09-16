@@ -17,4 +17,4 @@
 
 ## Tags
 
-`Hide` 
+`HIDE` 

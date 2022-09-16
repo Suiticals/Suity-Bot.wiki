@@ -44,4 +44,4 @@ This item provides the following buffs when equipped:
 * **10%** `Menaphos` output bonus
 ## Tags
 
-`Hybrid` 
+`HYBRID` 
